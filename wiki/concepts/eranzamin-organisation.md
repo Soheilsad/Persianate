@@ -60,7 +60,7 @@ Each member is filed, automatically and month by month, by the basis of its clai
 |-|-|-|
 | **Khan-Maker** | an independent member that rules through a Chinggisid: it holds the **Chinggisid Regency** or **The Gurkani Regime**, or simply has a living kept khan at its court | dark red |
 | **Chinggisid Claimant** | an independent member whose ruler is himself of the Borjigin line | gold |
-| **Sovereign Shah** | an independent member that rules in its own name: **Farr-i Īzadī**, **Iranian Kingship**, **Ghāzī Sultanate**, **Sword of The Sharia**, **Amīr Sultanate**, **Timurid Synthesis**, **The Crowned Murshid** or **Sultanate of Rum** | blue |
+| **Sovereign Shah** | an independent member that rules in its own name: **Farr-i Īzadī**, **Iranian Kingship**, **Ghāzī Sultanate**, **Sword of The Sharia**, **Amīr Sultanate**, **The Crowned Murshid** or **Sultanate of Rum** | blue |
 | **Sworn Client** | a member that is the subject of **another member** — a sworn governorate, an *ulus* share, or a plain vassal | tan |
 | *(no role)* | everyone else: independent governors waiting to see who wins, Christian members, and powers that have not yet named the basis of their claim | member tint |
 

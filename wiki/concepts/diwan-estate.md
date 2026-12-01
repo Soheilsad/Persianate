@@ -146,7 +146,7 @@ A state with the Muṣādara Right that takes or renews a loan while drowning (m
 | Choice | Result |
 |-|-|
 | "Declare maṣlaḥa — what we have taken was for the good of the realm." | All loans cancelled. −15% satisfaction for Dīwān, Amirs, burghers and clergy; Recent Muṣādara for five years; +10 legitimacy; −10 stability. |
-| "The Circle of Justice needs greasing." | All loans cancelled and a fifth of the treasuries of the Dīwān, Amirs, burghers and clergy seized. −30% satisfaction for each; **The Great Confiscation** for five years (−10% target satisfaction for all four, −10% tax efficiency, −0.004 monthly development); +15 legitimacy; −20 stability. |
+| "The Circle of Justice needs greasing." | All loans cancelled and a fifth of the treasuries of the Dīwān, Amirs, burghers and clergy seized (the Dīwān's fifth reduced by the waqf shelter). −30% satisfaction for each; **The Great Confiscation** for five years (−10% target satisfaction for all four, −10% tax efficiency, −0.004 monthly development); +15 legitimacy; −20 stability. |
 | "Nay! For confiscation is the evil that destroys the realm." | Nothing happens. |
 
 ## Estate events

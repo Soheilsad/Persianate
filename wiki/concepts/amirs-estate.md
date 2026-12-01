@@ -90,7 +90,7 @@ A law category, **Rights of the Persian Nobility**, is open to any country with 
 
 | Policy | Favoured by | Effects |
 |-|-|-|
-| **Curtail the Umara** | Dīwān | Amirs: −5% target satisfaction, −10% power, −20% levy size; tribes levy size −10%; tax efficiency +50%; max control +5%; Tazik +0.05 per month |
+| **Curtail the Umara** | Dīwān | Amirs: −5% target satisfaction, −10% power, −20% levy size; tribes levy size −10%; tax efficiency +5%; max control +5%; Tazik +0.05 per month |
 | **Rights of the Umara** | Amirs | Amirs: +10% target satisfaction, +10% power, +10% levy size; Turk +0.05 per month |
 | **Amir Autonomy** | Amirs | Amirs: +30% power, +5% target satisfaction, +20% levy size; tribes levy size +10%; tax efficiency −20%; max control −5%; decentralization +0.1 and Turk +0.1 per month |
 

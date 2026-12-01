@@ -195,6 +195,9 @@ Two conquests fire once each.
 
 A single line of later reforms turns the vow into a clerical state. Each requires the one before it and a Shia realm.
 
+!!! note "Set aside on 2026-11-27"
+    Usūlī Consolidation, Marjaʿiyya and Wilāyat-i Faqīh are taken out of the game until the Regency ending they hang from is built. Only The Niyāba ʿĀmma Charter is currently available.
+
 | Reform | Age | Requires | Main effects |
 |-|-|-|-|
 | **The Niyāba ʿĀmma Charter** | 2 | Chancery of the Vow privilege | Grants the chancery apparatus that the rest of the mod's administrative content keys on; cancels the −30% Dīwān power; +10% cabinet efficiency, +5% maximum control, +5% tax efficiency |

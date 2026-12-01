@@ -37,8 +37,8 @@ Five reforms carry the chancery — **Persianate Bureaucracy**, **Mamluk Governm
 
 | Area | Persianate Bureaucracy |
 |-|-|
-| Administration | +10% cabinet efficiency, +10% tax efficiency, +10% maximum estate tax, +0.10 monthly toward centralization |
-| Control | +15% maximum urban control, +5% maximum rural control |
+| Administration | +10% cabinet efficiency, +10% maximum estate tax, +0.10 monthly toward centralization |
+| Department | **The Great Dīwān**, a paid bureaucracy (below); +2 bureaucracy slots |
 | Dīwān | +25% power, +5% satisfaction; seated in the cabinet; almost never rebel |
 | Other estates | Amirs, nobles, burghers and clergy kept out of the cabinet; nobles −90% power |
 | Command | Only the Amirs lead armies |
@@ -46,6 +46,60 @@ Five reforms carry the chancery — **Persianate Bureaucracy**, **Mamluk Governm
 | Other | +2 cultural capacity; tributary subjects allowed |
 
 Persianate states are built around their cities: urban control is high and resilient, rural control is thin. And the settled population does not fight. Your soldiers come from the Amirs' households, the tribes and whatever you pay for — see [the military system](military-system.md).
+
+## The dīwān as a paid department
+
+!!! warning "New — not yet verified in play"
+    Added on 2026-11-27. The values are first proposals.
+
+The chancery's reach over the land is not free. Each chancery reform comes with its own **department**, a bureaucracy that draws a salary from the treasury every month. It replaces the base game's Muslim bureaucracies, which a Persianate Sultanate can no longer take.
+
+| Reform | Department | Paid in full |
+|-|-|-|
+| Persianate Bureaucracy | **The Great Dīwān** | +10% tax efficiency, +15% max urban control, +5% max rural control |
+| Mamluk Government | **The Dīwān al-Nazar** (with the barīd) | +5% tax efficiency, +15% urban and +10% rural control, +5% proximity efficiency; +20% spy network construction |
+| The Delhi Dispensation | **The Dīwān-i Wizārat** | +10% tax efficiency, +15% urban control |
+| Rasulid Chancery | **The Auspicious Dīwān** | +5% tax efficiency, +20% urban control |
+| Timurid Empire | **The Dīwān-i Aʿlā** | +10% tax efficiency, +15% urban and +5% rural control |
+| The Niyāba ʿĀmma Charter | **The Dīwān** | +5% tax efficiency, +5% max control |
+
+**Underfunded, the dīwān pays itself.** Funding pays the bonus, so a short salary already shrinks it. On top of that, the shortfall brings what an office does once it serves itself: +10% estate enrichment (the officials keep what is not paid them), −15% to the Dīwān's own maximum tax (the office shelters its holders), −30% Amirs levy size (the muster rolls lapse) and −5% production efficiency (exactions and forced sales on the bazaar). The Mamluk department's failing barīd also pushes the realm toward decentralisation, as the governors go unwatched.
+
+**An entrenched office can rot.** Every department has an entrenchment that grows over the decades, but age alone does no harm. Rot comes from entrenchment together with *pressure*: offices sold or made hereditary, revenue farmed, accounts unaudited. Privileges, laws and events will push that pressure up or down. A rotting department pays out less of its bonus (down to 70%) and carries some of its penalties even when fully funded (up to half). The Dīwān likes its department; the Amirs dislike it. Departments start in 1337 at entrenchment 60 (Delhi, the Mamluks), 40 (the Ilkhanid successors, Yemen) or 10 (new ones). The salary is higher than a base-game bureaucracy's, and like any bureaucracy it grows dearer with entrenchment.
+
+The reform keeps the *claim*, the maximum estate tax; the department is the *machinery*, the tax efficiency. An old, captured dīwān demands as much as ever, but less of it reaches the treasury.
+
+**The salary goes to the officials.** Each month the department's salary is paid into the Dīwān estate (the Endowments office pays the clergy; the Crown Estates pay no one). A well-paid dīwān grows rich, and gives muṣādara and the court's cases something to seize; an unpaid one steals instead.
+
+**Rank.** A provincial dīwān is the same institution, smaller. Every department and office scales with the realm's rank:
+
+| Rank | Size of bonus and penalty | Salary |
+|-|-|-|
+| County | ×0.50 | ×0.40 |
+| Duchy | ×0.67 | ×0.67 |
+| Kingdom | ×1.00 | ×1.00 |
+| Empire | ×1.15 | ×1.20 |
+
+Governorates are duchies.
+
+**Privileges shape the dīwān.** Some privileges no longer grant their own administrative bonus. Instead they turn the department's dials: its *size* (how much it does, for good and ill), its *salary*, and its *rot*. A Grand dīwān of Office Sinecures, the Persian Bureaucratic Tradition and a Sāhib-Dīwān does much more, costs half again as much and rots faster; Tax Farming makes it cheaper, weaker and leakier; Merit Examinations, Provincial Auditors and Mavājib Cash Pay keep it honest at a price. Office Sinecures also adds +10% cabinet efficiency to the department. Offices that are themselves privileges need their department to be granted: see [Estate privileges](estate-privileges.md).
+
+The Ottomans of 1337 hold no chancery and get no department.
+
+### The specialist offices
+
+Beside its own department, a state with a chancery can fund specialist offices in its remaining bureaucracy slots. The base game's Muslim bureaucracies and its European boards are closed to a Persianate Sultanate; these take their place. Each costs half the main department's salary and rots the same way.
+
+| Office | Kept up | Neglected or captured |
+|-|-|-|
+| **The Accounts** (*dīwān-i istīfā*) | +10% maximum estate tax, +5% max rural control, −5% estate enrichment | Faster rot; peasants, burghers and dhimmī −10% satisfaction each (collection beyond the assessment) |
+| **The Inspectorate** (*ishrāf*) | Strong rot resistance; pops slower to join rebels; slower Amirs rebel growth; +5 subject loyalty; halves the chance of unaudited iqtāʿ | Every estate −10% satisfaction (the informers' terror); faster rot |
+| **The Muster** (*dīwān-i ʿarz*) | +10% heavy and light cavalry power, +7.5% discipline | −20% Amirs levy size, −10% levy combat efficiency (phantom horsemen) |
+| **The Chancery** (*dīwān-i inshā*) | +20% diplomatic annexation, +1 diplomatic reputation, +10% diplomatic capacity | −0.3 legitimacy a month, −30% political influence gain, −15 subject loyalty, −10% subject income (forged diplomas) |
+| **The Endowments** (*sadārat*) | Waqf damage cut by a quarter, clergy +5% satisfaction, −1% bank interest | Clergy +150% power (the ʿulamāʾ take the endowments over), −25% loan capacity |
+| **The Crown Estates** (*dīwān-i khāss*, with the royal workshops) | +10% army maintenance efficiency, +10% court spending efficiency, +50% crown power | Peasants and burghers −15% satisfaction each (extortion on the crown's account) |
+
+The Accounts and the Inspectorate fight the rot of the whole dīwān, the one through the money and the other through the men, and each, captured, feeds it. The Muster improves the Amirs' levies; the Crown Estates pay the crown's own professionals.
 
 ## Two service estates
 
@@ -103,7 +157,7 @@ The two Persian law groups unlock with the same Age of Renaissance advances as t
 |-|-|-|-|
 | **Persian Bureaucracy** | **Diwan Administration** | +5% cabinet efficiency, +3% max control; Dīwān +5% satisfaction, +20% power; Amirs −5% satisfaction; −10% army maintenance efficiency; +0.05 Tāzīk | 2 years |
 | | **Iqta Assignments** | +5% tax efficiency; −10% max rural, −3.3% max urban control; Amirs +50% power, +5% satisfaction; +7.5% heavy and light cavalry power; +0.05 decentralization | 2 years |
-| **Rights of the Persian Nobility** | **Curtail the Umara** | Amirs −5% satisfaction, −10% power, −20% levy; tribes −10% levy; +5% max control; a large tax-efficiency bonus (listed as +50%); +0.05 Tāzīk | 5 years |
+| **Rights of the Persian Nobility** | **Curtail the Umara** | Amirs −5% satisfaction, −10% power, −20% levy; tribes −10% levy; +5% max control; +5% tax efficiency; +0.05 Tāzīk | 5 years |
 | | **Rights of the Umara** | Amirs +10% satisfaction, +10% power, +10% levy; +0.05 Türk | 5 years |
 | | **Amir Autonomy** | Amirs +30% power, +5% satisfaction, +20% levy; tribes +10% levy; −20% tax efficiency, −5% max control; +0.10 decentralization, +0.10 Türk | 5 years |
 | Recruitment (added options) | **Amir Recruitment** | Amirs +50% levy; −10% tax efficiency; +0.10 Türk | 2 years |
@@ -138,7 +192,7 @@ Both hold a cabinet seat while they run and end by themselves when the province 
 | Realm | Who | Requirements |
 |-|-|-|
 | **Persia** | A country of the Iranian culture group | Own Tabriz, Isfahan and Shiraz and three quarters of the Persia region. Not a Chinggisid Regency. The question of right settled: the Farr vindicated or endured, the Ghāzī wager won or held, or the murid bond sworn. The place of the sword settled: the [Matter of Tork](matter-of-tork.md) resolved without the hosts founding a rival — or never raised, in a realm with fewer than 750,000 tribesmen. Becomes an empire. |
-| **Iran o Toran** | A Chinggisid Regency, Gurkani Regime, Amīr Sultanate, Timurid Synthesis or Timurid Empire | Win the Erānzamīn situation as a Türk realm. Hold three quarters of the Persia and Caucasus regions together with Cappadocia, Arab Iraq, the Jazīra and western Khurāsān. Takes up the Ilkhanate's own tag (ILK) and becomes an empire. |
+| **Iran o Toran** | A Chinggisid Regency, Gurkani Regime, Amīr Sultanate or Timurid Empire | Win the Erānzamīn situation as a Türk realm. Hold three quarters of the Persia and Caucasus regions together with Cappadocia, Arab Iraq, the Jazīra and western Khurāsān. Takes up the Ilkhanate's own tag (ILK) and becomes an empire. |
 | **Rûm** | A Muslim country of the Turkic culture group | Hold 85% of Anatolia, come out of the Rise of the Ottomans as the winner without being the Ottomans, and hold a completed claim: the vindicated Seljuk inheritance or the Caliph's investiture. See [Shattered Rûm](shattered-rum.md). |
 
 ## Practical advice

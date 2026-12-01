@@ -50,8 +50,6 @@ The mod is under active development on Europa Universalis V **1.4.7**. This page
 - **Muṣādara Right** cannot be revoked once granted, which leaves the Mulk Protection Charter and Soyurghal Grants out of reach. Muṣādara always falls on a Dīwān minister, whatever its tooltip says.
 - Burghers hold no seat in the Majlis-e Mazalim, so their cases and petitions may never come up.
 - Parliament event rewards still pay in the 1.3 currencies rather than political influence.
-- **Curtail the Umara** gives +50% tax efficiency, almost certainly meant to be +5%.
-- Khāṣṣa Crown Demesne lists its cut to the Amirs' power twice.
 
 ### Buildings and goods
 

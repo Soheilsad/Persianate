@@ -212,7 +212,7 @@ One caution for players aiming at Persia: as currently scripted, the formable's 
 
 ## The Dehqān Revival
 
-Once the hosts are dissolved, expelled or destroyed, the Qizilbāsh Aristocracy reform is closed to the realm for good, and Umarāʾ at the Dīwān, Iqtaʿ Commutation and Amir-Held Commands can no longer be granted.
+Once the hosts are dissolved, expelled or destroyed, Umarāʾ at the Dīwān, Iqtaʿ Commutation and Amir-Held Commands can no longer be granted.
 
 Expulsion goes further and **refounds the Amirs estate**: Tribal Hosts (Yurt), Tribal Autonomy Rights, Umarāʾ at the Dīwān and Iqtaʿ Commutation are revoked, and Amir-Held Commands is replaced by Dīwān al-ʿArḍ. After Expulsion or Eradication — but not after the Dissolve, which fills the gentry's place with the commuted amīrs — a new charter becomes available for the Amirs estate:
 

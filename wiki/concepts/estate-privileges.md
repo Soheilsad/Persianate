@@ -31,6 +31,35 @@ Three patterns recur:
 | **Qānūn Codification** (Dīwān) / **Tribal ʿUrf Jurisdiction** (Amirs) | Who judges |
 | **Dīwān al-ʿArḍ** (Dīwān) / **Amir-Held Commands** (Amirs) | Who administers the ghulām corps |
 
+## The privileges and the dīwān's departments
+
+!!! warning "New — not yet verified in play"
+    Added on 2026-11-29. Where the tables below list cabinet efficiency, tax efficiency or control for the privileges named here, those lines have moved into the departments; the dials replace them.
+
+Since the dīwān became a paid department (see [Persianate Sultanate](persianate-sultanate.md#the-diwan-as-a-paid-department)), many dīwān privileges act on a department instead of granting a flat bonus. Each can turn three dials: **size** (the department's impact, bonus and penalty alike), **salary**, and **rot** (pressure or resistance).
+
+| Privilege | Department | Size | Salary | Rot |
+|-|-|-|-|-|
+| Office Sinecures | main department | +25% | +25% | pressure +0.25 (and +10% cabinet efficiency in the department) |
+| Persian Bureaucratic Tradition | main | +25% | +15% | resistance +0.15 |
+| Ṣāḥib-Dīwān Plenipotentiary | main | +33% | +10% | pressure +0.25 |
+| Tax Farming | main | −15% | −25% | pressure +0.15 |
+| Mavājib Cash Pay | main | | +25% | resistance +0.15 |
+| Merit Examinations | main | | +10% | resistance +0.20 |
+| Provincial Auditors | main | | +10% | resistance +0.10 |
+| A Free Hand over the Villages | main | +15% | | pressure +0.15 |
+| Mustawfī al-Mamālik | the Accounts | +50% | +25% (of the Accounts) | |
+| Persianate Mint Administration | the Accounts | +15% | | |
+| Dīwān al-Barīd | the Inspectorate | +50% | | |
+| Qānūn Codification | the Chancery | +33% | | |
+| Mongol-Persian Documentary Synthesis | the Chancery | +15% | | |
+| Amīr al-Umarāʾ | the Muster | +50% | | pressure +0.10 |
+| Tāzīk Command of Arms | the Muster | +25% | | |
+| Waqf Administration | the Endowments | +50% | | |
+| Royal Workshops, State Monopolies | the Crown Estates | +25% each | | |
+
+**Gates.** A privilege that is an office needs its department before it can be granted: Mustawfī al-Mamālik and Mint Administration need the Accounts; Dīwān al-Barīd the Inspectorate; Qānūn Codification and Documentary Synthesis the Chancery; Tāzīk Command of Arms and Amīr al-Umarāʾ the Muster; Waqf Administration the Endowments; Royal Workshops the Crown Estates. Ṣāḥib-Dīwān needs a main department at entrenchment 70 or more; Mavājib Cash Pay a main department funded at 80% or more; Merit Examinations needs Meritocracy embraced.
+
 ## Where a Persianate Sultanate starts
 
 | Starting form | Dīwān | Amirs | Others |
