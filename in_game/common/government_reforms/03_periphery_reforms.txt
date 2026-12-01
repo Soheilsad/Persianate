@@ -41,7 +41,7 @@ REPLACE:mamluk_government = {
 
 		# --- the chancery: rawk surveys, diwan al-jaysh, the inshāʾ ---
 		has_nizam_ul_mulk_chancery = yes
-		tax_income_efficiency = 0.05
+		# tax_income_efficiency = 0.05  (moved to mamluk_diwan_bureaucracy: the machinery, tax swap 2026-11-29)
 
 		# Nobles estate is EMPTY under the chancery (the nobles pop ladder
 		# reassigns every noble pop to amirs before the fallback) — full
@@ -82,14 +82,25 @@ REPLACE:mamluk_government = {
 		global_clergy_desired_pop_scaled = 0.01
 		# The Nile: the most governable countryside on earth — higher
 		# RURAL ceiling than the Iranian norm, same urban.
-		global_max_urban_control = 0.15
-		global_max_rural_control = 0.10
-		global_estate_max_tax = 0.1
+		# global_max_urban_control = 0.15  (moved to mamluk_diwan_bureaucracy, 2026-11-27)
+		# global_max_rural_control = 0.10  (moved to mamluk_diwan_bureaucracy, 2026-11-27)
+		global_estate_max_tax = 0.1 # the claim stays with the reform (tax swap, 2026-11-29)
 		tribes_estate_levy_size = 0.1
 		government_size = 1
 		cultures_capacity = 2
+		# The paid dīwān: one slot for this reform's own department,
+		# one for a specialist office (docs/design/diwan_departments_plan.md).
+		global_max_bureaucracy_slots = 2
 	}
 	years = 2
+
+	# The paid dīwān: this reform's department (mamluk_diwan_bureaucracy).
+	on_activate = {
+		diwan_department_add_own = yes
+	}
+	on_deactivate = {
+		diwan_department_remove_own = { TYPE = mamluk_diwan_bureaucracy }
+	}
 }
 
 
@@ -129,8 +140,8 @@ REPLACE:indian_sultanate_reform = {
 		# sultanate country.
 		global_nobles_estate_power = -0.6 # nobles are stronger here, because it's india.
 		country_cabinet_efficiency = 0.1
-		tax_income_efficiency = 0.1
-		global_estate_max_tax = 0.15
+		# tax_income_efficiency = 0.1  (moved to indian_diwan_bureaucracy: the machinery, tax swap 2026-11-29)
+		global_estate_max_tax = 0.15 # the claim stays with the reform (tax swap, 2026-11-29)
 		diwan_estate_target_satisfaction = 0.05
 		global_diwan_estate_power = 0.25
 		monthly_diwan_estate_rebel_growth = -0.01
@@ -163,12 +174,27 @@ REPLACE:indian_sultanate_reform = {
 
 		# Garrison-city state: Delhi's writ runs through fortified urban
 		# centers; its rural reach was always thinner (the Doab risings).
-		global_max_urban_control = 0.15
+		# global_max_urban_control = 0.15  (moved to indian_diwan_bureaucracy, 2026-11-27)
 
 		government_size = 1
-		cultures_capacity = 2
+		cultures_capacity = 4 # author 2026-11-29: a Persian court over many tongues (was 2)
+		# Tribute of the rāys (author, 2026-11-29): opens base's cb_make_tributary
+		# against Hindu kingdoms, as Delhi made Warangal (1310, 1323), the
+		# Hoysalas and Devagiri pay tribute. Base gave Delhi no CB against them.
+		allow_tributary_subject = yes
+		# The paid dīwān: one slot for this reform's own department,
+		# one for a specialist office (docs/design/diwan_departments_plan.md).
+		global_max_bureaucracy_slots = 2
 	}
 	years = 2
+
+	# The paid dīwān: this reform's department (indian_diwan_bureaucracy).
+	on_activate = {
+		diwan_department_add_own = yes
+	}
+	on_deactivate = {
+		diwan_department_remove_own = { TYPE = indian_diwan_bureaucracy }
+	}
 }
 
 
@@ -204,7 +230,7 @@ yemeni_chancery = {
 
 		# --- the chancery: rawk surveys, diwan al-jaysh, the inshāʾ ---
 		has_nizam_ul_mulk_chancery = yes
-		tax_income_efficiency = 0.05
+		# tax_income_efficiency = 0.05  (moved to yemeni_diwan_bureaucracy: the machinery, tax swap 2026-11-29)
 
 
 		global_peasant_enfranchisment = 1.0
@@ -237,13 +263,24 @@ yemeni_chancery = {
 		diwan_estate_levy_size = -0.9
 		monthly_diwan_estate_rebel_growth = -0.01
 		global_clergy_desired_pop_scaled = 0.01
-		global_max_urban_control = 0.2
+		# global_max_urban_control = 0.2  (moved to yemeni_diwan_bureaucracy, 2026-11-27)
 		global_max_rural_control = -0.05
-		global_estate_max_tax = 0.1
+		global_estate_max_tax = 0.1 # the claim stays with the reform (tax swap, 2026-11-29)
 		tribes_estate_levy_size = 0.25
 		global_tribes_estate_power = 0.75 ## tribes are VASTLY stronger
 		government_size = 1
 		cultures_capacity = 2
+		# The paid dīwān: one slot for this reform's own department,
+		# one for a specialist office (docs/design/diwan_departments_plan.md).
+		global_max_bureaucracy_slots = 2
 	}
 	years = 2
+
+	# The paid dīwān: this reform's department (yemeni_diwan_bureaucracy).
+	on_activate = {
+		diwan_department_add_own = yes
+	}
+	on_deactivate = {
+		diwan_department_remove_own = { TYPE = yemeni_diwan_bureaucracy }
+	}
 }

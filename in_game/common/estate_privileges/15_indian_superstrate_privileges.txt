@@ -1,0 +1,77 @@
+# =====================================================================
+# THE INDIAN SUPERSTRATE (author, 2026-11-28)
+#
+# In a Muslim state of South Asia the amirs and the ulama are a thin class
+# over a vast Hindu countryside that pays the land revenue. Each of them is
+# far richer than his counterpart in Iran: an iqta in Hindustan or a
+# stipend from the Delhi treasury rests on far more taxpayers. EU5 gives
+# estate power per pop, so a few rich men count for little; these
+# privileges restore their weight.
+#
+# Granted at game start (on_action/45_india_superstrate.txt). Revoked by
+# event india_superstrate.1 once most of the country's people are Muslim,
+# and cannot be granted again after that.
+# =====================================================================
+
+amirs_revenue_of_hindustan = {
+	estate = amirs_estate
+
+	potential = {
+		religion.group = religion_group:muslim
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	allow = {
+		NOT = { india_muslim_majority = yes }
+	}
+
+	country_modifier = {
+		global_amirs_estate_power = 1.0
+		amirs_estate_target_satisfaction = medium_privilege_target_satisfaction
+	}
+}
+
+clergy_stipends_and_grant_lands = {
+	estate = clergy_estate
+
+	potential = {
+		religion.group = religion_group:muslim
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	allow = {
+		NOT = { india_muslim_majority = yes }
+	}
+
+	country_modifier = {
+		global_clergy_estate_power = 1.0
+		clergy_estate_target_satisfaction = medium_privilege_target_satisfaction
+	}
+}
+
+# The dīwān's officers (author, 2026-11-28): most people they assess are
+# Hindu villagers with little practical recourse against an officer of the
+# dīwān (legally protected as dhimmī, but without access to those above the
+# officer). Wider latitude, and more power, than in Iran. +50%.
+diwan_free_hand_over_the_villages = {
+	estate = diwan_estate
+
+	potential = {
+		religion.group = religion_group:muslim
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	allow = {
+		NOT = { india_muslim_majority = yes }
+	}
+
+	country_modifier = {
+		global_diwan_estate_power = 0.5
+		diwan_estate_target_satisfaction = medium_privilege_target_satisfaction
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		persianate_diwan_bureaucracy_impact_modifier = 0.15
+		mamluk_diwan_bureaucracy_impact_modifier = 0.15
+		indian_diwan_bureaucracy_impact_modifier = 0.15
+		yemeni_diwan_bureaucracy_impact_modifier = 0.15
+		timurid_diwan_bureaucracy_impact_modifier = 0.15
+		niyaba_diwan_bureaucracy_impact_modifier = 0.15
+		diwan_rot_pressure = 0.15
+	}
+}

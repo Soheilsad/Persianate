@@ -1,11 +1,12 @@
 # =====================================================================
-# WAQF REASSESSMENT — yearly cadence on the monthly pulse
+# WAQF REASSESSMENT — on the yearly pulse
 #
 # Re-declaring yearly_country_pulse EXTENDS it (Paradox merges on_actions).
-# The expensive recompute (reassess_waqf_damage iterates every owned
-# location) runs at most ONCE A YEAR — the timed variable gates it — while
-# the monthly trigger check stays cheap. (If a true yearly_country_pulse
-# on_action is preferred, drop the variable gate and move this there.)
+# The pulse itself is yearly (base in_game/common/on_action/country_yearly.txt),
+# so the expensive recompute (reassess_waqf_damage iterates every owned
+# location) runs once a year with no gate of its own. An older version
+# described a timed-variable gate on a monthly pulse; no such gate exists
+# or is needed (checked 2026-11-27).
 # =====================================================================
 
 yearly_country_pulse = {
@@ -124,11 +125,25 @@ iqta_reassessment_pulse = {
 					}
 					
 				}
-				random = {
-					chance = 10
-					construct_estate_building = {
-						estate_type = estate_type:amirs_estate
-						building_type = building_type:unaudited_iqta
+				# Inspectorate office (diwan_ishraf_bureaucracy): inspectors
+				# find unaudited assignments, so half the chance (design §6).
+				if = {
+					limit = { owner ?= { has_bureaucracy_of_type = bureaucracy_type:diwan_ishraf_bureaucracy } }
+					random = {
+						chance = 5
+						construct_estate_building = {
+							estate_type = estate_type:amirs_estate
+							building_type = building_type:unaudited_iqta
+						}
+					}
+				}
+				else = {
+					random = {
+						chance = 10
+						construct_estate_building = {
+							estate_type = estate_type:amirs_estate
+							building_type = building_type:unaudited_iqta
+						}
 					}
 				}
 			}

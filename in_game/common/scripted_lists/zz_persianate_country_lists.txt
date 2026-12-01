@@ -1,0 +1,10 @@
+# The `ally` list: base ships it only as a commented-out example at the top
+# of scripted_lists/country_lists.txt, so any_ally / every_ally do not
+# exist unless a mod defines the list. The Ulus Chaghatay scripts use both
+# (scripted_triggers/10_ulus_chaghatay_triggers.txt ulus_has_patron_of_the_line,
+# scripted_effects/14_ulus_chaghatay_effects.txt friends outside the ulus).
+# Definition copied from base's example.
+ally = {
+	base = known_country
+	conditions = { is_allied_with = { target = PREV } }
+}

@@ -1,0 +1,11 @@
+# COUNTRY scope: most of the country's people are Muslim. The engine's
+# religion_percentage_in_country takes one religion, not a group, so this
+# tests Sunni and Shia separately; a state split between the two without
+# either passing half does not count (rare in South Asia, where Muslims are
+# overwhelmingly Sunni). Used by 15_indian_superstrate_privileges.txt.
+india_muslim_majority = {
+	OR = {
+		religion_percentage_in_country = { religion = religion:sunni value > 0.5 }
+		religion_percentage_in_country = { religion = religion:shia value > 0.5 }
+	}
+}

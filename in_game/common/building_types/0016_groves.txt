@@ -1,0 +1,553 @@
+# Groves (author, 2026-11-30). A location has one raw material, but
+# Mustawfi's districts usually had grain AND a second product. A grove adds
+# that product beside the RGO, as base's farming village adds livestock and
+# its Maghrebi palm irrigation adds fruit.
+
+# Palm grove (nakhlistan): the belt of palms shared between several
+# villages. Many hands, little per head: 5,000 peasants make 8 food, twice
+# what they would on subsistence (0.8 per thousand) and a fifth of a wheat
+# RGO's yield per head. Output 1.333 x food 6 = 8. Hot climates only.
+palm_grove = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	category = rgo_building_category
+	employment_size = 5.0
+	rural_settlement = yes
+	town = yes
+	city = yes
+	location_potential = {
+		OR = {
+			climate = arid
+			climate = hot_semi_arid
+		}
+		NOT = { topography = mountains }
+	}
+	build_time = rural_build_time
+	unique_production_methods = {
+		palm_grove_maintenance = {
+			icon_type = building_type
+			icon = palm_grove
+			tools = 0.0267
+			output = 1.333
+			produced = dates
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+	construction_demand = farm_constructions
+	modifier = {
+		local_food_capacity = 100
+		local_peasants_estate_power = 1.0	# author, 2026-11-30: a grove is the villages' own
+	}
+}
+
+# Base's farming village, unchanged except that a Dryland Fruit location
+# may have one (base lists the raw materials it accepts; a new good is not
+# on the list). Re-derive after a base patch.
+REPLACE:farming_village = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	
+	is_village = yes
+	
+	category = village_category
+	employment_size = village_employment_size
+	
+	rural_settlement = yes
+	
+	location_potential = {
+		OR = {
+			raw_material = goods:wheat
+			raw_material = goods:maize
+			raw_material = goods:rice
+			raw_material = goods:millet
+			raw_material = goods:legumes
+			raw_material = goods:potato
+			raw_material = goods:livestock
+			raw_material = goods:olives
+			raw_material = goods:fruit
+			raw_material = goods:dates		# Persianate: Dryland Fruit
+			raw_material = goods:wool
+		}
+	}
+	
+		
+	
+	build_time = village_build_time
+	
+	unique_production_methods = {
+		farming_village_maintenance = {
+			icon_type = building_type
+			icon = farming_village
+			tools = 0.0267
+			clay = 1.0896
+			
+			output = 0.5
+			
+			produced = livestock
+			
+			debug_max_profit = rural_profit_margin
+	
+			category = building_maintenance
+		}
+	}
+
+	construction_demand = village_construction
+
+	modifier = {
+		local_food_capacity = 100
+		local_raw_material_output = 0.025
+		local_peasants_estate_power = 0.25		#25% higher here.
+		local_peasant_enfranchisment = 0.01
+
+	}
+	raw_modifier = {
+		local_laborers_desired_pop = 0.1
+		local_soldiers_desired_pop = 0.05
+	}
+}
+
+# ---------- The other groves (author, 2026-11-30) ----------
+# The same idea as the palm grove: a second product beside the RGO, worked
+# by many hands for little each.
+
+# Orchards and nut groves (bagh): vines for raisins, apricots, almonds,
+# pistachios, walnuts, on the cold dry plateau where the palm does not fruit.
+# 2,500 peasants make 4 food as Dryland Fruit (0.667 x 6), the palm grove's
+# rate per head.
+dryland_orchard = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	category = rgo_building_category
+	employment_size = 2.5
+	rural_settlement = yes
+	town = yes
+	city = yes
+	location_potential = {
+		OR = {
+			climate = cold_arid
+			climate = cold_semi_arid
+			climate = mediterranean
+			climate = continental
+		}
+	}
+	build_time = rural_build_time
+	unique_production_methods = {
+		dryland_orchard_maintenance = {
+			icon_type = building_type
+			icon = dryland_orchard
+			tools = 0.0267
+			output = 0.667
+			produced = dates
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+	construction_demand = farm_constructions
+	modifier = {
+		local_peasants_estate_power = 1.0	# author, 2026-11-30
+	}
+}
+
+# Mulberry grove: leaves for the silkworms raised in village houses. Fuman,
+# Khwaf and Zirkuh in the Nuzhat ("much silk"). 2,000 peasants, 0.25 silk.
+mulberry_grove = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	category = rgo_building_category
+	employment_size = 2.0
+	rural_settlement = yes
+	town = yes
+	city = yes
+	location_potential = {
+		OR = {
+			climate = mediterranean
+			climate = subtropical
+			climate = cold_semi_arid
+			climate = hot_semi_arid
+			climate = continental
+			climate = oceanic
+		}
+	}
+	build_time = rural_build_time
+	unique_production_methods = {
+		mulberry_grove_maintenance = {
+			icon_type = building_type
+			icon = mulberry_grove
+			tools = 0.0267
+			output = 0.25
+			produced = silk
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+	construction_demand = farm_constructions
+	modifier = {
+		local_peasants_estate_power = 1.0	# author, 2026-11-30
+	}
+}
+
+# Dye fields: madder roots (Khwaf) and the kermes insect gathered from the
+# scrub oak (Marand's qirmiz). 1,000 peasants, 0.2 dyes.
+dye_fields = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	category = rgo_building_category
+	employment_size = 1.0
+	rural_settlement = yes
+	town = yes
+	city = yes
+	location_potential = {
+		OR = {
+			climate = mediterranean
+			climate = subtropical
+			climate = cold_semi_arid
+			climate = hot_semi_arid
+			climate = cold_arid
+			climate = arid
+			climate = continental
+		}
+	}
+	build_time = rural_build_time
+	unique_production_methods = {
+		dye_fields_maintenance = {
+			icon_type = building_type
+			icon = dye_fields
+			tools = 0.0267
+			output = 0.2
+			produced = dyes
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+	construction_demand = farm_constructions
+	modifier = {
+		local_peasants_estate_power = 1.0	# author, 2026-11-30
+	}
+}
+
+# Rose gardens and stills: rose-water (gulab), Firuzabad's "superior to that
+# of all other lands". The game has no perfume good; rose-water rides on
+# the saffron good, the Iranian member of the spice class, shown as
+# "Saffron and Rose-water" (author's ruling). 1,000 peasants, 0.15.
+rose_gardens = {
+	audio_tier = 1
+	is_foreign = no
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+	pop_type = peasants
+	category = rgo_building_category
+	employment_size = 1.0
+	rural_settlement = yes
+	town = yes
+	city = yes
+	location_potential = {
+		OR = {
+			climate = mediterranean
+			climate = cold_semi_arid
+			climate = hot_semi_arid
+			climate = cold_arid
+			climate = continental
+		}
+	}
+	build_time = rural_build_time
+	unique_production_methods = {
+		rose_gardens_maintenance = {
+			icon_type = building_type
+			icon = rose_gardens
+			tools = 0.0267
+			output = 0.15
+			produced = saffron
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+	construction_demand = farm_constructions
+	modifier = {
+		local_peasants_estate_power = 1.0	# author, 2026-11-30
+	}
+}
+
+# Base's palm irrigation of the Maghreb and the Sahel, unchanged except
+# that the palms give Dryland Fruit. Re-derive after a base patch.
+REPLACE:maghreb_palm_irrigation = {
+	audio_tier = 2
+	is_special = yes
+	is_foreign = no
+	pop_type = peasants
+	
+	max_levels = 1
+	employment_size = trade_employment
+	
+	category = trade_category
+	
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+	
+	
+	
+	country_potential = {
+		OR = {
+			culture = { has_culture_group = culture_group:maghrebi_group }
+			culture = { has_culture_group = culture_group:amazigh_group }
+		}
+	}
+	
+	allow = {
+		climate = arid
+		OR = {
+			vegetation = desert
+			vegetation = sparse
+		}
+		OR = {
+			region = region:maghreb_region
+			region = region:sahel_region
+		}
+	}
+	
+	can_destroy = {
+		always = yes
+	}
+	
+	build_time = trade_post_build_time
+	
+	modifier = {
+		local_monthly_development_modifier = 0.20
+		local_life_expectancy = 2
+		supply_limit = 2.5
+	}
+	
+	construction_demand = maghreb_palm_irrigation_building_construction
+	unique_production_methods = {
+		maghreb_palm_irrigation_maintenance = {
+			icon_type = building_type
+			icon = irrigation_systems
+			produced = dates		# Persianate: base made fresh fruit here
+			output = 0.8
+			lumber = 0.21
+			clay = 0.11
+			tools = 0.1
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+}
+
+# Base's winery with one more method: wine from Dryland Fruit. Re-derive
+# after a base patch.
+REPLACE:winery = {
+	is_foreign = no
+	pop_type = burghers
+	max_levels = guild_max_level
+	startup_ramp_target = guild_startup_ramp_target
+	
+	category = consumer_goods_category
+	
+	employment_size = guild_employment
+	
+	
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	
+
+	build_time = guild_build_time
+	graphical_tags = { factory_small }
+
+	unique_production_methods = {		
+		fruit_winery_maintenance = {
+			icon_type = goods
+			icon = fruit
+			fruit = 1.154
+			lumber = 0.157
+			tools = 0.092
+
+			produced = wine
+			output = 1
+			category = guild_input
+
+			debug_max_profit = guild_profit_margin
+		}
+		# Persianate: date wine (nabidh). Dates carry more sugar than fresh
+		# fruit, so less is needed.
+		dates_winery_maintenance = {
+			icon_type = goods
+			icon = dates
+			dates = 0.8
+			lumber = 0.157
+			tools = 0.092
+
+			produced = wine
+			output = 1
+			category = guild_input
+
+			debug_max_profit = guild_profit_margin
+		}
+	
+		rice_winery_maintenance = {
+			icon_type = goods
+			icon = rice
+			rice = 1.164
+			lumber = 0.149
+			tools = 0.093
+			
+			produced = wine
+			output = 1
+			category = guild_input
+
+			debug_max_profit = guild_profit_margin
+		}
+	
+		honey_winery_maintenance = {
+			icon_type = goods
+			icon = beeswax
+			beeswax = 0.556
+			lumber = 0.185
+			tools = 0.093
+			
+			produced = wine
+			output = 1
+			
+			category = guild_input
+
+			debug_max_profit = guild_profit_margin
+		}
+	}
+}
+
+# Base's distillers' guild with one more method: spirit from Dryland
+# Fruit. Re-derive after a base patch.
+REPLACE:distillers_guild = {
+	is_foreign = no
+	pop_type = burghers
+	max_levels = guild_max_level
+	startup_ramp_target = guild_startup_ramp_target
+
+	
+	category = consumer_goods_category
+	
+	employment_size = guild_employment
+	
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	
+	build_time = guild_build_time
+	graphical_tags = { factory_small }
+	construction_demand = guild_construction
+	
+	unique_production_methods = {
+		sugar_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = sugar
+			sugar = 0.5841
+			pottery = 0.0972
+			glass = 0.0779
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		# Persianate: date spirit (araq).
+		dates_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = dates
+			dates = 0.9
+			pottery = 0.0972
+			glass = 0.0779
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		rice_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = rice
+			rice = 1.6949
+			pottery = 0.0971
+			glass = 0.0971
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		potato_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = potato
+			potato = 1.6949
+			pottery = 0.0971
+			glass = 0.0971
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		wheat_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = wheat
+			wheat = 1.6949
+			pottery = 0.0971
+			glass = 0.0971
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		beer_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = beer
+			beer = 0.8436
+			pottery = 0.099
+			glass = 0.099
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+		wine_liquor_guild_maintenance = {
+			icon_type = goods
+			icon = wine
+			wine = 0.8436
+			pottery = 0.099
+			glass = 0.099
+
+			produced = liquor
+			output = 1
+
+			debug_max_profit = guild_profit_margin
+			category = guild_input
+		}
+	}
+	custom_tags = { guild }
+}

@@ -184,49 +184,21 @@ countries = {
 			jalandhar rahon bajwara milwat kapurthala #Doaba
 			pindi_bhattian shorkot dijkot #Rechna Doab
 			gujrat busal bhera lalian shahpur sillanwali #Jech Doab
-			harrand mithankot omerkot #Derajat
-			dinkot isakhel #Karman
-			chakwal dina khewra khushab pindi_gheb rawalpindi sangni #Pothwar
-			attock #Peshawar
 			shishgarh chandpur_uttar_pradesh nagina seohara shahabad_uttar_pradesh
 		}
 
 		own_control_integrated = {
-			jalna nander pathri kaulas
-			janjira chaul kalyan bombay bassein
-			savantvadi rajapur dabhol sangamesvara
-			ajara mudhol belgaum londa khanapur gokak badami raybag
-			sholhapur naldrug ausa parenda chambargonda
-			udgir bir dahrur qandhar ahmednagar daulatabad
-			pratapgarh satara karad kolhapur aundh jath miraj
-			sinnar nasik chandor
-			bidar yedagiri gulbarga kalyani sagar talikota bagalkot bijapur kembhavi sindagi basavana_bagewadi athani
-			singarh raigarh pune junnar chakan
-			daman surat rander broach baroda
-			khambat dholka ashaval modasa
-			patan deodar radhanpur
 			ranthambore sheopur sambhar ajmer
 			merta nagaur makrana kurki
 			osian phulia mandalgarh bhilwara
 			bayana mandore sabalgarh
-			kalam kelapur mahagaon panar amravati illichpur gawilgarh asirgarh
-			burhanpur pachora sindkedh mehkar akola
-			basim laling thalner sultanpur nandurbar dharangaon
-			khandwa handia hoshangabad bijagarh mandleshwar
-			maheshwar mandu dhar indore ujjain maksi
-			khategaon bhojpur sehore raisin bhopal
-			sarangpur agar sironj shahabad sipri chanderi
-			alirajpur ratlam mandsaur rampura bhanpura
-			gagraun aklera guna khaniadhana
-			bhind konch kalpi lalitpur deogarh bhilsa
-			damoh singorgarh ujargarh sugaur
+			shahabad sipri
+			gagraun aklera khaniadhana
+			bhind konch kalpi
 			nawakot bijnot derawar channan_pir kot_marot uch mir_garh_qila dunga_bunga chishtian khairpur aror #Cholistan
 			multan mailsi chichawatni dipalpur pakpattan karur_punjab jalalpur_pirwala
 			lahore sultanwind fatehabad batala kalanaur
 			chiniot kamalia talwandi jaranwala jhang
-			dajal dera_ghazi_khan dera_ismail_khan kot_addu
-			sitpur karor karor_2 bhakkar mankera
-			daraban
 			manikpur bhadohi mungra raebareli unnao
 			awadh akbarpur kishi sultanpur_uttar_pradesh
 			varanasi chunar ghazipur jaunpur mau_jaunpur kantit
@@ -240,17 +212,9 @@ countries = {
 			gorakhpur bansi basti binayakpur kushinagar lumbini
 			azamgarh andar chillupar rudrapur sonepur_bihar thawe
 			bettiah makwanpur mehsi ramnagar_bihar sheohar simraungadh
-			bhagalpur gidhaur hajipur khagaria monghyr samastipur
-			patna bihar_sharif deo gaya narhat rajgir roh
-			hazaribagh chai gobindpur katrasgarh shergarh urda
-			dumka deoghar jangipur mandar_parvat rajmahal teliagarhi
-			manyakheta chitapur bhalki
-			peshawar kohat bannu
-			akora hangu khost tank thal_daman
 
 			#Koh e-Sulayman
 			#Questionable if this shoudl actually be under Delhi. Likely better off independent.
-			zhob duki rakni lorelai kahan wana urgun
 		}
 
 		court_language = persian_language
@@ -259,7 +223,11 @@ countries = {
 		include = "expl_india_muslim"
 		starting_technology_level = 3
 		country_rank = rank_kingdom
-		capital = sargadwari
+		# Delhi, not base's Sargadwari (author, 2026-11-29): Sargadwari was the
+		# sultan's famine camp; the treasury, registers and mint stayed in
+		# Delhi, and the Dīwān of the Realms there is removed if it is not the
+		# capital. The camp is told in the famine event (india_harvests.1).
+		capital = delhi
 		#Originally Delhi but moved recently to Daulautabad in Deccan
 		#In 1335 the Sultan allowed people to go back to Delhi
 		#In 1337 the capital has been temporarily transferred to Sargadwari due to famine and disease in Delhi.
@@ -302,7 +270,10 @@ countries = {
 			}
 
 			privilege = {
-				# indian_muslim_monarchy template set
+				# indian_muslim_monarchy template set (Land Rights and Noble
+				# Serfdom kept for the Hindu Lords, author 2026-11-28;
+				# Primacy of the Nobility and the Elite Council are revoked
+				# at start by persianate_cleanup.1)
 				nobles_land_rights
 				noble_serfdom_rights
 				clergy_literacy_rights
@@ -327,24 +298,37 @@ countries = {
 				diwan_provincial_auditors
 				amirs_iqta_grant
 				amirs_personal_retinues
+				# Muḥammad b. Tughluq's confiscations (author, 2026-11-29)
+				diwan_musadara_confiscation
+				# Given in setup, not by a start-up script (author, 2026-11-29):
+				# the superstrate (15_indian_superstrate_privileges.txt) and the
+				# three dhimmī arrangements in force under the Tughluqs
+				# (14_indian_dhimmi_privileges.txt). The on_game_start grants
+				# stay as a guarded fallback for tags without a setup block.
+				amirs_revenue_of_hindustan
+				clergy_stipends_and_grant_lands
+				diwan_free_hand_over_the_villages
+				dhimmi_jizya_with_kharaj
+				dhimmi_brahmin_exemption
+				dhimmi_payak_infantry
 			}
 
 			laws = {
 				# indian_muslim_monarchy template baseline with the Delhi
 				# inline override (lenient iqta) folded in.
-				feudal_de_jure_law = by_blood
+				feudal_de_jure_law = by_tradition # author 2026-11-29
 				medieval_levy_law = peasant_levies
 				royal_court_customs_law = aristocratic_court_policy
 				iqta_law = lenient_taxation
 				censorship = limited_censorship
-				administrative_system = feudal_administration
+				administrative_system = central_councils # author 2026-11-29: a chancery state
 				cultural_traditions_law = martial_society
 				marriage_law = muslim_marriage
 				heir_religion_law = heir_same_religion
 				legal_code_law = sharia_law_policy
 				maritime_law = protect_trade_routes
 				piracy_law = anti_piracy_policy
-				distribution_of_power_law = dop_traditional_distribution_of_power
+				distribution_of_power_law = dop_favor_the_ruler # author 2026-11-29: Muḥammad b. Tughluq's autocracy
 				immigration_law = open_borders_law
 				mining_law = nobles_mining_law
 				coin_laws = gold_and_silver_coins
@@ -352,12 +336,17 @@ countries = {
 		}
 		# accepted / tolerated cultures: set at game start by culture_lists_apply_start (GENERATED, tools/culture_lists.py)
 
-		#Delhi Setup to accurately portray the starting situation
+		#Delhi Setup to accurately portray the starting situation.
+		# Softened from base (stability -40, inflation 1) by author ruling
+		# 2026-11-27: the token currency (1329-30) had been withdrawn and
+		# redeemed years before 1337; what remained was an emptied treasury,
+		# famine prices and lost trust, not runaway inflation. Delhi in 1337
+		# is rich but brittle, still able to tax its heartland.
 		currency_data = {
-			stability = -40
+			stability = -20
 			prestige = 20
 			government_power = 40
-			inflation = 1
+			inflation = 0.25
 		}
 	}
 

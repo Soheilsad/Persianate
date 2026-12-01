@@ -1,0 +1,62 @@
+# Two Harvests and the Doab famine at game start
+# (static_modifiers/21_india_harvest_modifiers.txt; author, 2026-11-28).
+on_game_start = {
+	on_actions = {
+		india_two_harvests_start
+		delhi_food_rgo_start
+	}
+}
+
+india_two_harvests_start = {
+	effect = {
+		# Permanent: the plains, wetlands and plateaus of South Asia, not
+		# the mountains, hills, wastelands or the Thar.
+		sub_continent:south_asia = {
+			every_location_in_sub_continent = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						topography = flatland
+						topography = wetlands
+						topography = plateau
+					}
+					NOT = { vegetation = desert }
+				}
+				add_location_modifier = { modifier = two_harvests months = -1 mode = add }
+			}
+		}
+		# The famine of 1334-42: shown to Delhi as an event, whose option
+		# applies doab_famine (events/india_harvest_events.txt).
+		c:DLH ?= { trigger_event_non_silently = india_harvests.1 }
+	}
+}
+
+# Delhi starts with one more level on every food raw-material RGO it owns
+# (author, 2026-11-28), as base parliament issues add one with
+# change_max_raw_material_workers = 1. Skips RGOs already at their maximum.
+delhi_food_rgo_start = {
+	effect = {
+		c:DLH ?= {
+
+			every_owned_location = {
+				limit = {
+					raw_material ?= { is_food = yes }
+					is_full_expanded_rgo = no
+				}
+				change_max_raw_material_workers = 2 ## MAY even do three, tbh.
+			}
+
+		every_subject_or_below = {
+			every_owned_location = {
+				limit = {
+					raw_material ?= { is_food = yes }
+					is_full_expanded_rgo = no
+				}
+				change_max_raw_material_workers = 2 ## MAY even do three, tbh.
+			}
+
+
+		}
+		}
+	}
+}

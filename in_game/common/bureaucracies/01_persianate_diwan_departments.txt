@@ -1,0 +1,1406 @@
+# =====================================================================
+# THE PAID DĪWĀN — one base department per chancery reform
+#
+# Design: docs/design/diwan_departments_plan.md (rot-and-reform line).
+# Each chancery reform keeps the chancery flag, cabinet and tax
+# efficiency and the estate structure; max tax and control live here,
+# paid as salary. Underfunded, the dīwān privatises: max tax falls, the
+# villages leave the register, the muster rolls lapse, the officials
+# enrich themselves. Entrenchment above 30 adds rot on top of
+# underfunding (see the scale blocks): the department grows dearer and
+# worse with age, fastest in good times.
+#
+# Added at game start and on the reform's on_activate
+# (scripted_effects/25_diwan_department_effects.txt). The base Muslim
+# set is closed to persianate_sultanate (zz_muslim_bureaucracies_blocked.txt).
+# Keys are shared with the Statecraft line (its advances target the
+# <key>_impact_modifier types, 07_diwan_department_modifier_types.txt).
+# =====================================================================
+
+persianate_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:persianate_bureaucracy_reform
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.1
+		global_max_urban_control = 0.15
+		global_max_rural_control = 0.05
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+	}
+}
+
+mamluk_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:mamluk_government
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	neutral_modifier = {
+		spy_network_construction = 0.2
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.05
+		global_max_urban_control = 0.15
+		global_max_rural_control = 0.1
+		global_distance_from_capital_speed_propagation = 0.05
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+		monthly_towards_decentralization = 0.05
+	}
+}
+
+indian_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:indian_sultanate_reform
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.1
+		global_max_urban_control = 0.15
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+	}
+}
+
+yemeni_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:yemeni_chancery
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.05
+		global_max_urban_control = 0.2
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+	}
+}
+
+timurid_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:timurid_empire
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.1
+		global_max_urban_control = 0.15
+		global_max_rural_control = 0.05
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+	}
+}
+
+niyaba_diwan_bureaucracy = {
+	implementation_price = price:implement_bureaucracy_price
+	maintenance_price = price:maintain_bureaucracy_price
+	removal_price = price:remove_bureaucracy_price
+	maintenance_price_modifier = {
+		value = country_economical_base
+		multiply = 0.006 # base norm 0.004: a salaried dīwān is dear
+		multiply = {
+			value = 1
+			if = {
+				limit = { country_rank_level <= 1 }
+				multiply = 0.4
+			}
+			else_if = {
+				limit = { country_rank_level = 2 }
+				multiply = 0.67
+			}
+			else_if = {
+				limit = { country_rank_level >= 4 }
+				multiply = 1.2
+			}
+		}
+		multiply = {
+			value = 1
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition }
+				add = 0.15
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_tax_farming }
+				subtract = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay }
+				add = 0.25
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+				add = 0.1
+			}
+			if = {
+				limit = { has_estate_privilege = estate_privilege:diwan_provincial_auditors }
+				add = 0.1
+			}
+		}
+	}
+	potential = {
+		has_reform = government_reform:niyaba_amma_charter_reform
+	}
+	estates_that_like = {
+		diwan_estate
+	}
+	estates_that_dislike = {
+		amirs_estate
+	}
+	positive_modifier = {
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		tax_income_efficiency = 0.05
+		global_max_control = 0.05
+	}
+	positive_modifier = {
+		potential_trigger = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+		# bonus = funding × (1 − 0.3 × rot) ÷ F
+		# rot = clamp(entrenchment/100 × pressure, 0, 1); pressure =
+		# clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance, 0, 1.5).
+		# F = 1 + 1.5 × entrenchment/100 is the engine's own entrenchment
+		# scaling (fitted in game, 2026-11-28), divided out so only our
+		# numbers count. Design §3.
+		scale = {
+			value = {
+				add = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+			}
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:entrenchment
+					divide = 100
+					multiply = {
+						value = 0.5
+						add = root.modifier:diwan_rot_pressure
+						subtract = root.modifier:diwan_rot_resistance
+						min = 0
+						max = 1.5
+					}
+					max = 1
+					multiply = 0.3
+				}
+				desc = diwan_dept_rot_bonus_desc
+			}
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		country_cabinet_efficiency = 0.1
+	}
+	negative_modifier = {
+		# penalty = min(underfunding + 0.5 × rot, 1) ÷ F. Design §3.
+		scale = {
+			value = {
+				add = 1
+				desc = script_value_base
+			}
+			subtract = {
+				value = scope:maintenance
+				desc = "[bureaucracy_maintenance|e]"
+				format = "TWO_DP_ENTRY_FORMAT_PERCENT_NEG"
+			}
+			add = {
+				value = scope:entrenchment
+				divide = 100
+				multiply = {
+					value = 0.5
+					add = root.modifier:diwan_rot_pressure
+					subtract = root.modifier:diwan_rot_resistance
+					min = 0
+					max = 1.5
+				}
+				max = 1
+				multiply = 0.5
+				desc = diwan_dept_rot_penalty_desc
+			}
+			max = 1
+			divide = {
+				value = scope:entrenchment
+				multiply = 0.015
+				add = 1
+				desc = diwan_dept_engine_neutral_desc
+			}
+			multiply = {
+				value = 1
+				if = {
+					limit = { root = { country_rank_level <= 1 } }
+					multiply = 0.5
+				}
+				else_if = {
+					limit = { root = { country_rank_level = 2 } }
+					multiply = 0.67
+				}
+				else_if = {
+					limit = { root = { country_rank_level >= 4 } }
+					multiply = 1.15
+				}
+				desc = diwan_dept_rank_desc
+			}
+		}
+		estate_enrichment = 0.1
+		diwan_estate_max_tax = -0.15
+		amirs_estate_levy_size = -0.3
+		global_production_efficiency = -0.05
+	}
+}

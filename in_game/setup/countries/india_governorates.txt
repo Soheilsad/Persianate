@@ -1,0 +1,43 @@
+# Delhi's governorates in 1337 (author, 2026-11-29; docs/design/fall_of_delhi_redesign.md 4.3).
+# Dehlavi Sunni: the court's culture and faith, so engine-made governors are the court's men.
+# GJR, MLW and DEC reuse base tags (base names and flags; base only creates them by event).
+
+DEC = { # Deccan governorate
+	color = rgb { 150 60 40 }
+	color2 = rgb { 40 60 150 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}
+
+MLW = { # Malwa governorate
+	color = rgb { 190 140 60 }
+	color2 = rgb { 60 140 190 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}
+
+GJR = { # Gujarat governorate
+	color = rgb { 200 90 110 }
+	color2 = rgb { 110 90 200 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}
+
+BHR = { # Bihar governorate
+	color = rgb { 110 150 70 }
+	color2 = rgb { 70 150 110 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}
+
+IFR = { # Indus governorate
+	color = rgb { 120 110 150 }
+	color2 = rgb { 150 110 120 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}

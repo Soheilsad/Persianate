@@ -1,0 +1,176 @@
+# =====================================================================
+# THE CADASTRAL SURVEY (docs/design/statecraft_institution_plan.md §5, §11)
+#
+# Khusraw I measured the land, fixed the tax per unit by crop, and turned
+# merely conquered land and the magnates' customary holdings into
+# registered revenue. Ghazan's re-registration, the Mamluk rawk and
+# ʿAlāʾ al-Dīn's measurement of the Doab are the same act. The survey
+# "Khusrawfies" the province (author, 2026-11-25):
+#   1. registers it: Statecraft presence, the ONLY way into villages
+#      (statecraft_survey_pulse reads local_cadastral_survey);
+#   2. integrates it: province integration at base integrate_province
+#      strength, on conquered land;
+#   3. costs the nobility, locally: the surveyed province's noble pops lose
+#      satisfaction each month, rural ones most (their holdings are being
+#      re-measured). A sharper administrator (adm) stirs more resentment; a
+#      tactful one (dip) softens it.
+#
+# Revives the commented-out assess_provincial_deftar draft
+# (01_diwan_actions.txt), province target by author ruling. Open before
+# embracing Statecraft (may_conduct_cadastral_survey), so a state below the
+# embrace threshold can survey its way across it.
+# =====================================================================
+
+cadastral_survey = {
+	ability = adm
+	icon = taluqdar_tax_collection
+	allow_multiple = yes
+
+	potential = {
+		may_conduct_cadastral_survey = yes
+	}
+
+	select_trigger = {
+		looking_for_a = province
+		source = actor
+		target_flag = target
+
+		name = "cadastral_survey_select_province"
+		none_available_msg_key = "cadastral_survey_no_provinces"
+
+		column = { data = name }
+		# No `institutions` column (author report, 2026-11-28): the engine
+		# fills it with whichever institution can SPAWN in the province, so
+		# the survey's tooltip showed Meritocracy's spawn chance. Statecraft
+		# never spawns naturally.
+		column = { data = integration }
+		column = { data = population }
+
+		visible = {
+			any_location_in_province = {
+				owner ?= { this = scope:actor }
+			}
+			# You can't measure what you don't hold.
+			province_average_control > 0.30
+			# Work left: owned land not yet registered, or not yet integrated.
+			OR = {
+				any_location_in_province = {
+					owner ?= { this = scope:actor }
+					NOT = { institution_progress:diwan_statecraft >= 99 }
+				}
+				any_location_in_province = {
+					owner ?= { this = scope:actor }
+					integration_level = conquered
+				}
+			}
+			NOT = {
+				cabinet_already_performing_same_task_on_target = {
+					cabinet_action = cadastral_survey
+					interaction_target = target
+				}
+			}
+		}
+
+		# map_color is read per LOCATION (base colours by local_control or
+		# integration_progress), so test the location itself. The old
+		# any_location_in_province here was a scope error (log, 2026-11-28).
+		map_color = {
+			if = {
+				limit = {
+					owner ?= { this = scope:actor }
+					NOT = { institution_progress:diwan_statecraft >= 50 }
+				}
+				value = define:NMapColors|MAP_COLOR_HIGH
+			}
+			else = {
+				value = define:NMapColors|MAP_COLOR_LOW
+			}
+		}
+	}
+
+	# Done once every owned location is registered and integrated.
+	is_finished = {
+		scope:target = {
+			NOT = {
+				any_location_in_province = {
+					owner ?= { this = root }
+					NOT = { institution_progress:diwan_statecraft >= 99 }
+				}
+			}
+			NOT = {
+				any_location_in_province = {
+					owner ?= { this = root }
+					integration_level = conquered
+				}
+			}
+		}
+	}
+
+	# The first two lines are what the survey DOES, shown to the player like
+	# the iqtāʿ grant's lines (author, 2026-11-28). Both are scaled by the
+	# minister like every cabinet modifier, and statecraft_survey_pulse
+	# reads them, so what the tooltip shows is what happens:
+	#   local_cadastral_survey: Statecraft presence gained per month
+	#     (Statecraft advances add to it in the pulse);
+	#   local_survey_noble_resentment: noble pop satisfaction per month
+	#     (rural nobles in full, town nobles half; a diplomatic minister
+	#     softens it in the pulse).
+	# NOTE (2026-11-27 fix): "progress < 99" failed on land where Statecraft
+	# was never present, so only unintegrated provinces could be surveyed.
+	location_modifier = {
+		local_cadastral_survey = 1.4
+		local_survey_noble_resentment = -0.03
+		local_monthly_control = 0.005
+		local_unrest = 0.15
+	}
+
+	province_modifier = {
+		province_integration_speed = 1.0
+	}
+
+	# Only the counter the monthly pulse checks. The nobility's cost is
+	# LOCAL (statecraft_survey_pulse): the surveyed province's noble pops
+	# lose satisfaction each month, scaled by the minister (author,
+	# 2026-11-27: a country-wide hit scaled by the minister was crushing).
+	country_modifier = {
+		statecraft_surveys_running = 1
+	}
+
+	map_marker = {
+		show_for_owner = yes
+	}
+
+	# Highest-control provinces first; keep surveying while land is
+	# unregistered; conquered land adds the integration motive.
+	ai_will_do = {
+		value = 50
+		if = {
+			limit = {
+				scope:target = { province_average_control > 0.6 }
+			}
+			multiply = 2
+		}
+		if = {
+			limit = {
+				scope:target = {
+					any_location_in_province = {
+						owner ?= { this = scope:actor }
+						NOT = { institution_progress:diwan_statecraft >= 50 }
+					}
+				}
+			}
+			add = 50
+		}
+		if = {
+			limit = {
+				scope:target = {
+					any_location_in_province = {
+						owner ?= { this = scope:actor }
+						integration_level = conquered
+					}
+				}
+			}
+			add = 25
+		}
+	}
+}

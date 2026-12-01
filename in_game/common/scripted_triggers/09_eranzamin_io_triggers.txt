@@ -48,7 +48,7 @@ eranzamin_is_chinggisid_claimant = {
 
 # Rules in his own name. The Age 1 declared claims (farr, ghazā, the
 # army's sultanate), the Age 2 vindicated forms (Iranian kingship, the
-# Dār al-Jihād, the Timurid synthesis), the crowned murshid, and the
+# Dār al-Jihād), the crowned murshid, and the
 # vindicated Rūm sultanate. ilkhanate_governorate is deliberately NOT
 # here: the governorate is the road that claims nothing.
 eranzamin_is_sovereign_shah = {
@@ -58,7 +58,6 @@ eranzamin_is_sovereign_shah = {
 		has_reform ?= government_reform:ghazi_sultanate
 		has_reform ?= government_reform:dar_al_jihad
 		has_reform ?= government_reform:amir_sultanate
-		has_reform ?= government_reform:timurid_synthesis
 		has_reform ?= government_reform:crowned_murshid_reform
 		has_reform ?= government_reform:sultanate_of_rum
 	}

@@ -1,0 +1,108 @@
+# Impact modifiers for the six dīwān departments
+# (in_game/common/bureaucracies/01_persianate_diwan_departments.txt).
+# Same form as base 02_generic_bureaucracies.txt. The Statecraft
+# advances (Siyāq Accounting, The Chancery Hand) target these.
+
+persianate_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+mamluk_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+indian_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+yemeni_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+timurid_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+niyaba_diwan_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+# Rot levers (design §3). The departments' scales read these from the
+# country: pressure = clamp(0.5 + diwan_rot_pressure − diwan_rot_resistance,
+# 0, 1.5). Any privilege, law, reform, advance or situation can carry them.
+
+diwan_rot_pressure = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_rot_resistance = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+# Impact modifiers for the six specialist offices (02_persianate_specialist_offices.txt).
+
+diwan_istifa_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_ishraf_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_arz_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_insha_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_sadarat_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_khass_bureaucracy_impact_modifier = {
+	percent=yes
+	game_data={
+		category=country
+	}
+}

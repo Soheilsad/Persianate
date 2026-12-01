@@ -39,17 +39,38 @@ regional_diwan = {
 		   
 		OR = {
 			is_capital = yes
+			# Scope fix (log, 2026-11-28): location_potential runs on the
+			# location, so the rank is read from the owner and the area test
+			# goes through the area. Intended rule: kingdom rank or higher
+			# (author, 2026-11-29: was empire; Delhi is a kingdom and needs its
+			# provincial offices), and no other regional or central dīwān
+			# anywhere in this area (the old NOT = { A B } read "some location
+			# lacks one", nearly always true).
 			AND = {
-				country_rank_level >= 4
-				any_location_in_area = {
+				owner ?= { country_rank_level >= 3 }
+				save_temporary_scope_as = diwan_site
+				area = {
 					NOT = {
-						has_building = building_type:regional_diwan
-						has_building = building_type:central_diwan
+						any_location_in_area = {
+							NOT = { this = scope:diwan_site }
+							OR = {
+								has_building = building_type:regional_diwan
+								has_building = building_type:central_diwan
+							}
+						}
 					}
 				}
 			}
 		}
 		
+	}
+	# Statecraft must already reach the place (author, 2026-11-27): survey
+	# first, then build the office.
+	allow = {
+		custom_tooltip = {
+			text = statecraft_diwan_needs_presence_tt
+			statecraft_present_enough_for_diwan = yes
+		}
 	}
 	raw_modifier = {
 		local_nobles_desired_pop_scaled = 0.0075
@@ -88,7 +109,9 @@ regional_diwan = {
 		OR = {
 			AND = {
 				is_no_longer_capital = yes
-				country_rank_level < 4
+				# remove_if runs on the building: rank via the owner (log fix);
+				# kingdom rank keeps it (author, 2026-11-29).
+				location.owner ?= { country_rank_level < 3 }
 			}
 			location.owner ?= {
 				government_type != government_type:persianate_sultanate
@@ -130,7 +153,7 @@ regional_diwan = {
 		}
 	}
 
-	construction_demand = local_governor_construction
+	construction_demand = diwan_office_construction # goods_demand/zz_diwan_construction.txt (author, 2026-11-29: no gold)
 }
 
 
@@ -170,6 +193,14 @@ central_diwan = {
 
 	location_potential = {
 		is_capital = yes
+	}
+	# Statecraft must already reach the place (author, 2026-11-27): survey
+	# first, then build the office.
+	allow = {
+		custom_tooltip = {
+			text = statecraft_diwan_needs_presence_tt
+			statecraft_present_enough_for_diwan = yes
+		}
 	}
 	raw_modifier = {
 		local_diwan_estate_power = 1.0 ## the diwan estate is the chancery's resident interest group, and the building is its power base. The local presence of the Dīwān al-Mamālik boosts the estate's power in the capital, where it can directly access the machinery of government.
@@ -248,7 +279,9 @@ central_diwan = {
 # records of waqf and contract, audits of bazaar weights. Mechanically:
 # one per province, town-rank-or-better, persianate_sultanate-only, and
 # only buildable once the chancery actually reaches the place
-# (local_control > 0.5). It mirrors the iqṭāʿ — that grant was a Tazik
+# (local_control > 0.1, and Statecraft at least 50% present in the
+# location: statecraft_present_enough_for_diwan, 2026-11-27).
+# It mirrors the iqṭāʿ — that grant was a Tazik
 # *instrument* with Türk consequences; this is a Tāzīk *institution*
 # proper, projecting the state's writ outward.
 #
@@ -288,9 +321,16 @@ local_diwan = {
 
 	allow = {
 		local_control > 0.1
+		# Statecraft must already reach the place (author, 2026-11-27).
+		custom_tooltip = {
+			text = statecraft_diwan_needs_presence_tt
+			statecraft_present_enough_for_diwan = yes
+		}
 		custom_tooltip = {
 			text = local_diwan_one_per_province_tt
-			location.province = {
+			# allow runs on the location: `province`, not `location.province`
+			# (invalid link, log 2026-11-28).
+			province = {
 				NOT = {
 					any_location_in_province = {
 						has_building = building_type:local_diwan
@@ -365,7 +405,7 @@ local_diwan = {
 		}
 	}
 
-	construction_demand = local_governor_construction
+	construction_demand = diwan_office_construction # goods_demand/zz_diwan_construction.txt (author, 2026-11-29: no gold)
 
 	graphical_tags = { small_military }
 }

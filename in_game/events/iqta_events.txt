@@ -66,12 +66,14 @@ iqta.1 = {
 			}
 			grant_estate_privilege = estate_privilege:amirs_iqta_grant
 		}
-		# Three parcels the registers could not reach anyway.
+		# Three parcels of registered land (Statecraft present, 2026-11-27) whose
+		# revenue the registers could not yet collect directly.
 		random_owned_location = {
 			limit = {
 				location_rank = location_rank:rural_settlement
 				NOT = { has_building_with_at_least_one_level = iqta_grant }
 				local_control < 0.6
+				statecraft_present_enough_for_diwan = yes
 			}
 			construct_building = {
 				building_type = building_type:iqta_grant
@@ -85,6 +87,7 @@ iqta.1 = {
 				location_rank = location_rank:rural_settlement
 				NOT = { has_building_with_at_least_one_level = iqta_grant }
 				local_control < 0.6
+				statecraft_present_enough_for_diwan = yes
 			}
 			construct_building = {
 				building_type = building_type:iqta_grant
@@ -98,6 +101,7 @@ iqta.1 = {
 				location_rank = location_rank:rural_settlement
 				NOT = { has_building_with_at_least_one_level = iqta_grant }
 				local_control < 0.6
+				statecraft_present_enough_for_diwan = yes
 			}
 			construct_building = {
 				building_type = building_type:iqta_grant

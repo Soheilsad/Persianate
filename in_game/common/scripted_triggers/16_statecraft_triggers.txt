@@ -1,0 +1,65 @@
+# =====================================================================
+# STATECRAFT triggers (docs/design/statecraft_institution_plan.md §5, §11)
+# =====================================================================
+
+# LOCATION scope. The location's people carry the dīwān tradition: the
+# dominant culture is Iranian, Arabic or Turkic. Testing the city, not only
+# the court, keeps the Golden Horde (Urgench, Nogai) and the Chaghatay
+# houses (Samarkand, Bukhara, Tajik) in: Mongol khans ran the dīwān through
+# Tāzīk and Khwarazmian secretaries.
+statecraft_carrier_culture = {
+	exists = dominant_culture
+	dominant_culture = {
+		OR = {
+			has_culture_group = culture_group:iranian_group
+			has_culture_group = culture_group:arabic_group
+			has_culture_group = culture_group:turkic_group
+		}
+	}
+}
+
+# COUNTRY scope. The court writes in a dīwān language.
+statecraft_eligible_court = {
+	court_language ?= {
+		OR = {
+			this = language:persian_language
+			this = language:arabic_language
+			this = language:turkish_language
+			this = language:turkic_language
+			this = language:karluk_language
+			this = language:kipchak_language
+		}
+	}
+}
+
+# COUNTRY scope. Who may run the cadastral survey (author, 2026-11-25/27).
+# Open BEFORE embracing, so a state below the embrace threshold can survey
+# its way across it.
+may_conduct_cadastral_survey = {
+	OR = {
+		has_embraced_institution = institution:diwan_statecraft
+		has_chancery_apparatus = yes
+		# Exemption until a proper system exists (author, 2026-11-27): in
+		# 1337 the khan holds no Tāzīk city; the houses do.
+		is_ulus_chaghatay_leader = yes
+		# One major city where Statecraft is present, whose people or
+		# whose court carry the tradition.
+		any_owned_location = {
+			OR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+			}
+			has_institution = institution:diwan_statecraft
+			OR = {
+				statecraft_carrier_culture = yes
+				owner = { statecraft_eligible_court = yes }
+			}
+		}
+	}
+}
+
+# LOCATION scope. A dīwān office may only be built where the order already
+# reaches (author, 2026-11-27).
+statecraft_present_enough_for_diwan = {
+	institution_progress:diwan_statecraft >= 50
+}

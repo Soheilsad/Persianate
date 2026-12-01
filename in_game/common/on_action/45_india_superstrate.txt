@@ -1,0 +1,57 @@
+# The Indian superstrate privileges (estate_privileges/15_indian_superstrate_privileges.txt):
+# granted at game start to Muslim states with their capital in South Asia,
+# revoked by a visible event once most of their people are Muslim.
+on_game_start = {
+	on_actions = {
+		india_superstrate_start
+	}
+}
+
+yearly_country_pulse = {
+	on_actions = {
+		india_superstrate_check
+	}
+}
+
+india_superstrate_start = {
+	effect = {
+		every_country = {
+			limit = {
+				religion.group = religion_group:muslim
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+			if = {
+				limit = {
+					country_has_estate = estate_type:amirs_estate
+					NOT = { has_estate_privilege = estate_privilege:amirs_revenue_of_hindustan }
+				}
+				grant_estate_privilege = estate_privilege:amirs_revenue_of_hindustan
+			}
+			if = {
+				limit = { NOT = { has_estate_privilege = estate_privilege:clergy_stipends_and_grant_lands } }
+				grant_estate_privilege = estate_privilege:clergy_stipends_and_grant_lands
+			}
+			if = {
+				limit = {
+					country_has_estate = estate_type:diwan_estate
+					NOT = { has_estate_privilege = estate_privilege:diwan_free_hand_over_the_villages }
+				}
+				grant_estate_privilege = estate_privilege:diwan_free_hand_over_the_villages
+			}
+		}
+	}
+}
+
+india_superstrate_check = {
+	trigger = {
+		OR = {
+			has_estate_privilege = estate_privilege:amirs_revenue_of_hindustan
+			has_estate_privilege = estate_privilege:clergy_stipends_and_grant_lands
+			has_estate_privilege = estate_privilege:diwan_free_hand_over_the_villages
+		}
+		india_muslim_majority = yes
+	}
+	effect = {
+		trigger_event_non_silently = india_superstrate.1
+	}
+}

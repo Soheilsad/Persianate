@@ -1,0 +1,38 @@
+namespace = india_superstrate
+
+# Most of the realm is now Muslim: the superstrate privileges end
+# (on_action/45_india_superstrate.txt, author 2026-11-28).
+india_superstrate.1 = {
+	type = country_event
+	outcome = neutral
+	title = india_superstrate.1.title
+	desc = india_superstrate.1.desc
+
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+
+	trigger = {
+		india_muslim_majority = yes
+	}
+
+	immediate = {
+		if = {
+			limit = { has_estate_privilege = estate_privilege:amirs_revenue_of_hindustan }
+			revoke_estate_privilege = estate_privilege:amirs_revenue_of_hindustan
+		}
+		if = {
+			limit = { has_estate_privilege = estate_privilege:clergy_stipends_and_grant_lands }
+			revoke_estate_privilege = estate_privilege:clergy_stipends_and_grant_lands
+		}
+		if = {
+			limit = { has_estate_privilege = estate_privilege:diwan_free_hand_over_the_villages }
+			revoke_estate_privilege = estate_privilege:diwan_free_hand_over_the_villages
+		}
+	}
+
+	option = {
+		name = india_superstrate.1.a
+	}
+}

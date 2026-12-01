@@ -1,0 +1,11 @@
+# Construction of the Local and Regional Dīwān (author, 2026-11-29). They used
+# base's local_governor_construction, built for a governor's palace, whose
+# gold (2) stalled them in Delhi's 1337 market. A dīwān office is brick,
+# timber and its registers: no gold, no glass.
+diwan_office_construction = {
+	masonry = 5
+	tools = 5
+	paper = 2
+	fine_cloth = 2
+	category = building_construction
+}

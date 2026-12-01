@@ -28,6 +28,7 @@ nobles = {
 	# what makes peasant/dhimmi disenfranchisement (→ nobles_estate)
 	# land on the right ledger in India.
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	nobles_estate = {}
 	
 	
@@ -70,6 +71,7 @@ clergy = {
 	# and the Jabal ʿĀmil correspondence to work on.
 	dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	clergy_estate = {}
 	
 	upper = yes
@@ -98,9 +100,10 @@ burghers = {
 	city_graphics = 1.0
 	
 	# Strict requirements for Burghers to enter Diwan
-	diwan_estate = { is_burgher_diwan_pop = yes }
+	# diwan_estate = { is_burgher_diwan_pop = yes }
 	# dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	burghers_estate = {}
 	
 	promotion_factor = 0.5
@@ -149,6 +152,7 @@ laborers = {
 	
 	dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	peasants_estate = {}
 	
 	
@@ -183,6 +187,7 @@ soldiers = {
 	shaykhi_dervishes_estate = { is_shaykhi_pop = yes }
 	dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	peasants_estate = {}
 	
 	
@@ -218,6 +223,7 @@ peasants = {
 	city_graphics = 0.01
 	dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)
 	peasants_estate = {}
 	
 	literacy_impact = {
@@ -270,6 +276,7 @@ slaves = {
 	grow = yes
 
 	dhimmi_estate = { is_dhimmi = yes }
+	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7
 	peasants_estate = {}
 	city_graphics = 0.01
 

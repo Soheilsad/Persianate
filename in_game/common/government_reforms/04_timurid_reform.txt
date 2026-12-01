@@ -53,13 +53,13 @@ REPLACE:timurid_empire = {
 		burghers_estate_allowed_leading_military = no
 		nobles_estate_allowed_leading_military = no
 		global_clergy_desired_pop_scaled = 0.01
-		tax_income_efficiency = 0.1
+		# tax_income_efficiency = 0.1  (moved to timurid_diwan_bureaucracy: the machinery, tax swap 2026-11-29)
 		diwan_estate_levy_size = -0.9
 		monthly_diwan_estate_rebel_growth = -0.01
 		peasants_estate_levy_size = -0.9
-		global_max_urban_control = 0.15
-		global_max_rural_control = 0.05
-		global_estate_max_tax = 0.1
+		# global_max_urban_control = 0.15  (moved to timurid_diwan_bureaucracy, 2026-11-27)
+		# global_max_rural_control = 0.05  (moved to timurid_diwan_bureaucracy, 2026-11-27)
+		global_estate_max_tax = 0.1 # the claim stays with the reform (tax swap, 2026-11-29)
 		global_peasant_enfranchisment = 1.0
 		# Timurid tuning vs the Iranian baseline (0.1 / 0.3): the ulus
 		# rides — the tümen structure keeps both the tribal horse and
@@ -69,6 +69,17 @@ REPLACE:timurid_empire = {
 		# From Anatolia to Delhi — the widest cultural span any chancery
 		# in this family administers.
 		cultures_capacity = 3
+		# The paid dīwān: one slot for this reform's own department,
+		# one for a specialist office (docs/design/diwan_departments_plan.md).
+		global_max_bureaucracy_slots = 2
 	}
 	years = 2
+
+	# The paid dīwān: this reform's department (timurid_diwan_bureaucracy).
+	on_activate = {
+		diwan_department_add_own = yes
+	}
+	on_deactivate = {
+		diwan_department_remove_own = { TYPE = timurid_diwan_bureaucracy }
+	}
 }

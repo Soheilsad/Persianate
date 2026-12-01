@@ -1,0 +1,356 @@
+# Nobles estate names. A full copy of base
+# in_game/common/customizable_localization/estates.txt nobles_estate
+# (1.4.7), with two Persianate entries inserted after the military-order
+# one. Re-copy the base block after a base patch.
+REPLACE:nobles_estate = {
+	type = country
+
+	text = {
+		localization_key = nobles_estate_holy_order
+		trigger = {
+			has_reform = government_reform:military_order_reform
+		}
+	}
+
+	# Persianate World (2026-11-27): in a dīwān state the AMĪRS are the
+	# registered service class; the nobles estate is the lords by descent on
+	# land the survey has not reached. In South Asia the court's own word
+	# for them, the Persian exonym that flattened clan, caste and creed into
+	# one category of subjects, is "Hindu".
+	text = {
+		localization_key = nobles_estate_hindu_lords
+		trigger = {
+			has_chancery_apparatus = yes
+			capital ?= { sub_continent = sub_continent:south_asia }
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_hereditary_lords
+		trigger = {
+			has_chancery_apparatus = yes
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_greek
+		trigger = {
+			OR = {
+				court_language = language:greek_language
+				culture.language = language:greek_language
+			}
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_captains
+		trigger = {
+			has_reform = government_reform:pirate_brethren_reform
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_ghazi
+		trigger = {
+			has_estate_privilege = estate_privilege:ghazi_privilege
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_maori
+		trigger = {
+			culture = culture:maori_culture
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_chieftains
+		trigger = {
+			OR = {
+				has_reform = government_reform:celtic_traditions_reform
+				government_type = government_type:tribe
+				government_type = government_type:steppe_horde
+			}
+		}
+	}
+
+	text = { #https://en.wikipedia.org/wiki/Venetian_nobility
+		localization_key = nobles_estate_patriziato
+		trigger = {
+			OR = {
+				tag = VEN			
+				any_overlord_or_above = {
+					tag = VEN
+				}
+			}
+		}
+	}
+
+
+
+	text = {
+		localization_key = nobles_estate_patricians
+		trigger = {
+			government_type = government_type:republic
+			NOT = { culture = { has_culture_group = culture_group:russian_group } }
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_szlachta
+		trigger = {
+			OR = {
+				culture = culture:greater_polish
+				culture = culture:lesser_polish
+				culture = culture:mazovian
+				AND = {
+					overlord ?= {
+						OR = {
+							culture = culture:greater_polish
+							culture = culture:lesser_polish
+							culture = culture:mazovian
+						}
+					}
+				}
+			}
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_almohads
+		trigger = {
+			is_hafsid_governor_trigger = yes
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_bajorai
+		trigger = {
+			culture = { has_culture_group = culture_group:lithuanian_group }
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_znat
+		trigger = {
+			culture.dialect = dialect:ukrainian_dialect
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_boyars
+		trigger = {
+			OR = {
+				culture = { has_culture_group = culture_group:russian_group }
+			}
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_lords
+		trigger = {
+			OR = {
+				culture = culture:english
+				culture = culture:anglo_irish
+			}
+			modifier:has_a_parliamentary_system = yes
+			country_rank_level >= 3
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_barons
+		trigger = {
+			OR = {
+				culture = culture:english
+				culture = culture:anglo_irish
+			}
+		}
+	}
+	
+	
+	text = {
+		localization_key = nobles_estate_adeln
+		trigger = {
+			culture = culture:swedish
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_samurai
+		trigger = {
+			culture.language = language:japanese_language
+			has_reform = government_reform:shogunate
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_bushi
+		trigger = {
+			culture.language = language:japanese_language
+			OR = {
+				has_reform = government_reform:daimyo
+				has_reform = government_reform:japanese_clan
+			}
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_kuge
+		trigger = {
+			culture.language = language:japanese_language
+			has_reform = government_reform:japanese_imperial_family
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_yukatchu
+		trigger = {
+			culture.language = language:ryukyu_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_rangatira
+		trigger = {
+			culture.language = language:maori_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_lairds
+		trigger = {
+			culture = culture:scottish
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_uchelwyr
+		trigger = {
+			culture = culture:welsh
+			court_language = language:brythonic_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_hawaii
+		trigger = {
+			culture = culture:kanaka_maoli_culture
+			court_language = language:olelo_hawaii_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_noblesse
+		trigger = {
+			court_language = language:french_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_ricahombria
+		trigger = {
+			court_language = language:spanish_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_adel
+		trigger = {
+			culture.dialect = dialect:dutch_dialect
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_almehenoob
+		trigger = {
+			court_language = language:maya_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_dzayya_yya
+		trigger = {
+			OR = {
+				court_language = language:eastern_otomanguean_language
+				court_language = language:otopamean_language
+			}
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_makuannent
+		trigger = {
+			court_language = language:ethiopic_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_pipiltin
+		trigger = {
+			court_language = language:nahuatl_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_vlastela
+		trigger = {
+			court_language = language:serbo_croatian_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_bolyari
+		trigger = {
+			court_language = language:bulgarian_language
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate_plemstvo
+		trigger = {
+			court_language = culture:slovene.language
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_yangban
+		trigger = {
+			court_language = language:korean_language
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_mankari
+		trigger = {
+			court_language = language:marathi_language
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_nair
+		trigger = {
+			court_language = language:malayalam_language
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_amir
+		trigger = {
+			religion.group = religion_group:muslim
+			country_rank_level >= 3
+		}
+	}
+	
+	text = {
+		localization_key = nobles_estate_kshatriya
+		trigger = {
+			religion.group = religion_group:dharmic
+		}
+	}
+
+	text = {
+		localization_key = nobles_estate
+		fallback = yes
+	}
+}

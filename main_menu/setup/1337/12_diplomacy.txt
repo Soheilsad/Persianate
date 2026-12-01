@@ -130,9 +130,18 @@ diplomacy_manager = {
     dependency = { first = DLH second = JLR subject_type = samanta }
     dependency = { first = DLH second = IDR subject_type = samanta }
     dependency = { first = DLH second = CMN subject_type = samanta }
-    dependency = { first = DLH second = SGN subject_type = samanta }
-    dependency = { first = DLH second = GAU subject_type = samanta }
-    dependency = { first = DLH second = STN subject_type = samanta }
+    # The Bengal seats were held by Delhi's appointed governors in 1337 (Qadr
+    # Khān at Lakhnautī, Bahrām Khān at Sonārgāon, ʿIzz al-Dīn Yaḥyā at
+    # Sātgāon): Governorates, not Sāmantas (author, 2026-11-29).
+    dependency = { first = DLH second = SGN subject_type = governorate }
+    dependency = { first = DLH second = GAU subject_type = governorate }
+    dependency = { first = DLH second = STN subject_type = governorate }
+    # Delhi's governorates (13a_delhi_governorates.txt)
+    dependency = { first = DLH second = DEC subject_type = governorate }
+    dependency = { first = DLH second = MLW subject_type = governorate }
+    dependency = { first = DLH second = GJR subject_type = governorate }
+    dependency = { first = DLH second = BHR subject_type = governorate }
+    dependency = { first = DLH second = IFR subject_type = governorate }
 
     #Kashmiri Subjects:
     #Rajouri

@@ -52,12 +52,13 @@ persianate_cleanup.1 = {
 		character:grg_togha_temur ?= { kill_character_silently = this }
 
 		character:dlh_muhammad_bin_tughluq ?= { kill_character_silently = this }
-		character:dlh_firuz_shah_tughluq ?= { kill_character_silently = this }
+		character:dlh_firuz_shah_tughlaq ?= { kill_character_silently = this }
 
 		# Mihrabanids: base types the maliks of Sistan farsi_culture; the mod's
 		# Khorasani _pw copies replace them (05_characters_overrides.txt)
 		character:mih_qutb_al_din_muhammad ?= { kill_character_silently = this }
 		character:mih_taj_al_din_ibn_qutb_al_din ?= { kill_character_silently = this }
+		
 		## demote rey
 		location:rey ?= {
 			## ray was a ruined village, not the city the game thinks it to be.
@@ -125,6 +126,27 @@ persianate_cleanup.1 = {
 				government_type = government_type:persianate_sultanate
 			}
 			revoke_estate_privilege = estate_privilege:control_over_the_coinage
+		}
+
+		# Hindu Lords (2026-11-28): in a dīwān state in South Asia the nobles
+		# estate is the hereditary rāys and rānas off the register. Base's
+		# Primacy of the Nobility and Elite Council (meant for a ruling
+		# nobility) are revoked; Land Rights and Noble Serfdom stay.
+		every_country = {
+			limit = {
+				has_estate_privilege = estate_privilege:primacy_of_nobility
+				has_chancery_apparatus = yes
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+			revoke_estate_privilege = estate_privilege:primacy_of_nobility
+		}
+		every_country = {
+			limit = {
+				has_estate_privilege = estate_privilege:nobility_council
+				has_chancery_apparatus = yes
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+			revoke_estate_privilege = estate_privilege:nobility_council
 		}
 
 		# Clergy lecture oaths — requires "university" building; Persianate

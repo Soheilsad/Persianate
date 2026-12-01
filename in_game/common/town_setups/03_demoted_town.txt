@@ -1,0 +1,7 @@
+# A town or city of the base setup that the sources call a village or a ruin
+# in 1337 (author, 2026-11-30; docs/design/town_rank_changes.md). The location
+# becomes rural and keeps a country market, as the ruined towns of the Nuzhat
+# do. Used with rank = rural_settlement in the 1337 city setup.
+demoted_town = {
+	market_village = 2
+}

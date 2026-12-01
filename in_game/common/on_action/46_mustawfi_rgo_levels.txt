@@ -1,0 +1,33 @@
+# Extra RGO levels from Mustawfi's Nuzhat al-Qulub (author, 2026-11-30).
+# RGO size is not a setup field, so it is raised at game start, as Delhi's
+# food RGOs are (44_india_harvests.txt).
+#  - Arabian Iraq: one level in every location. The canal country was the
+#    richest revenue land of the Ilkhans per head (2,000-3,000 dinars per
+#    thousand people in the Nuzhat against a few hundred in Kurdistan).
+#  - Rayy: one level. "Corn and other provisions are exported to many other
+#    provinces" (p. 60).
+#  - Where he says "much" of what the location's raw material is: one level
+#    (two at 40,000 people or more). Ramhurmuz: "much sugar-cane" (p. 109);
+#    Kazarun: "much cotton" (p. 125).
+on_game_start = {
+	on_actions = {
+		mustawfi_rgo_levels_start
+	}
+}
+
+mustawfi_rgo_levels_start = {
+	effect = {
+		area:iraq_arabi_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					is_full_expanded_rgo = no
+				}
+				change_max_raw_material_workers = 1
+			}
+		}
+		location:rey ?= { change_max_raw_material_workers = 1 }
+		location:ramhormoz ?= { change_max_raw_material_workers = 1 }
+		location:kazerun ?= { change_max_raw_material_workers = 1 }
+	}
+}

@@ -50,6 +50,10 @@ indian_minors_persianate_start = {
 					tag = SMA
 					tag = SND
 					tag = HNV
+					# Delhi's Bengal governorates (author, 2026-11-29)
+					tag = GAU
+					tag = SGN
+					tag = STN
 				}
 			}
 			if = {
@@ -61,6 +65,25 @@ indian_minors_persianate_start = {
 			}
 			add_reform = government_reform:indian_sultanate_reform
 			set_court_language = culture:farsi_culture.dialect
+			# Setup-placed Governorates never run the subject type's on_enable,
+			# so they get its Taluqdar reform here.
+			if = {
+				limit = {
+					is_subject_type = governorate
+					government_reform:taluqdar_nobility = { is_available_for = root }
+				}
+				add_reform = government_reform:taluqdar_nobility
+			}
+		}
+		# Every Governorate is duchy rank: the dīwān departments scale by
+		# realm rank (rot line, 2026-11-29). Covers setup-placed ones, which
+		# never run the subject type's on_enable.
+		every_country = {
+			limit = {
+				is_subject_type = governorate
+				NOT = { country_rank_level = 2 }
+			}
+			set_country_rank = country_rank:rank_duchy
 		}
 	}
 }

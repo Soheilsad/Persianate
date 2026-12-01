@@ -1,0 +1,24 @@
+# Taluqdar tax collection: base taxes the PEASANTS estate, but the action
+# exists only for Muslim states (taluqdar_nobility: Indian culture + Muslim,
+# or Mughal), where the villagers are in the DHIMMI estate. Base's version
+# barely touched them. The rural chiefs (khūṭs, muqaddams, chaudhrīs; the
+# "taluqdars" of later usage) collected the land revenue of Hindu villages
+# and kept a share, so the tax falls on the dhimmī. The peasants-estate
+# component is dropped (author, 2026-11-28): Muslim cultivators were a
+# sliver of India's villages.
+REPLACE:taluqdar_tax_collection = {
+	ability = adm
+	potential = {
+		modifier:has_taluqdar_tax_collection = yes
+	}
+	country_modifier = {
+		dhimmi_estate_max_tax = 0.15
+		dhimmi_estate_min_tax = 0.15
+		nobles_estate_target_satisfaction = large_permanent_target_satisfaction
+		# Base 0.5 showed as +120% in game: every cabinet modifier is scaled
+		# by the minister (x2.4 there). Author, 2026-11-28: about +10% in
+		# play, so 0.04 nominal.
+		global_nobles_estate_power = 0.04
+	}
+	years = 2
+}

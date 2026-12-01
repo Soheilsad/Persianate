@@ -1,0 +1,67 @@
+# =====================================================================
+# STATECRAFT progress values (docs/design/statecraft_institution_plan.md)
+# Institution progress runs 0-100 (base bonuses: weak 2.5, mild 5,
+# severe 10, extreme 25).
+# =====================================================================
+
+# LOCATION scope: monthly survey progress in a surveyed location.
+# The location carries local_cadastral_survey (1, scaled by the minister).
+# Target: about 5 years from bare to fully registered under an average
+# vizier (author, 2026-11-27): 100 / 60 months = ~1.67 a month.
+# Advances: the root ×1.25, the Revenue Survey ×1.2 more (×1.5 together).
+statecraft_survey_monthly_value = {
+	# local_cadastral_survey already carries the base 1.4 a month, scaled by
+	# the minister; the tooltip shows it.
+	value = modifier:local_cadastral_survey
+	if = {
+		limit = {
+			owner ?= { has_advance = diwan_statecraft_advance }
+		}
+		multiply = 1.25
+	}
+	if = {
+		limit = {
+			owner ?= { has_advance = revenue_survey }
+		}
+		multiply = 1.2
+	}
+}
+
+# Yearly building pulse amounts (author, 2026-11-27).
+statecraft_local_diwan_yearly = {
+	value = 5
+}
+statecraft_regional_diwan_yearly = {
+	value = 2.5
+}
+statecraft_central_diwan_province_yearly = {
+	value = 2.5
+}
+statecraft_central_diwan_capital_yearly = {
+	value = 5
+}
+
+# POP scope. scope:survey_resent is the location's
+# local_survey_noble_resentment (minister-scaled, shown in the tooltip), and
+# scope:survey_minister the minister, both saved by statecraft_survey_pulse.
+# A diplomatic minister softens it; town nobles take half (author,
+# 2026-11-27/28; about -35% over a survey felt right in test).
+statecraft_survey_resentment = {
+	value = scope:survey_resent
+	if = {
+		limit = { scope:survey_minister = { dip >= 70 } }
+		multiply = 0.5
+	}
+	else_if = {
+		limit = { scope:survey_minister = { dip >= 50 } }
+		multiply = 0.75
+	}
+	if = {
+		limit = {
+			location ?= {
+				NOT = { location_rank = location_rank:rural_settlement }
+			}
+		}
+		multiply = 0.5
+	}
+}

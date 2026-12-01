@@ -10,14 +10,14 @@ locations = {
 	meybod = { rank = town town_setup = iranian_town }
 	ardestan = { rank = town town_setup = tiny_iranian_town }
 	golpayegan = { rank = town town_setup = tiny_iranian_town }
-	varamin = { rank = town town_setup = iranian_town }
+	varamin = { rank = city town_setup = iranian_city }	# was town: a city by the sources
 	# === Azerbaijan / NW ===
 	maragheh = { rank = city town_setup = iranian_city }
 	ardabil = { rank = town town_setup = iranian_pilgrimage_town }
 	khoy = { rank = town town_setup = iranian_town }
 	marand = { rank = town town_setup = iranian_town }
 	ahar = { rank = town town_setup = tiny_iranian_town }
-	miyaneh = { rank = town town_setup = tiny_iranian_caravan_town }
+	miyaneh = { rank = rural_settlement town_setup = demoted_town }	# was town: a village or ruin in 1337
 	ujan = { rank = town town_setup = tiny_iranian_town }                  # Ghazan's summer capital — quiet by 1337 but still a place
 
 	# === Kurdistan / W. mountains ===
@@ -38,7 +38,7 @@ locations = {
 	bastam = { rank = town town_setup = iranian_pilgrimage_town }
 	damghan = { rank = town town_setup = iranian_caravan_town }
 	semnan = { rank = town town_setup = iranian_caravan_town }
-	firuzkuh = { rank = town town_setup = khorasani_town }
+	firuzkuh = { rank = rural_settlement town_setup = demoted_town }	# was town: a village or ruin in 1337
 	pushang = { rank = town town_setup = khorasani_town }
 	esfarayen = { rank = town town_setup = tiny_iranian_town }
 	jajarm = { rank = town town_setup = tiny_iranian_caravan_town }
@@ -59,10 +59,10 @@ locations = {
 	bost = { rank = town town_setup = tiny_iranian_fortified_town }        # Ghaznavid winter capital site
 
 	# === Luristan / Khuzestan ===
-	borujerd = { rank = town town_setup = iranian_town }
+	borujerd = { rank = city town_setup = iranian_city }	# was town: a city by the sources
 	dezful = { rank = town town_setup = iranian_town }
 	shushtar = { rank = town town_setup = iranian_town }
-	khorramabad = { rank = town town_setup = iranian_town }
+	khorramabad = { rank = town town_setup = iranian_town }	# kept a town: the capital of the Lesser Lur atabegs (LCK), though Mustawfi calls it ruined
 	nahavand = { rank = town town_setup = iranian_town }
 	izeh = { rank = town town_setup = tiny_iranian_town }                  # Mal-Amir, Hazaraspid Atabeg capital
 
@@ -71,7 +71,7 @@ locations = {
 	darab = { rank = town town_setup = tiny_iranian_town }
 	neyriz = { rank = town town_setup = tiny_iranian_town }
 	khunj = { rank = town town_setup = tiny_iranian_town }
-	kazerun = { rank = town town_setup = iranian_town }
+	kazerun = { rank = city town_setup = iranian_city }	# was town: a city by the sources
 	# === Kerman / SE Iran ===
 	bam = { rank = town town_setup = iranian_town }
 	jiroft = { rank = town town_setup = iranian_town }
@@ -81,17 +81,572 @@ locations = {
 	mahan = { rank = town town_setup = tiny_iranian_town }                 # future astana of Shah Niʿmatullah Wali
 	bardsir = { rank = town town_setup = tiny_iranian_caravan_town }    # Kuh-Biaban / Jiroft-coast road
 
+	# === Towns of the Nuzhat al-Qulub (Mustawfi, 1340; author, 2026-11-29) ===
+	# Places he calls a town or city that were rural. Page references:
+	# docs/design/towns_research/nuzhat_findings.md sections 2 and 3.
+	# Tier 2 (he calls them small) takes the tiny template.
+	# --- Tier 1: Arabian Iraq ---
+	bakusaya = { rank = town town_setup = iranian_town }	# Bakusaya, p. 46
+	# --- Tier 1: Persian Iraq / Jibal ---
+	sohrfiruzan = { rank = town town_setup = iranian_town }	# Firuzan, p. 58
+	abhar = { rank = town town_setup = iranian_town }	# Abhar, p. 65
+	aveh = { rank = town town_setup = iranian_town }	# Avah, p. 66
+	zanjan = { rank = town town_setup = iranian_town }	# Zanjan, p. 67
+	takht_e_soleyman = { rank = town town_setup = iranian_town }	# Saturiq, p. 69
+	saruk = { rank = town town_setup = iranian_town }	# Dih Saruq (Farahan), p. 73
+	qorveh_darjazin = { rank = town town_setup = iranian_town }	# Darguzin, p. 76
+	# --- Tier 1: Azerbaijan, Arran and Mughan, Shirvan, Georgia, Greater Armenia ---
+	urmia = { rank = city town_setup = iranian_city }	# Urmiyah, p. 87
+	salmas = { rank = town town_setup = iranian_town }	# Salmas, p. 87
+	sarab = { rank = town town_setup = iranian_town }	# Sarav (Sarah, Sarat, Sarab), p. 87-88
+	osnavieh = { rank = town town_setup = iranian_town }	# Ushnuyah, p. 87
+	khameneh = { rank = town town_setup = iranian_town }	# Tasuj (or Taruj), p. 83-84
+	khiyav = { rank = town town_setup = iranian_town }	# Pishkin (Mishkin), formerly Varavi, p. 85
+	kaleybar = { rank = town town_setup = iranian_town }	# Kalanbar (or Kalantar), p. 86
+	# --- Tier 1: Jazira ---
+	heni = { rank = town town_setup = anatolian_town }	# Hani (with Silwan), p. 103
+	harran = { rank = town town_setup = anatolian_town }	# Harran, p. 103
+	akre = { rank = town town_setup = iranian_town }	# 'Aqr, p. 104
+	hoveyzeh = { rank = town town_setup = iranian_town }	# Hawizah, p. 109
+	ramhormoz = { rank = town town_setup = iranian_town }	# Ramuz (Ram-Hurmuz), p. 109
+	shush = { rank = town town_setup = iranian_town }	# Sus, p. 109
+	sahrazur = { rank = town town_setup = iranian_town }	# Shahrazur, p. 106
+	bisotun = { rank = town town_setup = iranian_town }	# Sultanabad Jamjimal, p. 106
+	aleshtar = { rank = town town_setup = iranian_town }	# Alishtar, p. 106
+	# --- Tier 1: Fars ---
+	kish = { rank = city town_setup = iranian_city }	# Qays (Qaysh), p. 135 (also 11
+	firuzabad = { rank = town town_setup = iranian_town }	# Firuzabad (Jur, Ardashir Khurah), p. 116-117
+	karzin = { rank = town town_setup = iranian_town }	# Karzin, p. 117
+	kavar = { rank = town town_setup = iranian_town }	# Kavar, p. 117 (and 115
+	kherameh = { rank = town town_setup = iranian_town }	# Khurramah (footnote: "now called Khurram, p. 122, 132
+	jahrom = { rank = town town_setup = iranian_town }	# Jahrum, p. 124, 132
+	jannaba = { rank = town town_setup = iranian_town }	# Janaba (Ganbah; footnote: ruins Gunavah,, p. 130
+	nurabad = { rank = town town_setup = iranian_town }	# Nawbanjan (Nawbandagan), p. 128
+	# --- Tier 1: Shabankara, Kirman, the Desert, Quhistan, Nimruz/Sistan ---
+	ij_iran = { rank = town town_setup = iranian_town }	# Ig (Avig) with the township of Zarkan, p. 137
+	shahdad = { rank = town town_setup = iranian_town }	# Khabis, p. 139
+	rigan = { rank = town town_setup = iranian_town }	# Righan, p. 139
+	shahr_e_babak = { rank = town town_setup = iranian_town }	# Shahr-i-Babak, p. 140
+	narmashir = { rank = town town_setup = iranian_town }	# Narmashir, p. 140
+	tarom = { rank = town town_setup = iranian_town }	# Tarum (with Burk), p. 137
+	birjand = { rank = town town_setup = iranian_town }	# Birjand, p. 143
+	khusf = { rank = town town_setup = iranian_town }	# Khusf, p. 141, 143
+	shahrakht = { rank = town town_setup = iranian_town }	# Sharakht (one of the three provincial to, p. 143
+	qarnin = { rank = town town_setup = iranian_town }	# Qarnin, p. 145
+	# --- Tier 1: Khurasan, Mazandaran, Qumis and Tabaristan, Gilan ---
+	fuman = { rank = town town_setup = iranian_town }	# Fumin, p. 158, 159
+	beyarjomand = { rank = town town_setup = iranian_town }	# Biyar, p. 148
+	farumad = { rank = town town_setup = iranian_town }	# Fariyumad, p. 148-149
+	khabushan = { rank = town town_setup = iranian_town }	# Khabushan, p. 149
+	shoqan = { rank = town town_setup = iranian_town }	# Shaqqan, p. 149
+	faraveh = { rank = town town_setup = iranian_town }	# Faravah, p. 150
+	kalat_nader = { rank = town town_setup = iranian_town }	# Kilat and Jirm, p. 150
+	shindand = { rank = town town_setup = iranian_town }	# Asfuzar (Isfizar), p. 151
+	chishti_sarif = { rank = town town_setup = iranian_town }	# Chast, p. 152
+	salameh = { rank = town town_setup = iranian_town }	# Salamah, p. 152
+	zozan = { rank = town town_setup = iranian_town }	# Zawzan, p. 152
+	zaveh = { rank = town town_setup = iranian_town }	# Zavah, p. 149, 152
+	panjshir = { rank = town town_setup = iranian_town }	# Panjhir, p. 153
+	maymana = { rank = town town_setup = iranian_town }	# Yahudah, p. 153
+	qubodijon = { rank = town town_setup = iranian_town }	# Quvadiyan, p. 153
+	sarakhs = { rank = town town_setup = iranian_town }	# Sarakhs, p. 155
+	marv_al_rudh = { rank = town town_setup = iranian_town }	# Marv-ar-Rud, p. 155
+	damavand = { rank = town town_setup = iranian_town }	# Damavand (Pashyan / Mishan), p. 158
+	# --- Tier 2: Arabian Iraq ---
+	dayr_aqul = { rank = town town_setup = tiny_iranian_town }	# Dayr Aqul, p. 48
+	# --- Tier 2: Persian Iraq / Jibal ---
+	lordegan = { rank = town town_setup = tiny_iranian_town }	# Lurdagan, p. 74
+	asadabad = { rank = town town_setup = tiny_iranian_town }	# Asadabad, p. 75
+	zavareh = { rank = town town_setup = tiny_iranian_town }	# Zuvarah, p. 73
+	karaj_abi_dulaf = { rank = town town_setup = tiny_iranian_town }	# Karaj (of Abu Dulaf) and the Karah-Rud d, p. 73
+	dowlatabad = { rank = town town_setup = tiny_iranian_town }	# the large villages of the eight Isfahan , p. 57-58
+	# --- Tier 2: Azerbaijan, Arran and Mughan, Shirvan, Georgia, Greater Armenia ---
+	tufarqan = { rank = town town_setup = tiny_iranian_town }	# Dih Khwarqan, p. 88
+	malekan = { rank = town town_setup = tiny_iranian_town }	# Nilan (or Laylan), p. 88-89
+	# --- Tier 2: Fars ---
+	abarkuh = { rank = town town_setup = tiny_iranian_town }	# Abarquh (Barkuh), p. 120
+	abadeh_tashk = { rank = town town_setup = tiny_iranian_town }	# Abadah (the SOUTHERN Abadah; Le Strange , p. 121, 132
+	eqlid = { rank = town town_setup = tiny_iranian_town }	# Iqlid, p. 121
+	beyza = { rank = town town_setup = tiny_iranian_town }	# Bayda (the White City; Tall-i Bayza), p. 121
+	bavanat = { rank = town town_setup = tiny_iranian_town }	# Bavvan (Le Strange: chief town of the Ba, p. 121
+	harat = { rank = town town_setup = tiny_iranian_town }	# Harat (with Sahik), p. 122
+	qatruyeh = { rank = town town_setup = tiny_iranian_town }	# Qutruh (footnote: modern Qatru), p. 122
+	dogonbadan = { rank = town town_setup = tiny_iranian_town }	# Gunbad Mallaghan (footnote: modern Du Gu, p. 127, 133
+	basht = { rank = town town_setup = tiny_iranian_town }	# Anburan (and Basht Quta) (Le Strange: Ba, p. 126
+	sar_mashhad = { rank = town town_setup = tiny_iranian_town }	# Jirrah (Girrah; footnote: the Jirrah dis, p. 127
+	bandar_deylam = { rank = town town_setup = tiny_iranian_town }	# Siniz (footnote: site probably near Band, p. 130
+	# --- Tier 2: Shabankara, Kirman, the Desert, Quhistan, Nimruz/Sistan ---
+	kuhbanan = { rank = town town_setup = tiny_iranian_town }	# Kuhbinan, p. 141
+	khvor = { rank = town town_setup = tiny_iranian_town }	# Khur, p. 143
+	tabas_al_unnab = { rank = town town_setup = tiny_iranian_town }	# Tabas Masinan, p. 143
+	turaythith = { rank = town town_setup = tiny_iranian_town }	# Turthith, p. 144
+	# --- Tier 2: Khurasan, Mazandaran, Qumis and Tabaristan, Gilan ---
+	sheberghan = { rank = town town_setup = tiny_iranian_town }	# Shuburqan (and Usfurqan, see J), p. 153-155
+	dawlat_abad = { rank = town town_setup = tiny_iranian_town }	# Faryab, p. 153
+	samangan = { rank = town town_setup = tiny_iranian_town }	# Saminjan, p. 153
+	kelif = { rank = town town_setup = tiny_iranian_town }	# Kalif, p. 153
+	pandjih = { rank = town town_setup = tiny_iranian_town }	# Fanj-dih (Panj-dih), p. 155
+	khwar = { rank = town town_setup = tiny_iranian_town }	# Khuvar, p. 157
+	dehistan = { rank = town town_setup = tiny_iranian_town }	# Dihistan, p. 156-157
+
+	# === Rank corrections (author, 2026-11-30) ===
+	# Evidence: docs/design/town_rank_changes.md and the published list.
+	# demoted_town (02_indian_towns.txt) is a rural location that keeps a
+	# country market. Lines for places already in this file were edited
+	# in place above and below.
+	acre = { rank = rural_settlement town_setup = demoted_town }	# was city: a village or ruin in 1337
+	mysore = { rank = rural_settlement town_setup = demoted_town }	# was city: a village or ruin in 1337
+	urfa = { rank = town town_setup = anatolian_town }	# was city: a town, not a city, in 1337
+	diyarbekir = { rank = town town_setup = anatolian_town }	# was city: a town, not a city, in 1337
+	van = { rank = town town_setup = anatolian_town }	# was city: a town, not a city, in 1337
+	nusaybin = { rank = town town_setup = anatolian_town }	# was city: a town, not a city, in 1337
+	antioch = { rank = town town_setup = levant_town }	# was city: a town, not a city, in 1337
+	rabat = { rank = town town_setup = maghreb_coastal_town }	# was city: a town, not a city, in 1337
+	mahdia = { rank = town town_setup = maghreb_coastal_town }	# was city: a town, not a city, in 1337
+	mansoura = { rank = town town_setup = levant_town }	# was city: a town, not a city, in 1337
+	patna = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	nadia = { rank = town town_setup = indian_town }	# was city: a town, not a city, in 1337
+	jalandhar = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	pandua = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	ahmednagar = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	pallakolu = { rank = town town_setup = indian_town }	# was city: a town, not a city, in 1337
+	bijapur = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	gulbarga = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	bidar = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	raichur = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	champaner = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	ashaval = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	amber_loc = { rank = town town_setup = indian_town }	# was city: a town, not a city, in 1337
+	mahoba = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	kalinjar = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	kalyan = { rank = town town_setup = indian_qasba }	# was city: a town, not a city, in 1337
+	pazhaverkadu = { rank = town town_setup = indian_port_town }	# was city: a town, not a city, in 1337
+	mardin = { rank = city town_setup = anatolian_city }	# was town: a city by the sources
+	sale = { rank = city town_setup = maghreb_coastal_city }	# was town: a city by the sources
+	rohri = { rank = town town_setup = indian_qasba }	# was rural: map lookup: holds a town with no location of its own
+	amman = { rank = town town_setup = levant_town }	# was rural: map lookup: holds a town with no location of its own
+	madaba = { rank = town town_setup = levant_town }	# was rural: map lookup: holds a town with no location of its own
+	parangipettai = { rank = town town_setup = indian_town }	# was rural: map lookup: holds a town with no location of its own
+
+	# === The Punjab ===
+	# Multān: seat of the Multān and Sindh governorship, the gateway from the
+	# west (Ibn Baṭṭūṭa entered India here, 1333-34), and the Suhrawardī centre
+	# whose Rukn-i ʿĀlam tomb Ghiyāth al-Dīn Tughluq built in the 1320s. Base
+	# had it a town though larger than the Delhi city location (author,
+	# 2026-11-29). Same town_setup as Jalandhar, base's Punjabi city.
+	multan = { rank = city town_setup = indian_sultanate_city }
+
+	# === India: the missing towns (Tier 1; author, 2026-11-29) ===
+	# docs/design/india_towns_draft.md gives the basis for each. All were rural
+	# in base. indian_qasba = held by Delhi, a governorate or the Sammas;
+	# indian_port_town = ports; indian_town (base) = held by a Hindu house.
+	# --- The north-western road and the Punjab ---
+	dipalpur = { rank = town town_setup = indian_qasba }
+	samana_india = { rank = town town_setup = indian_qasba }
+	sunam = { rank = town town_setup = indian_qasba }
+	hansi = { rank = town town_setup = indian_qasba }
+	sarsuti = { rank = town town_setup = indian_town }
+	pakpattan = { rank = town town_setup = indian_qasba }
+	bathinda = { rank = town town_setup = indian_qasba }
+	tulamba = { rank = town town_setup = indian_qasba }
+	panipat = { rank = town town_setup = indian_qasba }
+	thanesar = { rank = town town_setup = indian_qasba }
+	sialkot = { rank = town town_setup = indian_qasba }
+	# --- Sindh ---
+	sehwan = { rank = town town_setup = indian_qasba }
+	laribandar = { rank = town town_setup = indian_port_town }
+	# --- The Doāb and the plain ---
+	kol = { rank = town town_setup = indian_qasba }
+	baran = { rank = town town_setup = indian_qasba }
+	mirat = { rank = town town_setup = indian_qasba }
+	kara = { rank = town town_setup = indian_qasba }
+	manikpur = { rank = town town_setup = indian_qasba }
+	bayana = { rank = town town_setup = indian_qasba }
+	sambhal = { rank = town town_setup = indian_qasba }
+	bahraich = { rank = town town_setup = indian_qasba }
+	jaunpur = { rank = town town_setup = indian_qasba }
+	bihar_sharif = { rank = city town_setup = indian_sultanate_city }	# was town: a city by the sources
+	# --- Bengal and Orissa ---
+	devkot = { rank = town town_setup = indian_qasba }
+	sylhet = { rank = town town_setup = indian_town }
+	bikrampur = { rank = town town_setup = indian_qasba }
+	jajnagar = { rank = town town_setup = indian_town }
+	# --- Gujarat and Rajputana ---
+	patan = { rank = city town_setup = indian_sultanate_city }
+	rander = { rank = town town_setup = indian_port_town }
+	somnath = { rank = town town_setup = indian_port_town }
+	junagarh = { rank = town town_setup = indian_town }
+	ajmer = { rank = town town_setup = indian_qasba }
+	nagaur = { rank = town town_setup = indian_qasba }
+	jalor = { rank = town town_setup = indian_town }
+	jaisalmer = { rank = town town_setup = indian_town }
+	# --- Malwa and the Deccan ---
+	daulatabad = { rank = city town_setup = indian_sultanate_city }
+	illichpur = { rank = town town_setup = indian_qasba }
+	bhilsa = { rank = town town_setup = indian_qasba }
+	dvarasamudra = { rank = town town_setup = indian_town }
+	kalyani = { rank = town town_setup = indian_qasba }
+	rajamahendry = { rank = town town_setup = indian_town }
+	motupalli = { rank = town town_setup = indian_port_town }
+	# --- The western coast and the south ---
+	honnavara = { rank = town town_setup = indian_port_town }
+	mangalore = { rank = town town_setup = indian_port_town }
+	nagapattinam = { rank = town town_setup = indian_port_town }
+	tiruvannamalai = { rank = town town_setup = indian_town }
+	srirangam = { rank = town town_setup = indian_town }
+	# Warangal: the Kakatiya capital, a town in base (second pass: city).
+	warangal = { rank = city town_setup = indian_city }
+
+	# === Missing towns, research pass (author, 2026-11-29) ===
+	# Evidence per location: docs/design/towns_research/<region>_research.md.
+	# All were rural before. Tier 2 = thinner evidence.
+	# --- Egypt: Tier 1 ---
+	el_mahalla = { rank = city town_setup = egyptian_city }
+	damanhur = { rank = town town_setup = levant_town }
+	fuwa = { rank = town town_setup = levant_town }
+	rashid = { rank = town town_setup = levant_town }
+	samanoud = { rank = town town_setup = levant_town }
+	ushmum_tannah = { rank = town town_setup = levant_town }
+	bilbeis = { rank = town town_setup = levant_town }
+	qalyub = { rank = town town_setup = levant_town }
+	menouf = { rank = town town_setup = levant_town }
+	giza = { rank = town town_setup = levant_town }
+	atfih = { rank = town town_setup = levant_town }
+	faiyum = { rank = town town_setup = levant_town }
+	el_bahnasa = { rank = town town_setup = levant_town }
+	minya = { rank = town town_setup = levant_town }
+	ashmunayn = { rank = town town_setup = levant_town }
+	manfalut = { rank = town town_setup = levant_town }
+	akhmim = { rank = town town_setup = levant_town }
+	hiw = { rank = town town_setup = levant_town }
+	qena = { rank = town town_setup = levant_town }
+	esna = { rank = town town_setup = levant_town }
+	edfu = { rank = town town_setup = levant_town }
+	aswan = { rank = town town_setup = levant_town }
+	qatya = { rank = town town_setup = levant_town }
+	# --- Egypt: Tier 2 ---
+	tarrana = { rank = town town_setup = levant_town }
+	el_balyana = { rank = town town_setup = levant_town }
+	dakahla = { rank = town town_setup = levant_town }
+	el_burullus = { rank = town town_setup = levant_town }
+	faqus = { rank = town town_setup = levant_town }
+	el_arish = { rank = town town_setup = levant_town }
+	el_qoseir = { rank = town town_setup = levant_town }
+	barca = { rank = town town_setup = maghreb_town }
+	# --- The Maghreb: Tier 1 ---
+	ceuta = { rank = city town_setup = maghreb_coastal_city }
+	tangier = { rank = town town_setup = maghreb_coastal_town }
+	ksar_el_kebir = { rank = town town_setup = maghreb_town }
+	asilah = { rank = town town_setup = maghreb_coastal_town }
+	tetouan = { rank = town town_setup = maghreb_coastal_town }
+	badis = { rank = town town_setup = maghreb_coastal_town }
+	ghassasa = { rank = town town_setup = maghreb_coastal_town }
+	melilla = { rank = town town_setup = maghreb_coastal_town }
+	asfi = { rank = town town_setup = maghreb_coastal_town }
+	anfa = { rank = town town_setup = maghreb_coastal_town }
+	oujda = { rank = town town_setup = maghreb_town }
+	aghmat = { rank = town town_setup = maghreb_town }
+	mostaganem = { rank = town town_setup = maghreb_coastal_town }
+	tenes = { rank = town town_setup = maghreb_coastal_town }
+	miliana = { rank = town town_setup = maghreb_town }
+	medea = { rank = town town_setup = maghreb_town }
+	mazouna = { rank = town town_setup = maghreb_town }
+	nedroma = { rank = town town_setup = maghreb_town }
+	tedelles = { rank = town town_setup = maghreb_coastal_town }
+	jijel = { rank = town town_setup = maghreb_coastal_town }
+	collo = { rank = town town_setup = maghreb_coastal_town }
+	mila = { rank = town town_setup = maghreb_town }
+	biskra = { rank = town town_setup = maghreb_town }
+	sousse = { rank = town town_setup = maghreb_coastal_town }
+	sfaqes = { rank = town town_setup = maghreb_coastal_town }
+	gabes = { rank = town town_setup = maghreb_coastal_town }
+	gafsa = { rank = town town_setup = maghreb_town }
+	tozeur = { rank = town town_setup = maghreb_town }
+	nefta = { rank = town town_setup = maghreb_town }
+	bizerte = { rank = town town_setup = maghreb_coastal_town }
+	beja_TUN = { rank = town town_setup = maghreb_town }
+	ghadames = { rank = town town_setup = maghreb_town }
+	ouargla = { rank = town town_setup = maghreb_town }
+	touggourt = { rank = town town_setup = maghreb_town }
+	# --- The Maghreb: Tier 2 ---
+	sefrou = { rank = town town_setup = maghreb_town }
+	guercif = { rank = town town_setup = maghreb_town }
+	taourirt = { rank = town town_setup = maghreb_town }
+	debdou = { rank = town town_setup = maghreb_town }
+	al_mazamma = { rank = town town_setup = maghreb_coastal_town }
+	larache = { rank = town town_setup = maghreb_coastal_town }
+	tit = { rank = town town_setup = maghreb_coastal_town }
+	aguz = { rank = town town_setup = maghreb_coastal_town }
+	tadla = { rank = town town_setup = maghreb_town }
+	demnate = { rank = town town_setup = maghreb_town }
+	taroudant = { rank = town town_setup = maghreb_town }
+	massa_MOR = { rank = town town_setup = maghreb_coastal_town }
+	tiout = { rank = town town_setup = maghreb_town }
+	todgha = { rank = town town_setup = maghreb_town }
+	arzew = { rank = town town_setup = maghreb_coastal_town }
+	brashk = { rank = town town_setup = maghreb_coastal_town }
+	mascara = { rank = town town_setup = maghreb_town }
+	msila = { rank = town town_setup = maghreb_town }
+	ngaous = { rank = town town_setup = maghreb_town }
+	setif = { rank = town town_setup = maghreb_town }
+	tolga = { rank = town town_setup = maghreb_town }
+	tebessa = { rank = town town_setup = maghreb_town }
+	el_kala = { rank = town town_setup = maghreb_coastal_town }
+	el_kef = { rank = town town_setup = maghreb_town }
+	monastir = { rank = town town_setup = maghreb_coastal_town }
+	hammamet = { rank = town town_setup = maghreb_coastal_town }
+	tabarka = { rank = town town_setup = maghreb_coastal_town }
+	ajim = { rank = town town_setup = maghreb_coastal_town }
+	kebili = { rank = town town_setup = maghreb_town }
+	zuwarah = { rank = town town_setup = maghreb_coastal_town }
+	misratah = { rank = town town_setup = maghreb_coastal_town }
+	ghariyan = { rank = town town_setup = maghreb_town }
+	jadu = { rank = town town_setup = maghreb_town }
+	zawila = { rank = town town_setup = maghreb_town }
+	awjila = { rank = town town_setup = maghreb_town }
+	ghardaia = { rank = town town_setup = maghreb_town }
+	adrar = { rank = town town_setup = maghreb_town }
+	timimoun = { rank = town town_setup = maghreb_town }
+	figuig = { rank = town town_setup = maghreb_town }
+	# --- The Levant, the Jazira and Iraq: Tier 1 ---
+	hama = { rank = city town_setup = levant_city }
+	homs = { rank = town town_setup = levant_town }
+	tripoli_syria = { rank = city town_setup = levant_city }
+	baalbek = { rank = town town_setup = levant_town }
+	gaza = { rank = town town_setup = levant_town }
+	safed = { rank = town town_setup = levant_town }
+	nablus = { rank = town town_setup = levant_town }
+	hebron = { rank = town town_setup = levant_town }
+	karak = { rank = town town_setup = levant_town }
+	beirut = { rank = town town_setup = levant_town }
+	sidon = { rank = town town_setup = levant_town }
+	latakia = { rank = town town_setup = levant_town }
+	jableh = { rank = town town_setup = levant_town }
+	ayntab = { rank = town town_setup = levant_town }
+	marrat = { rank = town town_setup = levant_town }
+	al_bab = { rank = town town_setup = levant_town }
+	bosra = { rank = town town_setup = levant_town }
+	salkhad = { rank = town town_setup = levant_town }
+	shoubak = { rank = town town_setup = levant_town }
+	dara = { rank = town town_setup = levant_town }
+	birecik = { rank = town town_setup = anatolian_town }
+	rahba = { rank = town town_setup = anatolian_town }
+	hasankeyf = { rank = town town_setup = anatolian_town }
+	mayyafariqin = { rank = town town_setup = anatolian_town }
+	siirt = { rank = town town_setup = anatolian_town }
+	sinjar = { rank = town town_setup = anatolian_town }
+	cizre = { rank = town town_setup = anatolian_town }
+	ras_ayn = { rank = town town_setup = anatolian_town }
+	baqubah = { rank = town town_setup = iranian_town }
+	numaniyyah = { rank = town town_setup = iranian_town }
+	# --- The Levant, the Jazira and Iraq: Tier 2 ---
+	jaffa = { rank = town town_setup = levant_town }
+	majdal = { rank = town town_setup = levant_town }
+	masyaf = { rank = town town_setup = levant_town }
+	baniyas = { rank = town town_setup = levant_town }
+	kafartab = { rank = town town_setup = levant_town }
+	salamiyya = { rank = town town_setup = levant_town }
+	tadmur = { rank = town town_setup = levant_town }
+	sukhnah = { rank = town town_setup = levant_town }
+	maan = { rank = town town_setup = levant_town }
+	nawa = { rank = town town_setup = levant_town }
+	irbid = { rank = town town_setup = levant_town }
+	dunaysir = { rank = town town_setup = anatolian_town }
+	tal_afar = { rank = town town_setup = anatolian_town }
+	haditha = { rank = town town_setup = anatolian_town }
+	busayrah = { rank = town town_setup = anatolian_town }
+	egil = { rank = town town_setup = anatolian_town }
+	al_anbar = { rank = town town_setup = iranian_town }
+	mandali = { rank = town town_setup = iranian_town }
+	badra = { rank = town town_setup = iranian_town }
+	balad_ruz = { rank = town town_setup = iranian_town }
+	# --- The Caucasus and the Armenian highlands: Tier 1 ---
+	erzincan = { rank = city town_setup = anatolian_city }
+	erzurum = { rank = town town_setup = anatolian_town }
+	bayburt = { rank = town town_setup = anatolian_town }
+	kemah = { rank = town town_setup = anatolian_town }
+	harput = { rank = town town_setup = anatolian_town }
+	sebinkarahisar = { rank = town town_setup = anatolian_town }
+	ahlat = { rank = town town_setup = anatolian_town }
+	ercis = { rank = town town_setup = anatolian_town }
+	bargiri = { rank = town town_setup = anatolian_town }
+	malazgirt = { rank = town town_setup = anatolian_town }
+	bitlis = { rank = town town_setup = anatolian_town }
+	amadiya = { rank = town town_setup = anatolian_town }
+	nakhchivan = { rank = town town_setup = christian_anatolian_town }
+	surmali = { rank = town town_setup = anatolian_town }
+	derbent = { rank = town town_setup = iranian_town }
+	shabran = { rank = town town_setup = iranian_town }
+	qabala = { rank = town town_setup = iranian_town }
+	barda = { rank = town town_setup = iranian_town }
+	mahmudabad = { rank = town town_setup = iranian_town }
+	sukhumi = { rank = town town_setup = christian_anatolian_town }
+	gori = { rank = town town_setup = christian_anatolian_town }
+	dmanisi = { rank = town town_setup = christian_anatolian_town }
+	akhaltsikhe = { rank = town town_setup = christian_anatolian_town }
+	tatartup = { rank = town town_setup = iranian_town }
+	# --- The Caucasus and the Armenian highlands: Tier 2 ---
+	mus = { rank = town town_setup = anatolian_town }
+	kars = { rank = town town_setup = anatolian_town }
+	tercan = { rank = town town_setup = anatolian_town }
+	hinis = { rank = town town_setup = anatolian_town }
+	hasankale = { rank = town town_setup = anatolian_town }
+	hosap = { rank = town town_setup = anatolian_town }
+	cemisgezek = { rank = town town_setup = anatolian_town }
+	palu = { rank = town town_setup = anatolian_town }
+	hizan = { rank = town town_setup = anatolian_town }
+	zakho = { rank = town town_setup = anatolian_town }
+	hakkari = { rank = town town_setup = anatolian_town }
+	yerevan = { rank = town town_setup = christian_anatolian_town }
+	julfa = { rank = town town_setup = christian_anatolian_town }
+	lori = { rank = town town_setup = christian_anatolian_town }
+	akhalkalaki = { rank = town town_setup = christian_anatolian_town }
+	telavi = { rank = town town_setup = christian_anatolian_town }
+	mtskheta = { rank = town town_setup = christian_anatolian_town }
+	alaverdi = { rank = town town_setup = christian_anatolian_town }
+	pitsunda = { rank = town town_setup = christian_anatolian_town }
+	batumi = { rank = town town_setup = christian_anatolian_town }
+	poti_caucasus = { rank = town town_setup = christian_anatolian_town }
+	artanuji = { rank = town town_setup = christian_anatolian_town }
+	ardahan = { rank = town town_setup = christian_anatolian_town }
+	oltu = { rank = town town_setup = christian_anatolian_town }
+	ispir = { rank = town town_setup = christian_anatolian_town }
+	shaki = { rank = town town_setup = iranian_town }
+	dzhulat = { rank = town town_setup = iranian_town }
+	kumukh = { rank = town town_setup = iranian_town }
+	kubachi = { rank = town town_setup = iranian_town }
+	khunzakh = { rank = town town_setup = iranian_town }
+	# --- North and east India, second pass: Tier 1 ---
+	pandua_adina = { rank = town town_setup = indian_qasba }
+	kaithal = { rank = town town_setup = indian_qasba }
+	kalanaur = { rank = town town_setup = indian_qasba }
+	nagarkot = { rank = town town_setup = indian_town }
+	kathmandu = { rank = town town_setup = indian_town }
+	# --- North and east India, second pass: Tier 2 ---
+	gunnaur = { rank = town town_setup = indian_qasba }
+	etawah = { rank = town town_setup = indian_qasba }
+	chandwar = { rank = town town_setup = indian_qasba }
+	prayag = { rank = town town_setup = indian_qasba }
+	korra = { rank = town town_setup = indian_qasba }
+	ghazipur = { rank = town town_setup = indian_qasba }
+	gorakhpur = { rank = town town_setup = indian_qasba }
+	simraungadh = { rank = town town_setup = indian_qasba }
+	bhera = { rank = town town_setup = indian_qasba }
+	kot_marot = { rank = town town_setup = indian_qasba }
+	jammu = { rank = town town_setup = indian_town }
+	chamba_india = { rank = town town_setup = indian_town }
+	baramulla = { rank = town town_setup = indian_town }
+	pulawama = { rank = town town_setup = indian_town }
+	rajouri = { rank = town town_setup = indian_town }
+	gangadvara = { rank = town town_setup = indian_town }
+	champavati = { rank = town town_setup = indian_town }
+	sinja = { rank = town town_setup = indian_town }
+	dolakha = { rank = town town_setup = indian_town }
+	darbhanga = { rank = town town_setup = indian_town }
+	rajgir = { rank = town town_setup = indian_qasba }
+	rohtas = { rank = town town_setup = indian_town }
+	bogra = { rank = town town_setup = indian_qasba }
+	goraghat = { rank = town town_setup = indian_qasba }
+	bishnupur = { rank = town town_setup = indian_town }
+	rangamati = { rank = town town_setup = indian_town }
+	guwahati = { rank = town town_setup = indian_town }
+	hajo = { rank = town town_setup = indian_town }
+	charaideo = { rank = town town_setup = indian_town }
+	dimapur = { rank = town town_setup = indian_town }
+	sadiya = { rank = town town_setup = indian_town }
+	kalingapattanam = { rank = town town_setup = indian_town }
+	khiching = { rank = town town_setup = indian_town }
+	sonepur = { rank = town town_setup = indian_town }
+	# --- North and east India, second pass: first-pass Tier 2, verified ---
+	narnaul = { rank = town town_setup = indian_qasba }
+	rohtak = { rank = town town_setup = indian_qasba }
+	bilgram = { rank = town town_setup = indian_qasba }
+	chunar = { rank = town town_setup = indian_qasba }
+	gaya = { rank = town town_setup = indian_qasba }
+	madaran = { rank = town town_setup = indian_town }
+	kalinganagara = { rank = town town_setup = indian_town }
+	# --- West, central and south India, second pass: Tier 1 ---
+	muhammad_tur = { rank = town town_setup = indian_qasba }
+	nandurbar = { rank = town town_setup = indian_qasba }
+	sagar = { rank = town town_setup = indian_qasba }
+	udupi = { rank = town town_setup = indian_port_town }
+	kannur = { rank = town town_setup = indian_port_town }
+	devanagara = { rank = town town_setup = indian_port_town }
+	male_atoll = { rank = town town_setup = indian_port_town }
+	padaividu = { rank = town town_setup = indian_town }
+	anumagallu = { rank = town town_setup = indian_town }
+	pithapuram = { rank = town town_setup = indian_town }
+	# --- West, central and south India, second pass: Tier 2 ---
+	bhatnir = { rank = town town_setup = indian_town }
+	chandravati = { rank = town town_setup = indian_town }
+	pali = { rank = town town_setup = indian_town }
+	gagraun = { rank = town town_setup = indian_qasba }
+	narwar = { rank = town town_setup = indian_town }
+	palitana = { rank = town town_setup = indian_town }
+	dwarka = { rank = town town_setup = indian_port_town }
+	umarkot = { rank = town town_setup = indian_qasba }
+	mandsaur = { rank = town town_setup = indian_qasba }
+	khajuraho = { rank = town town_setup = indian_town }
+	kundar = { rank = town town_setup = indian_town }
+	garha = { rank = town town_setup = indian_town }
+	kherla = { rank = town town_setup = indian_town }
+	ratnapura = { rank = town town_setup = indian_town }
+	qandhar = { rank = town town_setup = indian_qasba }
+	bir = { rank = town town_setup = indian_qasba }
+	miraj = { rank = town town_setup = indian_qasba }
+	belgaum = { rank = town town_setup = indian_qasba }
+	sinnar = { rank = town town_setup = indian_qasba }
+	bassein = { rank = town town_setup = indian_port_town }
+	thalassery = { rank = town town_setup = indian_port_town }
+	bhatkal = { rank = town town_setup = indian_port_town }
+	thiruvananthapuram = { rank = town town_setup = indian_town }
+	tirunelveli = { rank = town town_setup = indian_town }
+	ramesvaram = { rank = town town_setup = indian_port_town }
+	madras = { rank = town town_setup = indian_port_town }
+	tirupati = { rank = town town_setup = indian_town }
+	visakhapatnam = { rank = town town_setup = indian_port_town }
+	kondavidu = { rank = town town_setup = indian_town }
+	srisailam = { rank = town town_setup = indian_town }
+	udayagiri = { rank = town town_setup = indian_town }
+	adoni = { rank = town town_setup = indian_town }
+	penukonda = { rank = town town_setup = indian_town }
+	anegandi = { rank = town town_setup = indian_town }
+	rachakonda = { rank = town town_setup = indian_town }
+	bankapura = { rank = town town_setup = indian_town }
+	gampola = { rank = town town_setup = indian_town }
+	galle = { rank = town town_setup = indian_port_town }
+	salavata = { rank = town town_setup = indian_port_town }
+	# --- West, central and south India, second pass: first-pass Tier 2, verified ---
+	kalpi = { rank = town town_setup = indian_qasba }
+	irij = { rank = town town_setup = indian_town }
+	baroda = { rank = town town_setup = indian_qasba }
+	dholka = { rank = town town_setup = indian_qasba }
+	idar = { rank = town town_setup = indian_town }
+	mandore = { rank = town town_setup = indian_qasba }
+	ranthambore = { rank = town town_setup = indian_qasba }
+	sambhar = { rank = town town_setup = indian_qasba }
+	nasik = { rank = town town_setup = indian_qasba }
+	junnar = { rank = town town_setup = indian_qasba }
+	chaul = { rank = town town_setup = indian_port_town }
+	mudgal = { rank = town town_setup = indian_town }
+	kondapalli = { rank = town town_setup = indian_town }
+	adanki = { rank = town town_setup = indian_town }
+	nellore = { rank = town town_setup = indian_town }
+	kodungallur = { rank = town town_setup = indian_port_town }
+	jaffna = { rank = town town_setup = indian_port_town }
+	kurunegala = { rank = town town_setup = indian_town }
+
 	# === Iraq / Mesopotamia ===
 	hillah = { rank = city town_setup = iranian_city }
-	erbil = { rank = city town_setup = iranian_city }
+	erbil = { rank = town town_setup = iranian_town }	# was city: a town, not a city, in 1337
 	karbala = { rank = town town_setup = iranian_pilgrimage_town }
 	kufa = { rank = town town_setup = iranian_pilgrimage_town }
 	samarra = { rank = town town_setup = iranian_pilgrimage_town }
 	tikrit = { rank = town town_setup = iranian_town }
 	kirkuk = { rank = town town_setup = iranian_town }
 	ahvaz = { rank = town town_setup = iranian_town }
-	wasit = { rank = town town_setup = tiny_iranian_town }                 # historic second city of Iraq
-	khanaqin = { rank = town town_setup = tiny_iranian_caravan_town }      # Baghdad-Hamadan road, successor to Hulwan
+	wasit = { rank = city town_setup = iranian_city }	# was town: a city by the sources
+	khanaqin = { rank = rural_settlement town_setup = demoted_town }	# was town: a village or ruin in 1337
 	hit = { rank = town town_setup = tiny_iranian_caravan_town }
 	anah = { rank = town town_setup = tiny_iranian_caravan_town }
 	daquq = { rank = town town_setup = tiny_iranian_caravan_town }         # Kirkuk-road chain
@@ -151,13 +706,13 @@ locations = {
 
 	#Afghanistan, Caucasus and Persia
 	balkh = { rank = city town_setup = khorasani_city }
-	ghazni = { rank = city town_setup = khorasani_city }
+	ghazni = { rank = town town_setup = iranian_town }	# was city: a town, not a city, in 1337
 	hamadan = { rank = city town_setup = iranian_city }
 	isfahan = { rank = city town_setup = iranian_city }
 	kerman = { rank = city town_setup = kerman_city }   # 131k pops and NO entry in base at all — rural by omission
-	kermanshah = { rank = city town_setup = iranian_city }
+	kermanshah = { rank = rural_settlement town_setup = demoted_town }	# was city: a village or ruin in 1337
 	nishapur = { rank = city town_setup = khorasani_city }
-	qom = { rank = city town_setup = iranian_pilgrimage_city }
+	qom = { rank = town town_setup = iranian_town }	# was city: a town, not a city, in 1337
 	rey = { rank = city town_setup = iranian_city }
 	shiraz = { rank = city town_setup = shiraz_city }
 	soltaniyeh = { rank = city town_setup = iranian_city }
@@ -169,7 +724,7 @@ locations = {
 	ganja = { rank = city town_setup = iranian_city }   # 95k pops; Nizami's city, thoroughly Persianate, and a Caucasian metalwork centre
 	ani = { rank = town town_setup = christian_anatolian_town }
 	astarabad = { rank = town town_setup = iranian_town }
-	siraf = { rank = town town_setup = iranian_town }
+	siraf = { rank = town town_setup = iranian_town }	# kept a town: it is a capital (FAL), though its trade had gone to Qays
 	rasht = { rank = town town_setup = iranian_town }
 	quetta = { rank = town town_setup = tiny_iranian_town }
 
@@ -328,6 +883,10 @@ building_manager = {
 	iqta_grant = { tag = MAM level = 2 location = dabiq }
 	iqta_grant = { tag = MAM level = 1 location = zardana }
 	iqta_grant = { tag = MAM level = 1 location = madaba }
+
+
+
+	### DLH — Delhi Sultanate iqṭāʿ grants
 	iqta_grant = { tag = DLH level = 2 location = jansath }
 	iqta_grant = { tag = DLH level = 1 location = korra }
 	iqta_grant = { tag = DLH level = 1 location = asni }
@@ -336,6 +895,16 @@ building_manager = {
 	iqta_grant = { tag = DLH level = 1 location = gugera }
 	iqta_grant = { tag = DLH level = 1 location = pindi_bhattian }
 	iqta_grant = { tag = DLH level = 1 location = sunam }
+	## Added 2026-11-28 (author): the Tughluq assignment system's Awadh,
+	## central Doab and Sirhind parcels, and Madurai's two (the Ma'bar
+	## sultanate was Delhi's own governorate until 1334). Setup-placed
+	## grants never run on_built, so their Muslim noble households are
+	## seeded in 06_pops by tools/demography_fixes.py rule 7.
+	iqta_grant = { tag = DLH level = 1 location = makanpur }
+	iqta_grant = { tag = DLH level = 1 location = ibrahimabad }
+	iqta_grant = { tag = DLH level = 1 location = sirhind }
+	iqta_grant = { tag = MAB level = 1 location = puddokothai }
+	iqta_grant = { tag = MAB level = 1 location = devakottai }
 
 	## MAM — the rawk state's chancery, physically present. Cairo's
 	## Citadel complex (diwan al-jaysh + diwan al-kharaj, the 1315
@@ -354,8 +923,101 @@ building_manager = {
 	## old Punjab-Sind frontier chancery). NO Bengal office,
 	## deliberately: Lakhnauti's autonomy is already real in 1337 —
 	## it revolts outright in 1338.
-	regional_diwan = { tag = DLH level = 1 location = daulatabad }
+	## Daulatabad now belongs to the Deccan governorate (13a_delhi_governorates.txt),
+	## so its office is the governor's chancery (author, 2026-11-29). Awadh: the
+	## seat of the Awadh iqta and the area's main city (author, 2026-11-29);
+	## Regional Dīwāns stand at kingdom rank since the same day.
+	regional_diwan = { tag = DEC level = 1 location = daulatabad }
 	regional_diwan = { tag = DLH level = 1 location = multan }
+	regional_diwan = { tag = DLH level = 1 location = awadh }
+
+	## --- Ruined towns of the Nuzhat: market villages (author, 2026-11-29) ---
+	## Places Mustawfi says were towns and are now ruins or villages keep a
+	## country market. Levels by the location's people: up to 25k one, up to
+	## 50k two, up to 100k three, above that four.
+	market_village = { tag = JAL level = 1 location = khalis }
+	market_village = { tag = JAL level = 2 location = ukbara }
+	market_village = { tag = JAL level = 2 location = qasr_shirin }
+	market_village = { tag = CHB level = 1 location = sojas }
+	market_village = { tag = CHB level = 2 location = sohrevard }
+	market_village = { tag = CHB level = 3 location = aghkand }
+	market_village = { tag = HDN level = 2 location = delijan }
+	market_village = { tag = JAL level = 2 location = darrehshahr }
+	market_village = { tag = KKL level = 3 location = khalkhal }
+	market_village = { tag = CHB level = 3 location = bilasuvar }
+	market_village = { tag = CHB level = 3 location = beylagan }
+	market_village = { tag = CHB level = 2 location = baciravan }
+	market_village = { tag = DGE level = 1 location = raqqa }
+	market_village = { tag = INJ level = 1 location = istakhr }
+	market_village = { tag = HZP level = 2 location = behbahan }
+	market_village = { tag = ORM level = 1 location = minab }
+	market_village = { tag = QUN level = 1 location = bamyan }
+	market_village = { tag = KTT level = 2 location = hulbuk }
+
+	## --- Palm groves of the Nuzhat (author, 2026-11-30) ---
+	## Places Mustawfi names for dates that have another raw material: the
+	## grove adds Dryland Fruit beside it. Levels by his emphasis, held to one
+	## per 15,000 people (a level employs 5,000). Building: 0016_groves.txt.
+	palm_grove = { tag = JAL level = 3 location = basra }	# dates exported to India and China, p. 45; raw material sugar, 45k people
+	palm_grove = { tag = JAL level = 1 location = hit }	# palm groves for 15 leagues, p. 53; raw material legumes, 8k people
+	palm_grove = { tag = JAL level = 2 location = kufa }	# many palm groves, p. 37; raw material millet, 35k people
+	palm_grove = { tag = JAL level = 2 location = numaniyyah }	# many palm-groves, p. 53; raw material livestock, 39k people
+	palm_grove = { tag = JAL level = 1 location = hillah }	# many palm groves, p. 47; raw material rice, 30k people
+	palm_grove = { tag = JAL level = 1 location = wasit }	# many palm-groves, p. 53; raw material cotton, 26k people
+	palm_grove = { tag = JAL level = 1 location = an_nil }	# gardens and palm-groves numerous, p. 53; raw material horses, 27k people
+	palm_grove = { tag = JAL level = 1 location = dayr_aqul }	# palm groves, p. 48; raw material sugar, 8k people
+	palm_grove = { tag = JAL level = 1 location = baqubah }	# orchards and palm groves, p. 49; raw material wool, 19k people
+	palm_grove = { tag = KRM level = 3 location = shahdad }	# dates are abundant (Khabis), p. 139; raw material livestock, 88k people
+	palm_grove = { tag = KRM level = 1 location = jiroft }	# palm groves numerous, dates cheap, p. 139; raw material dyes, 5k people
+	palm_grove = { tag = KHT level = 1 location = tabas_al_unnab }	# many palm groves, p. 143; raw material wild_game, 20k people
+	palm_grove = { tag = HZP level = 2 location = behbahan }	# dates are plentiful (Arrajan), p. 129; raw material wool, 39k people
+	palm_grove = { tag = SHB level = 1 location = juyom }	# corn and dates, p. 124; raw material livestock, 23k people
+	palm_grove = { tag = INJ level = 1 location = sarvestan }	# the palm grows abundantly, p. 116; raw material wool, 59k people
+	palm_grove = { tag = KRM level = 1 location = rigan }	# corn and dates, p. 139; raw material livestock, 20k people
+	palm_grove = { tag = JUR level = 1 location = tarom }	# corn and dates, p. 137; raw material camels, 10k people
+	palm_grove = { tag = KRM level = 1 location = sirjan }	# corn, cotton and dates, p. 140; raw material copper, 20k people
+	palm_grove = { tag = MZF level = 1 location = kuhbanan }	# corn and dates, p. 141; raw material iron, 7k people
+	palm_grove = { tag = JAL level = 1 location = darrehshahr }	# the only dates of the mountains (Saymara), p. 74; raw material wheat, 32k people
+	palm_grove = { tag = LCK level = 1 location = khorramabad }	# dates grow here abundantly, p. 74; raw material legumes, 33k people
+	palm_grove = { tag = ORM level = 1 location = minab }	# dates grow abundantly (old Hurmuz), p. 140; raw material sugar, 7k people
+
+	## --- Orchards, mulberry groves, dye fields and rose gardens of the Nuzhat (author, 2026-11-30) ---
+	## A second product beside the location's raw material (0016_groves.txt).
+	## Levels by Mustawfi's emphasis, held to one per three times a level's
+	## workforce, so a grove never needs more than a third of the people.
+	mulberry_grove = { tag = FMN level = 2 location = fuman }	# much silk (Gilan), p. 159; 50k people
+	mulberry_grove = { tag = KHF level = 2 location = salameh }	# much silk at Khwaf, p. 152; 30k people
+	mulberry_grove = { tag = KHT level = 1 location = shahrakht }	# silk is produced (Zirkuh), p. 143; 7k people
+	dye_fields = { tag = CHB level = 2 location = marand }	# the qirmiz insect, p. 89; 47k people
+	dye_fields = { tag = KHF level = 1 location = salameh }	# much madder at Khwaf, p. 152; 30k people
+	rose_gardens = { tag = INJ level = 2 location = firuzabad }	# rose-water superior to that of all other lands, p. 117; 21k people
+	rose_gardens = { tag = ATQ level = 1 location = nusaybin }	# the finest roses in all Iran, p. 105; 52k people
+	dryland_orchard = { tag = KRT level = 1 location = qala_naw }	# the pistachio forest of Badghis, p. 151; 12k people
+	dryland_orchard = { tag = KRT level = 1 location = kusk }	# the pistachio forest of Badghis, p. 151; 12k people
+	dryland_orchard = { tag = GRG level = 1 location = semnan }	# pomegranates, pistachios and figs, p. 157; 27k people
+	dryland_orchard = { tag = QOM level = 1 location = qom }	# pomegranates, pistachios, red figs, p. 71; 92k people
+	dryland_orchard = { tag = BDS level = 1 location = qazvin }	# grapes, almonds and pistachios in abundant crops, p. 64; 158k people
+	dryland_orchard = { tag = SLD level = 1 location = samangan }	# grapes, figs, peaches and pistachios, p. 153; 15k people
+	dryland_orchard = { tag = SFR level = 1 location = esfarayen }	# grapes, fruit, walnut trees, p. 148; 34k people
+	dryland_orchard = { tag = INJ level = 1 location = kavar }	# very excellent almonds, p. 117; 18k people
+	dryland_orchard = { tag = SHB level = 2 location = neyriz }	# raisins are abundant, p. 138; 49k people
+	dryland_orchard = { tag = CHB level = 2 location = tufarqan }	# grapes beyond compare (Dih Khwaraqan), p. 88; 69k people
+	dryland_orchard = { tag = CHB level = 1 location = urmia }	# grapes of most excellent quality, p. 87; 52k people
+	dryland_orchard = { tag = CHB level = 1 location = khoy }	# grapes and pears found nowhere else, pp. 86-87; 52k people
+	dryland_orchard = { tag = CHB level = 1 location = khameneh }	# many gardens, fruit plentiful (Tasuj), p. 83; 59k people
+	dryland_orchard = { tag = CHB level = 1 location = barda }	# filberts and chestnuts celebrated, p. 93; 26k people
+	dryland_orchard = { tag = ZRQ level = 1 location = mayyafariqin }	# much fruit, p. 105; 27k people
+	dryland_orchard = { tag = KRT level = 1 location = bakharz }	# grapes and the long melon famous through Khurasan, p. 151; 9k people
+	dryland_orchard = { tag = JKR level = 1 location = tus }	# grapes and figs abundant and sweet, p. 149; 47k people
+	dryland_orchard = { tag = KRT level = 2 location = herat }	# Fakhri grapes and excellent melons, p. 150; 75k people
+	dryland_orchard = { tag = KRT level = 1 location = shindand }	# grapes, pomegranates and other fruits (Isfizar), p. 151; 30k people
+	dryland_orchard = { tag = MRV level = 1 location = merv }	# dried melons exported to many lands, p. 154; 42k people
+	dryland_orchard = { tag = INJ level = 1 location = istakhr }	# excellent grapes, the sweet apple, p. 120; 11k people
+	dryland_orchard = { tag = INJ level = 1 location = nurabad }	# all kinds of fruit (Nawbanjan), p. 128; 14k people
+	dryland_orchard = { tag = INJ level = 1 location = qala_safid }	# the valley of Shi'b Bavvan, full of fruit trees, p. 128; 19k people
+	dryland_orchard = { tag = HZP level = 1 location = lordegan }	# fine crops of grapes, p. 74; 37k people
+	dryland_orchard = { tag = GRG level = 1 location = shamiram }	# the fruit of Sultaniyya comes from the Tarums, p. 69; 22k people
+	dryland_orchard = { tag = GRG level = 1 location = damavand }	# the Abbasi apple, made into syrup, p. 158; 20k people
 
 	## ---Ulus Chaghatay: the four carved tümens --------------------------
 	## Every army-type horde in base's 07_cities_and_buildings.txt has a

@@ -1,0 +1,60 @@
+# =====================================================================
+# STATECRAFT — the dīwān order as an institution
+# (docs/design/statecraft_institution_plan.md, statecraft_overview.md)
+#
+# Lineage: Khusraw I's land survey -> the Abbasid dīwāns -> Nizām ul-Mulk's
+# Seljuk administration -> the Ilkhanid chancery of 1337. Heart: Isfahān.
+#
+# Presence (per location) is where secretaries, registers and offices
+# actually reach; embrace is the state's choice to run on it. Both are set
+# at the 1337 start by the generated main_menu/setup/1337/08_institutions.txt
+# and 02_core.txt (tools/statecraft_institutions.py): starting embraces are
+# derived by the engine from setup presence.
+#
+# NO NATURAL SPREAD (author, 2026-11-25). Every per-institution spread
+# channel is zero. Statecraft moves only by the state's own instruments:
+#   - the dīwān buildings, into towns and cities (statecraft_building_pulse)
+#   - the cadastral survey, the only way into villages (statecraft_survey_pulse)
+#   - conquest keeps it: presence belongs to the location.
+# The engine's generic channels (subject/overlord, alliance, knowledge
+# sharing) still push embraced institutions to a partner's capital; that
+# leak is accepted.
+# Growth modifiers multiply spread, so with zero spread the buildings and
+# the survey add progress directly by change_institution_progress.
+# =====================================================================
+
+diwan_statecraft = {
+	age = age_1_traditions
+
+	# Pre-activated in 02_core.txt (birth_place = isfahan); this only
+	# matters if that entry is ever missing.
+	can_spawn = {
+		this = location:isfahan
+	}
+
+	promote_chance = {
+		value = 0
+	}
+
+	spread_from_friendly_coast_border_location = {
+		value = 0
+	}
+	spread_from_any_coast_border_location = {
+		value = 0
+	}
+	spread_from_any_import = {
+		value = 0
+	}
+	spread_from_any_export = {
+		value = 0
+	}
+	spread_scale_on_control_if_owner_embraced = 0
+	# An embracing state gets it in its own capital.
+	spread_embraced_to_capital = institution_total_embraced_to_capital_early
+	spread_to_market_member = {
+		value = 0
+	}
+	spread_to_market_center = {
+		value = 0
+	}
+}

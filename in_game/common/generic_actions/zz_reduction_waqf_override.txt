@@ -1,0 +1,121 @@
+# =====================================================================
+# PERFORM REDUCTION — waqf is not crown land to resume
+#
+# REPLACE of base in_game/common/generic_actions/estates.txt
+# perform_reduction (1.4.7), copied unchanged except for the
+# building limit. Base spares only the cathedral; this also spares the
+# six waqf endowments. A waqf is property given to God: inalienable in
+# law, and the whole reason wealth fled into it. Taking it back is a
+# different act with its own costs (the court's Decree: Reclaim the
+# Illegal Waqf, the clergy's and the chancery's cases), not a routine
+# reduction of estate holdings.
+#
+# Reduction still reaches the amīrs' hardened assignments
+# (unaudited_iqta, toyul): resuming those is exactly what a reduction is.
+#
+# Known limitation: base's `enabled` test counts every estate building,
+# waqf included, so an estate whose only buildings are waqf can still be
+# targeted. It then loses gold and satisfaction but no building.
+# =====================================================================
+
+REPLACE:perform_reduction = {
+	icon = perform_reduction
+	type = owncountry
+	estate_interaction_action = yes
+	#sound = BRIBE_ESTATE
+	potential = {
+	}
+
+	allow = {
+	}
+
+	ai_tick = never
+	ai_tick_frequency = 180
+	automation_tick = never
+	automation_tick_frequency = 6
+	player_automated_category = estates
+
+
+	select_trigger = {
+		looking_for_a = estate
+		source = actor
+		target_flag = target
+		name = "mission_select_estate"
+		column = {
+			data = name
+		}
+		enabled = {
+
+			num_buildings_owned_by_estate > 0
+			power < 0.9
+			satisfaction > 0.5
+		}
+	}
+
+
+	effect = {
+
+
+
+		scope:actor = {
+
+			add_gold = {
+				value = scope:target.estate_tax_base
+				multiply = 2
+			}
+
+			add_gold_to_estate = {
+				estate_type = scope:target.estate_type
+				value = {
+					value = scope:target.estate_tax_base
+					multiply = -2
+				}
+			}
+
+
+			add_estate_satisfaction = {
+				type = scope:target.estate_type
+				value = {
+					value = estate_satisfaction_radical_penalty
+					multiply = {
+						value = 1
+						add = scope:actor.modifier:estate_building_destruction_satisfaction_impact
+					}
+					max = 0
+				}
+			}
+		}
+		scope:target = {
+			ordered_building_owned_by_estate = {
+				order_by = location.local_control
+				check_range_bounds = no
+				max = {
+					add = 2
+					add = {
+						value = scope:actor.num_locations
+						divide = 20
+					}
+					max = 20
+				}
+
+				limit = {
+					building_type != building_type:cathedral
+					# Persianate World: the endowments are not reducible.
+					building_type != building_type:ayyan_waqf
+					building_type != building_type:grand_ayyan_waqf
+					building_type != building_type:urban_waqf
+					building_type != building_type:grand_urban_waqf
+					building_type != building_type:clerical_waqf
+					building_type != building_type:grand_clerical_waqf
+				}
+
+
+				location = { destroy_building = prev }
+			}
+		}
+	}
+
+	ai_will_do = {
+		add = -1000
+	}
+}

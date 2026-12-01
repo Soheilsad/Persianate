@@ -46,6 +46,12 @@ iqta_grant = {
 
 	allow = {
 		local_control < 0.6
+		# An iqṭāʿ is an assignment on REGISTERED revenue: only in surveyed
+		# land (author, 2026-11-27).
+		custom_tooltip = {
+			text = statecraft_iqta_needs_survey_tt
+			statecraft_present_enough_for_diwan = yes
+		}
 	}
 
 	# Revoking an iqṭāʿ was historically the chancery's hardest political

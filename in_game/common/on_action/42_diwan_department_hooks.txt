@@ -1,0 +1,57 @@
+# =====================================================================
+# THE PAID DĪWĀN — game-start setup and the yearly repair
+#
+# Design: docs/design/diwan_departments_plan.md §5. The chancery
+# reforms' own on_activate / on_deactivate add and remove the
+# department during play; this file covers the 1337 start (reforms held
+# from setup may not fire on_activate) and repairs any chancery state
+# that lacks its department.
+# =====================================================================
+
+on_game_start = {
+	on_actions = {
+		diwan_department_start
+	}
+}
+
+diwan_department_start = {
+	effect = {
+		every_country = {
+			limit = {
+				government_type = government_type:persianate_sultanate
+			}
+			diwan_department_game_start = yes
+		}
+		# The commonwealth's Niyāba charter is a chancery outside the
+		# sultanate government type.
+		every_country = {
+			limit = {
+				NOT = { government_type = government_type:persianate_sultanate }
+				has_reform = government_reform:niyaba_amma_charter_reform
+			}
+			diwan_department_add_own = yes
+		}
+	}
+}
+
+yearly_country_pulse = {
+	on_actions = {
+		diwan_department_repair
+	}
+}
+
+diwan_department_repair = {
+	trigger = {
+		OR = {
+			has_reform = government_reform:persianate_bureaucracy_reform
+			has_reform = government_reform:mamluk_government
+			has_reform = government_reform:indian_sultanate_reform
+			has_reform = government_reform:yemeni_chancery
+			has_reform = government_reform:timurid_empire
+			has_reform = government_reform:niyaba_amma_charter_reform
+		}
+	}
+	effect = {
+		diwan_department_add_own = yes
+	}
+}

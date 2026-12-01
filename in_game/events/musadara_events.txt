@@ -71,11 +71,33 @@ musadara.1 = {
 		# Seize 20% of each elite estate's gold into the treasury. Each pair
 		# reads the estate's gold before the seizure changes it; estates with
 		# nothing simply yield nothing.
-		add_gold = { value = scope:target_diwan_estate.estate_gold multiply = 0.2 }
+		# The Dīwān's share is reduced by the waqf shelter, as in every other
+		# seizure of the Dīwān's gold (enact_musadara, the court's cases).
+		set_local_variable = {
+			name = seized_diwan_pool
+			value = {
+				value = scope:target_diwan_estate.estate_gold
+				multiply = 0.2
+			}
+		}
+		if = {
+			limit = { has_variable = diwan_waqf_shelter }
+			change_local_variable = {
+				name = seized_diwan_pool
+				multiply = {
+					value = 1
+					subtract = var:diwan_waqf_shelter
+				}
+			}
+		}
 		add_gold_to_estate = {
 			estate_type = estate_type:diwan_estate
-			value = { value = scope:target_diwan_estate.estate_gold multiply = -0.2 }
+			value = {
+				value = local_var:seized_diwan_pool
+				multiply = -1
+			}
 		}
+		add_gold = { value = local_var:seized_diwan_pool }
 		add_gold = { value = scope:target_amirs_estate.estate_gold multiply = 0.2 }
 		add_gold_to_estate = {
 			estate_type = estate_type:amirs_estate

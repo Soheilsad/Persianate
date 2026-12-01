@@ -1,0 +1,54 @@
+# Dryland Fruit (author, 2026-11-30). The mod's first wholly new good.
+# Dates, pistachios, almonds, raisins and dried apricots: Persian khushkbar.
+# Base's "fruit" is fresh produce (price 1, costly to carry, food 4). This is
+# the opposite: it keeps, it travels, and by weight it feeds like grain. One
+# good on purpose (author): dates and nuts do the same job.
+# The key is "dates" because base still ships a cargo model and map models
+# under that name (main_menu/gfx/trade_graphics: goods_dates), left over from
+# a good it cut.
+dates = {
+	method = farming
+	category = raw_material
+	color = goods_dates
+
+	food = 6
+	default_market_price = 2
+	transport_cost = 0.5
+
+	location_potential = {
+		OR = {
+			climate = arid
+			climate = hot_semi_arid
+			climate = cold_arid
+			climate = cold_semi_arid
+			climate = mediterranean	# currants, figs, raisins, almonds
+		}
+	}
+
+	# Demand: as much as fresh fruit has (all = 0.002), wanted most where it
+	# is the everyday food and least where it arrives as a foreign luxury.
+	# The dry lands' pops want it in place of fresh fruit, whose demand is
+	# cut there to match (zz_persianate_goods_overrides.txt), because 233
+	# of their fruit locations now grow this instead.
+	demand_add = {
+		all = 0.002
+	}
+
+	demand_multiply = {
+		upper = 2
+	}
+
+	climate_demand_modifier = {
+		arid = 1.5
+		hot_semi_arid = 1.25
+		cold_arid = 1.25
+		cold_semi_arid = 1.25
+		mediterranean = 0.75
+		subtropical = 0.5
+		continental = 0.5
+		tropical = 0.25
+		oceanic = 0.25
+		subpolar = 0.1
+		arctic = 0
+	}
+}

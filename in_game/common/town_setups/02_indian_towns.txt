@@ -1,0 +1,147 @@
+# Indian towns (author, 2026-11-29; docs/design/india_towns_draft.md).
+# Base gives South Asia 47 cities and only 18 towns for 94M people (China:
+# 237 towns for 85M), so the region has almost no marketplaces and cannot
+# move goods. These two templates are for the towns the mod adds.
+
+# A qasba: the sultanate's market town. Revenue was demanded in cash, so
+# grain came to market here; the iqta-holder, his troops, a qadi and the
+# weavers lived in it. No brewery.
+indian_qasba = {
+	marketplace = 3
+	granary = 2
+	cloth_guild = 2
+	tools_guild = 1
+	weapon_guild = 1
+	mason = 1
+	pottery_guild = 1
+	tannery = 1
+	scriptorium = 1
+	temple = 1
+	stockade = 1
+}
+
+# A port town of the Indian coasts.
+indian_port_town = {
+	marketplace = 3
+	wharf = 1
+	dock = 1
+	cloth_guild = 2
+	granary = 1
+	tools_guild = 1
+	mason = 1
+	pottery_guild = 1
+	tannery = 1
+	temple = 1
+}
+
+# --- Base's Indian templates, corrected (author, 2026-11-30) ---
+# Each REPLACE is base 1.4.9's list with the marked changes only.
+
+# The Indian town: base gave it two breweries and no cloth guild, in the
+# world's leading cotton country, and no granary. One brewery fewer, one
+# cloth guild and one granary more.
+REPLACE:indian_town = {
+	weapon_guild = 2
+	tools_guild = 2
+	brewery = 1			# base 2
+	cloth_guild = 1		# new
+	granary = 1			# new
+	mason = 1
+	pottery_guild = 1
+	tannery = 1
+	temple = 1
+	stockade = 1
+	marketplace = 2
+}
+
+# The four Indian city templates: dye works added (indigo and the dyed
+# cottons were India's export), nothing else changed.
+REPLACE:indian_city = {
+	glass_guild = 2
+	weapon_guild = 6
+	cloth_guild = 6
+	fine_cloth_guild = 4
+	dyes_guild = 2		# new
+	jewelry_guild = 4
+	brewery = 4
+	distillers_guild = 1
+	tannery = 4
+	paper_guild = 2
+	pottery_guild = 1
+	scriptorium = 2
+	tools_guild = 4
+	granary = 6
+	mason = 5
+	marketplace = 6
+	castle = 1
+	temple = 1
+}
+
+REPLACE:indian_coastal_city = {
+	glass_guild = 2
+	weapon_guild = 6
+	cloth_guild = 6
+	fine_cloth_guild = 4
+	dyes_guild = 2		# new
+	jewelry_guild = 4
+	brewery = 4
+	distillers_guild = 1
+	tannery = 4
+	paper_guild = 2
+	pottery_guild = 1
+	scriptorium = 2
+	tools_guild = 4
+	mason = 5
+	naval_supplies_guild = 2
+	granary = 6
+	marketplace = 6
+	castle = 1
+	temple = 1
+	wharf = 1
+}
+
+REPLACE:indian_sultanate_city = {
+	glass_guild = 1
+	weapon_guild = 6
+	cloth_guild = 6
+	fine_cloth_guild = 5
+	dyes_guild = 2		# new
+	jewelry_guild = 4
+	brewery = 2
+	distillers_guild = 1
+	tannery = 4
+	paper_guild = 2
+	scriptorium = 2
+	tools_guild = 4
+	granary = 6
+	mason = 5
+	marketplace = 6
+	slave_market = 2
+	mamluk_barracks = 2
+	castle = 1
+	temple = 1
+}
+
+REPLACE:indian_sultanate_coastal_city = {
+	glass_guild = 1
+	weapon_guild = 6
+	cloth_guild = 6
+	fine_cloth_guild = 5
+	dyes_guild = 2		# new
+	jewelry_guild = 4
+	brewery = 2
+	distillers_guild = 1
+	tannery = 4
+	paper_guild = 2
+	scriptorium = 2
+	tools_guild = 4
+	mason = 5
+	naval_supplies_guild = 2
+	granary = 6
+	marketplace = 6
+	slave_market = 1
+	mamluk_barracks = 2
+	castle = 1
+	temple = 1
+	wharf = 1
+}

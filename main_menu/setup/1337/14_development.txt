@@ -403,7 +403,7 @@ development = {
 	vienna = -3
 	freiberg = 4
 	great_zimbabwe = 8
-	samarkand = 3
+	samarkand = 6               # base 3; raised with Bukhara (author, 2026-11-29)
 	nishapur = 3
 	sarai_al_jadid = 5
 	astrakhan = 10
@@ -429,5 +429,25 @@ development = {
     soltaniyeh = 3
     herat = 3
     shiraz = 2
+
+	## India and Transoxiana (author, 2026-11-29): the same touch-up as the
+	## Ilkhanate block. Base leaves the great cities of Gujarat, the Deccan
+	## and the south level with small English towns (Patan 26, Daulatabad 28
+	## against York 23, London 37). The Ganges plain needed nothing: Delhi and
+	## Varanasi already stand at 39. Not raised, on the author's ruling:
+	## Baghdad (already tuned), Isfahan (in a bad state in 1337), Mosul.
+	## Lower Iraq and the Jazira already carry area bonuses above.
+	# areas
+	gujarat_area = 3           # the cotton and port country of Cambay
+	tamil_land_area = 2        # the Kaveri delta's wet rice
+	malabar_area = 2           # the pepper coast
+	# cities
+	daulatabad = 4             # the sultanate's second capital
+	patan = 4                  # Anhilwara, capital of Gujarat
+	khambat = 4                # Cambay
+	madurai = 3
+	gaur = 3                   # Lakhnauti
+	multan = 3
+	bukhara = 3
 }
 

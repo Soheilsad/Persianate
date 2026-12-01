@@ -41,9 +41,15 @@ adobe_maker = {
 	construction_demand = basic_construction_needs
 }
 
+# Full copy of base lumber_mill (1.4.9, common_buildings.txt) with the
+# mod's seasonal_irrigated vegetation added. A REPLACE must carry the whole
+# block: the old version named lumber_mill_maintenance without defining it,
+# which broke the parse at line 77 and duplicated the production method.
 REPLACE:lumber_mill = {
+	audio_tier = 1
 	is_foreign = no
 	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
 	pop_type = laborers
 	
 	employment_size = rural_peasant_produce_employment
@@ -51,6 +57,7 @@ REPLACE:lumber_mill = {
 	rural_settlement = yes
 	town = yes
 	city = yes
+	megalopolis = yes
 
 	
 	location_potential = {
@@ -59,7 +66,7 @@ REPLACE:lumber_mill = {
 			vegetation = forest
 			vegetation = farmland
 			vegetation = jungle
-			vegetation = seasonal_irrigated
+			vegetation = seasonal_irrigated # mod: Iran terrain (vegetation/10_Iran_Terrain.txt)
 		}
 		NOT = {
 			raw_material = goods:lumber
@@ -71,10 +78,18 @@ REPLACE:lumber_mill = {
 	build_time = rural_build_time
 	
 	unique_production_methods = {
-		lumber_mill_maintenance
+		lumber_mill_maintenance = {
+			icon_type = building_type
+			icon = lumber_mill
+			produced = lumber
+			output = 1
+
+			tools = 0.417
+
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
 	}
 
 	construction_demand = basic_construction_needs
 }
-
-

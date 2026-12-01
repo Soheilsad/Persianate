@@ -721,4 +721,17 @@ character_db = {
 		dynasty = al_mutahhar_dynasty
 		tag = ZYD
 	}
+	# Qutlugh Khān, Muhammad b. Tughluq's old tutor, governor of the Deccan at
+	# Daulatābād from 1335 until his recall in 1345 (author, 2026-11-29).
+	# Birth date unknown; culture as the Delhi court's.
+	dec_qutlugh_khan_pw = {
+		first_name = { name = name_qutlugh_khan }
+		culture = dehlavi
+		religion = sunni
+		birth_date = 1280.1.1 #Unknown
+		adm = 60
+		dip = 45
+		mil = 40
+		tag = DEC
+	}
 }

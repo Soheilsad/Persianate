@@ -94,21 +94,32 @@ persianate_bureaucracy_reform = {
 		### I really don't want to add this, but if not, dumb little cultural revolts destroy the regencies. 
 
 		# Demilitarization of the Sedentary Population
-		tax_income_efficiency = 0.1
+		# tax_income_efficiency = 0.1  (moved to persianate_diwan_bureaucracy: the machinery, tax swap 2026-11-29)
 		diwan_estate_levy_size = -0.9
 		monthly_diwan_estate_rebel_growth = -0.01 ## the Diwan do not really rebel.
 		government_size = 1
 		peasants_estate_levy_size = -0.9
-		global_max_urban_control = 0.15 # persianate states are built, at every level of their DNA, around the idea of cities as the main control centers. In persianate states, rural control collapses more readily, while urban control is more resilient.
-		global_max_rural_control = 0.05 # cadastral surveys.
-		global_estate_max_tax = 0.1 ## legitimately higher tax rates than euros.
+		# global_max_urban_control = 0.15  (moved to persianate_diwan_bureaucracy, 2026-11-27) # persianate states are built, at every level of their DNA, around the idea of cities as the main control centers. In persianate states, rural control collapses more readily, while urban control is more resilient.
+		# global_max_rural_control = 0.05  (moved to persianate_diwan_bureaucracy, 2026-11-27) # cadastral surveys.
+		global_estate_max_tax = 0.1 # the claim stays with the reform (tax swap, 2026-11-29) ## legitimately higher tax rates than euros.
 		## tribes are drawn from, not rural population.
 		tribes_estate_levy_size = 0.1
 		amirs_estate_levy_size = 0.3
 		global_peasant_enfranchisment = 1.0 
+		# The paid dīwān: one slot for this reform's own department,
+		# one for a specialist office (docs/design/diwan_departments_plan.md).
+		global_max_bureaucracy_slots = 2
 	}
 
 	days = 0
+
+	# The paid dīwān: this reform's department (persianate_diwan_bureaucracy).
+	on_activate = {
+		diwan_department_add_own = yes
+	}
+	on_deactivate = {
+		diwan_department_remove_own = { TYPE = persianate_diwan_bureaucracy }
+	}
 }
 
 
@@ -181,7 +192,6 @@ chinggisid_regency = {
 		NOT = { has_reform = government_reform:ghazi_sultanate }
 		NOT = { has_reform = government_reform:amir_sultanate }
 		NOT = { has_reform = government_reform:dar_al_jihad }
-		NOT = { has_reform = government_reform:timurid_synthesis }
 		NOT = { has_reform = government_reform:iranian_kingship }
 		NOT = { has_reform = government_reform:ilkhanate_governorate }
 		NOT = { has_reform = government_reform:tariqa_order }
@@ -257,7 +267,8 @@ farr_i_izadi = {
 		stability_decay = -0.0025 # the realm bleeds while the kingship doctrine is being established — the project is its own stress.
 		monthly_towards_centralization = 0.1
 		monthly_towards_tazik = 0.05
-		global_max_urban_control = ez_diwan_rural_bonus
+		# Urban key, urban value (was the rural bonus on the urban key).
+		global_max_urban_control = ez_diwan_urban_bonus
 
 		# The natural constituency of mirror-for-princes kingship
 		# rallies: the chancery sees its own theory of the state
@@ -457,7 +468,7 @@ amir_sultanate = {
 
 
 # =========================================================
-# AGE 1 — THE CIRCLE OF JUSTICE
+# AGE 2 — THE CIRCLE OF JUSTICE
 # The settled state's own theory of itself (Ṭūsī, Davānī).
 # Not exclusive with the triad — but reads as the Tazik
 # companion to farr_i_izadi.
@@ -473,6 +484,12 @@ circle_of_equity_reform = {
 		NOT = { has_reform = government_reform:chinggisid_regency }
 		NOT = { has_reform = government_reform:tariqa_order }
 	
+	}
+
+	# The king who knows what his officials do (paid dīwān, 2026-11-29;
+	# docs/design/diwan_full_design.md §6).
+	allow = {
+		has_bureaucracy_of_type = bureaucracy_type:diwan_ishraf_bureaucracy
 	}
 
 	country_modifier = {
@@ -493,53 +510,6 @@ circle_of_equity_reform = {
 # state-forms; mutually exclusive.
 # =========================================================
 
-# The Shāhrukh / Herat model. Drops the puppet khan, subordinates
-# yasa to sharīʿa, Islamicizes-and-Persianizes the Timurid state.
-# Mechanically: dampens the Türk/Tazik drift by pushing both equally.
-timurid_synthesis = {
-	age = age_2_renaissance
-	government = persianate_sultanate
-
-	potential = {
-		NOT = { has_reform = government_reform:turkmen_confederation }
-		NOT = { has_reform = government_reform:iranian_kingship }
-		NOT = { has_reform = government_reform:dar_al_jihad }
-		NOT = { has_reform = government_reform:tariqa_order }
-		# GATED 2026-11-21. A player's Ottoman campaign found this reform
-		# open to every Persianate sultanate (the Ottomans are one after
-		# Shattered Rum); it had no condition but exclusions.
-		# The Timurid synthesis is Herat's under Shāhrukh and Husayn
-		# Bāyqarā: a Chaghatay Turk military class over a Tāzīk chancery,
-		# under a house that claims Temür. It went with his heirs (Bābur
-		# took it to Hindustan), not to every sultan of the age.
-		OR = {
-			tag = TIM
-			tag = MUG
-			has_variable = ulus_sahib_qiran		# the mod's Sāhib-qirān and his heirs
-			culture = culture:chaghatay_culture
-			ruler ?= { dynasty ?= dynasty:barlas_dynasty }
-		}
-	}
-
-	country_modifier = {
-		amirs_estate_target_satisfaction = ez_priv_sat_major
-		diwan_estate_target_satisfaction = ez_priv_sat_major
-		global_amirs_estate_power = 0.10
-		global_diwan_estate_power = 0.10
-		country_cabinet_efficiency = 0.05
-		cultural_tradition_modifier = 0.05
-		global_max_urban_control = ez_diwan_urban_bonus
-		# Dyad-friction reducer — small equal pulls cancel as drift.
-		monthly_towards_turk = 0.025
-		monthly_towards_tazik = 0.025
-		monthly_towards_centralization = 0.05
-		tolerated_culture_maintenance_cost_modifier = -0.66
-		accepted_culture_maintenance_cost_modifier = -0.66
-	}
-
-	years = 10
-}
-
 # Rule as a tribal federation — the Aq/Qara Qoyunlu ulus.
 # Uzun Ḥasan is the model. Tribes stay tribesmen.
 turkmen_confederation = {
@@ -547,7 +517,6 @@ turkmen_confederation = {
 	government = persianate_sultanate
 
 	potential = {
-		NOT = { has_reform = government_reform:timurid_synthesis }
 		NOT = { has_reform = government_reform:iranian_kingship }
 		NOT = { has_reform = government_reform:dar_al_jihad }
 		NOT = { has_reform = government_reform:tariqa_order }
@@ -596,7 +565,6 @@ iranian_kingship = {
 
 	potential = {
 		# has_reform = government_reform:farr_i_izadi
-		NOT = { has_reform = government_reform:timurid_synthesis }
 		NOT = { has_reform = government_reform:turkmen_confederation }
 		NOT = { has_reform = government_reform:dar_al_jihad }
 		NOT = { has_reform = government_reform:ghazi_sultanate }
@@ -648,7 +616,6 @@ dar_al_jihad = {
 	government = persianate_sultanate
 
 	potential = {
-		NOT = { has_reform = government_reform:timurid_synthesis }
 		NOT = { has_reform = government_reform:farr_i_izadi }
 		NOT = { has_reform = government_reform:turkmen_confederation }
 		NOT = { has_reform = government_reform:iranian_kingship }
@@ -763,40 +730,6 @@ mushasha_messianism = {
 # whichever primary state-form you chose; not exclusive.
 # =========================================================
 
-sahib_qiran = {
-	age = age_2_renaissance
-	government = persianate_sultanate
-
-	potential = {
-		# GATED 2026-11-21. A player's Ottoman campaign found this reform
-		# open to every Persianate sultanate (the Ottomans are one after
-		# Shattered Rum); it had no condition but exclusions.
-		# "Lord of the Auspicious Conjunction": Temür's title, then claimed
-		# by the great Muslim conquerors after him (Süleyman as sāhib-
-		# kırān, Shāh Jahān as the "second" one). The mod's Sāhib-qirān
-		# and his heirs, or a Muslim empire that can make the claim good.
-		OR = {
-			tag = TIM
-			has_variable = ulus_sahib_qiran
-			AND = {
-				religion.group = religion_group:muslim
-				country_rank_level >= 4
-			}
-		}
-	}
-
-	country_modifier = {
-		land_morale = 0.05
-		army_tradition_from_battle = 0.25
-		monthly_legitimacy = ez_reform_legitimacy_minor
-		antagonism_received_modifier = -0.05
-		monthly_war_exhaustion = -0.02
-		stability_cost_efficiency = 0.05
-	}
-
-	years = 5
-}
-
 
 # =========================================================
 # AGE 3 — MILITARY DILEMMA (the spine)
@@ -807,59 +740,63 @@ sahib_qiran = {
 
 # The Türk cavalry aristocracy. Heart of early Safavid power
 # and the qizilbash khans of Anatolia and Azerbaijan.
-qizilbash_aristocracy = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		religion = religion:shia
-		NOT = { has_reform = government_reform:ghulam_system }
-		# Matter of Tork: a realm that dissolved, expelled, or
-		# eradicated its Türk military constituency has no qizilbash
-		# to aristocratize — the Iranization / Expulsion / Eradication
-		# dispositions foreclose this road permanently.
-		NOT = { has_variable = matter_turk_dissolved }
-	}
-
-	country_modifier = {
-		army_heavy_cavalry_power = 0.20
-		army_light_cavalry_power = 0.20
-		land_morale = 0.10
-		global_amirs_estate_power = 0.20
-		amirs_estate_target_satisfaction = ez_priv_sat_major
-		tolerance_own = -1
-		global_max_rural_control = ez_amir_rural_malus
-		monthly_towards_turk = 0.10
-		monthly_towards_decentralization = 0.10
-	}
-
-	years = 5
-}
+# COMMENTED OUT 2026-11-27: qizilbash_aristocracy is kept as an idea for a system
+# that is not built yet. Re-enable when the system exists.
+#~ qizilbash_aristocracy = {
+#~ 	age = age_3_discovery
+#~ 	government = persianate_sultanate
+#~
+#~ 	potential = {
+#~ 		religion = religion:shia
+#~ 		NOT = { has_reform = government_reform:ghulam_system }
+#~ 		# Matter of Tork: a realm that dissolved, expelled, or
+#~ 		# eradicated its Türk military constituency has no qizilbash
+#~ 		# to aristocratize — the Iranization / Expulsion / Eradication
+#~ 		# dispositions foreclose this road permanently.
+#~ 		NOT = { has_variable = matter_turk_dissolved }
+#~ 	}
+#~
+#~ 	country_modifier = {
+#~ 		army_heavy_cavalry_power = 0.20
+#~ 		army_light_cavalry_power = 0.20
+#~ 		land_morale = 0.10
+#~ 		global_amirs_estate_power = 0.20
+#~ 		amirs_estate_target_satisfaction = ez_priv_sat_major
+#~ 		tolerance_own = -1
+#~ 		global_max_rural_control = ez_amir_rural_malus
+#~ 		monthly_towards_turk = 0.10
+#~ 		monthly_towards_decentralization = 0.10
+#~ 	}
+#~
+#~ 	years = 5
+#~ }
 
 # The gunpowder answer — muskets and field artillery. Anchored
 # on Chaldirān-as-trauma. Coexists with either qizilbash or
 # ghulam; centralizing, urban-coded, expensive, and resented
 # by the cavalry estates.
-tofangchi_topchi_corps = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	country_modifier = {
-		# 1.4 split infantry power into light/heavy (no army_infantry_power).
-		army_light_infantry_power = 0.15
-		army_heavy_infantry_power = 0.15
-		army_artillery_power = 0.15
-		discipline = 0.05
-		army_maintenance_efficiency = -0.10
-		global_amirs_estate_power = -0.10
-		amirs_estate_target_satisfaction = -0.05
-		global_max_urban_control = ez_diwan_urban_bonus
-		monthly_towards_centralization = 0.05
-		monthly_towards_tazik = 0.05
-	}
-
-	years = 5
-}
+# COMMENTED OUT 2026-11-27: tofangchi_topchi_corps is kept as an idea for a system
+# that is not built yet. Re-enable when the system exists.
+#~ tofangchi_topchi_corps = {
+#~ 	age = age_3_discovery
+#~ 	government = persianate_sultanate
+#~
+#~ 	country_modifier = {
+#~ 		# 1.4 split infantry power into light/heavy (no army_infantry_power).
+#~ 		army_light_infantry_power = 0.15
+#~ 		army_heavy_infantry_power = 0.15
+#~ 		army_artillery_power = 0.15
+#~ 		discipline = 0.05
+#~ 		army_maintenance_efficiency = -0.10
+#~ 		global_amirs_estate_power = -0.10
+#~ 		amirs_estate_target_satisfaction = -0.05
+#~ 		global_max_urban_control = ez_diwan_urban_bonus
+#~ 		monthly_towards_centralization = 0.05
+#~ 		monthly_towards_tazik = 0.05
+#~ 	}
+#~
+#~ 	years = 5
+#~ }
 
 # Abbas I's Caucasian slave-corps. Built specifically to break
 # qizilbash power. Salaried, loyal to the shah alone, staffed
@@ -881,7 +818,12 @@ ghulam_system = {
 
 	potential = {
 		religion.group = religion_group:muslim
-		NOT = { has_reform = government_reform:qizilbash_aristocracy }
+	}
+
+	# Crown land pays the corps: the ʿAbbās I route (paid dīwān, 2026-11-29;
+	# docs/design/diwan_full_design.md §6).
+	allow = {
+		has_bureaucracy_of_type = bureaucracy_type:diwan_khass_bureaucracy
 	}
 
 	country_modifier = {
@@ -909,84 +851,6 @@ ghulam_system = {
 # fiction is implicit in tashayyu (the Safavids exited it).
 # =========================================================
 
-# The Safavid imposition of 1501. Long-term unity gain at the
-# cost of an immediate stability hit — you are converting a
-# Sunni majority by force, importing Jabal ʿĀmil jurists to
-# staff an establishment that does not yet exist.
-imami_tashayyu = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		religion.group = religion_group:muslim
-		NOT = { has_reform = government_reform:sunni_orthodoxy }
-		NOT = { has_reform = government_reform:chinggisid_regency }
-	}
-
-	on_activate = {
-		add_stability = -7.5
-	}
-
-	country_modifier = {
-		tolerance_own = 3
-		tolerance_heretic = -1
-		monthly_legitimacy = ez_reform_legitimacy_minor
-		monthly_towards_centralization = 0.05
-		global_clergy_estate_power = 0.10
-		clergy_estate_target_satisfaction = ez_priv_sat_major
-	}
-
-	years = 10
-}
-
-# The Sunni counter-reform. The Timurid / Shaybanid road —
-# institutionalized Ḥanafī orthodoxy. Keeps the choice live
-# for non-Safavid Persianate players.
-sunni_orthodoxy = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		religion.group = religion_group:muslim
-		NOT = { religion = religion:shia }
-		NOT = { has_reform = government_reform:imami_tashayyu }
-	}
-
-	country_modifier = {
-		tolerance_own = 2
-		tolerance_heretic = -1
-		global_clergy_estate_power = 0.15
-		clergy_estate_target_satisfaction = ez_priv_sat_major
-		stability_cost_efficiency = 0.05
-		monthly_towards_centralization = 0.05
-	}
-
-	years = 10
-}
-
-# The ṣadr office — state-church bureaucratized. Salaried qadis,
-# state-supervised waqf. The clergy paid by the throne is happy
-# but tamed.
-sadr_judiciary = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		religion.group = religion_group:muslim
-	}
-
-	country_modifier = {
-		tolerance_own = 1
-		global_diwan_estate_power = 0.20
-		global_clergy_estate_power = -0.15
-		clergy_estate_target_satisfaction = ez_priv_sat_major
-		monthly_towards_centralization = 0.05
-		monthly_towards_tazik = 0.05
-	}
-
-	years = 5
-}
-
 
 # =========================================================
 # AGE 3 — MESSIANIC FUSION
@@ -996,35 +860,6 @@ sadr_judiciary = {
 # supersede when they discipline the fusion.
 # =========================================================
 
-murshid_i_kamil = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		religion = religion:shia
-		NOT = { has_reform = government_reform:chinggisid_regency }
-	}
-
-	on_activate = {
-		add_stability = -7.5
-	}
-
-	country_modifier = {
-		land_morale = ez_reform_morale_big
-		monthly_legitimacy = ez_reform_legitimacy_major
-		amirs_estate_target_satisfaction = ez_priv_sat_huge
-		global_amirs_estate_power = 0.15
-		global_clergy_estate_power = -0.15
-		clergy_estate_target_satisfaction = -0.10
-		tolerance_own = -1
-		stability_cost_efficiency = -0.10
-		cultural_influence_modifier = 0.05
-		monthly_towards_turk = 0.05
-	}
-
-	years = 5
-}
-
 
 # =========================================================
 # AGE 3 — LAND POLITICS
@@ -1032,58 +867,36 @@ murshid_i_kamil = {
 # The land-political tension partner pair.
 # =========================================================
 
-# Hereditary, tax-immune, administratively-immune grants to
-# nobles and clergy. The drift toward fragmentation.
-soyurghal_grants_reform = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		NOT = { has_reform = government_reform:khassa_crown_demesne }
-	}
-
-	country_modifier = {
-		amirs_estate_target_satisfaction = ez_priv_sat_major
-		global_amirs_estate_power = 0.10
-		clergy_estate_target_satisfaction = ez_priv_sat_major
-		global_clergy_estate_power = 0.10
-		tax_income_efficiency = -0.10
-		global_max_rural_control = ez_amir_rural_malus
-		province_integration_speed = -0.10
-		monthly_towards_decentralization = 0.10
-		monthly_towards_turk = 0.05
-	}
-
-	years = 5
-}
-
 # Abbas I's conversion of mamalik (provincial / governor) land
 # into khāṣṣa (crown demesne) administered by ghulams. The rare
 # reform that *raises* rural control — the crown directly runs
 # the country it has just seized.
-khassa_crown_demesne = {
-	age = age_3_discovery
-	government = persianate_sultanate
-
-	potential = {
-		NOT = { has_reform = government_reform:soyurghal_grants_reform }
-		NOT = { has_reform = government_reform:chinggisid_regency }
-	}
-
-	country_modifier = {
-		tax_income_efficiency = 0.15
-		global_diwan_estate_power = 0.15
-		diwan_estate_target_satisfaction = ez_priv_sat_major
-		global_amirs_estate_power = -0.20
-		amirs_estate_target_satisfaction = -0.10
-		global_amirs_estate_power = -0.10
-		global_max_rural_control = ez_khassa_rural_bonus
-		monthly_towards_centralization = 0.10
-		monthly_towards_tazik = 0.10
-	}
-
-	years = 5
-}
+# COMMENTED OUT 2026-11-27: khassa_crown_demesne is kept as an idea for a system
+# that is not built yet. Re-enable when the system exists.
+#~ khassa_crown_demesne = {
+#~ 	age = age_3_discovery
+#~ 	government = persianate_sultanate
+#~
+#~ 	potential = {
+#~ 		NOT = { has_reform = government_reform:soyurghal_grants_reform }
+#~ 		NOT = { has_reform = government_reform:chinggisid_regency }
+#~ 	}
+#~
+#~ 	country_modifier = {
+#~ 		tax_income_efficiency = 0.15
+#~ 		global_diwan_estate_power = 0.15
+#~ 		diwan_estate_target_satisfaction = ez_priv_sat_major
+#~ 		# One key, not two: the reform used to list -0.20 and -0.10
+#~ 		# separately. Merged at their sum (2026-11-27).
+#~ 		global_amirs_estate_power = -0.30
+#~ 		amirs_estate_target_satisfaction = -0.10
+#~ 		global_max_rural_control = ez_khassa_rural_bonus
+#~ 		monthly_towards_centralization = 0.10
+#~ 		monthly_towards_tazik = 0.10
+#~ 	}
+#~
+#~ 	years = 5
+#~ }
 
 
 # =========================================================

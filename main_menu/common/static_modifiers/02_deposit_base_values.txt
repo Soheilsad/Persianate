@@ -102,3 +102,14 @@ gulf_pearl_banks_base = {
 	}
 	local_pearls_output_modifier = 2
 }
+
+# Qa'in: "saffron in abundance" (Mustawfi, 1340, p. 144), and the name is
+# still the crop's. A hill town of 17k on qanat land: the fields are small
+# and the engine will not staff many levels, so the yield comes from here.
+# Author, 2026-11-30: a location modifier, not extra RGO levels.
+qaen_saffron_base = {
+	game_data = {
+		category = location
+	}
+	local_saffron_output_modifier = 1
+}

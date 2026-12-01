@@ -48,10 +48,19 @@ is_diwan_pop = {
 
 
 		OR = {
-			# Same start-year waiver as literacy, for the same reason:
-			# the urban test reads the pop's location link, the other
-			# value that may not be ready when setup pops are sorted.
-			current_year < 1338
+			# DAY ONE (tested 2026-11-28): the pop's location link is not
+			# ready when setup pops are first sorted, so every location
+			# test fails until the January 1338 re-sort. In 1337 the
+			# urban test is waived for IRANIAN and ARAB nobles only:
+			# Indian and Turkic Muslim nobles go to the amīrs (the old
+			# blanket waiver left Delhi with no amīrs in 1337).
+			AND = {
+				current_year < 1338
+				OR = {
+					culture = { has_culture_group = culture_group:iranian_group }
+					culture = { has_culture_group = culture_group:arabic_group }
+				}
+			}
 			location ?= {
 				is_province_capital = yes
 			}
@@ -91,6 +100,18 @@ is_amir_pop = {
 		religion.group = religion_group:muslim
 		owner ?= {
 			has_estate_privilege = estate_privilege:amirs_open_muster_rolls
+		}
+	}
+	# The amīr holds REGISTERED land: the revocable iqṭāʿ exists only where
+	# the dīwān's survey reaches (author, 2026-11-27). A lord on unsurveyed
+	# land holds by descent: a noble (rāy, zamīndār, malik of the hills).
+	# The cadastral survey turns nobles into amīrs province by province.
+	# Day one: the location link is not ready at the first sort (see
+	# is_diwan_pop), so the presence test is waived in 1337.
+	OR = {
+		current_year < 1338
+		location ?= {
+			institution_progress:diwan_statecraft >= 50
 		}
 	}
 }

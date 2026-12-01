@@ -43,7 +43,7 @@ diwan_tax_farming = {
 		diwan_estate_target_satisfaction = 0.03
 		global_diwan_estate_power = 0.60
 
-		tax_income_efficiency = 0.05
+		# tax_income_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		global_monthly_prosperity = -0.002
 		# Tax farmers were heavily intermarried with chancery families.
 		# A man buying the tax-farm on his own neighbourhood is also a
@@ -54,6 +54,14 @@ diwan_tax_farming = {
 		revoke_privilege_cost_modifier = 0.25
 		monthly_towards_decentralization = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		persianate_diwan_bureaucracy_impact_modifier = -0.15
+		mamluk_diwan_bureaucracy_impact_modifier = -0.15
+		indian_diwan_bureaucracy_impact_modifier = -0.15
+		yemeni_diwan_bureaucracy_impact_modifier = -0.15
+		timurid_diwan_bureaucracy_impact_modifier = -0.15
+		niyaba_diwan_bureaucracy_impact_modifier = -0.15
+		diwan_rot_pressure = 0.15
 	}
 }
 
@@ -61,7 +69,10 @@ diwan_merit_examinations = {
 	estate = diwan_estate
 
 	potential = { }
-	allow = { }
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_embraced_institution = institution:meritocracy
+	}
 	can_revoke = { }
 
 	country_modifier = {
@@ -69,11 +80,13 @@ diwan_merit_examinations = {
 		global_diwan_estate_power = 0.35
 
 		research_speed_modifier = 0.05
-		country_cabinet_efficiency = 0.05
+		# country_cabinet_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		replace_cabinet_member_cost_modifier = -0.10
 
 		monthly_towards_innovative = 0.1
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_rot_resistance = 0.2
 	}
 }
 
@@ -92,13 +105,15 @@ diwan_provincial_auditors = {
 		# the tax-farmers. The bite is in the city — that is where
 		# the registers live — but the rural farms feel the cleaner
 		# books too, modestly.
-		global_max_urban_control = ez_diwan_urban_bonus
-		global_max_rural_control = ez_diwan_rural_bonus
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_rural_control = ez_diwan_rural_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		stability_decay = -0.00015
 		change_policy_cost_modifier = -0.10
 
 		monthly_towards_centralization = 0.1
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_rot_resistance = 0.1
 	}
 }
 
@@ -113,8 +128,8 @@ diwan_office_sinecures = {
 		diwan_estate_target_satisfaction = 0.10
 		global_diwan_estate_power = 0.75
 
-		country_cabinet_efficiency = 0.10
-		tax_income_efficiency = 0.05
+		# country_cabinet_efficiency = 0.10  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# tax_income_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		# The sinecurist's salary is the textbook unreachable income —
 		# taxing it concedes the office is fictional.
 		diwan_estate_max_tax = -0.05
@@ -123,6 +138,14 @@ diwan_office_sinecures = {
 		change_policy_cost_modifier = 0.15
 		global_monthly_development = -0.00025 ### tiny issue.
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		persianate_diwan_bureaucracy_impact_modifier = 0.25
+		mamluk_diwan_bureaucracy_impact_modifier = 0.25
+		indian_diwan_bureaucracy_impact_modifier = 0.25
+		yemeni_diwan_bureaucracy_impact_modifier = 0.25
+		timurid_diwan_bureaucracy_impact_modifier = 0.25
+		niyaba_diwan_bureaucracy_impact_modifier = 0.25
+		diwan_rot_pressure = 0.25
 	}
 }
 
@@ -137,8 +160,8 @@ diwan_state_monopolies = {
 		diwan_estate_target_satisfaction = 0.06
 		global_diwan_estate_power = 0.50
 
-		global_production_efficiency = 0.05
-		export_efficiency = 0.05
+		# global_production_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# export_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 
 		# The monopolies move wealth from the bazaar into the karkhāneh
 		# and the chancery's hands. The burghers, now producing for the
@@ -150,6 +173,8 @@ diwan_state_monopolies = {
 		burghers_estate_target_satisfaction = -0.05
 		global_burghers_estate_power = -0.10
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_khass_bureaucracy_impact_modifier = 0.25
 	}
 }
 
@@ -170,12 +195,12 @@ diwan_persian_bureaucratic_tradition = {
 		diwan_estate_target_satisfaction = 0.08
 		global_diwan_estate_power = 1.00
 
-		country_cabinet_efficiency = 0.15
+		# country_cabinet_efficiency = 0.15  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		# The cumulative chancery tradition — the catch-all that
 		# under-girds everything else the diwan does. Cities are
 		# where the tradition lives; the countryside follows.
-		global_max_urban_control = ez_diwan_urban_bonus
-		global_max_rural_control = ez_diwan_rural_bonus
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_rural_control = ez_diwan_rural_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		stability_cost_efficiency = 0.10
 		# As the chancery becomes a self-replicating elite, the names
 		# in the registers and the names being assessed quietly drift
@@ -185,17 +210,28 @@ diwan_persian_bureaucratic_tradition = {
 		revoke_privilege_cost_modifier = 0.50
 		change_policy_cost_modifier = 0.20
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		persianate_diwan_bureaucracy_impact_modifier = 0.25
+		mamluk_diwan_bureaucracy_impact_modifier = 0.25
+		indian_diwan_bureaucracy_impact_modifier = 0.25
+		yemeni_diwan_bureaucracy_impact_modifier = 0.25
+		timurid_diwan_bureaucracy_impact_modifier = 0.25
+		niyaba_diwan_bureaucracy_impact_modifier = 0.25
+		diwan_rot_resistance = 0.15
 	}
 }
 
 diwan_waqf_administration = {
 	estate = diwan_estate
 	potential = { }
-	allow = { }
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_sadarat_bureaucracy
+	}
 	can_revoke = { }
 
 	country_modifier = {
-		tax_income_efficiency = 0.1
+		# tax_income_efficiency = 0.1  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		global_clergy_estate_power = -0.15
 		diwan_estate_target_satisfaction = 0.04
 		# The marquee diwan tax shelter. Once the mutawalli is a
@@ -209,6 +245,8 @@ diwan_waqf_administration = {
 		global_diwan_estate_power = 0.10
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_sadarat_bureaucracy_impact_modifier = 0.5
 	}
 }
 
@@ -222,11 +260,14 @@ diwan_waqf_administration = {
 diwan_royal_workshops = {
 	estate = diwan_estate
 	potential = { }
-	allow = { }
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_khass_bureaucracy
+	}
 	can_revoke = { }
 	
 	country_modifier = {
-		global_production_efficiency = 0.1
+		# global_production_efficiency = 0.1  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		global_burghers_estate_power = -0.15
 		diwan_estate_target_satisfaction = 0.04
 		# State workshops put the chancery's hand directly on production —
@@ -234,6 +275,8 @@ diwan_royal_workshops = {
 		global_diwan_estate_power = 0.10
 		monthly_towards_mercantilism = 0.1
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_khass_bureaucracy_impact_modifier = 0.25
 	}
 }
 

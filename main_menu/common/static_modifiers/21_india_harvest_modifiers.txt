@@ -1,0 +1,31 @@
+# South Asian food (author, 2026-11-28). Base India cannot feed its
+# setup population: subsistence farming makes 0.8 food per 1,000 people
+# (define SUBSISTENCE_AGRICULTURE) against ~1 eaten, and India's density
+# leaves most pops on subsistence. What let the plains carry that density
+# was double cropping: the monsoon (kharif) and winter (rabi) harvests.
+# Applied at game start by on_action/44_india_harvests.txt.
+
+# +33% food on the plains, wetlands and plateaus of South Asia (not
+# mountains, hills, wastelands or desert). 30% tested 2026-11-28: helped
+# notably; the author raised it to 33%.
+two_harvests = {
+	game_data = {
+		category = location
+	}
+	local_monthly_food_modifier = 0.33
+}
+
+# The famine of 1334-42 (author: -20% for this era): drought, and the
+# sultan's raised land tax in the Doab. Five years from game start, on the
+# Doab area (Delhi, the Doab, Sirhind). Awadh is left out: its governor
+# fed the sultan's camp from it. The crown must buy food or let the
+# villages go hungry; with Two Harvests it can afford to.
+doab_famine = {
+	game_data = {
+		category = location
+	}
+	local_monthly_food_modifier = -0.20
+	# Slower recovery while the famine and the raised tax last (author,
+	# 2026-11-29): about 1.2 points of prosperity a year.
+	local_monthly_prosperity = -0.001
+}

@@ -1,5 +1,56 @@
 market_manager = {
  add_market = herat
- 
 
+ # More market centres (author, 2026-11-29). Market access falls 0.5% per
+ # map pixel from the centre, and base's few huge markets left two in five
+ # people of the Deccan and central India, and much of Anatolia, Syria and
+ # Egypt, with none. Each of these was a regional emporium in 1337; all are
+ # cities already. First set of fifteen; more candidates are listed in
+ # docs/design/towns_research/.
+ # India
+ add_market = multan        # the gate of the overland horse road
+ add_market = daulatabad    # the Deccan interior
+ add_market = gaur          # Lakhnauti, Bengal
+ add_market = vijayanagar   # the southern plateau
+ add_market = madurai       # the far south
+ add_market = ujjain        # Malwa and central India
+ # Persia and Iraq
+ add_market = shiraz
+ add_market = kish          # Qays: the one place Mustawfi calls "the Emporium"
+ add_market = basra
+ add_market = mosul
+ # Syria, Egypt, Anatolia, the Maghreb
+ add_market = aleppo
+ add_market = cairo
+ add_market = konya
+ add_market = sivas
+ add_market = tlemcen
+
+ # Second set (author, 2026-11-29): no region should be left unable to
+ # trade. Chosen where the estimate still showed people with no access,
+ # at the nearest centre with a historical case.
+ # India
+ add_market = lahore        # the northern Punjab
+ add_market = sehwan        # Siwistan, middle Sindh
+ add_market = ajmer         # Rajputana
+ add_market = awadh         # the middle Ganges plain
+ add_market = bihar_sharif  # Bihar
+ add_market = satgaon       # western Bengal
+ add_market = sonargaon     # eastern Bengal
+ add_market = garha         # Gondwana
+ add_market = illichpur     # Berar
+ add_market = warangal      # Telangana
+ add_market = goa           # the Konkan (Ibn Battuta's Sindabur)
+ # Persia and Khurasan
+ add_market = soltaniyeh    # the Ilkhanid capital
+ add_market = kerman
+ add_market = amol          # Mazandaran had no market at all
+ add_market = balkh
+ add_market = merv
+ # Arabia, Egypt, the Maghreb
+ add_market = sana_yemen
+ add_market = qus           # Upper Egypt's emporium, the road to the Red Sea
+ add_market = sijilmasa     # the gold road
+ add_market = marrakesh
+ add_market = tripoli       # Tripolitania
 }

@@ -1,0 +1,20 @@
+# No nationalist revolts in South Asia (author, 2026-11-28: "Nationalist /
+# Patriot rebels in India make zero sense"). The engine picks which movement
+# a rebellious pop joins, and no script can change that choice, so this pins
+# nationalist ("Patriots") movements at zero progress instead: base rebel
+# growth is +0.1%/month and the Fall of Delhi's Opposers Interference adds
+# +1%, so -5%/month holds them at zero. The 1330s risings were governors',
+# amirs', peasants' and chiefs' revolts, which the estate and pretender
+# movements still cover.
+# Religious ("Zealots") too (author, 2026-11-28). Base's concession to
+# religious rebels is change_religion: conceding to "Hindu Zealots" turned
+# the sultanate Hindu, one more route to the Hindu-ruled India the author
+# kept seeing. The base religious-factions action only REDUCES religious
+# rebels, so the cap cannot break it.
+india_no_nationalist_revolts = {
+	potential_trigger = {
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	monthly_nationalist_rebel_growth = -0.05
+	monthly_religious_rebel_growth = -0.05
+}

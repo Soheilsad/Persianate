@@ -1,0 +1,7 @@
+# Governorate remittance (author, 2026-11-29: more gold and men than a
+# European vassal, which pays scaled_gold 0.2 and no men).
+subject_pays_governorate = {
+	scaled_gold = 0.4
+	scaled_manpower = 0.25
+	ignore_inflation = yes
+}

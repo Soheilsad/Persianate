@@ -667,9 +667,16 @@ REPLACE:fruit = {
 		tribesmen = 0.5
 	}
 
+	# Persianate (2026-11-30): in the dry lands the everyday fruit is
+	# Dryland Fruit (02_dates.txt), and most of their fruit locations now
+	# grow it, so fresh fruit is wanted much less there. Base had only
+	# cold_arid = 0.5 among these four.
 	climate_demand_modifier = {
 		arctic = 0
-		cold_arid = 0.5
+		arid = 0.25
+		hot_semi_arid = 0.5
+		cold_arid = 0.25
+		cold_semi_arid = 0.5
 		tropical = 1.2
 		mediterranean = 1.4
 	}

@@ -22,6 +22,14 @@ diwan_base_values = {
     # 25 and nobles are 25, so they need nothing.
     global_diwan_estate_power = 0.70
     global_amirs_estate_power = 0.30
+
+    # The vizierate is an office of the dīwān, filled by royal diploma and
+    # robe of honour, and it turned over often; the realm is also pushed
+    # to keep a man of the pen at the head of the cabinet (the tiers
+    # below, diwan_vizierate.1). Base charges 50 political influence per
+    # promotion (price:head_of_cabinet_promotion); here it is 25
+    # (author, 2026-11-30: 50 was crushing).
+    head_of_cabinet_promotion_cost_modifier = -0.5
 }
 
 

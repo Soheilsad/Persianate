@@ -1,0 +1,177 @@
+# =====================================================================
+# STATECRAFT pulses (docs/design/statecraft_institution_plan.md §2.2, §5)
+#
+# Statecraft has no natural spread (zz_persianate_institutions.txt). These
+# two pulses are how it moves:
+#   - yearly: the dīwān buildings push it into towns and cities;
+#   - monthly: a running cadastral survey registers the province,
+#     villages included.
+# Re-declaring the base pulses EXTENDS them (Paradox merges on_actions).
+# =====================================================================
+
+yearly_country_pulse = {
+	on_actions = {
+		statecraft_building_pulse
+		statecraft_core_pulse
+	}
+}
+
+monthly_country_pulse = {
+	on_actions = {
+		statecraft_survey_pulse
+	}
+}
+
+# The offices. Rural locations get nothing from buildings: only the
+# survey reaches villages.
+statecraft_building_pulse = {
+	trigger = {
+		any_owned_location = {
+			OR = {
+				has_building = building_type:local_diwan
+				has_building = building_type:regional_diwan
+				has_building = building_type:central_diwan
+			}
+		}
+	}
+	effect = {
+		# Local dīwān: its own location.
+		every_owned_location = {
+			limit = {
+				has_building = building_type:local_diwan
+			}
+			change_institution_progress = {
+				type = institution:diwan_statecraft
+				value = statecraft_local_diwan_yearly
+			}
+		}
+		# Regional dīwān: every owned town and city of its area.
+		every_owned_location = {
+			limit = {
+				has_building = building_type:regional_diwan
+			}
+			area = {
+				every_location_in_area = {
+					limit = {
+						owner ?= { this = root }
+						OR = {
+							location_rank = location_rank:town
+							location_rank = location_rank:city
+							location_rank = location_rank:megalopolis
+						}
+					}
+					change_institution_progress = {
+						type = institution:diwan_statecraft
+						value = statecraft_regional_diwan_yearly
+					}
+				}
+			}
+		}
+		# Central dīwān: the capital's province, and the capital again.
+		capital ?= {
+			if = {
+				limit = {
+					has_building = building_type:central_diwan
+				}
+				province = {
+					every_location_in_province = {
+						limit = {
+							owner ?= { this = root }
+							OR = {
+								location_rank = location_rank:town
+								location_rank = location_rank:city
+								location_rank = location_rank:megalopolis
+							}
+						}
+						change_institution_progress = {
+							type = institution:diwan_statecraft
+							value = statecraft_central_diwan_province_yearly
+						}
+					}
+				}
+				change_institution_progress = {
+					type = institution:diwan_statecraft
+					value = statecraft_central_diwan_capital_yearly
+				}
+			}
+		}
+	}
+}
+
+# The survey. statecraft_surveys_running (country) is set by the
+# cabinet action, so only surveying countries walk their locations.
+statecraft_survey_pulse = {
+	trigger = {
+		modifier:statecraft_surveys_running > 0
+	}
+	effect = {
+		every_owned_location = {
+			limit = {
+				modifier:local_cadastral_survey > 0
+			}
+			change_institution_progress = {
+				type = institution:diwan_statecraft
+				value = statecraft_survey_monthly_value
+			}
+		}
+		# The nobility's resentment, survey by survey: each cabinet slot
+		# running a survey knows its province (interaction_target:target)
+		# and its minister (cabinet_member), as base settle_the_frontier
+		# and the promote_religion hook read them.
+		every_cabinet = {
+			limit = {
+				has_cabinet_action = yes
+				cabinet_action = cabinet_action:cadastral_survey
+			}
+			cabinet_member ?= {
+				save_scope_as = survey_minister
+			}
+			if = {
+				limit = { exists = scope:survey_minister }
+				interaction_target:target ?= {
+					every_location_in_province = {
+						limit = {
+							owner ?= { this = root }
+						}
+						save_scope_value_as = {
+							name = survey_resent
+							value = modifier:local_survey_noble_resentment
+						}
+						every_pop = {
+							limit = { pop_type = pop_type:nobles }
+							add_pop_satisfaction = statecraft_survey_resentment
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+# THE REGISTER MAKES THE REALM (author, 2026-11-28). A chancery state
+# counts every integrated, fully surveyed location as core, whatever its
+# people: the mamālik-i mahrūsa were the lands on the dīwān's rolls.
+# The engine's own core rule (integrated + culture majority) is
+# hardcoded; script cores (add_core) expire after 100 years unless the
+# culture fits (SCRIPTED_CORE_DURATION_YEARS), so this re-grants every
+# year. TEST: does re-granting reset that clock? If not, refresh by
+# remove_core + add_core on a longer cycle.
+# A location lost or broken away stops being re-granted and fades on the
+# normal clock.
+statecraft_core_pulse = {
+	trigger = {
+		has_chancery_apparatus = yes
+	}
+	effect = {
+		every_owned_location = {
+			limit = {
+				OR = {
+					integration_level = integrated
+					integration_level = core
+				}
+				institution_progress:diwan_statecraft >= 99
+			}
+			add_core = root
+		}
+	}
+}

@@ -1,4 +1,7 @@
 colors = {
+	# Goods
+	goods_dates = rgb { 150 92 38 } # Dryland Fruit (in_game/common/goods/02_dates.txt)
+
 	# Estate Colors
 	estate_diwan = rgb { 128 0 128 } # Purple for Bureaucracy
 	

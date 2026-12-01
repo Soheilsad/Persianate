@@ -1,0 +1,140 @@
+# =====================================================================
+# THE PAID DĪWĀN — adding and removing the base departments
+#
+# Design: docs/design/diwan_departments_plan.md §5.
+# Pattern: base scripted_effects/on_action_effects.txt (the Yuan's
+# bureaucracies added at game start, then entrenchment set by
+# iterating every_current_bureaucracy with a bureaucracy_type limit).
+# All effects run in country scope.
+# =====================================================================
+
+# Strip the base Muslim bureaucracies from a persianate_sultanate. Their
+# potential now excludes sultanates (zz_muslim_bureaucracies_blocked.txt);
+# this removes the ones a state starts with (DLH, MAM, ERE, KRT, TUR).
+diwan_department_remove_base_set = {
+	save_scope_as = diwan_dept_country
+	every_current_bureaucracy = {
+		limit = {
+			OR = {
+				bureaucracy_type = bureaucracy_type:bayt_al_mal_bureaucracy
+				bureaucracy_type = bureaucracy_type:hisba_bureaucracy
+				bureaucracy_type = bureaucracy_type:mazalim_court_bureaucracy
+				bureaucracy_type = bureaucracy_type:diwan_al_insha_bureaucracy
+				bureaucracy_type = bureaucracy_type:barid_bureaucracy
+				bureaucracy_type = bureaucracy_type:diwan_al_hajj_bureaucracy
+				bureaucracy_type = bureaucracy_type:diwan_al_jund_bureaucracy
+				bureaucracy_type = bureaucracy_type:shurat_bureaucracy
+				bureaucracy_type = bureaucracy_type:shurta_bureaucracy
+			}
+		}
+		scope:diwan_dept_country = { remove_bureaucracy = prev }
+	}
+}
+
+# Add the department that belongs to the chancery reform this state
+# holds, if it does not have it yet. A new department starts young
+# (entrenchment 10); game start overrides that (below).
+diwan_department_add_own = {
+	if = {
+		limit = {
+			has_reform = government_reform:persianate_bureaucracy_reform
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:persianate_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:persianate_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+	if = {
+		limit = {
+			has_reform = government_reform:mamluk_government
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:mamluk_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:mamluk_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+	if = {
+		limit = {
+			has_reform = government_reform:indian_sultanate_reform
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:indian_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:indian_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+	if = {
+		limit = {
+			has_reform = government_reform:yemeni_chancery
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:yemeni_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:yemeni_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+	if = {
+		limit = {
+			has_reform = government_reform:timurid_empire
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:timurid_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:timurid_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+	if = {
+		limit = {
+			has_reform = government_reform:niyaba_amma_charter_reform
+			NOT = { has_bureaucracy_of_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+		}
+		add_bureaucracy = bureaucracy_type:niyaba_diwan_bureaucracy
+		every_current_bureaucracy = {
+			limit = { bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+			set_entrenchment = 10
+		}
+	}
+}
+
+# Remove a department whose reform is being removed. Called from each
+# chancery reform's on_deactivate with the department's type.
+diwan_department_remove_own = {
+	save_scope_as = diwan_dept_country
+	every_current_bureaucracy = {
+		limit = { bureaucracy_type = bureaucracy_type:$TYPE$ }
+		scope:diwan_dept_country = { remove_bureaucracy = prev }
+	}
+}
+
+# Game start: the 1337 apparatus is not young. Starting entrenchment by
+# department (design §4): Delhi and the Mamluks 60 (base's own figure
+# for Delhi's chancery), the Ilkhanid successors and Yemen 40.
+diwan_department_game_start = {
+	diwan_department_remove_base_set = yes
+	diwan_department_add_own = yes
+	every_current_bureaucracy = {
+		limit = {
+			OR = {
+				bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy
+				bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy
+			}
+		}
+		set_entrenchment = 60
+	}
+	every_current_bureaucracy = {
+		limit = {
+			OR = {
+				bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy
+				bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy
+			}
+		}
+		set_entrenchment = 40
+	}
+}

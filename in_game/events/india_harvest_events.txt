@@ -1,0 +1,30 @@
+namespace = india_harvests
+
+# The Doab famine of 1334-42, shown to the player at game start (author,
+# 2026-11-29: it was applied silently). -20% food for five years on the
+# Doab area (static_modifiers/21_india_harvest_modifiers.txt doab_famine).
+# Fired from on_action/44_india_harvests.txt for Delhi.
+india_harvests.1 = {
+	type = country_event
+	outcome = negative
+	title = india_harvests.1.title
+	desc = india_harvests.1.desc
+
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+
+	option = {
+		name = india_harvests.1.a
+		area:doab_area = {
+			every_location_in_area = {
+				limit = { is_ownable = yes }
+				add_location_modifier = { modifier = doab_famine years = 5 mode = add }
+				# The villages emptied (author, 2026-11-29): half the scale of
+				# prosperity lost at once (it runs from -100 to 100).
+				change_prosperity = -0.5
+			}
+		}
+	}
+}

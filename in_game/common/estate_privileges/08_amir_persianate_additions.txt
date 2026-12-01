@@ -57,18 +57,26 @@ amir_al_umara = {
 	# survival recycled by Seljuq atabegs, Ilkhanid noyans, Timurid
 	# emirs. Command concentrates in one grandee: discipline and élan
 	# go up, the chancery's hold on the military goes down.
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_arz_bureaucracy
+	}
+
 	country_modifier = {
 		amirs_estate_target_satisfaction = ez_priv_sat_major
 		global_amirs_estate_power = ez_priv_power_major
 		army_tradition_from_battle = 0.25
 		land_morale = 0.05
-		army_heavy_cavalry_power = 0.10
-		army_light_cavalry_power = 0.10
+		# army_heavy_cavalry_power = 0.10  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# army_light_cavalry_power = 0.10  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		global_diwan_estate_power = -0.10
 		country_cabinet_efficiency = -0.05
 		# Power-sharing: the commander of commanders speaks for the army.
 		monthly_political_influence_gain_modifier = -0.10
 		monthly_towards_turk = 0.10
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_arz_bureaucracy_impact_modifier = 0.5
+		diwan_rot_pressure = 0.1
 	}
 }
 

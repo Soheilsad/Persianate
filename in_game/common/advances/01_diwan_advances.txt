@@ -11,6 +11,6 @@ persian_caravanserai_advance = {
 		}
 	}
 	
-	trade_land_efficiency = 0.66
+	trade_land_efficiency = 0.2 # was 0.66 (base "huge" tier); author 2026-11-27
 	unlock_building = caravanserai
 }

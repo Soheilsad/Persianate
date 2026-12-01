@@ -1,0 +1,70 @@
+# =====================================================================
+# Indian dhimmī privileges at game start (author, 2026-11-27).
+# Muslim states with their capital in South Asia begin with the three
+# arrangements in force under the Tughluqs: jizya assessed with the land
+# revenue, the Brahmins' exemption, and Hindu pāyak infantry. Temple
+# grants and the village councils stay a choice.
+# Privileges: estate_privileges/14_indian_dhimmi_privileges.txt.
+# =====================================================================
+
+on_game_start = {
+	on_actions = {
+		indian_dhimmi_start_privileges
+		india_free_start_slaves
+	}
+}
+
+indian_dhimmi_start_privileges = {
+	effect = {
+		every_country = {
+			limit = {
+				religion.group = religion_group:muslim
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+			if = {
+				limit = { NOT = { has_estate_privilege = estate_privilege:dhimmi_jizya_with_kharaj } }
+				grant_estate_privilege = estate_privilege:dhimmi_jizya_with_kharaj
+			}
+			if = {
+				limit = { NOT = { has_estate_privilege = estate_privilege:dhimmi_brahmin_exemption } }
+				grant_estate_privilege = estate_privilege:dhimmi_brahmin_exemption
+			}
+			if = {
+				limit = { NOT = { has_estate_privilege = estate_privilege:dhimmi_payak_infantry } }
+				grant_estate_privilege = estate_privilege:dhimmi_payak_infantry
+			}
+		}
+	}
+}
+
+# The engine enslaves every enslaveable pop near a slave market at game
+# start (tested 2026-11-28: the setup's 189k South Asian slaves were 18.2M
+# in Delhi by August). A dhimmī was protected from enslavement; the markets
+# traded war captives. So at start every dharmic slave pop in South Asia is
+# freed as peasants; the engine refills the raw-material jobs with laborers. The markets keep
+# working, so a slave population regrows from war and trade.
+# TEST: if the engine's own enslavement runs AFTER on_game_start, move this
+# to an event a day later.
+india_free_start_slaves = {
+	effect = {
+		every_country = {
+			limit = {
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+			every_owned_location = {
+				limit = {
+					sub_continent = sub_continent:south_asia
+				}
+				every_pop = {
+					limit = {
+						pop_type = pop_type:slaves
+						religion.group = religion_group:dharmic
+					}
+					# Peasants (tested 2026-11-28): they do subsistence farming,
+					# and the engine staffs raw-material jobs with laborers.
+					change_pop_type = pop_type:peasants
+				}
+			}
+		}
+	}
+}

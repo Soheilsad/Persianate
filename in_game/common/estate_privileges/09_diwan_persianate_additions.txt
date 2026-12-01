@@ -24,12 +24,20 @@ sahib_diwan_plenipotentiary = {
 	# The Juvayni brothers under Hülegü and Abaqa, Rashīd al-Dīn under
 	# Ghazan and Öljaitü. The chancery runs the realm; the throne
 	# legitimates and the amirs grumble.
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		any_current_bureaucracy = {
+			OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+			entrenchment >= 70
+		}
+	}
+
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_huge
 		global_diwan_estate_power = ez_priv_power_huge
-		country_cabinet_efficiency = 0.15
-		global_max_urban_control = ez_diwan_urban_bonus
-		global_max_rural_control = ez_diwan_rural_bonus
+		# country_cabinet_efficiency = 0.15  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_rural_control = ez_diwan_rural_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		change_policy_cost_modifier = -0.10
 		# The Juvaynīs and Rashīd al-Dīn accumulated colossal personal
 		# fortunes from this office. The capstone draws the marquee
@@ -45,6 +53,14 @@ sahib_diwan_plenipotentiary = {
 		# now accrues to the vizier instead (influence).
 		monthly_legitimacy = -0.15
 		monthly_political_influence_gain_modifier = -0.15
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		persianate_diwan_bureaucracy_impact_modifier = 0.33
+		mamluk_diwan_bureaucracy_impact_modifier = 0.33
+		indian_diwan_bureaucracy_impact_modifier = 0.33
+		yemeni_diwan_bureaucracy_impact_modifier = 0.33
+		timurid_diwan_bureaucracy_impact_modifier = 0.33
+		niyaba_diwan_bureaucracy_impact_modifier = 0.33
+		diwan_rot_pressure = 0.25
 	}
 
 }
@@ -60,12 +76,17 @@ mustawfi_al_mamalik = {
 	# Mustawfī of Qazvīn under the late Ilkhanids is the eponymous
 	# practitioner; the office runs registers, audits provinces, and
 	# tracks revenue with the diwan's signature obsessiveness.
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_istifa_bureaucracy
+	}
+
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_major
 		global_diwan_estate_power = ez_priv_power_major
-		tax_income_efficiency = 0.15
-		global_max_urban_control = ez_diwan_urban_bonus
-		global_max_rural_control = ez_diwan_rural_bonus
+		# tax_income_efficiency = 0.15  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_rural_control = ez_diwan_rural_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		stability_decay = -0.0001
 		# Chancery privilege: the registers make the throne's word carry.
 		monthly_political_influence_gain_modifier = 0.10
@@ -74,6 +95,8 @@ mustawfi_al_mamalik = {
 		diwan_estate_max_tax = -0.05
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_istifa_bureaucracy_impact_modifier = 0.5
 	}
 }
 
@@ -88,15 +111,22 @@ persianate_mint_administration = {
 	# the chancery, not the bazaar, sets the silver standard and the
 	# coin's run. The burghers lose mintage as an estate prerogative;
 	# the treasury picks up the seigniorage.
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_istifa_bureaucracy
+	}
+
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_medium
 		global_diwan_estate_power = ez_priv_power_medium
 		minting_income_factor = 0.15
 		monthly_inflation = -0.0005
-		global_max_urban_control = ez_diwan_urban_bonus
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		global_burghers_estate_power = -0.15
 		burghers_estate_target_satisfaction = -0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_istifa_bureaucracy_impact_modifier = 0.15
 	}
 }
 
@@ -112,6 +142,11 @@ mongol_persian_documentary_synthesis = {
 	# culture. The Jamiʿ al-Tavarikh is the monument; the working
 	# output is a chancery that can write to anyone in the steppe or
 	# the bazaar and be understood.
+	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_insha_bureaucracy
+	}
+
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_small
 		global_diwan_estate_power = ez_priv_power_small
@@ -122,6 +157,8 @@ mongol_persian_documentary_synthesis = {
 		monthly_political_influence_gain_modifier = 0.10
 		monthly_towards_innovative = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_insha_bureaucracy_impact_modifier = 0.15
 	}
 }
 
@@ -136,6 +173,11 @@ diwan_mavajib_cash_pay = {
 	}
 
 	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		any_current_bureaucracy = {
+			OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+			bureaucracy_maintenance >= 0.8
+		}
 		# Dissolve-step gate: while the Matter of Tork runs, the estates
 		# must consent (amirs/diwan/tribes >= 50% satisfaction).
 		trigger_if = {
@@ -173,6 +215,8 @@ diwan_mavajib_cash_pay = {
 		amirs_estate_target_satisfaction = -0.10
 		monthly_towards_centralization = 0.10
 		monthly_towards_tazik = 0.10
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_rot_resistance = 0.15
 	}
 
 
@@ -195,6 +239,8 @@ diwan_barid_intelligence = {
 	}
 
 	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_ishraf_bureaucracy
 		NOT = { has_estate_privilege = estate_privilege:amirs_audit_exemption }
 	}
 
@@ -207,9 +253,9 @@ diwan_barid_intelligence = {
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_medium
 		global_diwan_estate_power = ez_priv_power_medium
-		global_max_rural_control = ez_diwan_rural_bonus
-		global_max_urban_control = ez_diwan_urban_bonus
-		country_cabinet_efficiency = 0.05
+		# global_max_rural_control = ez_diwan_rural_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# country_cabinet_efficiency = 0.05  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		replace_cabinet_member_cost_modifier = -0.10
 		# The barīd's eye into the rest of the realm lifts the cap
 		# on the others — amir, burgher, peasant become assessable
@@ -224,6 +270,8 @@ diwan_barid_intelligence = {
 		global_amirs_estate_power = -0.10
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_ishraf_bureaucracy_impact_modifier = 0.5
 	}
 }
 
@@ -355,6 +403,8 @@ diwan_tazik_command_of_arms = {
 	# head of a host. To formally license it is to spit on that
 	# inheritance, and the amirs respond accordingly.
 	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_arz_bureaucracy
 		# Dissolve-step gate: while the Matter of Tork runs, the estates
 		# must consent (amirs/diwan/tribes >= 50% satisfaction).
 		trigger_if = {
@@ -370,11 +420,13 @@ diwan_tazik_command_of_arms = {
 		diwan_estate_target_satisfaction = ez_priv_sat_huge
 		global_diwan_estate_power = ez_priv_power_large
 		diwan_estate_allowed_leading_military = yes
-		country_cabinet_efficiency = 0.10
+		# country_cabinet_efficiency = 0.10  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.10
 		amirs_estate_target_satisfaction = -0.10
 		global_amirs_estate_power = -0.15
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_arz_bureaucracy_impact_modifier = 0.25
 	}
 }
 
@@ -388,6 +440,8 @@ diwan_qanun_codification = {
 	}
 
 	allow = {
+		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		has_bureaucracy_of_type = bureaucracy_type:diwan_insha_bureaucracy
 		NOT = { has_estate_privilege = estate_privilege:amirs_tribal_urf_jurisdiction }
 	}
 
@@ -400,8 +454,8 @@ diwan_qanun_codification = {
 	country_modifier = {
 		diwan_estate_target_satisfaction = ez_priv_sat_major
 		global_diwan_estate_power = ez_priv_power_large
-		country_cabinet_efficiency = 0.10
-		global_max_urban_control = ez_diwan_urban_bonus
+		# country_cabinet_efficiency = 0.10  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		# global_max_urban_control = ez_diwan_urban_bonus  # moved into the department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
 		stability_cost_efficiency = 0.10
 		# Chancery privilege: written sultanic law.
 		monthly_political_influence_gain_modifier = 0.10
@@ -409,5 +463,7 @@ diwan_qanun_codification = {
 		clergy_estate_target_satisfaction = -0.10
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
+		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_insha_bureaucracy_impact_modifier = 0.33
 	}
 }

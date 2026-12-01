@@ -1,0 +1,29 @@
+# A governor's loyalty follows the court's standing (author, 2026-11-29).
+# Scale = average of the overlord's stability (-100..100 -> -1..1) and
+# legitimacy (0..100 -> -1..1), so -30..+30 loyalty. Base's opinion,
+# trust and relative-strength terms still apply on top.
+governorate_court_standing = {
+	potential_trigger = {
+		is_subject_type = governorate
+	}
+	# scales_with allows no nested arithmetic (log, 2026-11-29), so the
+	# average is written flat: (S/100 + (L-50)/50) / 2 = (2L + S - 100) / 200.
+	scales_with = {
+		value = overlord.legitimacy
+		multiply = 2
+		add = overlord.stability
+		subtract = 100
+		divide = 200
+	}
+	loyalty_to_overlord = 30
+}
+
+# Base loyalty of a governor (author, 2026-11-29: governorates started at
+# 20-35 loyalty, all disloyal). Flat +25; the court's standing above still
+# moves it by up to 30 either way.
+governorate_base_loyalty = {
+	potential_trigger = {
+		is_subject_type = governorate
+	}
+	loyalty_to_overlord = 25
+}

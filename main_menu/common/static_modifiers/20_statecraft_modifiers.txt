@@ -1,0 +1,9 @@
+# Birthplace of Statecraft (Isfahān). Picked up by name, as base
+# feudalism_birth / meritocracy_birth are (static_modifiers/institutions.txt).
+# Author ruling 2026-11-27: a small literacy bonus.
+diwan_statecraft_birth = {
+	game_data = {
+		category = location
+	}
+	local_max_literacy = 5
+}

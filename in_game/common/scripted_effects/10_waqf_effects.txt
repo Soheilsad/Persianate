@@ -74,6 +74,12 @@ reassess_waqf_damage = {
 	}
 	change_variable = { name = ayyan_count  multiply = 100 }
 	change_variable = { name = ayyan_count  divide = root.country_tax_base }
+	# Endowments office (diwan_sadarat_bureaucracy): supervised endowments do a
+	# quarter less damage (design §6).
+	if = {
+		limit = { has_bureaucracy_of_type = bureaucracy_type:diwan_sadarat_bureaucracy }
+		change_variable = { name = ayyan_count  multiply = 0.75 }
+	}
 	add_country_modifier = {
 		modifier = diwan_waqf_damage
 		size = { value = var:ayyan_count }
@@ -143,6 +149,12 @@ reassess_waqf_damage = {
 	}
 	change_variable = { name = urban_waqf_count  multiply = 100 }
 	change_variable = { name = urban_waqf_count  divide = root.country_tax_base }
+	# Endowments office (diwan_sadarat_bureaucracy): supervised endowments do a
+	# quarter less damage (design §6).
+	if = {
+		limit = { has_bureaucracy_of_type = bureaucracy_type:diwan_sadarat_bureaucracy }
+		change_variable = { name = urban_waqf_count  multiply = 0.75 }
+	}
 	add_country_modifier = {
 		modifier = burghers_waqf_damage
 		size = { value = var:urban_waqf_count }
@@ -207,6 +219,12 @@ reassess_waqf_damage = {
 	}
 	change_variable = { name = clerical_waqf_count  multiply = 100 }
 	change_variable = { name = clerical_waqf_count  divide = root.country_tax_base }
+	# Endowments office (diwan_sadarat_bureaucracy): supervised endowments do a
+	# quarter less damage (design §6).
+	if = {
+		limit = { has_bureaucracy_of_type = bureaucracy_type:diwan_sadarat_bureaucracy }
+		change_variable = { name = clerical_waqf_count  multiply = 0.75 }
+	}
 	add_country_modifier = {
 		modifier = clergy_waqf_damage
 		size = { value = var:clerical_waqf_count }

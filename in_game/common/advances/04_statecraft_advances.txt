@@ -1,0 +1,92 @@
+# =====================================================================
+# STATECRAFT advance branch (docs/design/statecraft_institution_plan.md §3,
+# §11). Weak by design: the institution reaches far, and the mod already
+# gives the Persianate world heavy administrative bonuses.
+#
+# Trunk:  Statecraft (root) -> Siyāq Accounting -> The Revenue Survey ┐
+#         Statecraft (root) -> The Barīd -> The Chancery Hand ─────────┴-> The Office of the Vizier
+#
+# Icons are placeholders (base icons) until the image generator covers
+# them (author, 2026-11-27).
+#
+# Siyāq Accounting and The Chancery Hand strengthen the rot line's base dīwān
+# departments (in_game/common/bureaucracies/01_persianate_diwan_departments.txt)
+# by +15% impact each. Siyāq may move to a specialist Accounts office later.
+# Phase 2 leaves (Registers of the Iqtāʿ, Sultān among Hindu Kings, The
+# Tamgha) and the Mamluk barīd re-parent are not built yet.
+# =====================================================================
+
+# Root: unlocked by embracing Statecraft.
+diwan_statecraft_advance = {
+	age = age_1_traditions
+	icon = meritocracy
+	depth = 0
+
+	allow = { has_embraced_institution = institution:diwan_statecraft }
+
+	country_cabinet_efficiency = 0.05
+	pure_tooltip_entry = statecraft_root_survey_boost_tt
+}
+
+# The Persian bookkeeping script of the dīwān.
+siyaq_accounting = {
+	age = age_1_traditions
+	icon = court_accounting
+	requires = diwan_statecraft_advance
+
+	estate_enrichment = -0.05
+	# Strengthens the state's dīwān department (a state holds only one).
+	persianate_diwan_bureaucracy_impact_modifier = 0.15
+	mamluk_diwan_bureaucracy_impact_modifier = 0.15
+	indian_diwan_bureaucracy_impact_modifier = 0.15
+	yemeni_diwan_bureaucracy_impact_modifier = 0.15
+	timurid_diwan_bureaucracy_impact_modifier = 0.15
+	niyaba_diwan_bureaucracy_impact_modifier = 0.15
+}
+
+# Measured assessment: the survey goes faster and conquered land settles
+# into the register sooner.
+revenue_survey = {
+	age = age_1_traditions
+	icon = abacus_advance
+	requires = siyaq_accounting
+
+	global_integration_speed_modifier = 0.1
+	pure_tooltip_entry = statecraft_revenue_survey_boost_tt
+}
+
+# Post and intelligence. Half the base Mamluk barīd advance's value.
+statecraft_barid = {
+	age = age_1_traditions
+	icon = barid
+	requires = diwan_statecraft_advance
+
+	global_distance_from_capital_speed_propagation = 0.05
+}
+
+# The chancery style of inshā: appointments by written patent.
+chancery_hand = {
+	age = age_1_traditions
+	icon = scholasticism
+	requires = statecraft_barid
+
+	set_cabinet_member_cost_modifier = -0.1
+	# Strengthens the state's dīwān department (a state holds only one).
+	persianate_diwan_bureaucracy_impact_modifier = 0.15
+	mamluk_diwan_bureaucracy_impact_modifier = 0.15
+	indian_diwan_bureaucracy_impact_modifier = 0.15
+	yemeni_diwan_bureaucracy_impact_modifier = 0.15
+	timurid_diwan_bureaucracy_impact_modifier = 0.15
+	niyaba_diwan_bureaucracy_impact_modifier = 0.15
+}
+
+# The one strong reward: a further department (author: D4).
+office_of_the_vizier = {
+	age = age_1_traditions
+	icon = smooth_administration
+	requires = revenue_survey
+	requires = chancery_hand
+	research_cost = 2.0
+
+	global_max_bureaucracy_slots = 1
+}

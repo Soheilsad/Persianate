@@ -1,0 +1,11 @@
+# Dryland Fruit can be farmed by everyone, as fresh fruit can (author,
+# 2026-11-30). A good's RGO can only be expanded, and the good only counts
+# as known, where the country holds can_extract_<good> = yes. Base grants
+# that for fruit, olives, livestock and a few others to every country in
+# its auto-modifier country_base_values; a new good is not on that list
+# (in play: "we lack the Advances required", and no demand at all). This
+# is the same grant, bundled the way fruit's is: always on, no advance.
+dates_base_values = {
+	requires_real = no
+	can_extract_dates = yes
+}
