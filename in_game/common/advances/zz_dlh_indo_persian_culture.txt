@@ -1,0 +1,16 @@
+# Indo-Persian Culture, Delhi's own advance: culture capacity +100% (base
+# +50%). Author, 2026-12-02. Since the Dehlavi split the court class is a
+# sliver of the realm, and the engine prices every accepted culture by how
+# far it outnumbers the primary one: five accepted cultures cost about 11
+# to 13 against a capacity of 9. Capacity is (1 kingdom + 1 Cultural
+# Acceptance + 4 Dispensation) x (1 + this), so 9 becomes 12. A court that
+# rules many peoples through one Persianate idiom is what the advance names.
+# Base 1.4.9's entry with that one number changed.
+REPLACE:dlh_indo_persian_culture = {
+	age = age_1_traditions
+	icon = dlh_indo_persian_culture
+	potential = { has_or_had_tag = DLH }
+	cultural_tradition_modifier = 0.2
+	cultures_capacity_modifier = 1.0
+	requires = dlh_origin_of_hindustani
+}
