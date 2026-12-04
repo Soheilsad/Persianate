@@ -1,0 +1,233 @@
+# Farming villages of the northern Indian plain (author, 2026-11-30).
+# Base places no farming village anywhere at the start, and the plain was
+# food-negative in play. A village level turns 1,000 subsisting peasants
+# (0.8 food) into 4 food. Written after the Iranian seeding in
+# 00_diwan_game_start.txt, on the author's instruction: villages go only
+# where food is grown (farmland, or a food raw material), in passes.
+#   Pass 1: every such location gets a village.
+#   Pass 2: every such location gets a second.
+#   Pass 3: those holding over 100,000 people get a third (population is
+#           counted in thousands).
+# Unlike the Iranian version there is no extra RGO level here: Delhi and its
+# subjects already get two on food RGOs (44_india_harvests.txt). Areas: the
+# Punjab, the Doab, Rohilkhand, Awadh, Bhojpur and Bihar.
+on_game_start = {
+	on_actions = {
+		india_farming_villages_start
+	}
+}
+
+india_farming_villages_start = {
+	effect = {
+		area:punjab_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+		area:doab_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+		area:rokhilkhand_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+		area:awadh_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+		area:bhojpur_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+		area:mithila_area = {
+			every_location_in_area = {
+				limit = {
+					is_ownable = yes
+					OR = {
+						vegetation = farmland
+						raw_material ?= { is_food = yes }
+					}
+				}
+				# pass 1
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 2
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:farming_village
+				}
+				# pass 3
+				if = {
+					limit = { population > 100 }
+					construct_building = {
+						cost_multiplier = 0
+						cost_multiplier_reason = "game_concept_event"
+						instant = yes
+						building_type = building_type:farming_village
+					}
+				}
+			}
+		}
+	}
+}
