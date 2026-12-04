@@ -1,0 +1,31 @@
+# The nayankara system, Vijayanagara's assignment of land to warrior
+# chiefs (nayakas) against the upkeep of troops, above all horsemen
+# (author, 2026-12-03: "so it actually fields cavalry armies, else it's
+# a pushover"). Base 1.4.9's entry (government_reforms/
+# country_specific.txt) gives the nobles satisfaction and nothing
+# military. In the game a noble pop already raises heavy cavalry (base
+# levy_mailed_knights), so the lever is how many of them answer the
+# muster: +50% to the nobles' levy, a first value for the author's
+# review. Base's entry otherwise unchanged; re-derive after a patch.
+REPLACE:nayankara_system = {
+	age = age_1_traditions
+	potential = {
+		OR = {
+			culture = culture:kannadiga
+			culture = culture:telugu
+		}
+		OR = {
+			religion.group = religion_group:dharmic
+			religion.group = religion_group:buddhist
+		}
+	}
+	country_modifier = {
+		monthly_towards_plutocracy = societal_value_monthly_move
+		nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
+		can_assume_fort_command = yes
+		ennoble_price_cost_modifier = -1
+		nobles_estate_levy_size = 0.5
+	}
+	major = yes
+	years = 2
+}
