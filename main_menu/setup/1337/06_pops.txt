@@ -62144,12 +62144,11 @@ ichinskiy_coast = {
 okhotsk_high_sea17 = {
 }
 awadh = {
-	define_pop = { type = nobles	size = 0.012	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.185	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.012	culture = awadhi	religion = hindu }
+	define_pop = { type = clergy	size = 1.486	culture = awadhi	religion = hindu }
 	define_pop = { type = burghers	size = 6.797	culture = awadhi	religion = hindu }
 	define_pop = { type = peasants	size = 140.329	culture = awadhi	religion = hindu }
 	define_pop = { type = peasants	size = 17.407	culture = awadhi	religion = jain }
-	define_pop = { type = clergy	size = 1.301	culture = awadhi	religion = hindu }
 }
 akbarpur = {
 	define_pop = { type = peasants	size = 88.853	culture = awadhi	religion = hindu }
@@ -62445,14 +62444,13 @@ lumbini = {
 	define_pop = { type = nobles	size = 0.140	culture = bhojpuri_culture	religion = hindu }
 }
 varanasi = {
-	define_pop = { type = nobles	size = 0.017	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.252	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.017	culture = bhojpuri_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.260	culture = bhojpuri_culture	religion = hindu }
 	define_pop = { type = burghers	size = 9.252	culture = bhojpuri_culture	religion = hindu }
 	define_pop = { type = slaves	size = 0.400	culture = awadhi	religion = hindu }
 	define_pop = { type = slaves	size = 2.121	culture = bhojpuri_culture	religion = hindu }
 	define_pop = { type = peasants	size = 18.076	culture = awadhi	religion = hindu }
 	define_pop = { type = peasants	size = 94.925	culture = bhojpuri_culture	religion = hindu }
-	define_pop = { type = clergy	size = 1.008	culture = bhojpuri_culture	religion = hindu }
 }
 chunar = {
 	define_pop = { type = slaves	size = 4.390	culture = bhojpuri_culture	religion = hindu }
@@ -62524,37 +62522,35 @@ gunnaur = {
 	define_pop = { type = nobles	size = 0.121	culture = braji	religion = hindu }
 }
 sambhal = {
-	define_pop = { type = peasants	size = 18.408	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 82.783	culture = braji	religion = hindu }
+	define_pop = { type = peasants	size = 101.191	culture = braji	religion = hindu }
 	define_pop = { type = clergy	size = 1.023	culture = braji	religion = hindu }
 	define_pop = { type = nobles	size = 0.102	culture = braji	religion = hindu }
 }
 shahabad_uttar_pradesh = {
-	define_pop = { type = peasants	size = 64.883	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 96.872	culture = braji	religion = hindu }
 	define_pop = { type = slaves	size = 0.492	culture = braji	religion = hindu }
-	define_pop = { type = peasants	size = 31.989	culture = braji	religion = hindu }
-	define_pop = { type = clergy	size = 0.984	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.098	culture = dehlavi	religion = hindu }
+	define_pop = { type = clergy	size = 0.984	culture = braji	religion = hindu }
+	define_pop = { type = nobles	size = 0.098	culture = braji	religion = hindu }
 }
 shishgarh = {
-	define_pop = { type = peasants	size = 102.440	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.035	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.103	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 102.440	culture = braji	religion = hindu }
+	define_pop = { type = clergy	size = 1.035	culture = braji	religion = hindu }
+	define_pop = { type = nobles	size = 0.103	culture = braji	religion = hindu }
 }
 chandpur_uttar_pradesh = {
-	define_pop = { type = peasants	size = 85.073	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.860	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.086	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 85.073	culture = braji	religion = hindu }
+	define_pop = { type = clergy	size = 0.860	culture = braji	religion = hindu }
+	define_pop = { type = nobles	size = 0.086	culture = braji	religion = hindu }
 }
 nagina = {
-	define_pop = { type = peasants	size = 136.279	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.377	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.137	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 136.279	culture = braji	religion = hindu }
+	define_pop = { type = clergy	size = 1.377	culture = braji	religion = hindu }
+	define_pop = { type = nobles	size = 0.137	culture = braji	religion = hindu }
 }
 seohara = {
-	define_pop = { type = peasants	size = 102.257	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.033	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.103	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 102.257	culture = braji	religion = hindu }
+	define_pop = { type = clergy	size = 1.033	culture = braji	religion = hindu }
+	define_pop = { type = nobles	size = 0.103	culture = braji	religion = hindu }
 }
 alwar = {
 	define_pop = { type = peasants	size = 172.010	culture = mewati	religion = hindu }
@@ -62650,11 +62646,10 @@ agra = {
 	define_pop = { type = nobles	size = 0.151	culture = dehlavi	religion = sunni }
 }
 mathura = {
-	define_pop = { type = nobles	size = 0.014	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.112	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.014	culture = braji	religion = hindu }
+	define_pop = { type = clergy	size = 1.209	culture = braji	religion = hindu }
 	define_pop = { type = burghers	size = 1.127	culture = braji	religion = hindu }
 	define_pop = { type = peasants	size = 118.608	culture = braji	religion = hindu }
-	define_pop = { type = clergy	size = 1.097	culture = braji	religion = hindu }
 }
 jalesar_doab = {
 	define_pop = { type = peasants	size = 156.107	culture = braji	religion = hindu }
@@ -62679,62 +62674,58 @@ chandwar = {
 	define_pop = { type = nobles	size = 1.000	culture = dehlavi	religion = sunni }
 }
 mirat = {
-	define_pop = { type = peasants	size = 142.917	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.443	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 142.917	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.443	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.144	culture = dehlavi	religion = sunni }
 }
 hapur = {
-	define_pop = { type = peasants	size = 130.004	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.313	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 130.004	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.313	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.131	culture = dehlavi	religion = sunni }
 }
 jansath = {
-	define_pop = { type = peasants	size = 175.811	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.775	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 175.811	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.775	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 2.000	culture = dehlavi	religion = sunni }
 }
 baran = {
-	define_pop = { type = peasants	size = 42.997	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 150.548	culture = braji	religion = hindu }
+	define_pop = { type = peasants	size = 193.545	culture = braji	religion = hindu }
 	define_pop = { type = clergy	size = 1.955	culture = braji	religion = hindu }
 	define_pop = { type = nobles	size = 0.195	culture = dehlavi	religion = sunni }
 }
 saharanpur = {
-	define_pop = { type = peasants	size = 157.551	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 1.591	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 157.551	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.591	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.159	culture = dehlavi	religion = sunni }
 }
 piran_i_kaliyar = {
-	define_pop = { type = peasants	size = 89.622	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.905	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 89.622	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 0.905	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.090	culture = dehlavi	religion = sunni }
 }
 delhi = {
 	define_pop = { type = nobles	size = 0.028	culture = dehlavi	religion = sunni }
 	define_pop = { type = clergy	size = 0.219	culture = dehlavi	religion = sunni }
 	define_pop = { type = burghers	size = 8.047	culture = dehlavi	religion = sunni }
-	define_pop = { type = peasants	size = 69.866	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 0.621	culture = dehlavi	religion = jain }
-	define_pop = { type = clergy	size = 0.705	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 69.866	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = peasants	size = 0.621	culture = haryanvi_culture	religion = jain }
+	define_pop = { type = clergy	size = 0.705	culture = haryanvi_culture	religion = hindu }
 }
 gurgaon = {
-	define_pop = { type = peasants	size = 68.097	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 135.655	culture = mewati	religion = hindu }
 	define_pop = { type = slaves	size = 0.531	culture = mewati	religion = hindu }
 	define_pop = { type = slaves	size = 0.441	culture = haryanvi_culture	religion = hindu }
-	define_pop = { type = peasants	size = 67.558	culture = mewati	religion = hindu }
 	define_pop = { type = peasants	size = 55.964	culture = haryanvi_culture	religion = hindu }
-	define_pop = { type = clergy	size = 1.945	culture = dehlavi	religion = hindu }
+	define_pop = { type = clergy	size = 1.945	culture = mewati	religion = hindu }
 	define_pop = { type = nobles	size = 0.194	culture = dehlavi	religion = sunni }
 }
 rohtak = {
-	define_pop = { type = peasants	size = 30.882	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 139.066	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = peasants	size = 169.948	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = clergy	size = 1.716	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.171	culture = dehlavi	religion = sunni }
 }
 panipat = {
-	define_pop = { type = peasants	size = 46.170	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 106.230	culture = haryanvi_culture	religion = hindu }
+	define_pop = { type = peasants	size = 152.400	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = clergy	size = 1.539	culture = haryanvi_culture	religion = hindu }
 	define_pop = { type = nobles	size = 0.153	culture = dehlavi	religion = sunni }
 }
@@ -64040,11 +64031,9 @@ devprayag = {
 	define_pop = { type = nobles	size = 0.033	culture = garhwali	religion = hindu }
 }
 gangadvara = {
-	define_pop = { type = clergy	size = 0.005	culture = garhwali	religion = hindu }
-	define_pop = { type = peasants	size = 20.229	culture = dehlavi	religion = hindu }
-	define_pop = { type = peasants	size = 4.193	culture = garhwali	religion = hindu }
-	define_pop = { type = clergy	size = 0.241	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.024	culture = dehlavi	religion = hindu }
+	define_pop = { type = clergy	size = 0.246	culture = garhwali	religion = hindu }
+	define_pop = { type = peasants	size = 24.422	culture = garhwali	religion = hindu }
+	define_pop = { type = nobles	size = 0.024	culture = garhwali	religion = hindu }
 }
 hanol = {
 	define_pop = { type = clergy	size = 0.264	culture = kangri	religion = hindu }
@@ -64063,8 +64052,7 @@ srinagar_garhwal = {
 }
 thalisain = {
 	define_pop = { type = clergy	size = 0.419	culture = garhwali	religion = hindu }
-	define_pop = { type = peasants	size = 36.003	culture = garhwali	religion = hindu }
-	define_pop = { type = peasants	size = 5.443	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 41.446	culture = garhwali	religion = hindu }
 	define_pop = { type = nobles	size = 0.041	culture = garhwali	religion = hindu }
 }
 uttarkashi = {
@@ -64075,8 +64063,7 @@ uttarkashi = {
 champavati = {
 	define_pop = { type = nobles	size = 0.011	culture = kumaoni	religion = hindu }
 	define_pop = { type = clergy	size = 0.287	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 22.973	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 5.446	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 28.419	culture = kumaoni	religion = hindu }
 }
 almora = {
 	define_pop = { type = clergy	size = 0.191	culture = kumaoni	religion = hindu }
@@ -64100,24 +64087,19 @@ dwarahat = {
 	define_pop = { type = nobles	size = 0.039	culture = garhwali	religion = hindu }
 }
 kashipur = {
-	define_pop = { type = clergy	size = 0.011	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 6.790	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 35.236	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.413	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.042	culture = dehlavi	religion = hindu }
+	define_pop = { type = clergy	size = 0.424	culture = kumaoni	religion = hindu }
+	define_pop = { type = peasants	size = 42.026	culture = kumaoni	religion = hindu }
+	define_pop = { type = nobles	size = 0.042	culture = kumaoni	religion = hindu }
 }
 nainital = {
 	define_pop = { type = clergy	size = 0.179	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 14.371	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 3.410	culture = dehlavi	religion = hindu }
+	define_pop = { type = peasants	size = 17.781	culture = kumaoni	religion = hindu }
 	define_pop = { type = nobles	size = 0.017	culture = kumaoni	religion = hindu }
 }
 rudrapur_kumaon = {
-	define_pop = { type = clergy	size = 0.011	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 4.778	culture = kumaoni	religion = hindu }
-	define_pop = { type = peasants	size = 38.256	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.424	culture = dehlavi	religion = hindu }
-	define_pop = { type = nobles	size = 0.043	culture = dehlavi	religion = hindu }
+	define_pop = { type = clergy	size = 0.435	culture = kumaoni	religion = hindu }
+	define_pop = { type = peasants	size = 43.034	culture = kumaoni	religion = hindu }
+	define_pop = { type = nobles	size = 0.043	culture = kumaoni	religion = hindu }
 }
 dipayal = {
 	define_pop = { type = nobles	size = 0.018	culture = kumaoni	religion = hindu }
@@ -65320,12 +65302,11 @@ khagaria = {
 	define_pop = { type = nobles	size = 0.195	culture = maithili_culture	religion = hindu }
 }
 monghyr = {
-	define_pop = { type = nobles	size = 0.007	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.109	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.007	culture = maithili_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.555	culture = maithili_culture	religion = hindu }
 	define_pop = { type = burghers	size = 1.095	culture = maithili_culture	religion = hindu }
 	define_pop = { type = slaves	size = 3.110	culture = maithili_culture	religion = hindu }
 	define_pop = { type = peasants	size = 149.737	culture = maithili_culture	religion = hindu }
-	define_pop = { type = clergy	size = 1.446	culture = maithili_culture	religion = hindu }
 }
 samastipur = {
 	define_pop = { type = slaves	size = 0.844	culture = maithili_culture	religion = hindu }
@@ -65428,12 +65409,11 @@ teliagarhi = {
 	define_pop = { type = nobles	size = 0.096	culture = maithili_culture	religion = hindu }
 }
 patna = {
-	define_pop = { type = nobles	size = 0.013	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.201	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.013	culture = magahi	religion = hindu }
+	define_pop = { type = clergy	size = 2.690	culture = magahi	religion = hindu }
 	define_pop = { type = burghers	size = 7.396	culture = maithili_culture	religion = hindu }
 	define_pop = { type = slaves	size = 5.381	culture = magahi	religion = hindu }
 	define_pop = { type = peasants	size = 253.589	culture = magahi	religion = hindu }
-	define_pop = { type = clergy	size = 2.489	culture = magahi	religion = hindu }
 }
 bihar_sharif = {
 	define_pop = { type = slaves	size = 3.612	culture = magahi	religion = hindu }
@@ -66305,14 +66285,13 @@ indian_high_sea29 = {
 indian_high_sea30 = {
 }
 ujjain = {
-	define_pop = { type = nobles	size = 0.013	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.190	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.013	culture = malvi	religion = hindu }
+	define_pop = { type = clergy	size = 0.963	culture = malvi	religion = hindu }
 	define_pop = { type = burghers	size = 6.991	culture = malvi	religion = hindu }
 	define_pop = { type = slaves	size = 1.925	culture = malvi	religion = hindu }
 	define_pop = { type = slaves	size = 0.019	culture = malvi	religion = jain }
 	define_pop = { type = peasants	size = 86.443	culture = malvi	religion = hindu }
 	define_pop = { type = peasants	size = 0.856	culture = malvi	religion = jain }
-	define_pop = { type = clergy	size = 0.773	culture = malvi	religion = hindu }
 }
 mandsaur = {
 	define_pop = { type = slaves	size = 0.962	culture = malvi	religion = hindu }
@@ -66363,8 +66342,8 @@ indore = {
 	define_pop = { type = nobles	size = 0.110	culture = malvi	religion = hindu }
 }
 dhar = {
-	define_pop = { type = nobles	size = 0.011	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.172	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.011	culture = malvi	religion = hindu }
+	define_pop = { type = clergy	size = 0.598	culture = malvi	religion = hindu }
 	define_pop = { type = burghers	size = 6.325	culture = malvi	religion = hindu }
 	define_pop = { type = slaves	size = 0.188	culture = bhil	religion = hindu }
 	define_pop = { type = slaves	size = 0.141	culture = nimadi	religion = hindu }
@@ -66374,7 +66353,6 @@ dhar = {
 	define_pop = { type = peasants	size = 6.131	culture = nimadi	religion = hindu }
 	define_pop = { type = peasants	size = 37.389	culture = malvi	religion = hindu }
 	define_pop = { type = peasants	size = 1.020	culture = malvi	religion = jain }
-	define_pop = { type = clergy	size = 0.426	culture = malvi	religion = hindu }
 }
 ratlam = {
 	define_pop = { type = slaves	size = 0.055	culture = bhil	religion = hindu }
@@ -66453,8 +66431,8 @@ raisin = {
 	define_pop = { type = nobles	size = 0.042	culture = malvi	religion = hindu }
 }
 chanderi = {
-	define_pop = { type = nobles	size = 0.007	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.108	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.007	culture = malvi	religion = hindu }
+	define_pop = { type = clergy	size = 0.752	culture = malvi	religion = hindu }
 	define_pop = { type = burghers	size = 0.095	culture = bundeli	religion = hindu }
 	define_pop = { type = burghers	size = 0.987	culture = bundeli	religion = jain }
 	define_pop = { type = slaves	size = 0.203	culture = bundeli	religion = hindu }
@@ -66463,7 +66441,6 @@ chanderi = {
 	define_pop = { type = peasants	size = 9.777	culture = bundeli	religion = hindu }
 	define_pop = { type = peasants	size = 63.139	culture = malvi	religion = hindu }
 	define_pop = { type = peasants	size = 0.738	culture = malvi	religion = jain }
-	define_pop = { type = clergy	size = 0.644	culture = malvi	religion = hindu }
 }
 guna = {
 	define_pop = { type = slaves	size = 0.397	culture = malvi	religion = hindu }
@@ -66474,8 +66451,8 @@ guna = {
 	define_pop = { type = nobles	size = 0.080	culture = malvi	religion = hindu }
 }
 mandu = {
-	define_pop = { type = nobles	size = 0.007	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.101	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.007	culture = bhil	religion = hindu }
+	define_pop = { type = clergy	size = 0.644	culture = bhil	religion = hindu }
 	define_pop = { type = burghers	size = 1.012	culture = malvi	religion = hindu }
 	define_pop = { type = slaves	size = 0.376	culture = malvi	religion = hindu }
 	define_pop = { type = slaves	size = 0.193	culture = nimadi	religion = hindu }
@@ -66483,7 +66460,6 @@ mandu = {
 	define_pop = { type = peasants	size = 18.078	culture = malvi	religion = hindu }
 	define_pop = { type = peasants	size = 9.279	culture = nimadi	religion = hindu }
 	define_pop = { type = peasants	size = 34.171	culture = bhil	religion = hindu }
-	define_pop = { type = clergy	size = 0.543	culture = bhil	religion = hindu }
 }
 maheshwar = {
 	define_pop = { type = slaves	size = 0.049	culture = nimadi	religion = hindu }
@@ -67591,7 +67567,7 @@ amber_loc = {
 	define_pop = { type = peasants	size = 11.805	culture = dhundhari	religion = jain }
 }
 sambhar = {
-	define_pop = { type = nobles	size = 0.034	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.034	culture = dhundhari	religion = hindu }
 	define_pop = { type = slaves	size = 0.977	culture = dhundhari	religion = hindu }
 	define_pop = { type = slaves	size = 0.121	culture = dhundhari	religion = jain }
 	define_pop = { type = peasants	size = 47.405	culture = dhundhari	religion = hindu }
@@ -67605,7 +67581,7 @@ dausa = {
 	define_pop = { type = nobles	size = 0.062	culture = dhundhari	religion = hindu }
 }
 bayana = {
-	define_pop = { type = nobles	size = 0.008	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.008	culture = braji	religion = hindu }
 	define_pop = { type = peasants	size = 71.655	culture = braji	religion = hindu }
 	define_pop = { type = clergy	size = 0.723	culture = braji	religion = hindu }
 }
@@ -67743,7 +67719,7 @@ thar_desert_2 = {
 thar_desert_bikaner = {
 }
 mandore = {
-	define_pop = { type = nobles	size = 0.012	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.012	culture = marwari	religion = hindu }
 	define_pop = { type = slaves	size = 2.003	culture = marwari	religion = hindu }
 	define_pop = { type = peasants	size = 97.159	culture = marwari	religion = hindu }
 	define_pop = { type = clergy	size = 1.001	culture = marwari	religion = hindu }
@@ -67983,12 +67959,11 @@ rander = {
 	define_pop = { type = nobles	size = 0.051	culture = dehlavi	religion = sunni }
 }
 broach = {
-	define_pop = { type = nobles	size = 0.030	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.378	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.030	culture = gujarati	religion = hindu }
+	define_pop = { type = clergy	size = 0.839	culture = gujarati	religion = hindu }
 	define_pop = { type = burghers	size = 17.448	culture = gujarati	religion = hindu }
 	define_pop = { type = slaves	size = 1.679	culture = gujarati	religion = hindu }
 	define_pop = { type = peasants	size = 63.994	culture = gujarati	religion = hindu }
-	define_pop = { type = clergy	size = 0.461	culture = gujarati	religion = hindu }
 }
 baroda = {
 	define_pop = { type = slaves	size = 2.161	culture = gujarati	religion = hindu }
@@ -68014,20 +67989,18 @@ dholka = {
 	define_pop = { type = nobles	size = 0.113	culture = dehlavi	religion = sunni }
 }
 ashaval = {
-	define_pop = { type = nobles	size = 0.028	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.417	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.028	culture = gujarati	religion = hindu }
+	define_pop = { type = clergy	size = 1.397	culture = gujarati	religion = hindu }
 	define_pop = { type = burghers	size = 15.292	culture = gujarati	religion = hindu }
 	define_pop = { type = slaves	size = 2.795	culture = gujarati	religion = hindu }
 	define_pop = { type = peasants	size = 120.244	culture = gujarati	religion = hindu }
-	define_pop = { type = clergy	size = 0.980	culture = gujarati	religion = hindu }
 }
 khambat = {
-	define_pop = { type = nobles	size = 0.011	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.145	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.011	culture = gujarati	religion = hindu }
+	define_pop = { type = clergy	size = 0.422	culture = gujarati	religion = hindu }
 	define_pop = { type = burghers	size = 6.697	culture = gujarati	religion = hindu }
 	define_pop = { type = slaves	size = 0.844	culture = gujarati	religion = hindu }
 	define_pop = { type = peasants	size = 34.240	culture = gujarati	religion = hindu }
-	define_pop = { type = clergy	size = 0.277	culture = gujarati	religion = hindu }
 }
 modasa = {
 	define_pop = { type = slaves	size = 0.654	culture = gujarati	religion = hindu }
@@ -69355,8 +69328,8 @@ puvina_padangile = {
 	define_pop = { type = nobles	size = 0.048	culture = kannadiga	religion = hindu }
 }
 bidar = {
-	define_pop = { type = nobles	size = 0.014	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.209	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.014	culture = kannadiga	religion = hindu }
+	define_pop = { type = clergy	size = 0.551	culture = kannadiga	religion = hindu }
 	define_pop = { type = burghers	size = 7.681	culture = kannadiga	religion = hindu }
 	define_pop = { type = slaves	size = 0.209	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 0.042	culture = banjara	religion = hindu }
@@ -69366,7 +69339,6 @@ bidar = {
 	define_pop = { type = peasants	size = 1.744	culture = banjara	religion = hindu }
 	define_pop = { type = peasants	size = 1.306	culture = telugu	religion = hindu }
 	define_pop = { type = peasants	size = 33.992	culture = kannadiga	religion = hindu }
-	define_pop = { type = clergy	size = 0.342	culture = kannadiga	religion = hindu }
 }
 yedagiri = {
 	define_pop = { type = slaves	size = 0.014	culture = banjara	religion = hindu }
@@ -69379,8 +69351,8 @@ yedagiri = {
 	define_pop = { type = nobles	size = 0.046	culture = kannadiga	religion = hindu }
 }
 gulbarga = {
-	define_pop = { type = nobles	size = 0.018	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.193	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.018	culture = kannadiga	religion = hindu }
+	define_pop = { type = clergy	size = 0.786	culture = kannadiga	religion = hindu }
 	define_pop = { type = burghers	size = 7.097	culture = kannadiga	religion = hindu }
 	define_pop = { type = slaves	size = 0.107	culture = banjara	religion = hindu }
 	define_pop = { type = slaves	size = 0.061	culture = telugu	religion = hindu }
@@ -69388,7 +69360,6 @@ gulbarga = {
 	define_pop = { type = peasants	size = 4.722	culture = banjara	religion = hindu }
 	define_pop = { type = peasants	size = 2.698	culture = telugu	religion = hindu }
 	define_pop = { type = peasants	size = 61.754	culture = kannadiga	religion = hindu }
-	define_pop = { type = clergy	size = 0.593	culture = kannadiga	religion = hindu }
 }
 kalyani = {
 	define_pop = { type = slaves	size = 0.278	culture = marathi_culture	religion = hindu }
@@ -69429,8 +69400,8 @@ bagalkot = {
 	define_pop = { type = nobles	size = 0.077	culture = kannadiga	religion = hindu }
 }
 bijapur = {
-	define_pop = { type = nobles	size = 0.009	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.145	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.009	culture = kannadiga	religion = hindu }
+	define_pop = { type = clergy	size = 0.786	culture = kannadiga	religion = hindu }
 	define_pop = { type = burghers	size = 5.340	culture = kannadiga	religion = hindu }
 	define_pop = { type = slaves	size = 0.384	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 0.062	culture = banjara	religion = hindu }
@@ -69438,7 +69409,6 @@ bijapur = {
 	define_pop = { type = peasants	size = 17.465	culture = marathi_culture	religion = hindu }
 	define_pop = { type = peasants	size = 2.793	culture = banjara	religion = hindu }
 	define_pop = { type = peasants	size = 50.687	culture = kannadiga	religion = hindu }
-	define_pop = { type = clergy	size = 0.641	culture = kannadiga	religion = hindu }
 }
 manyakheta = {
 	define_pop = { type = slaves	size = 0.013	culture = telugu	religion = hindu }
@@ -69551,15 +69521,14 @@ karad = {
 	define_pop = { type = nobles	size = 0.073	culture = marathi_culture	religion = hindu }
 }
 kolhapur = {
-	define_pop = { type = nobles	size = 0.019	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.284	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.019	culture = marathi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 0.828	culture = marathi_culture	religion = hindu }
 	define_pop = { type = burghers	size = 8.537	culture = marathi_culture	religion = hindu }
 	define_pop = { type = burghers	size = 1.891	culture = marathi_culture	religion = jain }
 	define_pop = { type = slaves	size = 1.683	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 0.085	culture = marathi_culture	religion = jain }
 	define_pop = { type = peasants	size = 71.774	culture = marathi_culture	religion = hindu }
 	define_pop = { type = peasants	size = 3.627	culture = marathi_culture	religion = jain }
-	define_pop = { type = clergy	size = 0.544	culture = marathi_culture	religion = hindu }
 }
 aundh = {
 	define_pop = { type = slaves	size = 1.088	culture = marathi_culture	religion = hindu }
@@ -69626,12 +69595,11 @@ qandhar = {
 	define_pop = { type = nobles	size = 0.077	culture = dehlavi	religion = sunni }
 }
 ahmednagar = {
-	define_pop = { type = nobles	size = 0.029	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.428	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.029	culture = marathi_culture	religion = hindu }
+	define_pop = { type = clergy	size = 1.569	culture = marathi_culture	religion = hindu }
 	define_pop = { type = burghers	size = 15.680	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 3.139	culture = marathi_culture	religion = hindu }
 	define_pop = { type = peasants	size = 136.550	culture = marathi_culture	religion = hindu }
-	define_pop = { type = clergy	size = 1.141	culture = marathi_culture	religion = hindu }
 }
 daulatabad = {
 	define_pop = { type = slaves	size = 0.095	culture = banjara	religion = hindu }
@@ -69768,7 +69736,7 @@ sinnar = {
 	define_pop = { type = nobles	size = 0.129	culture = dehlavi	religion = sunni }
 }
 nasik = {
-	define_pop = { type = nobles	size = 0.009	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.009	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 1.447	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 0.198	culture = marathi_culture	religion = jain }
 	define_pop = { type = peasants	size = 70.240	culture = marathi_culture	religion = hindu }
@@ -69832,24 +69800,22 @@ chaul = {
 	define_pop = { type = nobles	size = 0.059	culture = konkani	religion = hindu }
 }
 kalyan = {
-	define_pop = { type = nobles	size = 0.023	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.337	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.023	culture = konkani	religion = hindu }
+	define_pop = { type = clergy	size = 0.822	culture = konkani	religion = hindu }
 	define_pop = { type = burghers	size = 10.858	culture = konkani	religion = hindu }
 	define_pop = { type = burghers	size = 1.489	culture = konkani	religion = jain }
 	define_pop = { type = slaves	size = 0.158	culture = marathi_culture	religion = hindu }
 	define_pop = { type = slaves	size = 1.516	culture = konkani	religion = hindu }
 	define_pop = { type = peasants	size = 6.535	culture = marathi_culture	religion = hindu }
 	define_pop = { type = peasants	size = 62.327	culture = konkani	religion = hindu }
-	define_pop = { type = clergy	size = 0.485	culture = konkani	religion = hindu }
 }
 bombay = {
-	define_pop = { type = nobles	size = 0.021	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.268	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.021	culture = konkani	religion = hindu }
+	define_pop = { type = clergy	size = 0.475	culture = konkani	religion = hindu }
 	define_pop = { type = burghers	size = 11.133	culture = konkani	religion = hindu }
 	define_pop = { type = burghers	size = 0.972	culture = konkani	religion = jain }
 	define_pop = { type = slaves	size = 0.969	culture = konkani	religion = hindu }
 	define_pop = { type = peasants	size = 34.905	culture = konkani	religion = hindu }
-	define_pop = { type = clergy	size = 0.207	culture = konkani	religion = hindu }
 }
 bassein = {
 	define_pop = { type = slaves	size = 0.124	culture = marathi_culture	religion = hindu }
@@ -69919,12 +69885,11 @@ rajapur = {
 	define_pop = { type = nobles	size = 0.085	culture = konkani	religion = hindu }
 }
 dabhol = {
-	define_pop = { type = nobles	size = 0.029	culture = dehlavi	religion = hindu }
-	define_pop = { type = clergy	size = 0.408	culture = dehlavi	religion = hindu }
+	define_pop = { type = nobles	size = 0.029	culture = konkani	religion = hindu }
+	define_pop = { type = clergy	size = 1.342	culture = konkani	religion = hindu }
 	define_pop = { type = burghers	size = 4.004	culture = konkani	religion = hindu }
 	define_pop = { type = slaves	size = 2.684	culture = konkani	religion = hindu }
 	define_pop = { type = peasants	size = 126.156	culture = konkani	religion = hindu }
-	define_pop = { type = clergy	size = 0.934	culture = konkani	religion = hindu }
 }
 sangamesvara = {
 	define_pop = { type = slaves	size = 0.157	culture = konkani	religion = hindu }

@@ -43,7 +43,7 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_accepted_culture = culture:gilak_culture } } add_accepted_culture = culture:gilak_culture grant_culture_bonus_advances = culture:gilak_culture }
 		if = { limit = { NOT = { has_tolerated_culture = culture:adhari_culture } NOT = { has_accepted_culture = culture:adhari_culture } } add_tolerated_culture = culture:adhari_culture }
 	}
-	# BHR (dehlavi 0.01%): A magahi (56.28% 3.126) | T maithili (32.15% 1.04) | 4.166 / 5.5
+	# BHR (dehlavi 0.0%): A magahi (56.28% 4.106) | T maithili (32.15% 1.356) | 5.462 / 7.0
 	c:BHR ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:magahi } } add_accepted_culture = culture:magahi grant_culture_bonus_advances = culture:magahi }
 		if = { limit = { NOT = { has_tolerated_culture = culture:maithili_culture } NOT = { has_accepted_culture = culture:maithili_culture } } add_tolerated_culture = culture:maithili_culture }
@@ -110,17 +110,17 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_accepted_culture = culture:kyrgyz_culture } } add_accepted_culture = culture:kyrgyz_culture grant_culture_bonus_advances = culture:kyrgyz_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:uzbek_culture } } add_accepted_culture = culture:uzbek_culture grant_culture_bonus_advances = culture:uzbek_culture }
 	}
-	# DEC (dehlavi 0.04%): A marathi (69.1% 3.574) | T konkani (8.63% 0.703) | 4.277 / 5.5
+	# DEC (dehlavi 0.01%): A marathi (69.1% 4.139) | T kannadiga (18.74% 1.538) | 5.677 / 7.0
 	c:DEC ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:marathi_culture } } add_accepted_culture = culture:marathi_culture grant_culture_bonus_advances = culture:marathi_culture }
-		if = { limit = { NOT = { has_tolerated_culture = culture:konkani } NOT = { has_accepted_culture = culture:konkani } } add_tolerated_culture = culture:konkani }
+		if = { limit = { NOT = { has_tolerated_culture = culture:kannadiga } NOT = { has_accepted_culture = culture:kannadiga } } add_tolerated_culture = culture:kannadiga }
 	}
 	# DIL (turkish 8.24%): A turkoman (2.56% 0.759) | T - | 0.759 / 1.0
 	c:DIL ?= {
 		if = { limit = { has_tolerated_culture = culture:kurdish_culture } remove_tolerated_culture = culture:kurdish_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:turkoman_culture } } add_accepted_culture = culture:turkoman_culture grant_culture_bonus_advances = culture:turkoman_culture }
 	}
-	# DLH (dehlavi 7.17%): A punjabi (28.24% 2.457), awadhi (18.99% 1.73), braji (8.72% 0.989), bhojpuri (12.67% 2.569) | T - | 7.745 / 8.0
+	# DLH (dehlavi 0.17%): A haryanvi (9.94% 1.594), punjabi (28.24% 3.316), awadhi (18.99% 3.25), braji (11.36% 3.134), bhojpuri (12.67% 3.171) | T - | 14.465 / 12.0
 	c:DLH ?= {
 		if = { limit = { has_tolerated_culture = culture:punjabi } remove_tolerated_culture = culture:punjabi }
 		if = { limit = { has_tolerated_culture = culture:braji } remove_tolerated_culture = culture:braji }
@@ -128,6 +128,7 @@ culture_lists_apply_start = {
 		if = { limit = { has_tolerated_culture = culture:awadhi } remove_tolerated_culture = culture:awadhi }
 		if = { limit = { has_tolerated_culture = culture:kannauji } remove_tolerated_culture = culture:kannauji }
 		if = { limit = { has_tolerated_culture = culture:mewati } remove_tolerated_culture = culture:mewati }
+		if = { limit = { NOT = { has_accepted_culture = culture:haryanvi_culture } } add_accepted_culture = culture:haryanvi_culture grant_culture_bonus_advances = culture:haryanvi_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:punjabi } } add_accepted_culture = culture:punjabi grant_culture_bonus_advances = culture:punjabi }
 		if = { limit = { NOT = { has_accepted_culture = culture:awadhi } } add_accepted_culture = culture:awadhi grant_culture_bonus_advances = culture:awadhi }
 		if = { limit = { NOT = { has_accepted_culture = culture:braji } } add_accepted_culture = culture:braji grant_culture_bonus_advances = culture:braji }
@@ -186,12 +187,12 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_accepted_culture = culture:svan_culture } } add_accepted_culture = culture:svan_culture grant_culture_bonus_advances = culture:svan_culture }
 		if = { limit = { NOT = { has_tolerated_culture = culture:armenian_culture } NOT = { has_accepted_culture = culture:armenian_culture } } add_tolerated_culture = culture:armenian_culture }
 	}
-	# GJR (dehlavi 0.08%): A gujarati (97.57% 3.367) | T bhil (2.14% 0.547) | 3.914 / 5.5
+	# GJR (dehlavi 0.03%): A gujarati (97.61% 4.142) | T bhil (2.14% 1.068) | 5.21 / 7.0
 	c:GJR ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:gujarati } } add_accepted_culture = culture:gujarati grant_culture_bonus_advances = culture:gujarati }
 		if = { limit = { NOT = { has_tolerated_culture = culture:bhil } NOT = { has_accepted_culture = culture:bhil } } add_tolerated_culture = culture:bhil }
 	}
-	# GRG (mongolian 19.44%): A - | T adhari (21.18% 1.43), semnani (11.12% 1.063) | 2.493 / 3.0
+	# GRG (mongolian 19.58%): A - | T adhari (21.33% 1.43), semnani (10.7% 1.056) | 2.486 / 3.0
 	c:GRG ?= {
 		if = { limit = { has_tolerated_culture = culture:turkmen_culture } remove_tolerated_culture = culture:turkmen_culture }
 		if = { limit = { has_tolerated_culture = culture:khorasani_culture } remove_tolerated_culture = culture:khorasani_culture }
@@ -235,7 +236,7 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_tolerated_culture = culture:armenian_culture } NOT = { has_accepted_culture = culture:armenian_culture } } add_tolerated_culture = culture:armenian_culture }
 		if = { limit = { NOT = { has_tolerated_culture = culture:oirat_culture } NOT = { has_accepted_culture = culture:oirat_culture } } add_tolerated_culture = culture:oirat_culture }
 	}
-	# IFR (dehlavi 0.0%): A punjabi (57.01% 2.897) | T afghan (37.88% 1.312) | 4.209 / 5.5
+	# IFR (dehlavi 0.0%): A punjabi (57.01% 3.382) | T afghan (37.88% 1.608) | 4.99 / 7.0
 	c:IFR ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:punjabi } } add_accepted_culture = culture:punjabi grant_culture_bonus_advances = culture:punjabi }
 		if = { limit = { NOT = { has_tolerated_culture = culture:afghan_culture } NOT = { has_accepted_culture = culture:afghan_culture } } add_tolerated_culture = culture:afghan_culture }
@@ -397,11 +398,10 @@ culture_lists_apply_start = {
 		if = { limit = { has_tolerated_culture = culture:brahui_culture } remove_tolerated_culture = culture:brahui_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:sindhi } } add_accepted_culture = culture:sindhi grant_culture_bonus_advances = culture:sindhi }
 	}
-	# MLW (dehlavi 0.02%): A malvi (40.37% 2.774) | T bundeli (14.73% 0.901), bhil (12.68% 0.776) | 4.451 / 5.5
+	# MLW (dehlavi 0.01%): A malvi (40.38% 4.06) | T marathi (15.1% 1.328) | 5.388 / 7.0
 	c:MLW ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:malvi } } add_accepted_culture = culture:malvi grant_culture_bonus_advances = culture:malvi }
-		if = { limit = { NOT = { has_tolerated_culture = culture:bundeli } NOT = { has_accepted_culture = culture:bundeli } } add_tolerated_culture = culture:bundeli }
-		if = { limit = { NOT = { has_tolerated_culture = culture:bhil } NOT = { has_accepted_culture = culture:bhil } } add_tolerated_culture = culture:bhil }
+		if = { limit = { NOT = { has_tolerated_culture = culture:marathi_culture } NOT = { has_accepted_culture = culture:marathi_culture } } add_tolerated_culture = culture:marathi_culture }
 	}
 	# MRV (tajik 72.52%): A oirat (20.0% 1.547) | T hui_muslim (7.48% 0.408) | 1.955 / 3.0
 	c:MRV ?= {
@@ -417,7 +417,10 @@ culture_lists_apply_start = {
 		if = { limit = { has_tolerated_culture = culture:baloch_culture } remove_tolerated_culture = culture:baloch_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:kalimi } } add_accepted_culture = culture:kalimi grant_culture_bonus_advances = culture:kalimi }
 	}
-	# MZN (mazanderani 100.0%): A - | T - | 0 / 3.0
+	# MZN (mazanderani 97.4%): A semnani (2.6% 0.15) | T - | 0.15 / 3.0
+	c:MZN ?= {
+		if = { limit = { NOT = { has_accepted_culture = culture:semnani_culture } } add_accepted_culture = culture:semnani_culture grant_culture_bonus_advances = culture:semnani_culture }
+	}
 	# NGD (mongolian 12.11%): A - | T afghan (85.39% 1.637) | 1.637 / 2.0
 	c:NGD ?= {
 		if = { limit = { NOT = { has_tolerated_culture = culture:afghan_culture } NOT = { has_accepted_culture = culture:afghan_culture } } add_tolerated_culture = culture:afghan_culture }

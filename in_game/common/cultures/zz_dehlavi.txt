@@ -1,0 +1,52 @@
+# Dehlavi is the sultanate's court class, not the Doab's villages (author,
+# 2026-12-01). Base makes one culture of Muhammad b. Tughluq's Persian-
+# writing amirs and the Hindu cultivators around Delhi. The pops generator
+# now leaves only the Muslim pops Dehlavi (tools/demography_fixes.py rule
+# 9; the rest become Haryanvi, Braji, Mewati and the hill cultures), and
+# the culture speaks its own dialect of Hindustani with Muslim names (base's
+# Hindustani list gave the sultan's amirs Hindu names). Persian is the court
+# language, set on the country; they spoke Hindavi and wrote Persian.
+# Base 1.4.9's block with the language changed.
+REPLACE:dehlavi = {
+	language = dehlavi_dialect	# base: hindustani_language; the dialect is in languages/zz_hindustani_dehlavi.txt
+	
+	color = map_dehlavi
+	
+	tags = { indian_gfx afrasian_gfx }
+
+	culture_groups = {
+		indian_group
+		indo_aryan_group
+	}
+
+	opinions = {
+		braji = positive
+		punjabi = positive
+		awadhi = positive
+		haryanvi_culture = kindred	# base: positive. The court's own vernacular was this country's speech
+		kannauji = positive
+	}
+	
+}
+
+# How the plain's peoples look on the court class (author, 2026-12-02). The
+# cost of accepting a culture falls with ITS opinion of the primary culture,
+# and base gives these three none of Dehlavi, though it now names only the
+# court. Punjabi, Awadhi and Braji are already positive in base.
+INJECT:haryanvi_culture = {
+	opinions = {
+		dehlavi = kindred
+	}
+}
+
+INJECT:bhojpuri_culture = {
+	opinions = {
+		dehlavi = positive
+	}
+}
+
+INJECT:kannauji = {
+	opinions = {
+		dehlavi = positive
+	}
+}

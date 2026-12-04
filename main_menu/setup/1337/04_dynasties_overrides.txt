@@ -50,4 +50,14 @@ dynasty_manager = {
 		name = { name = barlas_dynasty }
 		home = kish_shahrisabz
 	}
+	#Delhi's service families (author, 2026-12-01): the two courtiers had no
+	#dynasty, so the game named them after a province.
+	barani_dynasty = {
+		name = { name = barani_dynasty }
+		home = baran
+	}
+	ayaz_dynasty = {
+		name = { name = ayaz_dynasty }
+		home = delhi
+	}
 }

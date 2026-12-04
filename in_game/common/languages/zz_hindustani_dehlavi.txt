@@ -1,0 +1,87 @@
+# Base 1.4.9's Hindustani language with one dialect added, for the Dehlavi
+# culture (in_game/common/cultures/zz_dehlavi.txt). A dialect lives inside
+# its language, so the whole block is replaced; re-derive after a base patch.
+REPLACE:hindustani_language = { #In various forms incl Rekhta, Hindvi, Awadhi, etc
+	color = map_hindustani_language
+
+	family = indic_language_family
+	
+	male_names = {
+		Achalraj Achalraja Adhandev Adityadeva Ajmal Alsi name_amir Anangpal Anangpala Anupapala
+		Anuppal Apara_Gangeya Arjunpal Arjunpala Arjunavarman Bacchdev Bachraj Baghpal Baghpala
+		Bahadur-Singh Beejpal Beejpala Bhaadar Bhilpala Bhoj Bhoja Bhojavarman Bhopal Bhumpal
+		Bhumpala Birpal Birpala Bisaldeva Brahmadeva Brahmapala Brahmdevpal name_chand Devapala Devavarman Dhanga
+		Dhangadeva Dharmapala Dhaulshaya Dilipapala Dilippal Doth Draupad Draupada Dugarendra
+		Gambhir Ganapatideva Gandadeva Gangeya Ghatamdeva Gopal Gopala Govindachandra Govindapala Govindaraja Govindraj
+		Hamir Hammiravarman Harpal Harsa Harshapala Hirapal Hirapala Indrapal Indrapala Ishtpala
+		Jaganpal Jaganpala Jagatpal Jagatpala Jagdev Jagdeva Jaidas Jaipal Jaitugideva Jasapala
+		Jaspal Jatanpal Jatanpala Jayapala Jayasakti name_jayasimha Jayavarman Jhetpal Jhetpala Junpala
+		Kailaspal Kailaspala Kalkurna Kalyanachandra Kakhopal Kakhopala name_kamal Kanhad Kanvarpal
+		Kanvarpala Karnpal Keeratdeva Khadag Khetrapal Khetrapala Kiratpal Kiratpala Krishnray
+		Krsnapa Kumarapala name_kunwar Kunwarpal Ladahachandra Lakshmandeva Lokpala Madanapala Madanavarman Maharana Mahendrapal
+		Mahendrapala Mahipal Mahipala Mahipata Mahlakadeva Mandandeva Mangaldeva Margdeva Mihira name_nagapala Nagdeo Nannuka
+		Naravarman Narayanapala Narpal Nayapala Nihaal Nihalray Paramardideva Pavak Peepalraj Popatraj Pritampal Pritampala Prithipala
+		name_prithvi Prithvipal Prithviraj Prithviraja Prithvivarman Rahila Rajapala Rajyapala Ramabhadra Ramachandra
+		Rampal Rampala Rana Rangraj Rangraja Ratnapala Rijhpala Roshandeva Salivaahan Sallaksanavarman Saugandeva Shurapala
+		Sisupal Sisupala Sohanpal Somasi Someshvara Sonpal Sonpala Srichandra Subhatavarman Sukhinpal
+		Sukhinpala Sulakshanpal Sultanpal Sultanpala Surajpal Surajpala Traillokyachandra Tejapala
+		Tejpal Tolpal Trailokyavarman Trilochanpala Udayaditya Udaysangh Uddharandeva Vachhal Vakpati Vapyata Varshapala Varshpal
+		name_vasudev Vidurathpal Vidurathpala Vidyadhara Vigrahapala Vigraharaja Vihangpal Vijayapala Vijayasakti Vinayakapala Vindhyavarman
+		Viramdeva name_vira.name_varman Virsinghadeva Yasovarman
+		Hemu
+
+		#Muslim
+		Nusrat name_sayyid.name_khidr Daulat name_khidr name_khan Mubarrak_Shah Mohammed_Shah Aladdin_Alam_Shah
+		name_bahlul Saikander name_abraham Sher Islam_Shah Saadat Safdarjung Hyder Birjis_Qadra name_ali
+		Iqbal Alauddin Bhi name_malik name_narendra Bismillah Obaid Ghazi
+	}
+	female_names = {
+		Akal Anantadevi Damayanti Dattadevi Dehanagadevi Dhruvadevi Dhruvasvamini Hemavati
+		Kakanvati Kalayandevi Kanchuka Kanwar Karmavati Kumaradevi Lakshman Maharani Mahidevi Nattadevi
+		Prabhavati Prabhavatigupta Prasadhanadevi Puppadevi Rajamati Sanyukta Shrimitradevi
+
+		#Muslim: 
+		Raziyya Bahar Roshanara Fakhr-un-Nisa
+	}
+	dynasty_names = {
+		Lodi Katyuri Mana baghela_dynasty name_mir Parmar name_chand Khasiya Solanki Varma
+		bundela_dynasty tomara_dynasty Raghuvansi Parmari Karkare Newalkar
+	}
+	lowborn = {
+		name_ali Azad Bhutto Hussein name_jahan name_khan Lohia Musharif Nagar Nazimuddin
+		Ra'ana Sharma name_sinan name_singh name_sharif Viqar-ul-Mulk Thakur 
+	}
+
+	dialects = {
+		hindustani_language = { default = yes }
+		romani_dialect = { }
+		# Dehlavi: the speech of Delhi's Muslim court class (author, 2026-12-02).
+		# Amir Khusraw names it as a tongue of its own and says he answers in
+		# Hindavi; carried to Daulatabad in 1327 it became Dakhni. They spoke
+		# it and wrote Persian, and were named as Muslims were everywhere, so
+		# the dialect carries its own lists: base's Hindustani names are
+		# nearly all Hindu and gave the sultan's amirs names like Anangpal.
+		# Names are those of the sultanate's amirs, sultans and scholars.
+		dehlavi_dialect = {
+			male_names = {
+				name_muhammad name_mahmud name_ahmad name_ali name_hasan name_husayn name_firuz name_mubarak
+				name_jalal name_nizam name_qutb name_malik name_khizr name_bahlul name_tughluq name_masud name_nusrat name_amir
+				Umar Uthman Ibrahim Ismail Yusuf Sulayman Dawud Musa Isa Yahya Zakariya Ishaq Yaqub Harun Idris
+				Nasir Shams Ghiyas Shihab Rukn Muizz Imad Qiwam Sharaf Burhan Najm Zayn Badr Kamal Jamal Hamid Hisam Majd Fakhr Sayf Taj Ala
+				Bahram Zafar Sikandar Khusraw Kaiqubad Kayumars Jahangir Farid Fath Salar Minhaj Rashid Latif Karim Rahim Aziz Abd_Allah Abd_al_Rahman
+				Balban Aybak Iltutmish Tughril Kishlu Qutlugh Ulugh Arslan Aram Bughra Juna Tatar Tamar Sanjar Ikhtiyar Aytigin Kafur Yaqut Bashir Shahin
+			}
+			female_names = {
+				Raziyya Fatima Aisha Khadija Zaynab Maryam Ruqayya Safiyya Halima Rabia Zubayda Amina Sharifa Makhduma
+				Turkan Khunza Jahan Mah Nur Gul Bahar Khurshid Dilshad Zulaykha Shirin Bibi_Raji Bibi_Naila
+			}
+			dynasty_names = {
+				Khalji Tughluq Lodi Sayyid Sharqi Ilbari Qaraunah Afghan Suri Lohani Farmuli Sarwani Niyazi Kamboh
+				Shaykhzada Multani Lahori Badauni Kirmani Bukhari Tirmizi Sistani Khurasani Ghuri Gardezi Jilani Bilgrami Chishti Suhrawardi Kakori
+			}
+			lowborn = {
+				name_khan name_ali name_sharif Malik Shaykh Mir Khwaja Sayyid Beg Qazi Mulla Hajji
+			}
+		}
+	}
+}
