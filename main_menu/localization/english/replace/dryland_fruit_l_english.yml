@@ -1,7 +1,7 @@
 ﻿l_english:
 
  dates: "Dryland Fruit"
- dates_desc: "Dates, pistachios, almonds, raisins and dried apricots: the produce of orchards and palm groves in dry country. Unlike fresh fruit it keeps for months and travels far, so it fed caravans and oasis towns, and Basra sent its dates as far as India and China."
+ dates_desc: "Dates, pistachios, almonds and walnuts: the produce of palm groves and nut groves in dry country. Unlike fresh fruit it keeps for months and travels far, so it fed caravans and oasis towns, and Basra sent its dates as far as India and China."
  palm_grove: "Palm Grove"
  palm_grove_desc: "A belt of date palms worked by the villages around it. It takes many hands and yields little for each, but it feeds dry country that could grow nothing else."
  palm_grove_maintenance: "Palm Groves"
@@ -25,9 +25,9 @@
  MODIFIER_TYPE_DESC_local_dates_establishment_speed: "How quickly newly constructed [buildings|e] producing [ShowGoodsName('dates')] in this [location|e] reach full production."
  MODIFIER_TYPE_NAME_global_dates_establishment_speed: "$dates$ Establishment Speed"
  MODIFIER_TYPE_DESC_global_dates_establishment_speed: "How quickly newly constructed [buildings|e] producing [ShowGoodsName('dates')] in the entire [country|e] reach full production."
- dryland_orchard: "Orchards and Nut Groves"
- dryland_orchard_desc: "Walled gardens of vines, apricots, almonds and pistachios on the edge of the sown land. Their harvest is dried and sold far away."
- dryland_orchard_maintenance: "Orchards and Nut Groves"
+ dryland_orchard: "Nut Groves"
+ dryland_orchard_desc: "Pistachios, almonds and walnuts grown on dry hillsides and along the water channels. The nuts keep for a year and are carried to every market."
+ dryland_orchard_maintenance: "Nut Groves"
  mulberry_grove: "Mulberry Grove"
  mulberry_grove_desc: "Mulberry trees grown for their leaves, which feed the silkworms that village households raise each spring."
  mulberry_grove_maintenance: "Mulberry Groves"
@@ -40,3 +40,6 @@
  saffron: "Saffron and Rose-water"
  dates_winery_maintenance: "Date Wineries"
  dates_liquor_guild_maintenance: "Date Distilleries"
+ fruit_garden: "Gardens and Vineyards"
+ fruit_garden_desc: "Walled gardens of vines, melons, apples, pears and pomegranates around a town, watered from its channels. Their fruit is eaten fresh in the district."
+ fruit_garden_maintenance: "Gardens and Vineyards"

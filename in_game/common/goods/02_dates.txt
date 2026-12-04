@@ -1,5 +1,6 @@
 # Dryland Fruit (author, 2026-11-30). The mod's first wholly new good.
-# Dates, pistachios, almonds, raisins and dried apricots: Persian khushkbar.
+# Dates and nuts, and at most figs (author, 2026-12-01: NOT the fresh
+# orchards of the cold plateau, which stay fruit).
 # Base's "fruit" is fresh produce (price 1, costly to carry, food 4). This is
 # the opposite: it keeps, it travels, and by weight it feeds like grain. One
 # good on purpose (author): dates and nuts do the same job.
@@ -41,7 +42,7 @@ dates = {
 	climate_demand_modifier = {
 		arid = 1.5
 		hot_semi_arid = 1.25
-		cold_arid = 1.25
+		cold_arid = 1.25		# author, 2026-12-01: the cold plateau wants BOTH this and fresh fruit
 		cold_semi_arid = 1.25
 		mediterranean = 0.75
 		subtropical = 0.5

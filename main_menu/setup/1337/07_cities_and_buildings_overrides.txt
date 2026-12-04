@@ -1000,24 +1000,24 @@ building_manager = {
 	dryland_orchard = { tag = SLD level = 1 location = samangan }	# grapes, figs, peaches and pistachios, p. 153; 15k people
 	dryland_orchard = { tag = SFR level = 1 location = esfarayen }	# grapes, fruit, walnut trees, p. 148; 34k people
 	dryland_orchard = { tag = INJ level = 1 location = kavar }	# very excellent almonds, p. 117; 18k people
-	dryland_orchard = { tag = SHB level = 2 location = neyriz }	# raisins are abundant, p. 138; 49k people
-	dryland_orchard = { tag = CHB level = 2 location = tufarqan }	# grapes beyond compare (Dih Khwaraqan), p. 88; 69k people
-	dryland_orchard = { tag = CHB level = 1 location = urmia }	# grapes of most excellent quality, p. 87; 52k people
-	dryland_orchard = { tag = CHB level = 1 location = khoy }	# grapes and pears found nowhere else, pp. 86-87; 52k people
-	dryland_orchard = { tag = CHB level = 1 location = khameneh }	# many gardens, fruit plentiful (Tasuj), p. 83; 59k people
+	fruit_garden = { tag = SHB level = 2 location = neyriz }	# raisins are abundant, p. 138; 49k people
+	fruit_garden = { tag = CHB level = 2 location = tufarqan }	# grapes beyond compare (Dih Khwaraqan), p. 88; 69k people
+	fruit_garden = { tag = CHB level = 1 location = urmia }	# grapes of most excellent quality, p. 87; 52k people
+	fruit_garden = { tag = CHB level = 1 location = khoy }	# grapes and pears found nowhere else, pp. 86-87; 52k people
+	fruit_garden = { tag = CHB level = 1 location = khameneh }	# many gardens, fruit plentiful (Tasuj), p. 83; 59k people
 	dryland_orchard = { tag = CHB level = 1 location = barda }	# filberts and chestnuts celebrated, p. 93; 26k people
-	dryland_orchard = { tag = ZRQ level = 1 location = mayyafariqin }	# much fruit, p. 105; 27k people
-	dryland_orchard = { tag = KRT level = 1 location = bakharz }	# grapes and the long melon famous through Khurasan, p. 151; 9k people
-	dryland_orchard = { tag = JKR level = 1 location = tus }	# grapes and figs abundant and sweet, p. 149; 47k people
-	dryland_orchard = { tag = KRT level = 2 location = herat }	# Fakhri grapes and excellent melons, p. 150; 75k people
-	dryland_orchard = { tag = KRT level = 1 location = shindand }	# grapes, pomegranates and other fruits (Isfizar), p. 151; 30k people
-	dryland_orchard = { tag = MRV level = 1 location = merv }	# dried melons exported to many lands, p. 154; 42k people
-	dryland_orchard = { tag = INJ level = 1 location = istakhr }	# excellent grapes, the sweet apple, p. 120; 11k people
-	dryland_orchard = { tag = INJ level = 1 location = nurabad }	# all kinds of fruit (Nawbanjan), p. 128; 14k people
-	dryland_orchard = { tag = INJ level = 1 location = qala_safid }	# the valley of Shi'b Bavvan, full of fruit trees, p. 128; 19k people
-	dryland_orchard = { tag = HZP level = 1 location = lordegan }	# fine crops of grapes, p. 74; 37k people
-	dryland_orchard = { tag = GRG level = 1 location = shamiram }	# the fruit of Sultaniyya comes from the Tarums, p. 69; 22k people
-	dryland_orchard = { tag = GRG level = 1 location = damavand }	# the Abbasi apple, made into syrup, p. 158; 20k people
+	fruit_garden = { tag = ZRQ level = 1 location = mayyafariqin }	# much fruit, p. 105; 27k people
+	fruit_garden = { tag = KRT level = 1 location = bakharz }	# grapes and the long melon famous through Khurasan, p. 151; 9k people
+	fruit_garden = { tag = JKR level = 1 location = tus }	# grapes and figs abundant and sweet, p. 149; 47k people
+	fruit_garden = { tag = KRT level = 2 location = herat }	# Fakhri grapes and excellent melons, p. 150; 75k people
+	fruit_garden = { tag = KRT level = 1 location = shindand }	# grapes, pomegranates and other fruits (Isfizar), p. 151; 30k people
+	fruit_garden = { tag = MRV level = 1 location = merv }	# dried melons exported to many lands, p. 154; 42k people
+	fruit_garden = { tag = INJ level = 1 location = istakhr }	# excellent grapes, the sweet apple, p. 120; 11k people
+	fruit_garden = { tag = INJ level = 1 location = nurabad }	# all kinds of fruit (Nawbanjan), p. 128; 14k people
+	fruit_garden = { tag = INJ level = 1 location = qala_safid }	# the valley of Shi'b Bavvan, full of fruit trees, p. 128; 19k people
+	fruit_garden = { tag = HZP level = 1 location = lordegan }	# fine crops of grapes, p. 74; 37k people
+	fruit_garden = { tag = GRG level = 1 location = shamiram }	# the fruit of Sultaniyya comes from the Tarums, p. 69; 22k people
+	fruit_garden = { tag = GRG level = 1 location = damavand }	# the Abbasi apple, made into syrup, p. 158; 20k people
 
 	## ---Ulus Chaghatay: the four carved tümens --------------------------
 	## Every army-type horde in base's 07_cities_and_buildings.txt has a

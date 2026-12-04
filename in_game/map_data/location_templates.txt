@@ -6247,14 +6247,14 @@ kusk_kohneh = { topography = plateau vegetation = qanat_farmland climate = medit
 qala_kohistan = { topography = mountains vegetation = qanat_farmland climate = continental religion = sunni culture = mongolian_culture raw_material = beeswax}
 qala_naw = { topography = hills vegetation = qanat_farmland climate = mediterranean religion = sunni culture = tajik_culture raw_material = livestock}
 qasr_ahnaf = { topography = hills vegetation = qanat_farmland climate = mediterranean religion = sunni culture = tajik_culture raw_material = wool}
-balkh = { topography = flatland vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = dates}
+balkh = { topography = flatland vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = fruit}
 aqca = { topography = flatland vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = cotton}
 boyena_qara = { topography = hills vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = livestock}
 khamyab = { topography = flatland vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = cotton}
 khulm = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = tajik_culture raw_material = camels}
 mazar_i_sharif = { topography = hills vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = wool}
 samangan = { topography = mountains vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = tajik_culture raw_material = wheat}
-zadian = { topography = flatland vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = dates}
+zadian = { topography = flatland vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = fruit}
 bamyan = { topography = mountains vegetation = sparse climate = cold_arid religion = sunni culture = mongolian_culture raw_material = iron}
 andarab = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = wheat}
 bagram = { modifier = panjshir_valley_silver_mines_base topography = mountains vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = silver}
@@ -6270,7 +6270,7 @@ awbeh = { topography = mountains vegetation = sparse climate = hot_semi_arid rel
 chishti_sarif = { topography = mountains vegetation = sparse climate = continental religion = sunni culture = mongolian_culture raw_material = marble}
 firozkoh = { topography = mountains vegetation = sparse climate = cold_arid religion = sunni culture = mongolian_culture raw_material = lead}
 karokh = { topography = plateau vegetation = sparse climate = hot_semi_arid religion = sunni culture = tajik_culture raw_material = copper}
-pushang = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = dates}
+pushang = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = fruit}
 tulak = { topography = mountains vegetation = sparse climate = hot_semi_arid religion = sunni culture = mongolian_culture raw_material = tin}
 paropamisus_mountains7 = { topography = mountain_wasteland vegetation = sparse climate = continental}
 kunduz = { topography = flatland vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = iron}
@@ -6286,10 +6286,10 @@ dawlat_abad = { topography = hills vegetation = qanat_farmland climate = cold_ar
 qaisar = { topography = hills vegetation = qanat_farmland climate = mediterranean religion = sunni culture = tajik_culture raw_material = livestock}
 sangcharak = { topography = mountains vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = wool}
 sar_pol = { topography = hills vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = legumes}
-sheberghan = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = dates}
+sheberghan = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = fruit}
 paropamisus_mountains1 = { topography = mountain_wasteland vegetation = sparse climate = continental}
 merv = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = tajik_culture raw_material = wheat}
-barkdiz = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = dates}
+barkdiz = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = fruit}
 pandjih = { topography = flatland vegetation = sparse climate = cold_semi_arid religion = sunni culture = tajik_culture raw_material = wheat}
 karakum_desert3 = { topography = dune_wasteland vegetation = desert climate = cold_arid}
 karakum_desert4 = { topography = dune_wasteland vegetation = desert climate = cold_semi_arid}
@@ -6305,7 +6305,7 @@ aral_sea = { topography = lakes climate = cold_arid}
 khiva = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = nogai raw_material = legumes}
 darganata = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = cotton}
 hazarasp = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = clay}
-urgench = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = nogai raw_material = dates}
+urgench = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = nogai raw_material = fruit}
 kyat_kala = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = nogai raw_material = cotton}
 nyzvar = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = nogai raw_material = wheat}
 vezir = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = nogai raw_material = livestock}
@@ -6354,9 +6354,9 @@ arslanbob = { topography = hills vegetation = woods climate = cold_arid religion
 gulcha = { topography = mountains vegetation = farmland climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = livestock}
 jalalabad_fergana = { topography = hills vegetation = farmland climate = cold_arid religion = sunni culture = khorezmian_culture raw_material = fur}
 uzkand = { topography = mountains vegetation = woods climate = continental religion = sunni culture = khorezmian_culture raw_material = lumber}
-bukhara = { topography = flatland vegetation = farmland climate = cold_semi_arid religion = sunni culture = khorezmian_culture raw_material = dates}
+bukhara = { topography = flatland vegetation = farmland climate = cold_semi_arid religion = sunni culture = khorezmian_culture raw_material = fruit}
 chiroqchi = { topography = flatland vegetation = farmland climate = mediterranean religion = sunni culture = khorezmian_culture raw_material = legumes}
-firabr = { topography = flatland vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = khorezmian_culture raw_material = dates}
+firabr = { topography = flatland vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = khorezmian_culture raw_material = fruit}
 kish_shahrisabz = { topography = mountains vegetation = farmland climate = mediterranean religion = sunni culture = khorezmian_culture raw_material = tin}
 koson = { topography = flatland vegetation = seasonal_irrigated climate = mediterranean religion = sunni culture = khorezmian_culture raw_material = horses}
 muborak = { topography = flatland vegetation = farmland climate = cold_semi_arid religion = sunni culture = khorezmian_culture raw_material = livestock}
@@ -6454,14 +6454,14 @@ karmakshi = { topography = flatland vegetation = sparse climate = cold_arid reli
 qamystybas_lake = { topography = lakes climate = cold_arid}
 bojnord = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wool}
 khabushan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = livestock}
-quchan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = dates}
+quchan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fruit}
 raz = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = livestock}
 samalqan = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = stone}
 shirvan_iran = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = legumes}
 esfarayen = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = livestock}
 agh_qala = { topography = plateau vegetation = desert climate = cold_semi_arid religion = shia culture = farsi_culture raw_material = fiber_crops}
 azadvar = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = camels}
-bam_esfarayen = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = dates}
+bam_esfarayen = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fruit}
 jajarm = { topography = hills vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wool}
 meshkan_khorasan = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wool}
 shoqan = { topography = plateau vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = salt}
@@ -6474,11 +6474,11 @@ maraveh = { topography = flatland vegetation = grasslands climate = cold_arid re
 sarlawuk = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = turkmen_culture raw_material = wool}
 small_balkhan = { topography = dune_wasteland vegetation = desert climate = cold_arid}
 konjikala = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = turkmen_culture raw_material = wheat}
-anew = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = dates}
+anew = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = fruit}
 dargaz = { topography = mountains vegetation = qanat_farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = livestock}
-durun = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = dates}
+durun = { topography = flatland vegetation = qanat_farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = fruit}
 karakum_desert2 = { topography = dune_wasteland vegetation = desert climate = cold_arid}
-mashhad = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = dates}
+mashhad = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fruit}
 farhadgerd = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wheat}
 mazdaran = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = copper}
 radkan = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wheat}
@@ -6489,12 +6489,12 @@ kadkan = { topography = mountains vegetation = sparse climate = cold_semi_arid r
 pivehzhan = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fiber_crops}
 khorasan_mountains1 = { topography = mountain_wasteland vegetation = sparse climate = cold_semi_arid}
 khorasan_mountains2 = { topography = mountain_wasteland vegetation = sparse climate = cold_semi_arid}
-sabzevar = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = farsi_culture raw_material = dates}
+sabzevar = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = farsi_culture raw_material = fruit}
 beyarjomand = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = beeswax}
 farumad = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 haresabad = { topography = hills vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 kharturan = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = camels}
-meyami = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+meyami = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 tejend = { topography = flatland vegetation = farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = wheat}
 abiward = { topography = hills vegetation = farmland climate = cold_arid religion = sunni culture = turkmen_culture raw_material = legumes}
 kalat_nader = { topography = hills vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = turkmen_culture raw_material = livestock}
@@ -6502,7 +6502,7 @@ sarakhs = { topography = flatland vegetation = grasslands climate = cold_semi_ar
 torbat_e_jam = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = silk}
 bakharz = { topography = mountains vegetation = desert climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = livestock}
 fariman = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = wool}
-mashhad_rizeh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = dates}
+mashhad_rizeh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = fruit}
 salehabad = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = turkmen_culture raw_material = beeswax}
 tamdy = { topography = flatland vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = wheat}
 akkesene = { topography = flatland vegetation = grasslands climate = cold_arid religion = sunni culture = uzbek_culture raw_material = livestock}
@@ -6662,7 +6662,7 @@ bekarlar = { topography = plateau vegetation = sparse climate = cold_semi_arid r
 bor_tur = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = turkish_culture raw_material = saltpeter}
 melendiz_mountains = { topography = mountain_wasteland vegetation = sparse climate = continental}
 sivas = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = silk}
-darende = { topography = mountains vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = dates}
+darende = { topography = mountains vegetation = woods climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = fruit}
 dasmenda = { topography = plateau vegetation = woods climate = continental religion = miaphysite culture = armenian_culture raw_material = horses}
 deliktash = { topography = hills vegetation = woods climate = continental religion = miaphysite culture = armenian_culture raw_material = livestock}
 gemerek = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = wool}
@@ -6764,7 +6764,7 @@ anamur = { topography = hills vegetation = forest climate = mediterranean religi
 ermenek = { topography = mountains vegetation = forest climate = mediterranean religion = orthodox culture = greek_culture raw_material = stone}
 mut = { topography = plateau vegetation = woods climate = mediterranean religion = orthodox culture = greek_culture raw_material = cotton}
 west_taurus_2 = { topography = mountain_wasteland vegetation = woods climate = continental}
-malatya = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = turkish_culture raw_material = dates}
+malatya = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = turkish_culture raw_material = fruit}
 besni = { topography = hills vegetation = woods climate = mediterranean religion = miaphysite culture = armenian_culture raw_material = lumber}
 gerger = { topography = mountains vegetation = woods climate = continental religion = miaphysite culture = armenian_culture raw_material = lumber}
 kahta = { topography = hills vegetation = grasslands climate = mediterranean religion = sunni culture = kurdish_culture raw_material = livestock}
@@ -7147,7 +7147,7 @@ sidon = { topography = hills vegetation = woods climate = mediterranean religion
 tripoli_syria = { topography = hills vegetation = forest climate = mediterranean religion = miaphysite culture = syriac_culture raw_material = fish natural_harbor_suitability = 0.25}
 lebanon_mountains = { topography = mountain_wasteland vegetation = forest climate = continental}
 damascus = { modifier = damascus_base topography = hills vegetation = farmland climate = mediterranean religion = sunni culture = levantine_culture raw_material = olives}
-burraq = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = levantine_culture raw_material = dates}
+burraq = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = levantine_culture raw_material = fruit}
 jayrud = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = levantine_culture raw_material = beeswax}
 nabek = { topography = hills vegetation = sparse climate = cold_arid religion = miaphysite culture = syriac_culture raw_material = salt}
 qutayfah = { topography = plateau vegetation = sparse climate = cold_arid religion = sunni culture = levantine_culture raw_material = wool}
@@ -7165,7 +7165,7 @@ sughar = { topography = flatland vegetation = sparse climate = cold_semi_arid re
 tadmur = { topography = flatland vegetation = desert climate = cold_arid religion = sunni culture = levantine_culture raw_material = iron}
 arak = { topography = flatland vegetation = desert climate = arid religion = sunni culture = levantine_culture raw_material = legumes}
 huwwarin = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = levantine_culture raw_material = horses}
-qaryatayn = { topography = plateau vegetation = desert climate = cold_arid religion = sunni culture = levantine_culture raw_material = dates}
+qaryatayn = { topography = plateau vegetation = desert climate = cold_arid religion = sunni culture = levantine_culture raw_material = fruit}
 cape_al_hikmah = { topography = inland_sea climate = arid}
 arabs_gulf = { topography = inland_sea climate = mediterranean}
 rosetta_mouth = { topography = inland_sea climate = arid}
@@ -7316,20 +7316,20 @@ badr_hunayn = { topography = hills vegetation = desert climate = arid religion =
 yanbu_an_nakhil = { topography = flatland vegetation = desert climate = arid religion = sunni culture = hijazi_culture raw_material = dates}
 afif = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 al_baharah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = wheat}
-al_ghrabah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+al_ghrabah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 al_laghfiyyah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
-ramah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+ramah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 al_hisu = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 al_aythamah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 an_nuhaytiyyah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 an_nuqrah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = goods_gold}
 bilghah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
-dawbah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+dawbah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 ar_rayn = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 al_mardamah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
 al_maslum = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 al_quway = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
-halaban = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+halaban = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 rawdat_al_ard = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 al_hajr = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 diriyah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = wheat}
@@ -7345,7 +7345,7 @@ ar_rakbah2 = { topography = dune_wasteland vegetation = desert climate = arid}
 buraydah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 al_mithnab = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
 an_nibaj = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
-tanumah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+tanumah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 unaizah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = salt}
 uyun_al_jiwa = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 tanumah_mashdhubah_corridor = { topography = plateau vegetation = desert climate = arid}
@@ -7373,10 +7373,10 @@ ash_shuara = { topography = plateau vegetation = desert climate = arid religion 
 miskah = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = wheat}
 nifi = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = fiber_crops}
 al_yamamah = { topography = flatland vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
-ad_dilam = { topography = hills vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+ad_dilam = { topography = hills vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 al_majazah = { topography = flatland vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 naam = { topography = hills vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
-saqra = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = camels}
+saqra = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = horses}
 al_burud = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = wheat}
 al_maghib = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = dates}
 asila_arabia = { topography = plateau vegetation = desert climate = arid religion = sunni culture = najdi_culture raw_material = livestock}
@@ -7496,8 +7496,8 @@ rijal_almaa = { topography = mountains vegetation = grasslands climate = arid re
 al_hirda = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = yemeni_culture raw_material = wheat natural_harbor_suitability = 0.1}
 hajjah = { topography = mountains vegetation = farmland climate = subtropical religion = shia culture = yemeni_culture raw_material = livestock}
 harad_asir = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = yemeni_culture raw_material = cotton natural_harbor_suitability = 0.1}
-khamir = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = dates}
-shaharah = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = dates}
+khamir = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = fruit}
+shaharah = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = fruit}
 haraz_mountains1 = { topography = mountain_wasteland vegetation = sparse climate = cold_arid}
 jazan = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = yemeni_culture raw_material = fish natural_harbor_suitability = 0.25}
 al_haqu = { topography = hills vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = dates}
@@ -7519,8 +7519,8 @@ huth = { topography = hills vegetation = grasslands climate = cold_arid religion
 main = { topography = hills vegetation = sparse climate = arid religion = shia culture = yemeni_culture raw_material = fiber_crops}
 najran = { topography = hills vegetation = seasonal_irrigated climate = arid religion = shia culture = yemeni_culture raw_material = fiber_crops}
 sadah = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = iron}
-suq_al_ghinan = { topography = hills vegetation = sparse climate = cold_arid religion = shia culture = yemeni_culture raw_material = dates}
-thula = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = dates}
+suq_al_ghinan = { topography = hills vegetation = sparse climate = cold_arid religion = shia culture = yemeni_culture raw_material = fruit}
+thula = { topography = mountains vegetation = grasslands climate = cold_arid religion = shia culture = yemeni_culture raw_material = fruit}
 haraz_mountains2 = { topography = mountain_wasteland vegetation = sparse climate = cold_arid}
 tathlith = { topography = plateau vegetation = desert climate = arid religion = shia culture = yemeni_culture raw_material = goods_gold}
 al_amwah = { topography = plateau vegetation = desert climate = arid religion = shia culture = yemeni_culture raw_material = wheat}
@@ -7547,7 +7547,7 @@ hajar = { topography = hills vegetation = seasonal_irrigated climate = arid reli
 ahwar = { topography = flatland vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = incense natural_harbor_suitability = 0.1}
 al_qara = { topography = mountains vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = dates}
 jurrah = { topography = hills vegetation = desert climate = arid religion = sunni culture = yemeni_culture raw_material = wheat}
-lawdar = { topography = plateau vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = camels}
+lawdar = { topography = plateau vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = horses}
 shuqra = { topography = hills vegetation = sparse climate = arid religion = sunni culture = yemeni_culture raw_material = fish natural_harbor_suitability = 0.1}
 shibam = { topography = hills vegetation = seasonal_irrigated climate = arid religion = sunni culture = hadhrami_culture raw_material = dates}
 al_khuraybah = { topography = hills vegetation = seasonal_irrigated climate = arid religion = sunni culture = hadhrami_culture raw_material = dates}
@@ -7706,8 +7706,8 @@ maku = { topography = hills vegetation = sparse climate = cold_semi_arid religio
 hadishahr = { topography = plateau vegetation = sparse climate = cold_semi_arid religion = sunni culture = azeri_culture raw_material = legumes}
 marand = { topography = hills vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = azeri_culture raw_material = livestock}
 nazok_olya = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = azeri_culture raw_material = wheat}
-qarahziaoddin = { topography = hills vegetation = sparse climate = cold_semi_arid religion = sunni culture = azeri_culture raw_material = dates}
-siah_cheshmeh = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = dates}
+qarahziaoddin = { topography = hills vegetation = sparse climate = cold_semi_arid religion = sunni culture = azeri_culture raw_material = fruit}
+siah_cheshmeh = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = miaphysite culture = armenian_culture raw_material = fruit}
 east_taurus_6 = { topography = mountain_wasteland vegetation = sparse climate = arctic}
 miyaneh = { topography = hills vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = cotton}
 aghkand = { topography = hills vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = wheat}
@@ -7801,8 +7801,8 @@ abarkuh = { topography = plateau vegetation = qanat_farmland climate = cold_semi
 abadeh = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = legumes}
 bavanat = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dyes}
 dehshir = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = marble}
-eqlid = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
-marvast = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+eqlid = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
+marvast = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 dasht_khara1 = { topography = dune_wasteland vegetation = desert climate = cold_semi_arid}
 dasht_khara2 = { topography = plateau vegetation = desert climate = cold_semi_arid}
 behbahan = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = shia culture = lur_culture raw_material = wool}
@@ -7835,7 +7835,7 @@ meshkan = { topography = mountains vegetation = seasonal_irrigated climate = col
 shahr_e_babak = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = copper}
 istakhr = { topography = mountains vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = iron}
 aspas = { topography = hills vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
-beyza = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+beyza = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 qaryat_al_bidh = { topography = mountains vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = copper}
 saadatshahr = { topography = hills vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
 shahr_meyan = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
@@ -7868,7 +7868,7 @@ bandar_rig = { topography = flatland vegetation = desert climate = hot_semi_arid
 basht = { topography = mountains vegetation = woods climate = hot_semi_arid religion = shia culture = lur_culture raw_material = beeswax}
 jannaba = { topography = flatland vegetation = desert climate = hot_semi_arid religion = sunni culture = farsi_culture raw_material = pearls natural_harbor_suitability = 0.2 modifier = gulf_pearl_banks_base}
 nurabad = { topography = hills vegetation = seasonal_irrigated climate = hot_semi_arid religion = shia culture = lur_culture raw_material = wool}
-shiraz = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+shiraz = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 abadeh_tashk = { topography = hills vegetation = sparse climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 kherameh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
 neyriz = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = iron}
@@ -7882,11 +7882,11 @@ ahel = { topography = hills vegetation = seasonal_irrigated climate = arid relig
 asir = { topography = hills vegetation = seasonal_irrigated climate = arid religion = sunni culture = farsi_culture raw_material = dyes}
 bastak = { topography = mountains vegetation = seasonal_irrigated climate = arid religion = sunni culture = achomi_culture raw_material = livestock}
 kish = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = farsi_culture raw_material = pearls natural_harbor_suitability = 0.4 modifier = gulf_pearl_banks_base}
-ardestan = { topography = hills vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = dates}
+ardestan = { topography = hills vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = fruit}
 anarak = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = copper}
 aqda = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dyes}
 nain = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = silver}
-natanz = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = dates}
+natanz = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = fruit}
 zavareh = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = beeswax}
 golpayegan = { topography = hills vegetation = sparse climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 delijan = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
@@ -7898,7 +7898,7 @@ hamadan = { topography = plateau vegetation = seasonal_irrigated climate = hot_s
 karaj_abi_dulaf = { topography = hills vegetation = seasonal_irrigated climate = hot_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
 khondab = { topography = plateau vegetation = seasonal_irrigated climate = hot_semi_arid religion = sunni culture = farsi_culture raw_material = cotton}
 kurijan = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = wool}
-qorveh_darjazin = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = dates}
+qorveh_darjazin = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = fruit}
 saruk = { topography = plateau vegetation = seasonal_irrigated climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 tafresh = { topography = mountains vegetation = sparse climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 zagros_mountains7 = { topography = mountain_wasteland vegetation = desert climate = cold_arid}
@@ -7911,12 +7911,12 @@ tudeshk = { topography = plateau vegetation = seasonal_irrigated climate = cold_
 zagros_mountains13 = { topography = mountain_wasteland vegetation = sparse climate = cold_arid}
 zagros_mountains14 = { topography = mountain_wasteland vegetation = sparse climate = cold_arid}
 qazvin = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
-abhar = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = dates}
+abhar = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = fruit}
 avaj = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = adhari_culture raw_material = livestock}
 qeydar = { topography = plateau vegetation = grasslands climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = fiber_crops}
 sagzabad = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 savojbolagh = { topography = plateau vegetation = qanat_farmland climate = mediterranean religion = sunni culture = farsi_culture raw_material = fruit}
-takestan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = dates}
+takestan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = adhari_culture raw_material = fruit}
 zagros_mountains6 = { topography = mountain_wasteland vegetation = sparse climate = cold_arid}
 qom = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = farsi_culture raw_material = saffron}
 aveh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = salt}
@@ -7931,20 +7931,20 @@ zagros_mountains8 = { topography = mountain_wasteland vegetation = desert climat
 qumisha = { topography = hills vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = livestock}
 fereydunshahr = { topography = mountains vegetation = grasslands climate = continental religion = sunni culture = farsi_culture raw_material = livestock}
 karkevand = { topography = hills vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = cotton}
-ramsheh = { topography = plateau vegetation = desert climate = cold_arid religion = sunni culture = farsi_culture raw_material = dates}
+ramsheh = { topography = plateau vegetation = desert climate = cold_arid religion = sunni culture = farsi_culture raw_material = fruit}
 sohrfiruzan = { topography = plateau vegetation = desert climate = cold_arid religion = sunni culture = farsi_culture raw_material = cotton}
 yangabad = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = farsi_culture raw_material = wool}
 yazdikhwast = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wild_game}
 rey = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
 damavand = { topography = mountains vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = beeswax}
 eyvanekey = { topography = plateau vegetation = farmland climate = cold_semi_arid religion = shia culture = semnani_culture raw_material = rice}
-karaj = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+karaj = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 khwar = { topography = plateau vegetation = desert climate = cold_semi_arid religion = shia culture = semnani_culture raw_material = cotton}
 rahimabad = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 razeqan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wheat}
 varamin = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = cotton}
 yazd = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = zoroastrian culture = farsi_culture raw_material = silk}
-ardakan = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+ardakan = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 meybod = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = clay}
 nadushan = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = legumes}
 saryazd = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = lead}
@@ -7976,7 +7976,7 @@ kahnuj = { topography = flatland vegetation = desert climate = arid religion = s
 mardehek = { topography = hills vegetation = desert climate = arid religion = sunni culture = farsi_culture raw_material = wool}
 qaleh_ganj = { topography = flatland vegetation = desert climate = arid religion = sunni culture = baloch_culture raw_material = clay}
 shahabad_kerman = { topography = flatland vegetation = desert climate = arid religion = sunni culture = baloch_culture raw_material = dates}
-kerman = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = zoroastrian culture = farsi_culture raw_material = dates}
+kerman = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = zoroastrian culture = farsi_culture raw_material = fruit}
 ghobeyra = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 mahan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = camels}
 shahdad = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
@@ -7993,7 +7993,7 @@ senderk = { topography = hills vegetation = desert climate = arid religion = sun
 sirik = { topography = flatland vegetation = desert climate = arid religion = sunni culture = farsi_culture raw_material = fish natural_harbor_suitability = 0.3}
 rafsanjan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 anar = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = legumes}
-baghin = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+baghin = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 bahreman = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = salt}
 bardsir = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fiber_crops}
 dehaj = { topography = hills vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
@@ -8101,7 +8101,7 @@ lahijan = { topography = wetlands vegetation = seasonal_irrigated climate = medi
 langarud = { topography = wetlands vegetation = seasonal_irrigated climate = mediterranean religion = shia culture = gilak_culture raw_material = silk}
 gorgan = { topography = flatland vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = turkmen_culture raw_material = cotton}
 aliabad_katul = { topography = mountains vegetation = forest climate = cold_arid religion = shia culture = khorasani_culture raw_material = lumber}
-astarabad = { topography = flatland vegetation = forest climate = cold_arid religion = shia culture = mazanderani_culture raw_material = dates}
+astarabad = { topography = flatland vegetation = forest climate = cold_arid religion = shia culture = mazanderani_culture raw_material = fruit}
 etrek = { topography = flatland vegetation = sparse climate = cold_arid religion = sunni culture = turkmen_culture raw_material = livestock}
 incheh_borun = { topography = flatland vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = turkmen_culture raw_material = wheat}
 minudasht = { topography = mountains vegetation = forest climate = cold_arid religion = shia culture = khorasani_culture raw_material = lumber}
@@ -8133,7 +8133,7 @@ birjand = { topography = hills vegetation = qanat_farmland climate = hot_semi_ar
 deyhuk = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
 khusf = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 khvor = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = beeswax}
-mazhan = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+mazhan = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 nayband = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 qala_zari = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wild_game}
 dasht_lut3 = { topography = dune_wasteland vegetation = desert climate = cold_semi_arid}
@@ -8144,7 +8144,7 @@ roshtkhar = { topography = plateau vegetation = qanat_farmland climate = cold_se
 salameh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = wool}
 zaveh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = shia culture = khorasani_culture raw_material = silk}
 qaen = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = saffron modifier = qaen_saffron_base}
-abiz = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+abiz = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 khargerd = { topography = plateau vegetation = desert climate = cold_semi_arid religion = sunni culture = afghan_culture raw_material = silk}
 shahrakht = { topography = plateau vegetation = desert climate = hot_semi_arid religion = sunni culture = farsi_culture raw_material = camels}
 tabas_al_unnab = { topography = hills vegetation = qanat_farmland climate = hot_semi_arid religion = sunni culture = farsi_culture raw_material = wild_game}
@@ -8165,11 +8165,11 @@ tabas_al_tamr_ribat_ushturan_corridor = { topography = plateau vegetation = dese
 hamun_dasht_kavir = { topography = lakes climate = arid}
 dasht_kavir1 = { topography = dune_wasteland vegetation = desert climate = cold_semi_arid}
 dasht_kavir2 = { topography = hills vegetation = desert climate = cold_semi_arid}
-turaythith = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
-bajestan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+turaythith = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
+bajestan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 boshruyeh = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = livestock}
 kashmar = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = silk}
-sarayan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = dates}
+sarayan = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = fruit}
 tun = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = farsi_culture raw_material = silk}
 adraskan = { topography = mountains vegetation = desert climate = hot_semi_arid religion = sunni culture = afghan_culture raw_material = beeswax}
 azab = { topography = mountains vegetation = desert climate = hot_semi_arid religion = sunni culture = afghan_culture raw_material = stone}
@@ -8198,13 +8198,13 @@ khanashin = { topography = flatland vegetation = seasonal_irrigated climate = ar
 maiwand = { topography = hills vegetation = qanat_farmland climate = arid religion = sunni culture = afghan_culture raw_material = livestock}
 pangvay = { topography = plateau vegetation = qanat_farmland climate = arid religion = sunni culture = afghan_culture raw_material = legumes}
 dasht_registan = { topography = dune_wasteland vegetation = desert climate = arid}
-ghazni = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = afghan_culture raw_material = dates}
+ghazni = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = afghan_culture raw_material = fruit}
 gardez = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = afghan_culture raw_material = legumes}
 muqur = { topography = hills vegetation = qanat_farmland climate = continental religion = sunni culture = afghan_culture raw_material = marble}
 nawah = { topography = plateau vegetation = qanat_farmland climate = continental religion = sunni culture = afghan_culture raw_material = wool}
 wazakhwa = { topography = hills vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = afghan_culture raw_material = livestock}
 zarghun_shahr = { topography = plateau vegetation = qanat_farmland climate = cold_arid religion = sunni culture = afghan_culture raw_material = beeswax}
-kabul = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = afghan_culture raw_material = dates}
+kabul = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = afghan_culture raw_material = fruit}
 alishang = { topography = mountains vegetation = qanat_farmland climate = cold_arid religion = hindu culture = nuristani_culture raw_material = stone}
 chak = { topography = mountains vegetation = qanat_farmland climate = cold_arid religion = sunni culture = afghan_culture raw_material = copper}
 gandamak = { topography = plateau vegetation = qanat_farmland climate = cold_semi_arid religion = sunni culture = afghan_culture raw_material = legumes}
@@ -8223,7 +8223,7 @@ zabol = { topography = flatland vegetation = seasonal_irrigated climate = arid r
 chehl_dokhtaran = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = farsi_culture raw_material = dates}
 dowzdab = { topography = hills vegetation = seasonal_irrigated climate = arid religion = sunni culture = baloch_culture raw_material = livestock}
 nehbandan = { topography = plateau vegetation = seasonal_irrigated climate = arid religion = sunni culture = farsi_culture raw_material = wild_game}
-shusef = { topography = hills vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = farsi_culture raw_material = dates}
+shusef = { topography = hills vegetation = seasonal_irrigated climate = cold_arid religion = sunni culture = farsi_culture raw_material = fruit}
 zaranj = { topography = flatland vegetation = seasonal_irrigated climate = arid religion = sunni culture = farsi_culture raw_material = silk}
 bahramchah = { topography = hills vegetation = seasonal_irrigated climate = arid religion = sunni culture = baloch_culture raw_material = marble}
 delaram = { topography = mountains vegetation = seasonal_irrigated climate = hot_semi_arid religion = sunni culture = afghan_culture raw_material = wool}
@@ -13235,9 +13235,9 @@ firuzabad_bahraich = { topography = flatland vegetation = forest climate = subtr
 kherigarh = { topography = wetlands vegetation = forest climate = subtropical religion = hindu culture = tharu_culture raw_material = lumber}
 lucknow = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = wheat}
 bilgram = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = cotton}
-hardoi = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = sugar}
+hardoi = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = sugar}
 ibrahimabad = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = cotton}
-pali_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = cotton}
+pali_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = kannauji raw_material = cotton}
 manikpur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = millet}
 bhadohi = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = wheat}
 mungra = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = awadhi raw_material = sugar}
@@ -13273,18 +13273,18 @@ ghazipur = { topography = flatland vegetation = farmland climate = subtropical r
 jaunpur = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = bhojpuri_culture raw_material = elephants}
 mau_jaunpur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = bhojpuri_culture raw_material = sand}
 kantit = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = bagheli raw_material = rice}
-bareilly = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = elephants}
-nahil = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = fruit}
-pilibhit = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = lumber}
-shahjahanpur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = dyes}
-budaun = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = rice}
-gunnaur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = rice}
-sambhal = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = legumes}
-shahabad_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = sugar}
-shishgarh = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = elephants}
-chandpur_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = dehlavi raw_material = cotton}
-nagina = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = elephants}
-seohara = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = millet}
+bareilly = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = braji raw_material = elephants}
+nahil = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = kannauji raw_material = fruit}
+pilibhit = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = kannauji raw_material = lumber}
+shahjahanpur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = kannauji raw_material = dyes}
+budaun = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = braji raw_material = rice}
+gunnaur = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = braji raw_material = rice}
+sambhal = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = braji raw_material = legumes}
+shahabad_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = braji raw_material = sugar}
+shishgarh = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = braji raw_material = elephants}
+chandpur_uttar_pradesh = { topography = flatland vegetation = grasslands climate = subtropical religion = hindu culture = braji raw_material = cotton}
+nagina = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = braji raw_material = elephants}
+seohara = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = braji raw_material = millet}
 alwar = { topography = hills vegetation = woods climate = hot_semi_arid religion = hindu culture = mewati raw_material = wild_game}
 narnaul = { topography = flatland vegetation = woods climate = hot_semi_arid religion = hindu culture = mewati raw_material = wool}
 bharatpur = { topography = flatland vegetation = woods climate = hot_semi_arid religion = hindu culture = mewati raw_material = cotton}
@@ -13303,16 +13303,16 @@ jalesar_doab = { topography = flatland vegetation = farmland climate = subtropic
 kol = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = braji raw_material = saltpeter}
 dholpur = { topography = flatland vegetation = sparse climate = hot_semi_arid religion = hindu culture = dhundhari raw_material = dyes}
 chandwar = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = braji raw_material = sugar}
-mirat = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = cotton}
-hapur = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = fruit}
-jansath = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = wheat}
-baran = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = silk}
-saharanpur = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = wheat}
-piran_i_kaliyar = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = legumes}
-delhi = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = wheat}
-gurgaon = { topography = flatland vegetation = farmland climate = hot_semi_arid religion = hindu culture = dehlavi raw_material = horses}
-rohtak = { topography = flatland vegetation = sparse climate = hot_semi_arid religion = hindu culture = dehlavi raw_material = cotton}
-panipat = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = dehlavi raw_material = sugar}
+mirat = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = haryanvi_culture raw_material = cotton}
+hapur = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = haryanvi_culture raw_material = fruit}
+jansath = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = haryanvi_culture raw_material = wheat}
+baran = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = braji raw_material = silk}
+saharanpur = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = haryanvi_culture raw_material = wheat}
+piran_i_kaliyar = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = haryanvi_culture raw_material = legumes}
+delhi = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = haryanvi_culture raw_material = wheat}
+gurgaon = { topography = flatland vegetation = farmland climate = hot_semi_arid religion = hindu culture = mewati raw_material = horses}
+rohtak = { topography = flatland vegetation = sparse climate = hot_semi_arid religion = hindu culture = haryanvi_culture raw_material = cotton}
+panipat = { topography = flatland vegetation = farmland climate = subtropical religion = hindu culture = haryanvi_culture raw_material = sugar}
 jind = { topography = flatland vegetation = sparse climate = hot_semi_arid religion = hindu culture = haryanvi_culture raw_material = livestock}
 sirhind = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = punjabi raw_material = wheat}
 sadhaura = { topography = flatland vegetation = woods climate = subtropical religion = hindu culture = haryanvi_culture raw_material = lumber}
@@ -13533,7 +13533,7 @@ upardang = { topography = flatland vegetation = forest climate = subtropical rel
 chandpur_garhi = { topography = mountains vegetation = forest climate = continental religion = hindu culture = garhwali raw_material = iron}
 badrinath = { topography = mountains vegetation = forest climate = continental religion = hindu culture = garhwali raw_material = wool}
 devprayag = { topography = mountains vegetation = forest climate = continental religion = hindu culture = garhwali raw_material = stone}
-gangadvara = { topography = plateau vegetation = woods climate = subtropical religion = hindu culture = dehlavi raw_material = lumber}
+gangadvara = { topography = plateau vegetation = woods climate = subtropical religion = hindu culture = garhwali raw_material = lumber}
 hanol = { topography = mountains vegetation = forest climate = continental religion = hindu culture = kumaoni raw_material = livestock}
 kalsi = { topography = mountains vegetation = forest climate = continental religion = hindu culture = kumaoni raw_material = wool}
 srinagar_garhwal = { topography = mountains vegetation = forest climate = continental religion = hindu culture = garhwali raw_material = wild_game}

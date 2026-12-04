@@ -675,8 +675,7 @@ REPLACE:fruit = {
 		arctic = 0
 		arid = 0.25
 		hot_semi_arid = 0.5
-		cold_arid = 0.25
-		cold_semi_arid = 0.5
+		cold_arid = 0.5		# base's value; the cold plateau eats fresh fruit
 		tropical = 1.2
 		mediterranean = 1.4
 	}
