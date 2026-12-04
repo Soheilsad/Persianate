@@ -1,0 +1,369 @@
+# Hindustan and the governorates (author, 2026-12-02).
+
+on_game_start = {
+	on_actions = {
+		hindustan_start
+		indian_courts_start
+	}
+}
+
+# Delhi takes the succession that weighs a prince's power base, and the
+# governors of 1337 start with the roots their years in post had given
+# them. Tags are addressed directly: a game-start filter on subject type
+# did not reach setup subjects (2026-12-01).
+#   Sonargaon: Bahram Khan, in Bengal since the 1320s        60
+#   Lakhnauti: Qadr Khan, since about 1325                    55
+#   Satgaon:   Izz al-Din Yahya, since about 1328             45
+#   the Indus Frontier (Multan and Sindh)                     30
+#   the Deccan: Qutlugh Khan, sent about 1335                 15
+#   Gujarat, Malwa, Bihar                                     20
+hindustan_start = {
+	effect = {
+		# Rajab, Firuz's father, died when Firuz was a child; base leaves him
+		# alive and he stood second in the line (author's test, 2026-12-02).
+		character:dlh_rajab ?= {
+			if = {
+				limit = { is_alive = yes }
+				kill_character = this
+			}
+		}
+		c:DLH ?= {
+			if = {
+				limit = { government_type = government_type:persianate_sultanate }
+				change_heir_selection = heir_selection:sultanic_succession
+			}
+		}
+		# Bengal's governors were men of the Delhi court, not Bengalis
+		# (base gives two of them Bengali culture, so their families came
+		# out with Hindu names; author, 2026-12-02). Bahram Khan was the
+		# sultan's adopted brother. Ilyas was from Sistan; he stands as
+		# Dehlavi with the rest until the author rules otherwise.
+		c:SGN ?= { ruler ?= { change_character_culture = culture:dehlavi } }
+		c:STN ?= { ruler ?= { change_character_culture = culture:dehlavi } }
+		c:GAU ?= { ruler ?= { change_character_culture = culture:dehlavi } }
+		c:SGN ?= { set_variable = { name = governor_roots value = 60 } }
+		c:GAU ?= { set_variable = { name = governor_roots value = 55 } }
+		c:STN ?= { set_variable = { name = governor_roots value = 45 } }
+		c:IFR ?= { set_variable = { name = governor_roots value = 30 } }
+		c:DEC ?= { set_variable = { name = governor_roots value = 15 } }
+		c:GJR ?= { set_variable = { name = governor_roots value = 20 } }
+		c:MLW ?= { set_variable = { name = governor_roots value = 20 } }
+		c:BHR ?= { set_variable = { name = governor_roots value = 20 } }
+		# A governor's seat has a working chancery and assigned revenue
+		# (author, 2026-12-04: the governors of 1337 had no amirs to speak
+		# of, so none came near the strength a claimant needs). Statecraft
+		# 60 in the capital and 30 in the rest of its province; an iqta
+		# grant in the capital and in the two most populous other places
+		# of the province.
+		every_country = {
+			limit = {
+				is_subject_type = governorate
+				exists = capital
+			}
+			save_scope_as = hind_seed_governor
+			capital = {
+				save_scope_as = hind_seed_capital
+				change_institution_progress = {
+					type = institution:diwan_statecraft
+					value = 60
+				}
+				construct_building = {
+					cost_multiplier = 0
+					cost_multiplier_reason = "game_concept_event"
+					instant = yes
+					building_type = building_type:iqta_grant
+				}
+				province = {
+					every_location_in_province = {
+						limit = {
+							owner ?= scope:hind_seed_governor
+							NOT = { this = scope:hind_seed_capital }
+						}
+						change_institution_progress = {
+							type = institution:diwan_statecraft
+							value = 30
+						}
+					}
+					ordered_location_in_province = {
+						limit = {
+							owner ?= scope:hind_seed_governor
+							NOT = { this = scope:hind_seed_capital }
+						}
+						order_by = population
+						max = 2
+						construct_building = {
+							cost_multiplier = 0
+							cost_multiplier_reason = "game_concept_event"
+							instant = yes
+							building_type = building_type:iqta_grant
+						}
+					}
+				}
+			}
+		}
+		# The panel's numbers on day one (they are otherwise blank until
+		# the first monthly tick; author, 2026-12-02).
+		international_organization:hindustan ?= { hindustan_monthly = yes }
+	}
+}
+
+# --- A GOVERNOR DIES ---------------------------------------------------
+# root = the governorate, scope:old_ruler = the dead man; fires the day
+# after (base on_ruler_death_delayed). By then the engine has seated his
+# heir. Under appointment the court decides whether that stands.
+on_ruler_death_delayed = {
+	on_actions = {
+		governorate_governor_death
+	}
+}
+
+governorate_governor_death = {
+	trigger = {
+		is_subject_type = governorate
+		exists = overlord
+	}
+	effect = {
+		save_scope_as = target_country
+		overlord = { save_scope_as = governorate_court }
+		scope:old_ruler ?= { save_scope_as = dead_governor }
+		# A governor who dies with no heir at all leaves the engine to
+		# seat the OVERLORD'S ruler (author's test, 2026-12-02: Muhammad
+		# b. Tughluq became regent of the Deccan). Only then does a man
+		# from court take the seat here. A child heir under an ordinary
+		# regency is left alone: replacing him was what broke "the son
+		# keeps it" for sons under sixteen (second test, same day).
+		if = {
+			limit = {
+				OR = {
+					NOT = { exists = ruler_or_heir_if_regent }
+					ruler ?= { this = scope:governorate_court.ruler }
+					regent ?= { this = scope:governorate_court.ruler }
+				}
+			}
+			governorate_install_courtier = yes
+		}
+		if = {
+			limit = { governorate_is_an_appointment = yes }
+			overlord = {
+				trigger_event_non_silently = governorate.3
+			}
+		}
+		overlord = { court_recount_hindu_governors = yes }
+	}
+}
+
+# --- THE SEAT CHANGES HANDS ---------------------------------------------
+# root = the location, scope:winner = the new owner, scope:loser = the
+# old. Whoever takes Delhi from the seat of Hindustan may sit on its
+# throne: the Khaljis, the Tughluqs, the Lodis and the Mughals all did.
+on_location_changed_owner = {
+	on_actions = {
+		hindustan_seat_taken
+	}
+}
+
+hindustan_seat_taken = {
+	trigger = {
+		this = location:delhi
+		exists = international_organization:hindustan
+		exists = scope:winner
+		exists = scope:loser
+		scope:loser = { is_leader_of_international_organization = international_organization:hindustan }
+		scope:winner = {
+			religion.group = religion_group:muslim
+			NOT = { is_subject_of = scope:loser }
+		}
+	}
+	effect = {
+		scope:loser = { save_scope_as = target_country }
+		scope:winner = {
+			trigger_event_non_silently = hindustan.1
+		}
+	}
+}
+
+# --- FAMILIES FOR BARE COURTS --------------------------------------------
+# scripted_effects/31_court_family_effects.txt. Every court seated in
+# South Asia gets two unmarried young women of its own culture and faith.
+# Every governorate there gets its governor a wife and children. Delhi's
+# sultan gets a wife only: Muhammad b. Tughluq left no son, which is why
+# his cousin Firuz followed him.
+indian_courts_start = {
+	effect = {
+		every_country = {
+			limit = {
+				exists = capital
+				capital.sub_continent = sub_continent:south_asia
+			}
+			court_add_young_women = yes
+			if = {
+				limit = { is_subject_type = governorate }
+				court_fill_ruler_family = yes
+			}
+		}
+		c:DLH ?= {
+			court_give_ruler_wife = yes
+			remove_variable = court_family_just_made
+		}
+	}
+}
+
+# --- LUMP SUMS OF AUTHORITY (author, 2026-12-04) ---------------------------
+# Each comes to the seat of Hindustan as an event (hindustan.11-15) whose
+# second and third options turn that kind of report, or all of them, off
+# (the pattern of ghazi_burden.300-302). With reports off the gain is
+# applied silently by the same effect (scripted_effects/30,
+# hindustan_gain_*).
+#   rebels put down                                  +3
+#   any war won                                      +2.5, +0.5 for each
+#        location taken in the peace, +0.25 for each location the beaten
+#        ruler holds if he ends the war as the seat's subject
+#        (first version paid +5 per Hindu king beaten; the author judged
+#        that a farming loop)
+#   a governor who broke away beaten in war          +10
+#   a town of the seat's becomes a city              +1.5
+#   a new governorate with two or more provinces
+#   outside the region of Hindustan                  +2.5 a province
+
+# root = country, scope:winner, scope:loser, scope:war
+on_winning_war = {
+	on_actions = {
+		hindustan_war_won
+	}
+}
+
+hindustan_war_won = {
+	trigger = {
+		exists = international_organization:hindustan
+		exists = scope:winner
+		exists = scope:loser
+		this = scope:winner
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	effect = {
+		scope:loser = { save_scope_as = target_country }
+		if = {
+			limit = { scope:loser = { is_rebel_country = yes } }
+			if = {
+				limit = {
+					NOR = {
+						has_variable = hindustan_silence_rebels
+						has_variable = hindustan_silence_all
+					}
+				}
+				trigger_event_non_silently = hindustan.11
+			}
+			else = {
+				hindustan_gain_rebels = yes
+			}
+		}
+		else_if = {
+			limit = {
+				scope:loser = {
+					has_variable = broke_from_court
+					var:broke_from_court ?= { this = root }
+				}
+			}
+			scope:loser = { remove_variable = broke_from_court }
+			if = {
+				limit = {
+					NOR = {
+						has_variable = hindustan_silence_heel
+						has_variable = hindustan_silence_all
+					}
+				}
+				trigger_event_non_silently = hindustan.13
+			}
+			else = {
+				hindustan_gain_heel = yes
+			}
+		}
+		else = {
+			# Reckoned five days on, when the peace has moved the land
+			# and made any subject (hidden event hindustan.16).
+			trigger_event_silently = { id = hindustan.16 days = 5 }
+		}
+	}
+}
+
+# root = winner, scope:location, scope:winner = new owner, scope:loser = old owner
+on_took_location_in_peace_treaty = {
+	on_actions = {
+		hindustan_location_taken
+	}
+}
+
+hindustan_location_taken = {
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	effect = {
+		# One count for the whole peace, read once by hindustan.16. It
+		# lapses after sixty days, so land from a peace that was not a
+		# victory is not carried into a later war's report.
+		if = {
+			limit = { NOT = { has_variable = hindustan_locations_taken } }
+			set_variable = { name = hindustan_locations_taken value = 0 days = 60 }
+		}
+		change_variable = { name = hindustan_locations_taken add = 1 }
+	}
+}
+
+# root = location, scope:old_rank, scope:actor
+on_location_changed_rank = {
+	on_actions = {
+		hindustan_new_city
+	}
+}
+
+hindustan_new_city = {
+	trigger = {
+		exists = international_organization:hindustan
+		location_rank = location_rank:city
+		NOT = { has_variable = hindustan_city_counted }
+		exists = owner
+		owner = { is_leader_of_international_organization = international_organization:hindustan }
+	}
+	effect = {
+		set_variable = hindustan_city_counted
+		save_scope_as = target_location
+		owner = {
+			if = {
+				limit = {
+					NOR = {
+						has_variable = hindustan_silence_city
+						has_variable = hindustan_silence_all
+					}
+				}
+				trigger_event_non_silently = hindustan.14
+			}
+			else = {
+				hindustan_gain_city = yes
+			}
+		}
+	}
+}
+
+# root = the new subject, scope:overlord = its maker
+on_subject_created = {
+	on_actions = {
+		hindustan_new_governorate
+	}
+}
+
+hindustan_new_governorate = {
+	trigger = {
+		exists = international_organization:hindustan
+		exists = scope:overlord
+		scope:overlord = { is_leader_of_international_organization = international_organization:hindustan }
+	}
+	effect = {
+		save_scope_as = target_country
+		# Ten days on, when the land and the subject type are settled
+		# (hidden event hindustan.17 counts the provinces).
+		scope:overlord = {
+			trigger_event_silently = { id = hindustan.17 days = 10 }
+		}
+	}
+}

@@ -531,6 +531,7 @@ character_db = {
 	# who kept the ledgers through the experiments.
 	dlh_khwaja_jahan_ayaz_pw = {
 		first_name = { name = name_ahmad }
+		dynasty = ayaz_dynasty
 		culture = dehlavi
 		religion = sunni
 		adm = 80 dip = 55 mil = 40
@@ -542,6 +543,7 @@ character_db = {
 	# the complaint literature of the service class in one man.
 	dlh_ziya_al_din_barani_pw = {
 		first_name = { name = name_ziya.name_al_din }
+		dynasty = barani_dynasty
 		culture = dehlavi
 		religion = sunni
 		adm = 65 dip = 60 mil = 10
@@ -553,6 +555,73 @@ character_db = {
 
 	### delhi
 
+	# The sultan's kin (author, 2026-12-02: the court was empty). All from
+	# Ibn Battuta and Barani. Muhammad b. Tughluq had no son, which is why
+	# his cousin Firuz followed him; these are the people who were at court.
+	#   Makhduma-yi Jahan, his mother, the great patron of the court
+	#   (blind by the 1330s; Ibn Battuta describes her hospitality).
+	#   Mubarak Khan, his brother, who sat beside the chief qadi.
+	#   Khudavandzada, his sister, and her son Davar Malik, whom she put
+	#   forward for the throne in 1351; the amirs chose Firuz. He is not
+	#   of the Tughluq house (the line does not pass through a woman).
+	# Birth years are estimates.
+	dlh_makhduma_jahan_pw = {
+		first_name = { name = name_makhduma_jahan }
+		culture = dehlavi
+		religion = sunni
+		female = yes
+		birth = delhi
+		birth_date = 1272.1.1
+		adm = 60
+		dip = 70
+		mil = 10
+		tag = DLH
+	}
+
+	dlh_mubarak_khan_pw = {
+		first_name = { name = name_mubarak_khan }
+		culture = dehlavi
+		religion = sunni
+		birth = delhi
+		birth_date = 1296.1.1
+		father = dlh_ghiyasuddin_tughlaq
+		mother = dlh_makhduma_jahan_pw
+		dynasty = tughlaq_dynasty
+		adm = 55
+		dip = 45
+		mil = 35
+		tag = DLH
+	}
+
+	dlh_khudavandzada_pw = {
+		first_name = { name = name_khudavandzada }
+		culture = dehlavi
+		religion = sunni
+		female = yes
+		birth = delhi
+		birth_date = 1298.1.1
+		father = dlh_ghiyasuddin_tughlaq
+		mother = dlh_makhduma_jahan_pw
+		dynasty = tughlaq_dynasty
+		adm = 50
+		dip = 60
+		mil = 15
+		tag = DLH
+	}
+
+	dlh_davar_malik_pw = {
+		first_name = { name = name_davar_malik }
+		culture = dehlavi
+		religion = sunni
+		birth = delhi
+		birth_date = 1320.1.1
+		mother = dlh_khudavandzada_pw
+		adm = 40
+		dip = 40
+		mil = 45
+		tag = DLH
+	}
+
 	dlh_muhammad_bin_tughluq_pw = {
 		first_name = { name = name_muhammad }
 		culture = dehlavi
@@ -560,6 +629,7 @@ character_db = {
 		birth = delhi
 		birth_date = 1290.1.1
 		father = dlh_ghiyasuddin_tughlaq
+		mother = dlh_makhduma_jahan_pw
 		dynasty = tughlaq_dynasty
 		adm = 74
 		dip = 30

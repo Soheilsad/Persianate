@@ -1,0 +1,78 @@
+# Governorate rules (author, 2026-12-01).
+#  - The map runs region > area > province > location. A governor's charge
+#    is a set of PROVINCES: every province in which he held a location when
+#    the governorate was made (subject type on_enable) or, for the ones
+#    placed by setup, at game start. Areas are far too large for this: the
+#    Punjab area alone has 141 locations.
+#  - A location he takes in any other province is remitted to the court by
+#    event governorate.2. Finishing a province he already holds part of is
+#    his to keep.
+#  - Land that comes to him from the court, or from a fellow governor of
+#    the same court (a merger the court ordered), joins his charge.
+on_game_start = {
+	on_actions = {
+		governorate_home_areas_start
+	}
+}
+
+governorate_home_areas_start = {
+	effect = {
+		every_country = {
+			limit = {
+				is_subject_type = governorate
+				NOT = { has_variable = governorate_home_set }
+			}
+			every_owned_location = {
+				province_definition = { save_scope_as = governorate_province_tmp }
+				owner = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+			}
+			set_variable = governorate_home_set
+		}
+	}
+}
+
+# root = the location, scope:winner = the new owner, scope:loser = the old.
+on_location_changed_owner = {
+	on_actions = {
+		governorate_conquest_check
+	}
+}
+
+governorate_conquest_check = {
+	trigger = {
+		exists = scope:winner
+		scope:winner = {
+			is_subject_type = governorate
+			has_variable = governorate_home_set
+		}
+	}
+	effect = {
+		province_definition = { save_scope_as = governorate_province_tmp }
+		if = {
+			# Given by the court itself, or taken over from a fellow governor
+			# of the same court: it becomes part of his charge.
+			limit = {
+				exists = scope:loser
+				OR = {
+					scope:winner = { is_subject_of = scope:loser }
+					scope:loser = { is_subject_of = scope:winner.overlord }
+				}
+			}
+			scope:winner = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+		}
+		else_if = {
+			limit = {
+				scope:winner = {
+					NOT = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+					NOT = { has_variable = governorate_remit_pending }
+				}
+			}
+			scope:winner = {
+				set_variable = { name = governorate_remit_pending days = 60 }
+				# The governor chooses: send the keys or keep the land
+				# (governorate.5; author, 2026-12-02).
+				trigger_event_non_silently = { id = governorate.5 days = 30 }
+			}
+		}
+	}
+}

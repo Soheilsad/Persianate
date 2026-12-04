@@ -1,0 +1,15 @@
+# Powerful amirs of repute at court (author, 2026-12-04). Every governor
+# who came when called and was given a place by the throne
+# (governorate.11, "honour him") adds one to var:honoured_amirs_at_court
+# on the court, for good. Each gives the amirs and the diwan a quarter
+# more power: obedience honoured is a magnate made.
+court_amirs_of_repute = {
+	potential_trigger = {
+		has_variable = honoured_amirs_at_court
+	}
+	scales_with = {
+		value = var:honoured_amirs_at_court
+	}
+	global_amirs_estate_power = 0.25
+	global_diwan_estate_power = 0.25
+}

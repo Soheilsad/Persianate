@@ -1,0 +1,147 @@
+# Hindustan: the sultanate of Delhi and its provinces as an organisation
+# (author, 2026-12-02).
+#
+# Historical frame. "Hindustan" is the Persian name for the Muslim empire
+# of north India: one sultan, whose name is read in the khutba and struck
+# on the coin, over provinces held by appointed governors (wali, muqti)
+# and over rays who keep their own land for tribute. The seat outlived
+# every house that held it: Mamluks, Khaljis, Tughluqs, Sayyids, Lodis,
+# and then the Mughals, who took the same throne and the same apparatus.
+# An organisation with a leader that can change hands models that; a
+# country with vassals does not.
+#
+# What is where:
+#   the seat            the leader country (DLH in 1337)
+#   governorates        members with the status hindustan_governor: the
+#                       seat's subjects of type governorate
+#   client kings        members with the status hindustan_samanta: the
+#                       seat's subjects of type samanta
+#   the laws            common/laws/10_hindustan_laws.txt
+#   a governor's roots  subject_types/governorate.txt (on_monthly) and
+#                       auto_modifiers/zz_governor_roots.txt
+#   posting and recall  character_interactions/post_to_governorate.txt
+#   a governor's death  on_action/49_hindustan_hooks.txt, governorate.3
+#   the succession      heir_selections/sultanic_succession.txt
+#   the seat changing   on_action/49_hindustan_hooks.txt, hindustan.1
+#
+# Money, wars and annexation stay on the subject types. The organisation
+# adds the laws, the statuses and the panel. Membership follows the
+# subject tie: the monthly effect enrols the seat's governorates and
+# samantas, and a member that is no longer the seat's subject leaves.
+#
+# Leadership changes ONLY by script (set_leader_country), the pattern of
+# ulus_chaghatay.txt. Seeded in main_menu/setup/1337/
+# 15_international_organizations.txt.
+
+hindustan = {
+
+	has_target = no
+	unique = yes
+	expel_members_who_are_targets_of_other_members = no
+	disband_if_no_leader = yes
+
+	has_leader_country = yes
+	leader_type = country
+	leader_title_key = "HINDUSTAN_SULTAN"
+	leader_change_trigger_type = none
+	leader_change_method = none
+
+	show_on_diplomatic_map = yes
+
+	# Nobody walks out: a member leaves when its subject tie ends
+	# (auto_leave_trigger). root = country, scope:recipient = the IO.
+	can_leave_trigger = {
+		always = no
+	}
+	auto_leave_trigger = {
+		NOT = { is_leader_of_international_organization = scope:recipient }
+		scope:recipient = { exists = leader_country }
+		NOT = { is_subject_of = scope:recipient.leader_country }
+		NOT = { has_variable = hindustan_seat_changing }
+	}
+
+	# Closed. Script seats a member by setting hindustan_admitted first.
+	create_visible_trigger = {
+		always = no
+	}
+	invite_visible_trigger = {
+		always = no
+	}
+	join_visible_trigger = {
+		always = no
+	}
+	can_join_trigger = {
+		has_variable = hindustan_admitted
+	}
+
+	# The end of Hindustan (author, 2026-12-02): the seat has lost Delhi
+	# and almost no one answers it any more. The name is then free for
+	# anyone to take (formable_countries/hindustan_override.txt).
+	auto_disband_trigger = {
+		total_members < 3
+		leader_country ?= { NOT = { owns = location:delhi } }
+	}
+
+	leader_modifier = {
+		monthly_prestige = 0.05
+	}
+
+	on_joined = {
+	}
+
+	on_left = {
+		remove_variable = hindustan_admitted
+	}
+
+	# Enrols the seat's governorates and samantas and writes the header
+	# numbers (scripted_effects/30_hindustan_effects.txt). root = the IO.
+	monthly_effect = {
+		hindustan_monthly = yes
+	}
+
+	variables = {
+		# The Sultan's Authority, 0-100: what the seat spends to change a
+		# law, recall a governor or take a province in hand, and what
+		# keeps governors loyal. Moved only by script
+		# (scripted_effects/30_hindustan_effects.txt).
+		hindustan_authority = {
+			format = "HINDUSTAN_COUNT_FORMAT"
+			min = 0
+			max = 100
+			start = 40
+			monthly_change_hidden = yes
+		}
+		hindustan_governor_count = {
+			format = "HINDUSTAN_COUNT_FORMAT"
+			min = 0
+			max = 100
+			start = 0
+			monthly_change_hidden = yes
+		}
+		hindustan_rooted_count = {
+			format = "HINDUSTAN_COUNT_FORMAT"
+			min = 0
+			max = 100
+			start = 0
+			monthly_change_hidden = yes
+		}
+		hindustan_samanta_count = {
+			format = "HINDUSTAN_COUNT_FORMAT"
+			min = 0
+			max = 100
+			start = 0
+			monthly_change_hidden = yes
+		}
+	}
+
+	special_statuses_implemented = {
+		hindustan_governor
+		hindustan_samanta
+	}
+
+	ai_desire_to_join = {
+	}
+
+	ai_desire_to_allow_new_member = {
+	}
+}

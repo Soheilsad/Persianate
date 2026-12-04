@@ -1,0 +1,98 @@
+# The two standings inside Hindustan (international_organizations/
+# hindustan.txt). Both follow the subject tie, so nothing has to be
+# bestowed by hand: a governorate of the seat is a Governor of Hindustan,
+# a samanta of the seat is a Client King. The pattern is
+# ulus_chaghatay.txt in this folder. root = country, scope:recipient = IO.
+# Modifiers are small on purpose; the laws carry the weight.
+
+hindustan_governor = {
+	priority = 10
+
+	modifier = {
+		monthly_prestige = 0.01
+	}
+
+	leader_modifier = {
+		monthly_prestige = 0.005
+	}
+
+	can_bestow_trigger = {
+		is_member_of_international_organization = scope:recipient
+		NOT = { is_leader_of_international_organization = scope:recipient }
+		is_subject_type = governorate
+	}
+
+	auto_bestowal_trigger = {
+		is_member_of_international_organization = scope:recipient
+		NOT = { is_leader_of_international_organization = scope:recipient }
+		is_subject_type = governorate
+	}
+
+	auto_rescind_trigger = {
+		OR = {
+			NOT = { is_member_of_international_organization = scope:recipient }
+			is_leader_of_international_organization = scope:recipient
+			NOT = { is_subject_type = governorate }
+		}
+	}
+
+	on_bestowed_effect = {
+	}
+
+	on_rescinded_effect = {
+	}
+
+	map_color = {
+		value = rgb { 60 130 90 }
+	}
+
+	special_status_power = {
+		value = num_locations
+	}
+}
+
+hindustan_samanta = {
+	priority = 5
+
+	modifier = {
+		monthly_legitimacy = 0.01
+	}
+
+	leader_modifier = {
+		monthly_prestige = 0.005
+	}
+
+	can_bestow_trigger = {
+		is_member_of_international_organization = scope:recipient
+		NOT = { is_leader_of_international_organization = scope:recipient }
+		NOT = { is_subject_type = governorate }
+	}
+
+	auto_bestowal_trigger = {
+		is_member_of_international_organization = scope:recipient
+		NOT = { is_leader_of_international_organization = scope:recipient }
+		NOT = { is_subject_type = governorate }
+	}
+
+	auto_rescind_trigger = {
+		OR = {
+			NOT = { is_member_of_international_organization = scope:recipient }
+			is_leader_of_international_organization = scope:recipient
+			NOT = { NOT = { is_subject_type = governorate } }
+		}
+	}
+
+	on_bestowed_effect = {
+	}
+
+	on_rescinded_effect = {
+	}
+
+	map_color = {
+		value = rgb { 190 150 70 }
+	}
+
+	special_status_power = {
+		value = num_locations
+	}
+}

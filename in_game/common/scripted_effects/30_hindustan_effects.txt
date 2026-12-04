@@ -1,0 +1,579 @@
+# Hindustan (international_organizations/hindustan.txt).
+
+# Monthly, root = the organisation. Enrols the seat's governorates and
+# samantas, then writes the three header numbers. A member whose subject
+# tie has ended leaves by the organisation's auto_leave_trigger.
+hindustan_monthly = {
+	save_temporary_scope_as = hind_io
+	if = {
+		limit = { exists = leader_country }
+		leader_country = {
+			every_subject = {
+				limit = {
+					OR = {
+						is_subject_type = governorate
+						is_subject_type = samanta
+					}
+					NOT = { is_member_of_international_organization = scope:hind_io }
+				}
+				set_variable = hindustan_admitted
+				save_scope_as = hind_new_member
+				international_organization:hindustan = {
+					add_country_to_international_organization = scope:hind_new_member
+				}
+			}
+		}
+	}
+	# The panel's ledger (gui/panels/organization/hindustan.gui): two flat
+	# global lists and, on each member, mirrors the rows read.
+	#   hindustan_governors / hindustan_samantas   the two lists
+	#   hind_d_loyalty      (member)  its loyalty to the seat
+	#   hind_d_refuses      (member)  set if the governor would refuse a recall
+	#   hindustan_heir      (IO)      the seat's heir, unset if none
+	clear_global_variable_list = hindustan_governors
+	clear_global_variable_list = hindustan_samantas
+	remove_variable = hindustan_heir
+	if = {
+		limit = { exists = leader_country }
+		leader_country = {
+			if = {
+				limit = { has_heir = yes }
+				heir = {
+					scope:hind_io = {
+						set_variable = { name = hindustan_heir value = prev }
+					}
+				}
+			}
+		}
+	}
+	# The reforms (laws/11_hindustan_reforms.txt): the share of the loyalty
+	# a governor loses to his roots that is given back, and how many
+	# reforms stand.
+	set_local_variable = { name = hind_relief value = 0 }
+	set_local_variable = { name = hind_reforms value = 0 }
+	if = { limit = { international_organization_has_policy = policy:newswriters_established } change_local_variable = { name = hind_relief add = 0.25 } change_local_variable = { name = hind_reforms add = 1 } }
+	if = { limit = { international_organization_has_policy = policy:muster_roll_established } change_local_variable = { name = hind_reforms add = 1 } }
+	if = { limit = { international_organization_has_policy = policy:provincial_diwans_established } change_local_variable = { name = hind_relief add = 0.25 } change_local_variable = { name = hind_reforms add = 1 } }
+	if = { limit = { international_organization_has_policy = policy:fixed_terms_established } change_local_variable = { name = hind_relief add = 0.25 } change_local_variable = { name = hind_reforms add = 1 } }
+	if = { limit = { international_organization_has_policy = policy:treasury_salaries_established } set_local_variable = { name = hind_relief value = 1 } change_local_variable = { name = hind_reforms add = 1 } }
+	if = { limit = { international_organization_has_policy = policy:one_coin_established } change_local_variable = { name = hind_reforms add = 1 } }
+	set_variable = { name = hindustan_relief value = local_var:hind_relief }
+	set_variable = { name = hindustan_reform_count value = local_var:hind_reforms }
+	set_local_variable = { name = hind_loyal value = 0 }
+	set_local_variable = { name = hind_g value = 0 }
+	set_local_variable = { name = hind_r value = 0 }
+	set_local_variable = { name = hind_s value = 0 }
+	set_local_variable = { name = hind_x value = 0 }
+	set_local_variable = { name = hind_ob value = 0 }
+	every_international_organization_member = {
+		limit = { NOT = { is_leader_of_international_organization = scope:hind_io } }
+		set_variable = { name = hind_d_loyalty value = subject_loyalty }
+		# The authority, mirrored on the member for its loyalty modifier
+		# (auto_modifiers/zz_hindustan_authority.txt).
+		set_variable = { name = hind_d_authority value = scope:hind_io.var:hindustan_authority }
+		remove_variable = hind_d_refuses
+		remove_variable = hind_d_asks
+		remove_variable = hind_d_relief
+		if = {
+			limit = {
+				is_subject_type = governorate
+				has_variable = governor_roots
+				var:governor_roots > 40
+				scope:hind_io = { var:hindustan_relief > 0 }
+			}
+			set_variable = {
+				name = hind_d_relief
+				value = {
+					value = var:governor_roots
+					subtract = 40
+					divide = 60
+					multiply = scope:hind_io.var:hindustan_relief
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_subject_type = governorate
+				subject_loyalty >= 60
+			}
+			change_local_variable = { name = hind_loyal add = 1 }
+		}
+		if = {
+			limit = { is_subject_type = governorate }
+			add_to_global_variable_list = { name = hindustan_governors target = this }
+			if = {
+				limit = { governor_would_refuse_recall = yes }
+				set_variable = hind_d_refuses
+				change_local_variable = { name = hind_x add = 1 }
+			}
+			else_if = {
+				limit = { governor_would_ask_terms = yes }
+				set_variable = hind_d_asks
+			}
+			# Loyal (50 or more) and would not refuse: counted for the
+			# reforms (laws/11).
+			if = {
+				limit = {
+					subject_loyalty >= 50
+					NOT = { governor_would_refuse_recall = yes }
+				}
+				change_local_variable = { name = hind_ob add = 1 }
+			}
+		}
+		else = {
+			add_to_global_variable_list = { name = hindustan_samantas target = this }
+		}
+		if = {
+			limit = { is_subject_type = governorate }
+			change_local_variable = { name = hind_g add = 1 }
+			if = {
+				limit = {
+					has_variable = governor_roots
+					var:governor_roots >= 60
+				}
+				change_local_variable = { name = hind_r add = 1 }
+			}
+		}
+		else = {
+			change_local_variable = { name = hind_s add = 1 }
+		}
+	}
+	# The Sultan's Authority: +0.10 a month; plus or minus up to 0.20 for
+	# the seat's legitimacy ((legitimacy - 50) / 250); -0.05 for each
+	# governor who would refuse a recall; -0.10 while governorships are
+	# hereditary. The month's change is kept for the panel.
+	if = {
+		limit = { NOT = { has_variable = hindustan_authority } }
+		set_variable = { name = hindustan_authority value = 40 }
+	}
+	set_local_variable = { name = hind_auth value = 0.10 }
+	if = {
+		limit = { exists = leader_country }
+		change_local_variable = {
+			name = hind_auth
+			add = {
+				value = leader_country.legitimacy
+				subtract = 50
+				divide = 250
+			}
+		}
+	}
+	change_local_variable = {
+		name = hind_auth
+		add = {
+			value = local_var:hind_x
+			multiply = -0.05
+		}
+	}
+	if = {
+		limit = { international_organization_has_policy = policy:governors_hereditary }
+		change_local_variable = { name = hind_auth add = -0.10 }
+	}
+	# +0.03 for each governor whose loyalty is 60 or more, and for each
+	# reform that stands.
+	change_local_variable = {
+		name = hind_auth
+		add = {
+			value = local_var:hind_loyal
+			add = local_var:hind_reforms
+			multiply = 0.03
+		}
+	}
+	# The month's terms one by one, for the panel's tooltip.
+	set_variable = { name = hindustan_authority_base value = 0.10 }
+	set_variable = { name = hindustan_auth_legit value = 0 }
+	if = {
+		limit = { exists = leader_country }
+		set_variable = {
+			name = hindustan_auth_legit
+			value = {
+				value = leader_country.legitimacy
+				subtract = 50
+				divide = 250
+			}
+		}
+	}
+	set_variable = { name = hindustan_auth_refusing value = { value = local_var:hind_x multiply = -0.05 } }
+	set_variable = { name = hindustan_auth_loyal value = { value = local_var:hind_loyal multiply = 0.03 } }
+	set_variable = { name = hindustan_auth_reforms value = { value = local_var:hind_reforms multiply = 0.03 } }
+	set_variable = { name = hindustan_auth_hereditary value = 0 }
+	if = {
+		limit = { international_organization_has_policy = policy:governors_hereditary }
+		set_variable = { name = hindustan_auth_hereditary value = -0.10 }
+	}
+	# Share of governors who are loyal and would come (0-100).
+	set_variable = { name = hindustan_obedient_share value = 0 }
+	if = {
+		limit = { local_var:hind_g > 0 }
+		set_variable = {
+			name = hindustan_obedient_share
+			value = {
+				value = local_var:hind_ob
+				divide = local_var:hind_g
+				multiply = 100
+			}
+		}
+	}
+	set_variable = { name = hindustan_authority_monthly value = local_var:hind_auth }
+	hindustan_change_authority = { BY = local_var:hind_auth }
+	set_variable = { name = hindustan_authority_bar value = { value = var:hindustan_authority divide = 100 } }
+	if = {
+		limit = { exists = leader_country }
+		leader_country = {
+			court_recount_hindu_governors = yes
+			hindustan_check_pledge = yes
+		}
+	}
+	set_variable = { name = hindustan_governor_count value = local_var:hind_g }
+	set_variable = { name = hindustan_rooted_count value = local_var:hind_r }
+	set_variable = { name = hindustan_samanta_count value = local_var:hind_s }
+}
+
+# A new man in a governorate. Call in the scope of the GOVERNORATE with
+# scope:governorate_court = the court that sends him. His roots start at
+# nothing; the posting is on record for five years.
+governorate_install_courtier = {
+	create_character = {
+		culture = scope:governorate_court.culture
+		religion = scope:governorate_court.religion
+		female = no
+		age = 40
+		save_scope_as = governorate_governor
+	}
+	set_new_ruler = scope:governorate_governor
+	governorate_new_posting = yes
+	# A man of forty does not come alone (31_court_family_effects.txt).
+	court_fill_ruler_family = yes
+}
+
+governorate_new_posting = {
+	set_variable = { name = governor_roots value = 0 }
+	set_variable = { name = governor_recently_posted years = 5 }
+}
+
+# A governor's roots grow by $BY$, to 100 at most. Scope: the governorate.
+governor_roots_grow = {
+	if = {
+		limit = { NOT = { has_variable = governor_roots } }
+		set_variable = { name = governor_roots value = 0 }
+	}
+	change_variable = { name = governor_roots add = $BY$ }
+	if = {
+		limit = { var:governor_roots > 100 }
+		set_variable = { name = governor_roots value = 100 }
+	}
+}
+
+# The Sultan's Authority moves by $BY$, kept within 0-100. Scope: the
+# organisation.
+hindustan_change_authority = {
+	if = {
+		limit = { NOT = { has_variable = hindustan_authority } }
+		set_variable = { name = hindustan_authority value = 40 }
+	}
+	change_variable = { name = hindustan_authority add = $BY$ }
+	if = {
+		limit = { var:hindustan_authority > 100 }
+		set_variable = { name = hindustan_authority value = 100 }
+	}
+	if = {
+		limit = { var:hindustan_authority < 0 }
+		set_variable = { name = hindustan_authority value = 0 }
+	}
+	set_variable = { name = hindustan_authority_bar value = { value = var:hindustan_authority divide = 100 } }
+}
+
+# The same, called from a COUNTRY: does nothing unless that country is
+# the seat of Hindustan.
+hindustan_seat_authority = {
+	if = {
+		limit = {
+			exists = international_organization:hindustan
+			is_leader_of_international_organization = international_organization:hindustan
+		}
+		international_organization:hindustan = {
+			hindustan_change_authority = { BY = $BY$ }
+		}
+	}
+}
+
+# Scope: a court. Counts its governorates ruled by a man who is not a
+# Muslim and sets the standing effect on the court (static_modifiers/22):
+# one, two, or three and more.
+court_recount_hindu_governors = {
+	set_local_variable = { name = court_hindu_governors value = 0 }
+	every_subject = {
+		limit = {
+			is_subject_type = governorate
+			exists = ruler
+			ruler = { NOT = { religion.group = religion_group:muslim } }
+		}
+		change_local_variable = { name = court_hindu_governors add = 1 }
+	}
+	remove_country_modifier = court_hindu_governors_1
+	remove_country_modifier = court_hindu_governors_2
+	remove_country_modifier = court_hindu_governors_3
+	if = {
+		limit = { local_var:court_hindu_governors >= 3 }
+		add_country_modifier = { modifier = court_hindu_governors_3 years = -1 mode = replace }
+	}
+	else_if = {
+		limit = { local_var:court_hindu_governors >= 2 }
+		add_country_modifier = { modifier = court_hindu_governors_2 years = -1 mode = replace }
+	}
+	else_if = {
+		limit = { local_var:court_hindu_governors >= 1 }
+		add_country_modifier = { modifier = court_hindu_governors_1 years = -1 mode = replace }
+	}
+}
+
+# Scope: a country under the Succession of the Sultans. Finds the man of
+# the ruling house with the highest score (script_values/09), among those
+# at court and those governing its provinces, and designates him heir if
+# he is not heir already. NOT called in normal play (author, 2026-12-03:
+# base's tribal eldest-male law ranks a pool by score with no family tree
+# and no script, so the law should do this itself now that its separate
+# brother-ranking block is gone). Kept for the debug decision
+# hindustan_debug_seat_heir, in case the engine still disagrees.
+sultanic_seat_the_heir = {
+	if = {
+		limit = {
+			succession_law = heir_selection:sultanic_succession
+			exists = ruler
+			ruler = { has_dynasty = yes }
+		}
+		save_scope_as = sultanic_target
+		every_character = {
+			limit = {
+				is_alive = yes
+				is_female = no
+				is_ruler = no
+				has_dynasty = yes
+				dynasty ?= scope:sultanic_target.ruler.dynasty
+			}
+			add_to_list = sultanic_candidates
+		}
+		every_subject = {
+			limit = {
+				is_subject_type = governorate
+				exists = ruler
+				ruler = {
+					is_female = no
+					has_dynasty = yes
+					dynasty ?= scope:sultanic_target.ruler.dynasty
+				}
+			}
+			ruler = { add_to_list = sultanic_candidates }
+		}
+		every_in_list = {
+			list = sultanic_candidates
+			save_scope_as = sultanic_candidate
+			set_variable = { name = sultanic_score value = sultanic_score_value }
+		}
+		ordered_in_list = {
+			list = sultanic_candidates
+			order_by = var:sultanic_score
+			max = 1
+			save_scope_as = sultanic_best
+		}
+		if = {
+			limit = {
+				exists = scope:sultanic_best
+				NOT = { heir ?= { this = scope:sultanic_best } }
+			}
+			set_as_designated_heir = {
+				target = scope:sultanic_best
+				reason = preferred_heir_of_ruler
+			}
+		}
+	}
+}
+
+# THE RECALL IS CARRIED OUT. Scope: the governorate; scope:governorate_court
+# = the court. The sitting governor goes to court (saved as
+# scope:governorate_old_governor), and the man named in the summons, or a
+# new man from court, takes the province. A governor who came when called
+# leaves his successor a start: roots 15, not 0.
+governorate_complete_recall = {
+	ruler ?= { save_scope_as = governorate_old_governor }
+	if = {
+		limit = {
+			has_variable = recall_new_governor
+			var:recall_new_governor ?= { is_alive = yes is_ruler = no }
+		}
+		var:recall_new_governor = {
+			save_scope_as = governorate_governor
+			move_country = prev
+		}
+		set_new_ruler = scope:governorate_governor
+		governorate_new_posting = yes
+	}
+	else = {
+		governorate_install_courtier = yes
+	}
+	set_variable = { name = governor_roots value = 15 }
+	if = {
+		limit = {
+			exists = international_organization:hindustan
+			is_member_of_international_organization = international_organization:hindustan
+			international_organization:hindustan = { international_organization_has_policy = policy:fixed_terms_established }
+		}
+		set_variable = { name = governor_roots value = 30 }
+	}
+	remove_variable = recall_new_governor
+	remove_variable = governor_summoned
+	remove_variable = governor_defiant
+	remove_country_modifier = governorate_in_defiance
+	scope:governorate_old_governor ?= {
+		move_country = scope:governorate_court
+	}
+}
+
+# A defiant governor is brought to obey or is let off. Scope: the governorate.
+governorate_end_defiance = {
+	remove_variable = governor_defiant
+	remove_variable = governor_summoned
+	remove_variable = recall_new_governor
+	remove_country_modifier = governorate_in_defiance
+}
+
+# ----------------------------------------------------------------------
+# THE CLAIMANT'S PLEDGE (author, 2026-12-03). A governor who claims the
+# throne may promise his backers a law. If he takes the seat he has two
+# years to enact it.
+#   var:throne_pledge (on the country)  1 = hereditary governors,
+#                                       2 = a light share for the court
+#   var:throne_pledge_clock             set for two years on taking the seat
+# Scope: the seat of Hindustan, monthly.
+hindustan_check_pledge = {
+	if = {
+		limit = {
+			has_variable = throne_pledge
+			has_variable = throne_pledge_due
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						var:throne_pledge = 1
+						international_organization:hindustan = { international_organization_has_policy = policy:governors_hereditary }
+					}
+					AND = {
+						var:throne_pledge = 2
+						international_organization:hindustan = { international_organization_has_policy = policy:court_share_light }
+					}
+				}
+			}
+			remove_variable = throne_pledge
+			remove_variable = throne_pledge_due
+			remove_variable = throne_pledge_clock
+			hindustan_seat_authority = { BY = 10 }
+			trigger_event_non_silently = hindustan.3
+		}
+		else_if = {
+			limit = { NOT = { has_variable = throne_pledge_clock } }
+			remove_variable = throne_pledge
+			remove_variable = throne_pledge_due
+			hindustan_seat_authority = { BY = -30 }
+			every_subject = {
+				limit = { is_subject_type = governorate }
+				add_country_modifier = {
+					modifier = hindustan_pledge_broken
+					years = 10
+					mode = add_and_extend
+				}
+			}
+			trigger_event_non_silently = hindustan.4
+		}
+	}
+}
+
+# A governor leaves his overlord and stands alone. Scope: the governorate;
+# scope:governorate_court = the old overlord.
+governorate_break_away = {
+	governorate_end_defiance = yes
+	# Remembered, so that beating him in war restores the court's
+	# authority (on_action/49, hindustan.13).
+	set_variable = { name = broke_from_court value = scope:governorate_court }
+	scope:governorate_court = { cancel_subject = prev }
+	if = {
+		limit = { NOT = { country_rank_level >= 3 } }
+		set_country_rank = country_rank:rank_kingdom
+	}
+}
+
+# The claim is made. Scope: the governorate. He leaves the court, every
+# fellow governor is asked to stand with him (governorate.22), every
+# independent neighbour of the court is asked for help
+# (governorate.23), and he is at war for the capital's province.
+governor_claim_throne_effect = {
+	custom_tooltip = governor_claim_throne_effect_tt
+	save_scope_as = throne_claimant
+	save_scope_as = target_country
+	overlord = { save_scope_as = governorate_court }
+	set_variable = throne_claimant
+	hidden_effect = {
+		scope:governorate_court = {
+			every_subject = {
+				limit = {
+					is_subject_type = governorate
+					NOT = { this = scope:throne_claimant }
+				}
+				trigger_event_non_silently = governorate.22
+			}
+			every_neighbor_country = {
+				limit = {
+					is_subject = no
+					NOT = { this = scope:throne_claimant }
+				}
+				trigger_event_non_silently = governorate.23
+			}
+		}
+		governorate_break_away = yes
+		scope:governorate_court = {
+			hindustan_seat_authority = { BY = -10 }
+			trigger_event_non_silently = governorate.21
+		}
+		declare_war_with_cb = {
+			target = scope:governorate_court
+			type = casus_belli:cb_conquer_province
+			target_province = scope:governorate_court.capital.province
+		}
+	}
+}
+
+# ----------------------------------------------------------------------
+# LUMP SUMS OF AUTHORITY. Scope: the seat of Hindustan. Called by the
+# report events (hindustan.11-15) and, when the player has turned a
+# report off, straight from the hooks (on_action/49).
+hindustan_gain_rebels = {
+	hindustan_seat_authority = { BY = 3 }
+}
+hindustan_gain_heel = {
+	hindustan_seat_authority = { BY = 10 }
+}
+hindustan_gain_city = {
+	hindustan_seat_authority = { BY = 1.5 }
+}
+# var:hindustan_victory_gain is reckoned by hindustan.16.
+hindustan_gain_victory = {
+	if = {
+		limit = { has_variable = hindustan_victory_gain }
+		save_scope_as = hindustan_gain_seat
+		international_organization:hindustan = {
+			hindustan_change_authority = { BY = scope:hindustan_gain_seat.var:hindustan_victory_gain }
+		}
+		remove_variable = hindustan_victory_gain
+	}
+}
+# var:hindustan_new_provinces_gain is reckoned by hindustan.17.
+hindustan_gain_governorate = {
+	if = {
+		limit = { has_variable = hindustan_new_provinces_gain }
+		save_scope_as = hindustan_gain_seat
+		international_organization:hindustan = {
+			hindustan_change_authority = { BY = scope:hindustan_gain_seat.var:hindustan_new_provinces_gain }
+		}
+		remove_variable = hindustan_new_provinces_gain
+	}
+}

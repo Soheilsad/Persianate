@@ -1,0 +1,561 @@
+namespace = hindustan
+
+# Delhi has been taken from the seat of Hindustan by a Muslim ruler who
+# was not its subject. Fired from on_action/49_hindustan_hooks.txt.
+# root = the taker, scope:target_country = the old seat.
+hindustan.1 = {
+	type = country_event
+	title = hindustan.1.title
+	desc = hindustan.1.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		exists = scope:target_country
+		owns = location:delhi
+		scope:target_country = { is_leader_of_international_organization = international_organization:hindustan }
+	}
+	# Sit on the throne of Delhi.
+	option = {
+		name = hindustan.1.a
+		ai_chance = {
+			factor = 90
+		}
+		custom_tooltip = hindustan_1_take_seat_tt
+		hidden_effect = {
+			save_scope_as = hindustan_new_seat_country
+			set_variable = hindustan_admitted
+			# The old seat's governors and client kings pass to the new
+			# one. They are marked first so that the month between does
+			# not strike them from the rolls.
+			scope:target_country = {
+				every_subject = {
+					limit = {
+						is_member_of_international_organization = international_organization:hindustan
+						is_subject_type = governorate
+					}
+					set_variable = { name = hindustan_seat_changing months = 3 }
+					add_to_list = hindustan_passing_governors
+				}
+				every_subject = {
+					limit = {
+						is_member_of_international_organization = international_organization:hindustan
+						is_subject_type = samanta
+					}
+					set_variable = { name = hindustan_seat_changing months = 3 }
+					add_to_list = hindustan_passing_samantas
+				}
+			}
+			every_in_list = {
+				list = hindustan_passing_governors
+				scope:target_country = { cancel_subject = prev }
+				make_subject_of = {
+					target = scope:hindustan_new_seat_country
+					type = subject_type:governorate
+				}
+				add_country_modifier = {
+					modifier = hindustan_new_seat
+					years = 10
+					mode = add_and_extend
+				}
+			}
+			every_in_list = {
+				list = hindustan_passing_samantas
+				scope:target_country = { cancel_subject = prev }
+				make_subject_of = {
+					target = scope:hindustan_new_seat_country
+					type = subject_type:samanta
+				}
+				add_country_modifier = {
+					modifier = hindustan_new_seat
+					years = 10
+					mode = add_and_extend
+				}
+			}
+			# The governors who backed a claimant come back under him.
+			every_country = {
+				limit = {
+					has_variable = backs_claimant
+					var:backs_claimant ?= { this = scope:hindustan_new_seat_country }
+					is_subject = no
+				}
+				remove_variable = backs_claimant
+				set_variable = hindustan_admitted
+				make_subject_of = {
+					target = scope:hindustan_new_seat_country
+					type = subject_type:governorate
+				}
+			}
+			# What he promised them falls due in two years
+			# (hindustan_check_pledge).
+			remove_variable = throne_claimant
+			if = {
+				limit = { has_variable = throne_pledge }
+				set_variable = throne_pledge_due
+				set_variable = { name = throne_pledge_clock years = 2 }
+			}
+			international_organization:hindustan = {
+				if = {
+					limit = { NOT = { scope:hindustan_new_seat_country = { is_member_of_international_organization = prev } } }
+					add_country_to_international_organization = scope:hindustan_new_seat_country
+				}
+				set_leader_country = scope:hindustan_new_seat_country
+			}
+		}
+		add_prestige = prestige_extreme_bonus
+		add_legitimacy = legitimacy_mild_bonus
+	}
+	# Leave it empty.
+	option = {
+		name = hindustan.1.b
+		ai_chance = {
+			factor = 10
+		}
+		add_prestige = prestige_mild_bonus
+	}
+}
+
+# The new sultan kept his promise to his backers. root = the seat.
+hindustan.3 = {
+	type = country_event
+	title = hindustan.3.title
+	desc = hindustan.3.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	option = {
+		name = hindustan.3.a
+		custom_tooltip = hindustan_3_tt
+		every_subject = {
+			limit = { is_subject_type = governorate }
+			add_country_modifier = {
+				modifier = hindustan_pledge_kept
+				years = 10
+				mode = add_and_extend
+			}
+		}
+	}
+}
+
+# He did not. root = the seat.
+hindustan.4 = {
+	type = country_event
+	title = hindustan.4.title
+	desc = hindustan.4.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	option = {
+		name = hindustan.4.a
+		custom_tooltip = hindustan_4_tt
+	}
+}
+
+# ----------------------------------------------------------------------
+# LUMP SUMS OF AUTHORITY (on_action/49_hindustan_hooks.txt). root = the
+# seat. Each report's second option turns that kind of report off and its
+# third turns all of them off; the gain is then applied silently.
+# hindustan.16 and .17 are hidden: they reckon a number a few days after
+# the hook, then show the report or apply the gain.
+# ----------------------------------------------------------------------
+
+hindustan.11 = {
+	type = country_event
+	title = hindustan.11.title
+	desc = hindustan.11.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	option = {
+		name = hindustan.11.a
+		custom_tooltip = hindustan_11_tt
+		hindustan_gain_rebels = yes
+	}
+	option = {
+		name = hindustan.11.b
+		custom_tooltip = hindustan_11_tt
+		set_variable = hindustan_silence_rebels
+		hindustan_gain_rebels = yes
+	}
+	option = {
+		name = hindustan_report.c
+		custom_tooltip = hindustan_11_tt
+		set_variable = hindustan_silence_all
+		hindustan_gain_rebels = yes
+	}
+}
+
+hindustan.12 = {
+	type = country_event
+	title = hindustan.12.title
+	desc = hindustan.12.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		has_variable = hindustan_victory_gain
+	}
+	option = {
+		name = hindustan.12.a
+		custom_tooltip = hindustan_12_tt
+		hindustan_gain_victory = yes
+	}
+	option = {
+		name = hindustan.12.b
+		custom_tooltip = hindustan_12_tt
+		set_variable = hindustan_silence_victory
+		hindustan_gain_victory = yes
+	}
+	option = {
+		name = hindustan_report.c
+		custom_tooltip = hindustan_12_tt
+		set_variable = hindustan_silence_all
+		hindustan_gain_victory = yes
+	}
+}
+
+hindustan.13 = {
+	type = country_event
+	title = hindustan.13.title
+	desc = hindustan.13.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		exists = scope:target_country
+	}
+	option = {
+		name = hindustan.13.a
+		custom_tooltip = hindustan_13_tt
+		hindustan_gain_heel = yes
+	}
+	option = {
+		name = hindustan.13.b
+		custom_tooltip = hindustan_13_tt
+		set_variable = hindustan_silence_heel
+		hindustan_gain_heel = yes
+	}
+	option = {
+		name = hindustan_report.c
+		custom_tooltip = hindustan_13_tt
+		set_variable = hindustan_silence_all
+		hindustan_gain_heel = yes
+	}
+}
+
+hindustan.14 = {
+	type = country_event
+	title = hindustan.14.title
+	desc = hindustan.14.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		exists = scope:target_location
+	}
+	option = {
+		name = hindustan.14.a
+		custom_tooltip = hindustan_14_tt
+		hindustan_gain_city = yes
+	}
+	option = {
+		name = hindustan.14.b
+		custom_tooltip = hindustan_14_tt
+		set_variable = hindustan_silence_city
+		hindustan_gain_city = yes
+	}
+	option = {
+		name = hindustan_report.c
+		custom_tooltip = hindustan_14_tt
+		set_variable = hindustan_silence_all
+		hindustan_gain_city = yes
+	}
+}
+
+hindustan.15 = {
+	type = country_event
+	title = hindustan.15.title
+	desc = hindustan.15.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		has_variable = hindustan_new_provinces_gain
+	}
+	option = {
+		name = hindustan.15.a
+		custom_tooltip = hindustan_15_tt
+		hindustan_gain_governorate = yes
+	}
+	option = {
+		name = hindustan.15.b
+		custom_tooltip = hindustan_15_tt
+		set_variable = hindustan_silence_governorate
+		hindustan_gain_governorate = yes
+	}
+	option = {
+		name = hindustan_report.c
+		custom_tooltip = hindustan_15_tt
+		set_variable = hindustan_silence_all
+		hindustan_gain_governorate = yes
+	}
+}
+
+# Hidden: reckons the gain from a war won. root = the seat,
+# scope:target_country = the beaten ruler's country, if it still exists.
+hindustan.16 = {
+	type = country_event
+	hidden = yes
+	outcome = neutral
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	immediate = {
+		set_variable = { name = hindustan_victory_gain value = 2.5 }
+		if = {
+			limit = { has_variable = hindustan_locations_taken }
+			change_variable = {
+				name = hindustan_victory_gain
+				add = {
+					value = var:hindustan_locations_taken
+					multiply = 0.5
+				}
+			}
+			remove_variable = hindustan_locations_taken
+		}
+		if = {
+			limit = { scope:target_country ?= { is_subject_of = root } }
+			change_variable = {
+				name = hindustan_victory_gain
+				add = {
+					value = scope:target_country.num_locations
+					multiply = 0.25
+				}
+			}
+		}
+		if = {
+			limit = {
+				NOR = {
+					has_variable = hindustan_silence_victory
+					has_variable = hindustan_silence_all
+				}
+			}
+			trigger_event_non_silently = hindustan.12
+		}
+		else = {
+			hindustan_gain_victory = yes
+		}
+	}
+}
+
+# Hidden: counts the provinces a new governorate holds outside the region
+# of Hindustan, each once (a mark on the province for a day).
+hindustan.17 = {
+	type = country_event
+	hidden = yes
+	outcome = neutral
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		exists = scope:target_country
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = governorate
+		}
+	}
+	immediate = {
+		set_variable = { name = hindustan_new_provinces value = 0 }
+		scope:target_country = {
+			every_owned_location = {
+				limit = {
+					NOT = { region = region:hindustan_region }
+					province_definition = { NOT = { has_variable = hindustan_counting } }
+				}
+				province_definition = { set_variable = { name = hindustan_counting days = 1 } }
+				root = { change_variable = { name = hindustan_new_provinces add = 1 } }
+			}
+		}
+		if = {
+			limit = { var:hindustan_new_provinces >= 2 }
+			set_variable = {
+				name = hindustan_new_provinces_gain
+				value = {
+					value = var:hindustan_new_provinces
+					multiply = 2.5
+				}
+			}
+			if = {
+				limit = {
+					NOR = {
+						has_variable = hindustan_silence_governorate
+						has_variable = hindustan_silence_all
+					}
+				}
+				trigger_event_non_silently = hindustan.15
+			}
+			else = {
+				hindustan_gain_governorate = yes
+			}
+		}
+		remove_variable = hindustan_new_provinces
+	}
+}
+
+# ----------------------------------------------------------------------
+# DEMAND FEALTY (generic_actions/hindustan_actions.txt).
+#   hindustan.20  to the ruler asked: accept or refuse
+#   hindustan.21  to the court: he accepted (authority by his land)
+#   hindustan.22  to the court: he refused (war reason, -10 authority)
+# ----------------------------------------------------------------------
+hindustan.20 = {
+	type = country_event
+	title = hindustan.20.title
+	desc = hindustan.20.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:governorate_court
+		is_subject = no
+	}
+	immediate = {
+		save_scope_as = target_country
+	}
+	# Accept.
+	option = {
+		name = hindustan.20.a
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 4
+				military_strength < {
+					value = scope:governorate_court.military_strength
+					multiply = 0.2
+				}
+			}
+			modifier = {
+				factor = 0
+				military_strength >= {
+					value = scope:governorate_court.military_strength
+					multiply = 0.5
+				}
+			}
+		}
+		custom_tooltip = hindustan_20_accept_tt
+		hidden_effect = {
+			set_variable = hindustan_admitted
+			make_subject_of = {
+				target = scope:governorate_court
+				type = subject_type:samanta
+			}
+			scope:governorate_court = {
+				set_variable = {
+					name = hindustan_fealty_gain
+					value = {
+						value = scope:target_country.num_locations
+						multiply = 0.25
+					}
+				}
+				trigger_event_non_silently = hindustan.21
+			}
+		}
+	}
+	# Refuse.
+	option = {
+		name = hindustan.20.b
+		ai_chance = {
+			factor = 80
+		}
+		custom_tooltip = hindustan_20_refuse_tt
+		hidden_effect = {
+			scope:governorate_court = {
+				add_casus_belli = {
+					target = scope:target_country
+					type = casus_belli:cb_subjugation
+					years = 10
+				}
+				hindustan_seat_authority = { BY = -10 }
+				trigger_event_non_silently = hindustan.22
+			}
+		}
+	}
+}
+
+hindustan.21 = {
+	type = country_event
+	title = hindustan.21.title
+	desc = hindustan.21.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		exists = scope:target_country
+	}
+	option = {
+		name = hindustan.21.a
+		custom_tooltip = hindustan_21_tt
+		if = {
+			limit = { has_variable = hindustan_fealty_gain }
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = root.var:hindustan_fealty_gain }
+			}
+			remove_variable = hindustan_fealty_gain
+		}
+	}
+}
+
+hindustan.22 = {
+	type = country_event
+	title = hindustan.22.title
+	desc = hindustan.22.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		exists = scope:target_country
+	}
+	option = {
+		name = hindustan.22.a
+		custom_tooltip = hindustan_22_tt
+	}
+}

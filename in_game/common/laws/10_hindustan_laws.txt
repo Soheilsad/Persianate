@@ -1,0 +1,269 @@
+# =====================================================================
+# THE LAWS OF HINDUSTAN (author, 2026-12-02): organisation laws, the
+# pattern of 09_zaydi_tenets.txt. The sultan enacts them; they bind the
+# seat, the governors and the client kings.
+#
+# Every change is paid for in the SULTAN'S AUTHORITY (the organisation's
+# variable hindustan_authority, 0-100; on_pay_price), besides the small
+# price in prices/zz_hindustan_prices.txt. Author's review of the first
+# version: payments are not the main thing, so a law that is simply good
+# must be dear to enact.
+#
+#   hindustan_governors_law   (needs 40)
+#     governors_appointed       40 to enact (the way back from heredity
+#                               is steep). The court chooses at a death
+#                               and can recall. 1337 default.
+#     governors_hereditary      20. No choice at a death, so no province
+#                               falls back to the crown; no recall;
+#                               governors loyalty +25 and a quarter less
+#                               sent; the Sultan's Authority loses 0.10 a
+#                               month; roots are never reset.
+#   hindustan_princes_law     (needs 20)   20 either way
+#   hindustan_share_law       (needs 25)
+#     court_share_light         25: loyalty +10, a quarter less sent
+#     court_share_customary     10
+#     court_share_heavy         20: loyalty -15, a quarter more sent
+#   hindustan_samanta_law     (needs 25)
+#     samantas_tribute_only     10
+#     samantas_attend_court     25: loyalty +15, half the tribute
+# =====================================================================
+
+hindustan_governors_law = {
+	type = international_organization
+	law_category = administrative
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_40_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 40
+		}
+	}
+
+	governors_appointed = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_40_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -40 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_legitimacy = 0.02
+		}
+	}
+	governors_hereditary = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_20_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -20 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 25
+			payment_to_overlord_modifier = -0.25
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_legitimacy = -0.02
+		}
+	}
+}
+
+hindustan_princes_law = {
+	type = international_organization
+	law_category = administrative
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_20_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 20
+		}
+	}
+
+	princes_in_the_provinces = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_20_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -20 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_prestige = 0.02
+		}
+	}
+	princes_at_court = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_20_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -20 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 5
+		}
+	}
+}
+
+hindustan_share_law = {
+	type = international_organization
+	law_category = socioeconomic
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_25_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 25
+		}
+	}
+
+	court_share_light = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_25_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -25 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 10
+			payment_to_overlord_modifier = -0.25
+		}
+	}
+	court_share_customary = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_10_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -10 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 0
+		}
+	}
+	court_share_heavy = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_20_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -20 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = -15
+			payment_to_overlord_modifier = 0.25
+		}
+	}
+}
+
+hindustan_samanta_law = {
+	type = international_organization
+	law_category = administrative
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_25_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 25
+		}
+	}
+
+	samantas_tribute_only = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_10_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -10 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = samanta
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 0
+		}
+	}
+	samantas_attend_court = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_25_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -25 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = samanta
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 15
+			payment_to_overlord_modifier = -0.50
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_prestige = 0.02
+		}
+	}
+}
+

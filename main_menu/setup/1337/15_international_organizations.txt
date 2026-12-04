@@ -1762,4 +1762,43 @@ international_organization_manager = {
 			BKH KRG
 		}
 	}
+
+	#################################################################
+	# Hindustan: the sultanate of Delhi and its provinces (in_game/
+	# common/international_organizations/hindustan.txt). Delhi leads;
+	# its eight governorates and six samanta client kings are members
+	# (12_diplomacy.txt has the subject ties; the statuses follow them).
+	# creation_date: Iltutmish's investiture by the caliph's envoys,
+	# 1229, which made the sultanate of Delhi a recognised seat.
+	add_international_organization = {
+		type = hindustan
+		creation_date = 1229.1.1
+
+		members = {
+			DLH
+			#Governorates
+			SGN GAU STN DEC MLW GJR BHR IFR
+			#Client kings
+			GWA HAD MEW JLR IDR CMN
+		}
+		leader = DLH
+		hindustan_governor = {
+			SGN GAU STN DEC MLW GJR BHR IFR
+		}
+		hindustan_samanta = {
+			GWA HAD MEW JLR IDR CMN
+		}
+		laws = {
+			governors_appointed
+			princes_in_the_provinces
+			court_share_customary
+			samantas_tribute_only
+			newswriters_not_yet
+			muster_roll_not_yet
+			provincial_diwans_not_yet
+			fixed_terms_not_yet
+			treasury_salaries_not_yet
+			one_coin_not_yet
+		}
+	}
 }

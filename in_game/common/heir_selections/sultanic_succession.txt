@@ -1,0 +1,278 @@
+# Succession of the Sultans (author, 2026-12-02).
+#
+# Base's Favoured Son (monarchy.txt, favorite_son_elective_succession)
+# with what decided the throne of Delhi in practice: who had a province
+# and an army behind him. Jalal al-Din Khalji, Ghiyath al-Din Tughluq
+# and Bahlul Lodi came to the throne from a governorship; Firuz Shah
+# was raised by the army in the field at Thatta.
+#
+# A prince who governs one of the sultan's provinces stays in the line
+# (include_other_countries), and his province counts for him. A prince
+# at the head of the sultan's troops gets their share of the army.
+# When a governor-prince succeeds, his province returns to the crown
+# (governorate.1, from the subject type's on_monthly).
+#
+# THE SCORE (first values for the author's review). Every line is shown
+# in the heir tooltip under its own name.
+#   abilities          adm + dip + mil                    typically 90-180
+#   the sultan's word  +200 if named heir (base)
+#   age                +1 a year (base)
+#   the sultan's son   +50
+#   his province       90 x (its tax base / the sultan's own), full at a
+#                      quarter of the sultan's own          0-90
+#   his province's men 40 x (its military strength / the sultan's own),
+#                      full at a quarter                    0-40
+#   his roots          0.4 x his roots in the province      0-40
+#   a child            -150 while he is not of age
+#   his army           200 x (strength of the sultan's armies he
+#                      commands / all the sultan's armies), full at
+#                      half the army                        0-100
+# So a rooted prince in a rich province (up to 170) outweighs an abler
+# brother at court, a prince leading half the army adds 100, and the
+# sultan's word (200) still outweighs either alone but not both.
+#
+# root = the candidate, scope:target = the country inherited.
+sultanic_succession = {
+	# Brothers are in the pool as men of the house (all_in_dynasty). The
+	# engine's own sibling rule is off: with it on, the sultan's brother
+	# took the throne over a cousin with the higher score (author's test,
+	# 2026-12-03).
+	include_ruler_siblings = no
+	through_female = no
+	allow_female = no
+	allow_children = yes
+	ignore_ruler = yes
+	# ONE POOL, ONE SCORE (author's test, 2026-12-02: with the family tree
+	# walked first, the engine ranked the sultan's brother above an abler
+	# cousin whatever the score said; the score only ordered brothers
+	# among themselves). The pool is now every man of the sultan's house
+	# who is at his court or governs one of his provinces, ranked by the
+	# score alone. Being the sultan's own son is a term in the score.
+	traverse_family_tree = no
+	all_in_dynasty = yes
+	heir_is_allowed = {
+		is_female = no
+		# Of the sultan's own house. Without this the governors themselves
+		# came in through include_other_countries and topped the list on
+		# their provinces' strength (author's test, 2026-12-03). A governor
+		# of another house takes the throne by war, not by this law.
+		has_dynasty = yes
+		scope:target = {
+			OR = {
+				ruler ?= { has_dynasty = yes dynasty ?= root.dynasty }
+				last_valid_ruler ?= { has_dynasty = yes dynasty ?= root.dynasty }
+			}
+		}
+		OR = {
+			owner ?= scope:target
+			owner ?= {
+				is_subject_of = scope:target
+				is_subject_type = governorate
+			}
+		}
+	}
+
+	include_other_countries = {
+		is_subject_of = scope:target
+		is_subject_type = governorate
+	}
+
+	potential = {
+		government_type = government_type:persianate_sultanate
+		NOR = {
+			succession_law = heir_selection:fratricide_succesion
+			succession_law = heir_selection:unigeniture
+		}
+	}
+
+	calc = {
+		if = {
+			limit = {
+				exists = root
+			}
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = root.adm
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = root.dip
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = root.mil
+			}
+			add = {
+				desc = "HEIR_SELECTION_APPOINTED_HEIR_DESC"
+				if = {
+					limit = {
+						has_character_modifier = appoint_as_heir_modifier
+					}
+					value = 200
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = character_age
+			}
+			# The sultan's own son.
+			add = {
+				desc = "HEIR_SELECTION_SULTANS_SON_DESC"
+				if = {
+					limit = { scope:target.ruler ?= { is_parent_of = root } }
+					value = 50
+				}
+			}
+			# His province: tax base.
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_TAX_DESC"
+				if = {
+					limit = {
+						is_ruler = yes
+						owner ?= {
+							is_subject_of = scope:target
+							is_subject_type = governorate
+						}
+						scope:target = { country_tax_base > 0 }
+					}
+					value = owner.country_tax_base
+					divide = scope:target.country_tax_base
+					multiply = 360
+					max = 90
+				}
+			}
+			# His province: men.
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_MEN_DESC"
+				if = {
+					limit = {
+						is_ruler = yes
+						owner ?= {
+							is_subject_of = scope:target
+							is_subject_type = governorate
+						}
+						scope:target = { military_strength > 0 }
+					}
+					value = owner.military_strength
+					divide = scope:target.military_strength
+					multiply = 160
+					max = 40
+				}
+			}
+			# His roots there.
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_ROOTS_DESC"
+				if = {
+					limit = {
+						is_ruler = yes
+						owner ?= {
+							is_subject_of = scope:target
+							is_subject_type = governorate
+							has_variable = governor_roots
+						}
+					}
+					value = owner.var:governor_roots
+					multiply = 0.4
+				}
+			}
+			# The share of the sultan's army under his command.
+			add = {
+				desc = "HEIR_SELECTION_ARMY_COMMAND_DESC"
+				if = {
+					limit = {
+						scope:target = {
+							any_unit = {
+								is_army = yes
+								has_commander = yes
+								leader = { this = root }
+							}
+						}
+					}
+					value = 0
+					scope:target = {
+						every_unit = {
+							limit = {
+								is_army = yes
+								has_commander = yes
+								leader = { this = root }
+							}
+							add = unit_strength
+						}
+					}
+					divide = {
+						value = 0
+						scope:target = {
+							every_unit = {
+								limit = { is_army = yes }
+								add = unit_strength
+							}
+						}
+						min = 1
+					}
+					multiply = 200
+					max = 100
+				}
+			}
+			# A child. In 1351 the vizier enthroned a boy as the dead
+			# sultan's son; the amirs and jurists in the camp held that a
+			# grown man was needed and raised Firuz (author, 2026-12-02).
+			add = {
+				desc = "HEIR_SELECTION_CHILD_DESC"
+				if = {
+					limit = { is_adult = no }
+					value = -150
+				}
+			}
+			add = {
+				desc = "HEIR_SELECTION_IS_UNSUITED_TO_RULE_DESC"
+				if = { limit = { modifier:blocked_from_being_ruler = yes } value = -1000 }
+			}
+		}
+		else = {
+			add = {
+				desc = "HEIR_SELECTION_ADM_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_DIP_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_MIL_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_APPOINTED_HEIR_DESC"
+				value = 200
+			}
+			add = {
+				desc = "HEIR_SELECTION_OLDER_HEIR_DESC"
+				value = 1
+			}
+			add = {
+				desc = "HEIR_SELECTION_SULTANS_SON_DESC"
+				value = 50
+			}
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_TAX_DESC"
+				value = 90
+			}
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_MEN_DESC"
+				value = 40
+			}
+			add = {
+				desc = "HEIR_SELECTION_PROVINCE_ROOTS_DESC"
+				value = 40
+			}
+			add = {
+				desc = "HEIR_SELECTION_ARMY_COMMAND_DESC"
+				value = 100
+			}
+			add = {
+				desc = "HEIR_SELECTION_CHILD_DESC"
+				value = -150
+			}
+		}
+	}
+}

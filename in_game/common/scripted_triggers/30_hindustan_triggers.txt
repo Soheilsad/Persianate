@@ -1,0 +1,95 @@
+# Hindustan and the governorates. Each is written for the scope it is
+# called in (no root), so it can be used from events, interactions and
+# on_actions alike.
+
+# In the scope of a governorate. True unless Hindustan has made
+# governorships hereditary and this governorate belongs to it. A
+# governorate outside Hindustan is always an appointment.
+governorate_is_an_appointment = {
+	NAND = {
+		exists = international_organization:hindustan
+		is_member_of_international_organization = international_organization:hindustan
+		international_organization:hindustan = {
+			international_organization_has_policy = policy:governors_hereditary
+		}
+	}
+}
+
+# In the scope of a governorate. The sitting governor will not come when
+# called: he has a base of his own and no love for the court. The numbers
+# are in the tooltip (post_to_governorate_refuses_tt).
+governor_would_refuse_recall = {
+	OR = {
+		has_variable = governor_defiant
+		AND = {
+			has_variable = governor_roots
+			var:governor_roots >= 60
+			subject_loyalty < 50
+			NOT = { hindustan_has_reform = { REFORM = fixed_terms } }
+		}
+	}
+}
+
+# In the scope of a governorate. Rooted but loyal: an AI governor asks
+# for terms instead of coming.
+governor_would_ask_terms = {
+	NOT = { governor_would_refuse_recall = yes }
+	has_variable = governor_roots
+	var:governor_roots >= 60
+}
+
+# In the scope of a court. Princes of the house may hold governorates.
+court_posts_princes = {
+	NAND = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		international_organization:hindustan = {
+			international_organization_has_policy = policy:princes_at_court
+		}
+	}
+}
+
+# In the scope of a court. True if it is not the seat of Hindustan, or
+# if the Sultan's Authority is at least $AT_LEAST$.
+court_has_authority = {
+	OR = {
+		NOT = { exists = international_organization:hindustan }
+		NOT = { is_leader_of_international_organization = international_organization:hindustan }
+		international_organization:hindustan = {
+			has_variable = hindustan_authority
+			var:hindustan_authority >= $AT_LEAST$
+		}
+	}
+}
+
+# In the scope of a governorate. Far from the court: it does not border
+# land the overlord holds himself.
+governor_is_far_from_court = {
+	exists = overlord
+	NOT = { any_neighbor_country = { this = prev.overlord } }
+}
+
+# In the scope of a governorate. The court cannot easily answer: it is at
+# war, or (for the seat of Hindustan) its authority is under 30.
+governor_court_is_busy = {
+	exists = overlord
+	OR = {
+		overlord = { at_war = yes }
+		AND = {
+			exists = international_organization:hindustan
+			overlord = { is_leader_of_international_organization = international_organization:hindustan }
+			international_organization:hindustan = {
+				has_variable = hindustan_authority
+				var:hindustan_authority < 30
+			}
+		}
+	}
+}
+
+# In the scope of a member of Hindustan (or anyone): the organisation has
+# established the reform $REFORM$ and this country belongs to it.
+hindustan_has_reform = {
+	exists = international_organization:hindustan
+	is_member_of_international_organization = international_organization:hindustan
+	international_organization:hindustan = { international_organization_has_policy = policy:$REFORM$_established }
+}

@@ -1,0 +1,110 @@
+# The score of the Succession of the Sultans, as a value script can use
+# (author, 2026-12-03). The law's own calc (heir_selections/
+# sultanic_succession.txt) shows the same terms line by line in the heir
+# tooltip; KEEP THE TWO IN STEP. This copy exists because the engine went
+# on naming the sultan's brother heir while its own list ranked a cousin
+# above him, so the seat's heir is now designated by script from this
+# number (sultanic_seat_the_heir, scripted_effects/30).
+#
+# Scope: the candidate. Needs scope:sultanic_target (the country) and
+# scope:sultanic_candidate (the same character, for the army term).
+sultanic_score_value = {
+	value = adm
+	add = dip
+	add = mil
+	add = character_age
+	if = {
+		limit = { has_character_modifier = appoint_as_heir_modifier }
+		add = 200
+	}
+	if = {
+		limit = { scope:sultanic_target.ruler ?= { is_parent_of = scope:sultanic_candidate } }
+		add = 50
+	}
+	if = {
+		limit = { is_adult = no }
+		add = -150
+	}
+	if = {
+		limit = {
+			is_ruler = yes
+			owner ?= {
+				is_subject_of = scope:sultanic_target
+				is_subject_type = governorate
+			}
+			scope:sultanic_target = { country_tax_base > 0 }
+		}
+		add = {
+			value = owner.country_tax_base
+			divide = scope:sultanic_target.country_tax_base
+			multiply = 360
+			max = 90
+		}
+	}
+	if = {
+		limit = {
+			is_ruler = yes
+			owner ?= {
+				is_subject_of = scope:sultanic_target
+				is_subject_type = governorate
+			}
+			scope:sultanic_target = { military_strength > 0 }
+		}
+		add = {
+			value = owner.military_strength
+			divide = scope:sultanic_target.military_strength
+			multiply = 160
+			max = 40
+		}
+	}
+	if = {
+		limit = {
+			is_ruler = yes
+			owner ?= {
+				is_subject_of = scope:sultanic_target
+				is_subject_type = governorate
+				has_variable = governor_roots
+			}
+		}
+		add = {
+			value = owner.var:governor_roots
+			multiply = 0.4
+		}
+	}
+	if = {
+		limit = {
+			scope:sultanic_target = {
+				any_unit = {
+					is_army = yes
+					has_commander = yes
+					leader = { this = scope:sultanic_candidate }
+				}
+			}
+		}
+		add = {
+			value = 0
+			scope:sultanic_target = {
+				every_unit = {
+					limit = {
+						is_army = yes
+						has_commander = yes
+						leader = { this = scope:sultanic_candidate }
+					}
+					add = unit_strength
+				}
+			}
+			divide = {
+				value = 0
+				scope:sultanic_target = {
+					every_unit = {
+						limit = { is_army = yes }
+						add = unit_strength
+					}
+				}
+				min = 1
+			}
+			multiply = 200
+			max = 100
+		}
+	}
+}

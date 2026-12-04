@@ -1,0 +1,18 @@
+# The Sultan's Authority and the loyalty of Hindustan's members (author,
+# 2026-12-02): -20 at authority 0, nothing at 50, +20 at 100.
+# Reads a mirror of the authority kept on each member by hindustan_monthly
+# (var:hind_d_authority), the way governor_roots_standing reads its
+# variable; the first version read the organisation's variable through a
+# link and showed no effect in the author's test.
+hindustan_authority_standing = {
+	potential_trigger = {
+		is_subject = yes
+		has_variable = hind_d_authority
+	}
+	scales_with = {
+		value = var:hind_d_authority
+		subtract = 50
+		divide = 50
+	}
+	loyalty_to_overlord = 20
+}

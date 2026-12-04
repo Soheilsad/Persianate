@@ -1,0 +1,37 @@
+# Hindustan (base 00_formable_countries.txt, HIN_f: open to anyone with
+# 70% of South Asia). Author, 2026-12-02: the name belongs to the seat
+# of the organisation Hindustan (international_organizations/
+# hindustan.txt). While it stands only its leader may take it (shown as a condition, not hidden); what he must hold is
+# lowered from 70% to 50% of the subcontinent, since much of the empire
+# is held through governors and client kings. Base 1.4.9's entry with
+# the potential and the fraction changed; the fraction is a first value
+# for the author's review.
+REPLACE:HIN_f = {
+	level = 4
+	required_locations_fraction = 0.5
+	rule = plausible
+	potential = {
+	}
+	# Open to see for everyone, as in base. While the organisation
+	# Hindustan stands, only its seat may take the name; once it has
+	# fallen (its auto_disband_trigger), anyone may.
+	allow = {
+		custom_tooltip = {
+			text = hindustan_formable_seat_tt
+			OR = {
+				NOT = { exists = international_organization:hindustan }
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+		}
+	}
+	name = HIN
+	flag = HIN
+	adjective = HIN_ADJ
+	tag = HIN
+	color = map_HIN
+	sub_continents = {
+		south_asia
+	}
+	form_effect = {
+	}
+}

@@ -1,0 +1,213 @@
+# Families for bare courts (author, 2026-12-02: Indian courts start with
+# no wives, no children and no one to marry; "some of the governors are
+# way too old for a Muslim man to be without a full family").
+#
+# Names are the game's random names for the culture. I know of no wife or
+# child of the 1337 governors attested by name in Barani, Isami or Ibn
+# Battuta; where one is, he belongs in setup (05_characters_overrides.txt)
+# and this effect will leave that ruler alone, since it only acts on an
+# unmarried ruler.
+#
+# Ages by the ruler's own age:
+#   under 30   a wife of 17-24; an infant son
+#   30 to 44   a wife of 22-34; a son of 6-14, a daughter of 3-12
+#   45 and up  a wife of 35-48; sons of 18-26 and 10-17, a daughter of 14-20
+
+# Scope: a country. Gives an unmarried, grown, male ruler a wife; saves
+# scope:cf_father and scope:cf_wife. Nothing happens otherwise.
+court_give_ruler_wife = {
+	if = {
+		limit = {
+			exists = ruler
+			ruler = {
+				is_female = no
+				is_adult = yes
+				is_married = no
+			}
+		}
+		ruler = { save_scope_as = cf_father }
+		if = {
+			limit = { scope:cf_father = { age_in_years < 30 } }
+			create_character = {
+				culture = scope:cf_father.culture
+				religion = scope:cf_father.religion
+				female = yes
+				age = { 17 24 }
+				save_scope_as = cf_wife
+			}
+		}
+		else_if = {
+			limit = { scope:cf_father = { age_in_years < 45 } }
+			create_character = {
+				culture = scope:cf_father.culture
+				religion = scope:cf_father.religion
+				female = yes
+				age = { 22 34 }
+				save_scope_as = cf_wife
+			}
+		}
+		else = {
+			create_character = {
+				culture = scope:cf_father.culture
+				religion = scope:cf_father.religion
+				female = yes
+				age = { 35 48 }
+				save_scope_as = cf_wife
+			}
+		}
+		scope:cf_father = { marry_character = scope:cf_wife }
+		set_variable = { name = court_family_just_made days = 1 }
+	}
+}
+
+# Scope: a country, straight after court_give_ruler_wife gave a wife.
+court_give_ruler_children = {
+	if = {
+		limit = {
+			has_variable = court_family_just_made
+			exists = scope:cf_father
+			exists = scope:cf_wife
+			scope:cf_father = { age_in_years < 30 }
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = no
+			age = { 0 3 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+	}
+	else_if = {
+		limit = {
+			has_variable = court_family_just_made
+			exists = scope:cf_father
+			exists = scope:cf_wife
+			scope:cf_father = { age_in_years < 45 }
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = no
+			age = { 6 14 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = yes
+			age = { 3 12 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+	}
+	else_if = {
+		limit = {
+			has_variable = court_family_just_made
+			exists = scope:cf_father
+			exists = scope:cf_wife
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = no
+			age = { 18 26 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = no
+			age = { 10 17 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+		create_character = {
+			culture = scope:cf_father.culture
+			religion = scope:cf_father.religion
+			father = scope:cf_father
+			mother = scope:cf_wife
+			female = yes
+			age = { 14 20 }
+			save_scope_as = cf_child
+		}
+		if = {
+			limit = { scope:cf_father = { has_dynasty = yes } }
+			scope:cf_child = { change_dynasty = scope:cf_father.dynasty }
+		}
+	}
+	remove_variable = court_family_just_made
+}
+
+# Scope: a country. Both of the above.
+court_fill_ruler_family = {
+	court_give_ruler_wife = yes
+	court_give_ruler_children = yes
+}
+
+# Scope: a country. Two unmarried young women of the court's own culture
+# and faith, of the class a ruler may marry into: the amirs where the
+# country has that estate, the nobles otherwise.
+court_add_young_women = {
+	save_scope_as = cf_court
+	if = {
+		limit = { country_has_estate = estate_type:amirs_estate }
+		create_character = {
+			culture = scope:cf_court.culture
+			religion = scope:cf_court.religion
+			female = yes
+			age = { 16 19 }
+			estate = estate_type:amirs_estate
+		}
+		create_character = {
+			culture = scope:cf_court.culture
+			religion = scope:cf_court.religion
+			female = yes
+			age = { 18 23 }
+			estate = estate_type:amirs_estate
+		}
+	}
+	else = {
+		create_character = {
+			culture = scope:cf_court.culture
+			religion = scope:cf_court.religion
+			female = yes
+			age = { 16 19 }
+			estate = estate_type:nobles_estate
+		}
+		create_character = {
+			culture = scope:cf_court.culture
+			religion = scope:cf_court.religion
+			female = yes
+			age = { 18 23 }
+			estate = estate_type:nobles_estate
+		}
+	}
+}

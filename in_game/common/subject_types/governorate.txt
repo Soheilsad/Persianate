@@ -36,7 +36,12 @@ governorate = {
 		}
 	}
 
-	join_offensive_wars_always = { always = yes }
+	# The governor follows the court to war; the court is not dragged into a
+	# governor's frontier wars (author, 2026-12-01; base's vassal has the same
+	# rule). Defensive wars stay mutual.
+	join_offensive_wars_always = {
+		NOT = { scope:actor ?= { is_subject_of = scope:recipient } }
+	}
 	join_defensive_wars_always = { always = yes }
 
 	# A governor is an officer, not a neighbour: cheap to keep.
@@ -50,6 +55,11 @@ governorate = {
 	will_join_independence_wars = yes
 
 	# Governors were recalled: easier to annex than a vassal.
+	# Author, 2026-12-02: a governorate is not a country to be annexed by
+	# diplomacy. A governor is recalled (Post to a Governorate) or replaced at
+	# his death (governorate.3), and may rebel. Script can still fold a
+	# province back (annex_country in governorate.1 and governorate.3).
+	can_be_annexed = no
 	annexation_speed = 1.5
 	annexation_min_years_before = 5
 	annexation_min_opinion = 100
@@ -101,6 +111,30 @@ governorate = {
 	# qualifies (Indian Muslim states). The Dispensation carries the
 	# chancery flag, so the dīwān and amīr estates follow from it.
 	on_enable = {
+		# Hindustan: a governorate of its seat is a member (author's test,
+		# 2026-12-02: governorates made in play did not join through the
+		# organisation's monthly sweep).
+		if = {
+			limit = {
+				exists = international_organization:hindustan
+				exists = overlord
+				overlord = { is_leader_of_international_organization = international_organization:hindustan }
+				NOT = { is_member_of_international_organization = international_organization:hindustan }
+			}
+			set_variable = hindustan_admitted
+			save_scope_as = hindustan_new_member
+			international_organization:hindustan = {
+				add_country_to_international_organization = scope:hindustan_new_member
+			}
+		}
+		# The provinces this governor was given (the game's province: the unit
+		# under an area, a handful of locations). What he conquers in any other
+		# province goes to the court (48_governorate_rules.txt).
+		every_owned_location = {
+			province_definition = { save_scope_as = governorate_province_tmp }
+			owner = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+		}
+		set_variable = governorate_home_set
 		overlord ?= { save_scope_as = governorate_court }
 		if = {
 			limit = { exists = scope:governorate_court }
@@ -157,6 +191,72 @@ governorate = {
 		if = {
 			limit = { government_reform:taluqdar_nobility = { is_available_for = root } }
 			add_reform = government_reform:taluqdar_nobility
+		}
+	}
+
+	# A sultan is not his own governor (author, 2026-12-01: Firuz Shah sat as
+	# governor of Kabul and as emperor at once). root = the governorate.
+	on_monthly = {
+		# Hindustan: a governorate of its seat is a member (author's test,
+		# 2026-12-02: governorates made in play did not join through the
+		# organisation's monthly sweep).
+		if = {
+			limit = {
+				exists = international_organization:hindustan
+				exists = overlord
+				overlord = { is_leader_of_international_organization = international_organization:hindustan }
+				NOT = { is_member_of_international_organization = international_organization:hindustan }
+			}
+			set_variable = hindustan_admitted
+			save_scope_as = hindustan_new_member
+			international_organization:hindustan = {
+				add_country_to_international_organization = scope:hindustan_new_member
+			}
+		}
+		# The governor's charge, recorded on his first month if it was not
+		# already (2026-12-02: in play the Indus Frontier took Kabul and kept
+		# it. The eight governorates placed by setup never run on_enable, and
+		# the game-start hook that was meant to cover them evidently did not
+		# reach them, so nothing was on record and the conquest rule, which
+		# needs the record, never fired. on_monthly runs for every governorate
+		# however it was made, and for saves begun before the rule existed.)
+		if = {
+			limit = { NOT = { has_variable = governorate_home_set } }
+			every_owned_location = {
+				province_definition = { save_scope_as = governorate_province_tmp }
+				owner = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+			}
+			set_variable = governorate_home_set
+		}
+		# The governor's roots: +0.5 a month to 100 (auto_modifiers/
+		# zz_governor_roots.txt reads it). A governorate with no record,
+		# made in play or in an older save, starts at 0, a new man. The
+		# 1337 governors get theirs in on_action/49_hindustan_hooks.txt.
+		if = {
+			limit = { NOT = { has_variable = governor_roots } }
+			set_variable = { name = governor_roots value = 0 }
+		}
+		if = {
+			limit = { var:governor_roots < 100 }
+			change_variable = { name = governor_roots add = 0.5 }
+		}
+		# Duchy rank, for the same reason (the departments scale by rank).
+		if = {
+			limit = { NOT = { country_rank_level = 2 } }
+			set_country_rank = country_rank:rank_duchy
+		}
+		if = {
+			limit = {
+				exists = overlord
+				exists = ruler
+				overlord = { exists = ruler }
+				ruler = { this = root.overlord.ruler }
+				NOT = { has_variable = governorate_ascension_fired }
+			}
+			set_variable = { name = governorate_ascension_fired days = 90 }
+			save_scope_as = target_country
+			ruler = { save_scope_as = target_character }
+			overlord = { trigger_event_non_silently = governorate.1 }
 		}
 	}
 

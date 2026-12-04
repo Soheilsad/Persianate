@@ -1,0 +1,180 @@
+# Robes of honour (khil'at) sent to a governor whose conquests outside his
+# province passed to the court (governorate.2; author, 2026-12-01).
+governorate_robes_of_honour = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 10
+}
+
+# The court let a dead governor's son keep the province (governorate.3).
+governorate_confirmed_house = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 15
+}
+
+# The court took a province into its own hand at a governor's death, and
+# the other governors drew the lesson (governorate.3).
+governorate_court_resumes = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -10
+}
+
+# A new seat of Hindustan: the governors and client kings it took over
+# are watching (hindustan.1).
+hindustan_new_seat = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -15
+}
+
+# A governor kept land he took outside his provinces (governorate.5).
+governorate_kept_conquests = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -20
+}
+
+# Testing aid (decisions/zz_hindustan_debug_decisions.txt). REMOVE with it.
+hindustan_debug_disloyal = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -40
+}
+
+# A foreign notable set over a province: he has no one there but the sultan (governorate.3).
+governorate_sultans_creature = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 10
+}
+
+# The court gave a province to a Hindu, and the other governors resent it (governorate.3).
+governorate_hindu_colleague = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -10
+}
+
+# A province taken into the crown's own hand at its governor's death (governorate.3).
+governorate_taken_in_hand = {
+	game_data = {
+		category = location
+	}
+	local_max_control = -0.10
+}
+
+# Hindu governors in office under this court, by number (court_recount_hindu_governors;
+# author, 2026-12-02: 10% and +50% for one, 12.5% and +75% for two, 15% and +100% for
+# three or more; the amirs lose half of what the Hindu Lords gain).
+court_hindu_governors_1 = {
+	game_data = {
+		category = country
+	}
+	nobles_estate_target_satisfaction = 0.10
+	dhimmi_estate_target_satisfaction = 0.10
+	global_nobles_estate_power = 0.5
+	amirs_estate_target_satisfaction = -0.05
+}
+
+court_hindu_governors_2 = {
+	game_data = {
+		category = country
+	}
+	nobles_estate_target_satisfaction = 0.125
+	dhimmi_estate_target_satisfaction = 0.125
+	global_nobles_estate_power = 0.75
+	amirs_estate_target_satisfaction = -0.0625
+}
+
+court_hindu_governors_3 = {
+	game_data = {
+		category = country
+	}
+	nobles_estate_target_satisfaction = 0.15
+	dhimmi_estate_target_satisfaction = 0.15
+	global_nobles_estate_power = 1.0
+	amirs_estate_target_satisfaction = -0.075
+}
+
+# A governor who refused the summons and sits in his province (governorate.10).
+governorate_in_defiance = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -30
+}
+
+# A governor whose terms the court accepted (governorate.12).
+governorate_pleaded_the_frontier = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 10
+}
+
+# The court stripped a governor who came when called; the others saw it (governorate.11).
+governorate_men_who_came = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -10
+}
+
+# The court honoured a governor who came when called; the others saw it (governorate.11).
+governorate_honoured_at_court = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 5
+}
+
+# A governor has read the khutba in his own name (decision governor_read_khutba).
+governorate_khutba_in_own_name = {
+	game_data = {
+		category = country
+	}
+	monthly_legitimacy = 0.05
+	monthly_prestige = 0.05
+}
+
+# The court let a governor make himself sultan; the others drew the lesson (governorate.20).
+governorate_a_governor_made_himself_sultan = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -10
+}
+
+# A governor refused a claimant and stood by the court (governorate.22).
+governorate_stood_by_the_sultan = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 15
+}
+
+# The new sultan did not keep what he promised the governors who backed him (hindustan_check_pledge).
+hindustan_pledge_broken = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = -30
+}
+
+# The new sultan kept his promise to the governors who backed him.
+hindustan_pledge_kept = {
+	game_data = {
+		category = country
+	}
+	loyalty_to_overlord = 10
+}

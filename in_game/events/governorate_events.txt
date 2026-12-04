@@ -1,0 +1,1158 @@
+namespace = governorate
+
+# A governor has become the overlord's ruler: his province returns to the
+# crown. Fired from the subject type's on_monthly; root = the overlord,
+# scope:target_country = the governorate, scope:target_character = the man.
+governorate.1 = {
+	type = country_event
+	title = governorate.1.title
+	desc = governorate.1.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	trigger = {
+		exists = scope:target_country
+		scope:target_country = { is_subject_of = root }
+	}
+	option = {
+		name = governorate.1.a
+		annex_country = {
+			reason = Diplomatic
+			country = scope:target_country
+		}
+	}
+}
+
+# CONQUESTS BEYOND THE PROVINCE (author, 2026-12-02). A governor has
+# taken land outside the provinces he was given. Thirty days after the
+# first such location changes hands (48_governorate_rules.txt) HE decides:
+# send the keys to court, or keep the land.
+#   Send:  the land passes to the court; the court pays him half a month
+#          of its income for each location, double for a town, triple for
+#          a city, six months at most; robes of honour (loyalty +10, ten
+#          years); prestige; roots +10. The court gets governorate.2.
+#   Keep:  the land joins his charge; more prestige; roots +15; loyalty
+#          -20 for ten years; the court gets the war reason Disloyal
+#          Subject and governorate.6.
+# The AI keeps when its loyalty is low. root = the governor.
+governorate.5 = {
+	type = country_event
+	title = governorate.5.title
+	desc = governorate.5.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+	trigger = {
+		is_subject_type = governorate
+		exists = overlord
+		any_owned_location = {
+			province_definition = { save_temporary_scope_as = remit_province }
+			NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+		}
+	}
+	immediate = {
+		overlord = { save_scope_as = governorate_court }
+		save_scope_as = target_country
+		ruler ?= { save_scope_as = target_character }
+		# The gift: 1 for a location, 2 for a town, 3 for a city or more,
+		# 12 at most (six months of the court's income).
+		set_variable = { name = governorate_gift_weight value = 0 }
+		every_owned_location = {
+			limit = {
+				province_definition = { save_temporary_scope_as = remit_province }
+				NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+			}
+			if = {
+				limit = { location_rank = location_rank:rural_settlement }
+				root = { change_variable = { name = governorate_gift_weight add = 1 } }
+			}
+			else_if = {
+				limit = { location_rank = location_rank:town }
+				root = { change_variable = { name = governorate_gift_weight add = 2 } }
+			}
+			else = {
+				root = { change_variable = { name = governorate_gift_weight add = 3 } }
+			}
+		}
+		if = {
+			limit = { var:governorate_gift_weight > 12 }
+			set_variable = { name = governorate_gift_weight value = 12 }
+		}
+	}
+	# Send the keys.
+	option = {
+		name = governorate.5.a
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 9
+				subject_loyalty >= 50
+			}
+		}
+		custom_tooltip = governorate_5_send_tt
+		add_gold = {
+			value = scope:governorate_court.monthly_income_trade_and_tax
+			multiply = 0.5
+			multiply = root.var:governorate_gift_weight
+		}
+		add_prestige = prestige_mild_bonus
+		add_country_modifier = {
+			modifier = governorate_robes_of_honour
+			years = 10
+			mode = add_and_extend
+		}
+		hidden_effect = {
+			scope:governorate_court = {
+				add_gold = {
+					value = scope:governorate_court.monthly_income_trade_and_tax
+					multiply = -0.5
+					multiply = root.var:governorate_gift_weight
+				}
+			}
+			every_owned_location = {
+				limit = {
+					province_definition = { save_temporary_scope_as = remit_province }
+					NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+				}
+				change_location_owner = scope:governorate_court
+			}
+			governor_roots_grow = { BY = 10 }
+			remove_variable = governorate_remit_pending
+			remove_variable = governorate_gift_weight
+			scope:governorate_court = {
+				hindustan_seat_authority = { BY = 5 }
+				trigger_event_non_silently = governorate.2
+			}
+		}
+	}
+	# Keep the land.
+	option = {
+		name = governorate.5.b
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 9
+				subject_loyalty < 50
+			}
+		}
+		custom_tooltip = governorate_5_keep_tt
+		add_prestige = prestige_severe_bonus
+		add_country_modifier = {
+			modifier = governorate_kept_conquests
+			years = 10
+			mode = add_and_extend
+		}
+		hidden_effect = {
+			every_owned_location = {
+				limit = {
+					province_definition = { save_temporary_scope_as = remit_province }
+					NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+				}
+				province_definition = { save_scope_as = governorate_province_tmp }
+				root = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+			}
+			governor_roots_grow = { BY = 15 }
+			remove_variable = governorate_remit_pending
+			remove_variable = governorate_gift_weight
+			scope:governorate_court = {
+				add_casus_belli = {
+					target = root
+					type = casus_belli:cb_disloyal_subject
+				}
+				hindustan_seat_authority = { BY = -5 }
+				trigger_event_non_silently = governorate.6
+			}
+		}
+	}
+}
+
+# The court hears that the keys have come (from governorate.5.a). root =
+# the court, scope:target_country = the governor's province,
+# scope:target_character = the governor.
+governorate.2 = {
+	type = country_event
+	title = governorate.2.title
+	desc = governorate.2.desc
+	outcome = positive
+	image = "gfx/interface/illustrations/event/governorate_robes_of_honour.dds"
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	trigger = {
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	option = {
+		name = governorate.2.a
+		add_prestige = prestige_mild_bonus
+	}
+}
+
+# The court hears that the governor has kept what he took (from
+# governorate.5.b). Scopes as governorate.2.
+governorate.6 = {
+	type = country_event
+	title = governorate.6.title
+	desc = governorate.6.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	trigger = {
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	option = {
+		name = governorate.6.a
+		custom_tooltip = governorate_6_cb_tt
+	}
+}
+
+# A GOVERNOR HAS DIED while governorships are by appointment. The engine
+# has already seated his heir (or a regent for a child); the court decides
+# whether that stands. Fired from on_action/49_hindustan_hooks.txt.
+# root = the court, scope:target_country = the governorate,
+# scope:dead_governor = the dead man (saved by the hook).
+#
+# Six choices (author, 2026-12-02):
+#   a  a man from court        the norm: amirs and diwan +10% satisfaction
+#   b  a notable from the western Islamic lands (Khurasani, Persian, Arab
+#      or Turk): Muhammad b. Tughluq's favour to the "aizza", the foreign
+#      notables, is the best attested habit of his reign (Ibn Battuta was
+#      one). Amirs -20%; legitimacy; the man owes everything to the sultan
+#      (loyalty +10 for ten years).
+#   c  a prince: the ablest grown man of the sultan's house who holds no
+#      throne (adm + dip + mil).
+#   d  the dead man's son, only if a GROWN son has in fact succeeded.
+#   e  a Hindu: Ratan in Sind, Bhiran at Gulbarga, Kishan in Awadh and
+#      Dhara at Daulatabad all held office under this sultan, and Barani
+#      could not forgive it. Hindu Lords and dhimmis +25% at once and a
+#      standing bonus on the court while such a governor sits
+#      (court_recount_hindu_governors); ulema and amirs -25% at once;
+#      every other governor loyalty -10 for ten years.
+#   f  the crown takes the province: 25 of the Sultan's Authority, and
+#      the province's locations lose 10 maximum control for five years.
+#      Base's own annexation event then takes 50 opinion from every
+#      subject, so nothing more is added here.
+governorate.3 = {
+	type = country_event
+	title = governorate.3.title
+	desc = governorate.3.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:target_country
+		scope:target_country = { is_subject_of = root }
+	}
+	immediate = {
+		save_scope_as = governorate_court
+		scope:target_country = {
+			ruler_or_heir_if_regent ?= { save_scope_as = target_character }
+		}
+		if = {
+			limit = {
+				court_posts_princes = yes
+				exists = ruler
+				ruler = { has_dynasty = yes }
+			}
+			ordered_character = {
+				max = 1
+				limit = {
+					is_alive = yes
+					is_adult = yes
+					is_female = no
+					is_ruler = no
+					has_dynasty = yes
+					dynasty ?= root.ruler.dynasty
+				}
+				order_by = {
+					value = adm
+					add = dip
+					add = mil
+				}
+				save_scope_as = target_prince
+			}
+		}
+	}
+	# a. A man from court.
+	option = {
+		name = governorate.3.a
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = governorate_3_new_man_tt
+		scope:target_country = {
+			governorate_install_courtier = yes
+		}
+		if = {
+			limit = { country_has_estate = estate_type:amirs_estate }
+			add_estate_satisfaction = { type = estate_type:amirs_estate value = 0.10 }
+		}
+		if = {
+			limit = { country_has_estate = estate_type:diwan_estate }
+			add_estate_satisfaction = { type = estate_type:diwan_estate value = 0.10 }
+		}
+	}
+	# b. A notable from the western Islamic lands.
+	option = {
+		name = governorate.3.e
+		trigger = {
+			religion.group = religion_group:muslim
+		}
+		ai_chance = {
+			factor = 15
+		}
+		custom_tooltip = governorate_3_foreigner_tt
+		hidden_effect = {
+			random_list = {
+				30 = { culture:khorasani_culture = { save_scope_as = governorate_new_culture } }
+				30 = { culture:farsi_culture = { save_scope_as = governorate_new_culture } }
+				20 = { culture:iraqi_culture = { save_scope_as = governorate_new_culture } }
+				20 = { culture:turkmen_culture = { save_scope_as = governorate_new_culture } }
+			}
+			scope:target_country = {
+				create_character = {
+					culture = scope:governorate_new_culture
+					religion = scope:governorate_court.religion
+					female = no
+					age = { 30 45 }
+					save_scope_as = governorate_governor
+				}
+				set_new_ruler = scope:governorate_governor
+				governorate_new_posting = yes
+				court_fill_ruler_family = yes
+				add_country_modifier = {
+					modifier = governorate_sultans_creature
+					years = 10
+					mode = add_and_extend
+				}
+			}
+		}
+		if = {
+			limit = { country_has_estate = estate_type:amirs_estate }
+			add_estate_satisfaction = { type = estate_type:amirs_estate value = -0.20 }
+		}
+		add_legitimacy = legitimacy_mild_bonus
+	}
+	# c. A prince of the house.
+	option = {
+		name = governorate.3.b
+		trigger = {
+			exists = scope:target_prince
+		}
+		ai_chance = {
+			factor = 25
+		}
+		custom_tooltip = governorate_3_prince_tt
+		scope:target_prince = {
+			move_country = scope:target_country
+		}
+		scope:target_country = {
+			set_new_ruler = scope:target_prince
+			governorate_new_posting = yes
+		}
+	}
+	# d. The grown son keeps his father's seat.
+	option = {
+		name = governorate.3.c
+		trigger = {
+			scope:target_country = {
+				has_regent = no
+				exists = ruler
+				ruler = { is_adult = yes }
+			}
+			scope:dead_governor ?= { is_parent_of = scope:target_country.ruler }
+		}
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 3
+				scope:target_country = {
+					has_variable = governor_roots
+					var:governor_roots >= 60
+				}
+			}
+		}
+		custom_tooltip = governorate_3_son_tt
+		scope:target_country = {
+			if = {
+				limit = {
+					has_variable = governor_roots
+					var:governor_roots >= 20
+				}
+				change_variable = { name = governor_roots add = -20 }
+			}
+			else = {
+				set_variable = { name = governor_roots value = 0 }
+			}
+			add_country_modifier = {
+				modifier = governorate_confirmed_house
+				years = 10
+				mode = add_and_extend
+			}
+		}
+	}
+	# e. A Hindu.
+	option = {
+		name = governorate.3.f
+		trigger = {
+			religion.group = religion_group:muslim
+		}
+		ai_chance = {
+			factor = 5
+		}
+		custom_tooltip = governorate_3_hindu_tt
+		hidden_effect = {
+			scope:target_country = {
+				capital ?= { save_scope_as = governorate_seat }
+				set_variable = hindu_governor_appointed
+				create_character = {
+					culture = scope:governorate_seat.dominant_culture
+					religion = religion:hindu
+					female = no
+					age = { 30 45 }
+					save_scope_as = governorate_governor
+				}
+				set_new_ruler = scope:governorate_governor
+				governorate_new_posting = yes
+				court_fill_ruler_family = yes
+			}
+			every_subject = {
+				limit = {
+					is_subject_type = governorate
+					NOT = { this = scope:target_country }
+				}
+				add_country_modifier = {
+					modifier = governorate_hindu_colleague
+					years = 10
+					mode = add_and_extend
+				}
+			}
+			court_recount_hindu_governors = yes
+		}
+		if = {
+			limit = { country_has_estate = estate_type:nobles_estate }
+			add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.25 }
+		}
+		if = {
+			limit = { country_has_estate = estate_type:dhimmi_estate }
+			add_estate_satisfaction = { type = estate_type:dhimmi_estate value = 0.25 }
+		}
+		if = {
+			limit = { country_has_estate = estate_type:clergy_estate }
+			add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.25 }
+		}
+		if = {
+			limit = { country_has_estate = estate_type:amirs_estate }
+			add_estate_satisfaction = { type = estate_type:amirs_estate value = -0.25 }
+		}
+	}
+	# f. The province returns to the crown.
+	option = {
+		name = governorate.3.d
+		trigger = {
+			court_has_authority = { AT_LEAST = 25 }
+		}
+		ai_chance = {
+			factor = 5
+		}
+		custom_tooltip = governorate_3_annex_cost_tt
+		hindustan_seat_authority = { BY = -25 }
+		scope:target_country = {
+			every_owned_location = {
+				add_location_modifier = {
+					modifier = governorate_taken_in_hand
+					years = 5
+					mode = add_and_extend
+				}
+			}
+		}
+		annex_country = {
+			reason = Diplomatic
+			country = scope:target_country
+		}
+	}
+	after = {
+		hidden_effect = { court_recount_hindu_governors = yes }
+	}
+}
+
+# ======================================================================
+# THE RECALL CHAIN (author, 2026-12-03). Sent by the action
+# hindustan_recall_governor (generic_actions/hindustan_actions.txt).
+#   governorate.10  to the GOVERNOR: come / ask for terms / refuse
+#   governorate.11  to the court: he has come (honour, dismiss, strip)
+#   governorate.12  to the court: he asks for terms (accept, insist)
+#   governorate.13  to the governor: the court insists (come, refuse)
+#   governorate.4   to the court: he refuses (pardon, march, ignore)
+# Scopes throughout: scope:target_country = the governorate,
+# scope:governorate_court = the court.
+# ======================================================================
+
+# The summons reaches the governor. root = the governorate.
+governorate.10 = {
+	type = country_event
+	title = governorate.10.title
+	desc = governorate.10.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		is_subject_type = governorate
+		exists = overlord
+	}
+	immediate = {
+		save_scope_as = target_country
+		overlord = { save_scope_as = governorate_court }
+		ruler ?= { save_scope_as = target_character }
+	}
+	# He comes.
+	option = {
+		name = governorate.10.a
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					governor_would_refuse_recall = yes
+					governor_would_ask_terms = yes
+				}
+			}
+		}
+		custom_tooltip = governorate_10_come_tt
+		add_gold = {
+			value = root.monthly_income_trade_and_tax
+			multiply = 6
+		}
+		hidden_effect = {
+			# Paid out of the court's treasury, not made from nothing.
+			scope:governorate_court = {
+				add_gold = {
+					value = scope:target_country.monthly_income_trade_and_tax
+					multiply = -6
+				}
+			}
+			governorate_complete_recall = yes
+			scope:governorate_court = { trigger_event_non_silently = governorate.11 }
+		}
+	}
+	# He asks for terms.
+	option = {
+		name = governorate.10.b
+		trigger = {
+			NOT = { has_variable = governor_asked_terms }
+		}
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = { governor_would_ask_terms = yes }
+			}
+		}
+		custom_tooltip = governorate_10_terms_tt
+		add_gold = {
+			value = root.monthly_income_trade_and_tax
+			multiply = -3
+		}
+		hidden_effect = {
+			set_variable = { name = governor_asked_terms years = 5 }
+			scope:governorate_court = {
+				add_gold = {
+					value = scope:target_country.monthly_income_trade_and_tax
+					multiply = 3
+				}
+				trigger_event_non_silently = governorate.12
+			}
+		}
+	}
+	# He refuses.
+	option = {
+		name = governorate.10.c
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = { governor_would_refuse_recall = yes }
+			}
+		}
+		custom_tooltip = governorate_10_refuse_tt
+		add_country_modifier = {
+			modifier = governorate_in_defiance
+			years = -1
+			mode = replace
+		}
+		hidden_effect = {
+			set_variable = governor_defiant
+			governor_roots_grow = { BY = 10 }
+			scope:governorate_court = {
+				hindustan_seat_authority = { BY = -10 }
+				trigger_event_non_silently = governorate.4
+			}
+		}
+	}
+}
+
+# He has come to court. root = the court; scope:governorate_old_governor
+# = the man.
+governorate.11 = {
+	type = country_event
+	title = governorate.11.title
+	desc = governorate.11.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:governorate_old_governor ?= { save_scope_as = target_character }
+	}
+	# Honour him.
+	option = {
+		name = governorate.11.a
+		ai_chance = {
+			factor = 60
+		}
+		custom_tooltip = governorate_11_honour_tt
+		add_gold = {
+			value = root.monthly_income_trade_and_tax
+			multiply = -3
+		}
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_variable = honoured_amirs_at_court } }
+				set_variable = { name = honoured_amirs_at_court value = 0 }
+			}
+			change_variable = { name = honoured_amirs_at_court add = 1 }
+		}
+		# No authority once Fixed Terms of Office stands: a governor coming
+		# to court at the end of his term is routine, and a free summons
+		# must not be a way to mint authority (author, 2026-12-04).
+		if = {
+			limit = { NOT = { hindustan_has_reform = { REFORM = fixed_terms } } }
+			hindustan_seat_authority = { BY = 3 }
+		}
+		every_subject = {
+			limit = { is_subject_type = governorate }
+			add_country_modifier = {
+				modifier = governorate_honoured_at_court
+				years = 5
+				mode = add_and_extend
+			}
+		}
+		if = {
+			limit = { country_has_estate = estate_type:amirs_estate }
+			add_estate_satisfaction = { type = estate_type:amirs_estate value = 0.05 }
+		}
+	}
+	# Dismiss him quietly.
+	option = {
+		name = governorate.11.b
+		ai_chance = {
+			factor = 30
+		}
+	}
+	# Strip him of what he made there.
+	option = {
+		name = governorate.11.c
+		ai_chance = {
+			factor = 10
+		}
+		custom_tooltip = governorate_11_strip_tt
+		add_gold = {
+			value = scope:target_country.monthly_income_trade_and_tax
+			multiply = 12
+		}
+		# No authority once Fixed Terms of Office stands: a governor coming
+		# to court at the end of his term is routine, and a free summons
+		# must not be a way to mint authority (author, 2026-12-04).
+		if = {
+			limit = { NOT = { hindustan_has_reform = { REFORM = fixed_terms } } }
+			hindustan_seat_authority = { BY = 5 }
+		}
+		every_subject = {
+			limit = { is_subject_type = governorate }
+			add_country_modifier = {
+				modifier = governorate_men_who_came
+				years = 10
+				mode = add_and_extend
+			}
+		}
+		if = {
+			limit = { country_has_estate = estate_type:amirs_estate }
+			add_estate_satisfaction = { type = estate_type:amirs_estate value = -0.10 }
+		}
+		scope:target_character ?= { kill_character = this }
+	}
+}
+
+# He asks for terms. root = the court.
+governorate.12 = {
+	type = country_event
+	title = governorate.12.title
+	desc = governorate.12.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:target_country
+		scope:target_country = { is_subject_of = root }
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	# Accept: he stays.
+	option = {
+		name = governorate.12.a
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = governorate_12_accept_tt
+		hindustan_seat_authority = { BY = -5 }
+		scope:target_country = {
+			governorate_end_defiance = yes
+			set_variable = { name = governor_recently_posted years = 5 }
+			add_country_modifier = {
+				modifier = governorate_pleaded_the_frontier
+				years = 5
+				mode = add_and_extend
+			}
+		}
+	}
+	# Insist.
+	option = {
+		name = governorate.12.b
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = governorate_12_insist_tt
+		scope:target_country = {
+			trigger_event_non_silently = governorate.13
+		}
+	}
+}
+
+# The court insists. root = the governorate.
+governorate.13 = {
+	type = country_event
+	title = governorate.13.title
+	desc = governorate.13.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	trigger = {
+		is_subject_type = governorate
+		exists = overlord
+	}
+	immediate = {
+		save_scope_as = target_country
+		overlord = { save_scope_as = governorate_court }
+		ruler ?= { save_scope_as = target_character }
+	}
+	option = {
+		name = governorate.10.a
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				governor_would_refuse_recall = yes
+			}
+		}
+		custom_tooltip = governorate_10_come_tt
+		add_gold = {
+			value = root.monthly_income_trade_and_tax
+			multiply = 6
+		}
+		hidden_effect = {
+			# Paid out of the court's treasury, not made from nothing.
+			scope:governorate_court = {
+				add_gold = {
+					value = scope:target_country.monthly_income_trade_and_tax
+					multiply = -6
+				}
+			}
+			governorate_complete_recall = yes
+			scope:governorate_court = { trigger_event_non_silently = governorate.11 }
+		}
+	}
+	option = {
+		name = governorate.10.c
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = governorate_10_refuse_tt
+		add_country_modifier = {
+			modifier = governorate_in_defiance
+			years = -1
+			mode = replace
+		}
+		hidden_effect = {
+			set_variable = governor_defiant
+			governor_roots_grow = { BY = 10 }
+			scope:governorate_court = {
+				hindustan_seat_authority = { BY = -10 }
+				trigger_event_non_silently = governorate.4
+			}
+		}
+	}
+}
+
+# He refuses, and sits in his province in open defiance, still a subject
+# in name. root = the court.
+governorate.4 = {
+	type = country_event
+	title = governorate.4.title
+	desc = governorate.4.desc
+	outcome = negative
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+	trigger = {
+		exists = scope:target_country
+		scope:target_country = { is_subject_of = root }
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	# Pardon him.
+	option = {
+		name = governorate.4.b
+		ai_chance = {
+			factor = 30
+		}
+		custom_tooltip = governorate_4_pardon_tt
+		hindustan_seat_authority = { BY = -15 }
+		save_scope_as = governorate_court
+		scope:target_country = {
+			governorate_end_defiance = yes
+			set_variable = { name = governor_recently_posted years = 5 }
+			trigger_event_non_silently = governorate.14
+		}
+	}
+	# March on him.
+	option = {
+		name = governorate.4.a
+		ai_chance = {
+			factor = 40
+			modifier = {
+				factor = 0
+				at_war = yes
+			}
+		}
+		custom_tooltip = governorate_4_cb_tt
+		save_scope_as = governorate_court
+		scope:target_country = { set_variable = { name = broke_from_court value = scope:governorate_court } }
+		cancel_subject = scope:target_country
+		add_casus_belli = {
+			target = scope:target_country
+			type = casus_belli:cb_subject_broke_free
+			years = 10
+		}
+		add_opinion = {
+			target = scope:target_country
+			modifier = governor_refused_summons
+		}
+		reverse_add_opinion = {
+			target = scope:target_country
+			modifier = governor_refused_summons
+		}
+		scope:target_country = { trigger_event_non_silently = governorate.15 }
+	}
+	# Let it lie.
+	option = {
+		name = governorate.4.c
+		ai_chance = {
+			factor = 30
+		}
+		custom_tooltip = governorate_4_ignore_tt
+		save_scope_as = governorate_court
+		scope:target_country = { trigger_event_non_silently = governorate.16 }
+	}
+}
+
+# The court's answer reaches the governor who refused. root = the governor.
+governorate.14 = {
+	type = country_event
+	title = governorate.14.title
+	desc = governorate.14.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	trigger = {
+		exists = scope:governorate_court
+	}
+	option = {
+		name = governorate.14.a
+		custom_tooltip = governorate_14_tt
+	}
+}
+
+# The court's answer reaches the governor who refused. root = the governor.
+governorate.15 = {
+	type = country_event
+	title = governorate.15.title
+	desc = governorate.15.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	trigger = {
+		exists = scope:governorate_court
+	}
+	option = {
+		name = governorate.15.a
+		custom_tooltip = governorate_15_tt
+	}
+}
+
+# The court's answer reaches the governor who refused. root = the governor.
+governorate.16 = {
+	type = country_event
+	title = governorate.16.title
+	desc = governorate.16.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:governorate_court
+	}
+	option = {
+		name = governorate.16.a
+		custom_tooltip = governorate_16_tt
+	}
+}
+
+# ======================================================================
+# THE DISTANT SULTAN AND THE CLAIMANT (decisions/50_governor_decisions.txt)
+#   governorate.20  to the court: a governor has read the khutba in his
+#                   own name (punish, or let it pass)
+#   governorate.21  to the court: a governor claims the throne (notice)
+#   governorate.22  to each fellow governor: stand with the claimant?
+#   governorate.23  to an outside neighbour: help the claimant?
+# scope:target_country = the governor who moved; scope:governorate_court
+# = the court he left.
+# ======================================================================
+
+governorate.20 = {
+	type = country_event
+	title = governorate.20.title
+	desc = governorate.20.desc
+	outcome = negative
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+	trigger = {
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	# Punish him.
+	option = {
+		name = governorate.20.a
+		ai_chance = {
+			factor = 60
+			modifier = {
+				factor = 0.2
+				at_war = yes
+			}
+		}
+		custom_tooltip = governorate_20_punish_tt
+		add_casus_belli = {
+			target = scope:target_country
+			type = casus_belli:cb_subject_broke_free
+			years = 10
+		}
+		add_opinion = {
+			target = scope:target_country
+			modifier = governor_refused_summons
+		}
+		reverse_add_opinion = {
+			target = scope:target_country
+			modifier = governor_refused_summons
+		}
+	}
+	# Let it pass.
+	option = {
+		name = governorate.20.b
+		ai_chance = {
+			factor = 40
+		}
+		custom_tooltip = governorate_20_ignore_tt
+		hindustan_seat_authority = { BY = -15 }
+		every_subject = {
+			limit = { is_subject_type = governorate }
+			governor_roots_grow = { BY = 5 }
+			add_country_modifier = {
+				modifier = governorate_a_governor_made_himself_sultan
+				years = 10
+				mode = add_and_extend
+			}
+		}
+	}
+}
+
+governorate.21 = {
+	type = country_event
+	title = governorate.21.title
+	desc = governorate.21.desc
+	outcome = negative
+	illustration_tags = {
+		10 = exterior
+		10 = angry
+	}
+	trigger = {
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	option = {
+		name = governorate.21.a
+		custom_tooltip = governorate_21_war_tt
+	}
+}
+
+# A fellow governor is asked to stand with the claimant. root = that governor.
+governorate.22 = {
+	type = country_event
+	title = governorate.22.title
+	desc = governorate.22.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		is_subject_type = governorate
+		exists = overlord
+		exists = scope:target_country
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+		overlord = { save_scope_as = governorate_court }
+	}
+	# Stand with the claimant.
+	option = {
+		name = governorate.22.a
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 4
+				subject_loyalty < 50
+			}
+			modifier = {
+				factor = 2
+				scope:target_country = { has_variable = throne_pledge }
+			}
+			modifier = {
+				factor = 0
+				subject_loyalty >= 70
+			}
+		}
+		custom_tooltip = governorate_22_back_tt
+		set_variable = { name = backs_claimant value = scope:target_country }
+		hidden_effect = {
+			save_scope_as = claimant_backer
+			governorate_end_defiance = yes
+			scope:governorate_court = { cancel_subject = scope:claimant_backer }
+			create_alliance = { target = scope:target_country }
+		}
+	}
+	# Stand by the sultan.
+	option = {
+		name = governorate.22.b
+		ai_chance = {
+			factor = 30
+		}
+		custom_tooltip = governorate_22_loyal_tt
+		add_country_modifier = {
+			modifier = governorate_stood_by_the_sultan
+			years = 10
+			mode = add_and_extend
+		}
+	}
+}
+
+# An outside neighbour of the court is asked to help the claimant.
+governorate.23 = {
+	type = country_event
+	title = governorate.23.title
+	desc = governorate.23.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		exists = scope:target_country
+		exists = scope:governorate_court
+		is_subject = no
+	}
+	immediate = {
+		scope:target_country = {
+			ruler ?= { save_scope_as = target_character }
+		}
+	}
+	option = {
+		name = governorate.23.a
+		ai_chance = {
+			factor = 30
+			modifier = {
+				factor = 0
+				at_war = yes
+			}
+		}
+		custom_tooltip = governorate_23_help_tt
+		create_alliance = { target = scope:target_country }
+		add_prestige = prestige_mild_bonus
+	}
+	option = {
+		name = governorate.23.b
+		ai_chance = {
+			factor = 70
+		}
+	}
+}

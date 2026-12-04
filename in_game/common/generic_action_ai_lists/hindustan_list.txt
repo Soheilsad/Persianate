@@ -1,0 +1,12 @@
+# The seat of Hindustan (generic_actions/hindustan_actions.txt).
+hindustan_actions_list = {
+	potential = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	actions = {
+		hindustan_recall_governor
+		hindustan_demand_fealty
+		hindustan_name_holy_war
+	}
+}

@@ -102,6 +102,14 @@ indian_sultanate_apostasy = {
 	trigger = {
 		has_reform = government_reform:indian_sultanate_reform
 		NOT = { religion.group = religion_group:muslim }
+		# A governorate the court itself gave to a Hindu (governorate.3) is
+		# left alone ONLY while it holds the court's patent: once it is no
+		# longer a governorate, the correction applies as to anyone
+		# (author, 2026-12-04).
+		NAND = {
+			has_variable = hindu_governor_appointed
+			is_subject_type = governorate
+		}
 	}
 	effect = {
 		trigger_event_non_silently = periphery.2

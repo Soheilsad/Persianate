@@ -1,0 +1,417 @@
+# =====================================================================
+# DEBUG DECISIONS FOR HINDUSTAN: REMOVE (or comment out with "#~ ", as
+# zz_persianate_debug_decisions.txt) BEFORE A PUBLIC RELEASE.
+# The author's build cannot open the console. Player only. The first
+# five show for the seat of Hindustan, the last two for a governorate.
+# Their loc is in hindustan_l_english.yml (hindustan_debug_*), and the
+# modifier hindustan_debug_disloyal in static_modifiers/22.
+# =====================================================================
+
+hindustan_debug_kill_governor = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_kill_governor.a
+		ai_chance = { value = 0 }
+		effect = {
+			random_subject = {
+				limit = {
+					is_subject_type = governorate
+					exists = ruler
+				}
+				ruler = { kill_character = this }
+			}
+		}
+	}
+}
+
+hindustan_debug_roots = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_roots.a
+		ai_chance = { value = 0 }
+		effect = {
+			every_subject = {
+				limit = { is_subject_type = governorate }
+				governor_roots_grow = { BY = 40 }
+			}
+			international_organization:hindustan = { hindustan_monthly = yes }
+		}
+	}
+}
+
+hindustan_debug_authority = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_authority.a
+		ai_chance = { value = 0 }
+		effect = {
+			international_organization:hindustan = { hindustan_change_authority = { BY = 25 } }
+		}
+	}
+}
+
+hindustan_debug_authority_down = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_authority_down.a
+		ai_chance = { value = 0 }
+		effect = {
+			international_organization:hindustan = { hindustan_change_authority = { BY = -25 } }
+		}
+	}
+}
+
+hindustan_debug_governor_cbs = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_governor_cbs.a
+		ai_chance = { value = 0 }
+		effect = {
+			save_scope_as = hind_debug_seat
+			every_subject = {
+				limit = { is_subject_type = governorate }
+				save_scope_as = hind_debug_governor
+				random_neighbor_country = {
+					limit = {
+						NOT = { this = scope:hind_debug_seat }
+						NOT = { is_subject_of = scope:hind_debug_seat }
+					}
+					save_scope_as = hind_debug_target
+					scope:hind_debug_governor = {
+						add_casus_belli = {
+							target = scope:hind_debug_target
+							type = casus_belli:cb_conquer_province
+							province = scope:hind_debug_target.capital.province
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+hindustan_debug_my_cb = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		is_subject_type = governorate
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_my_cb.a
+		ai_chance = { value = 0 }
+		effect = {
+			save_scope_as = hind_debug_governor
+			every_neighbor_country = {
+				limit = {
+					NOT = { this = scope:hind_debug_governor.overlord }
+					NOT = { is_subject_of = scope:hind_debug_governor.overlord }
+				}
+				save_scope_as = hind_debug_target
+				scope:hind_debug_governor = {
+					add_casus_belli = {
+						target = scope:hind_debug_target
+						type = casus_belli:cb_conquer_province
+						province = scope:hind_debug_target.capital.province
+					}
+				}
+			}
+		}
+	}
+}
+
+hindustan_debug_my_loyalty = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		is_subject_type = governorate
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_my_loyalty.a
+		ai_chance = { value = 0 }
+		effect = {
+			set_variable = { name = governor_roots value = 70 }
+			add_country_modifier = {
+				modifier = hindustan_debug_disloyal
+				years = 5
+				mode = add_and_extend
+			}
+		}
+	}
+}
+
+hindustan_debug_summon_me = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		is_subject_type = governorate
+		exists = overlord
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_summon_me.a
+		ai_chance = { value = 0 }
+		effect = {
+			save_scope_as = target_country
+			overlord = { save_scope_as = governorate_court }
+			set_variable = { name = governor_summoned days = 180 }
+			trigger_event_non_silently = governorate.10
+		}
+	}
+}
+
+hindustan_debug_seat_heir = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		succession_law = heir_selection:sultanic_succession
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_seat_heir.a
+		ai_chance = { value = 0 }
+		effect = {
+			sultanic_seat_the_heir = yes
+		}
+	}
+}
+
+hindustan_debug_legitimacy = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_legitimacy.a
+		ai_chance = { value = 0 }
+		effect = {
+			add_legitimacy = 25
+		}
+	}
+}
+
+hindustan_debug_stability = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_stability.a
+		ai_chance = { value = 0 }
+		effect = {
+			add_stability = 25
+		}
+	}
+}
+
+hindustan_debug_hindu_cbs = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_hindu_cbs.a
+		ai_chance = { value = 0 }
+		effect = {
+			save_scope_as = hind_debug_seat
+			every_neighbor_country = {
+				limit = {
+					religion.group = religion_group:dharmic
+					NOT = { is_subject_of = scope:hind_debug_seat }
+					exists = capital
+				}
+				save_scope_as = hind_debug_target
+				scope:hind_debug_seat = {
+					add_casus_belli = {
+						target = scope:hind_debug_target
+						type = casus_belli:cb_conquer_province
+						province = scope:hind_debug_target.capital.province
+					}
+					add_casus_belli = {
+						target = scope:hind_debug_target
+						type = casus_belli:cb_subjugation
+					}
+				}
+			}
+		}
+	}
+}
+
+hindustan_debug_new_city = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindustan_debug_new_city.a
+		ai_chance = { value = 0 }
+		effect = {
+			random_owned_location = {
+				limit = { location_rank = location_rank:city }
+				save_scope_as = target_location
+			}
+			trigger_event_non_silently = hindustan.14
+		}
+	}
+}
+

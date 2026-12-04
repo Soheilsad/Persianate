@@ -92,6 +92,9 @@ marry_noble = {
 					OR = {
 						has_estate = estate_type:diwan_estate
 						has_estate = estate_type:nobles_estate
+						# 2026-12-02: the amirs' daughters, the class a sultan
+						# actually married into.
+						has_estate = estate_type:amirs_estate
 					}
 				}
 			}

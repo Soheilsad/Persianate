@@ -1,0 +1,5 @@
+# Changing a law of Hindustan (laws/10_hindustan_laws.txt). The real cost
+# is the Sultan's Authority, taken by each policy's on_pay_price.
+hindustan_law_price = {
+	government_power = 10
+}

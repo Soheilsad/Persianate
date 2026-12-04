@@ -1,0 +1,45 @@
+# A governor's roots (author, 2026-12-02).
+#
+# A man newly sent from court owes everything to the court: he is loyal,
+# and he is weak, because the province's troops and notables are not yet
+# his. Year by year he makes them his. A rooted governor raises more men
+# and leads them better, and needs the court less.
+#
+# var:governor_roots runs 0..100 on the governorate, +0.5 a month
+# (subject_types/governorate.txt on_monthly), so 40 after about seven
+# years and 100 after about seventeen. The scale here is (roots - 40)/60:
+#   roots   0   scale -0.67   loyalty +20   levies -20%   morale -7%   discipline -3%
+#   roots  40   scale  0      nothing
+#   roots 100   scale +1      loyalty -30   levies +30%   morale +10%  discipline +5%
+# scales_with allows no nested arithmetic, so the chain is written flat.
+governor_roots_standing = {
+	potential_trigger = {
+		is_subject_type = governorate
+		has_variable = governor_roots
+	}
+	scales_with = {
+		value = var:governor_roots
+		subtract = 40
+		divide = 60
+	}
+	loyalty_to_overlord = -30
+	global_levy_size_modifier = 0.30
+	land_morale_modifier = 0.10
+	discipline = 0.05
+}
+
+# The reforms of Hindustan give back part of the loyalty that roots cost
+# (laws/11_hindustan_reforms.txt). var:hind_d_relief is written monthly:
+# (roots - 40)/60 times the share given back, so at roots 100 with every
+# reform it is 1 and cancels the -30 above exactly. The strength a rooted
+# governor gains is untouched: that is the point.
+governor_roots_relief = {
+	potential_trigger = {
+		is_subject_type = governorate
+		has_variable = hind_d_relief
+	}
+	scales_with = {
+		value = var:hind_d_relief
+	}
+	loyalty_to_overlord = 30
+}

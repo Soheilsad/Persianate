@@ -1,0 +1,339 @@
+# =====================================================================
+# THE REFORMS OF HINDUSTAN (author, 2026-12-03): "a bunch of reforms in
+# the laws, for the sultan to move towards gradually, which increase
+# remittances, which slowly make rooted, and thus able to govern well,
+# not a synonym of disloyal, and which make him actually have a vassal
+# swarm. Not so much decrees, but laws, like the Empire's."
+#
+# Six organisation laws, each with two policies (not yet / established),
+# taken in order. Each needs the one before it and a rising level of the
+# Sultan's Authority, and costs authority to establish. They are the
+# measures that in fact turned assigned provinces into an administered
+# empire, from Ala al-Din Khalji's musters to the Mughal provincial
+# diwan:
+#
+#   1 newswriters        60 / 35  a news-writer (barid) in every province
+#                                 reporting to the court. A quarter of the
+#                                 loyalty a governor loses to his roots is
+#                                 given back.
+#   2 muster_roll        65 / 40  horses branded and men described on a
+#                                 roll (dagh wa chihra): governors send a
+#                                 quarter more.
+#   3 provincial_diwans  70 / 45  a revenue officer beside each governor,
+#                                 answering to the court: a quarter more
+#                                 again, and another quarter of the
+#                                 loyalty back.
+#   4 fixed_terms        75 / 45  posts held for a term: a summons costs
+#                                 no authority, only a governor already in
+#                                 defiance refuses it, the next man starts
+#                                 at roots 30, another quarter back.
+#   5 treasury_salaries  85 / 50  governors paid from the treasury and
+#                                 not out of their provinces: roots no
+#                                 longer cost loyalty at all; they send
+#                                 15% less.
+#   6 one_coin           100 / 60  one coin and one khutba: governors
+#                                 loyalty +10, and none may read the
+#                                 khutba in his own name while the
+#                                 Sultan's Authority is 30 or more.
+#
+# "Loyalty given back" is var:hind_d_relief on each governor, written by
+# hindustan_monthly and read by auto_modifiers/zz_governor_roots.txt.
+# Each reform established also adds 0.03 a month to the authority.
+# Needs and costs raised by 20 each across the board (author, 2026-12-04).
+# Same day, after his test: each also needs a share of the governors to
+# be loyal (50 or more) AND willing to come if recalled: half for the
+# first, then 60, 70, 80, 90 and all of them (var:hindustan_obedient_share,
+# written monthly). The muster roll and the diwans each raise what
+# governors send by a half, not a quarter. The law tooltip shows only the
+# LAW's description, so needs, cost and effect are written there.
+# =====================================================================
+
+hindustan_reform_newswriters = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_60_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 60
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_50_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 50
+		}
+	}
+
+	newswriters_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	newswriters_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_35_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -35 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_prestige = 0.01
+		}
+	}
+}
+
+hindustan_reform_muster_roll = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_65_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 65
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_60_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 60
+		}
+		custom_tooltip = {
+			text = hindustan_reform_needs_newswriters_tt
+			international_organization_has_policy = policy:newswriters_established
+		}
+	}
+
+	muster_roll_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	muster_roll_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_40_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -40 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			payment_to_overlord_modifier = 0.50
+		}
+	}
+}
+
+hindustan_reform_provincial_diwans = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_70_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 70
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_70_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 70
+		}
+		custom_tooltip = {
+			text = hindustan_reform_needs_muster_roll_tt
+			international_organization_has_policy = policy:muster_roll_established
+		}
+	}
+
+	provincial_diwans_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	provincial_diwans_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_45_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -45 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			payment_to_overlord_modifier = 0.50
+		}
+	}
+}
+
+hindustan_reform_fixed_terms = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_75_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 75
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_80_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 80
+		}
+		custom_tooltip = {
+			text = hindustan_reform_needs_provincial_diwans_tt
+			international_organization_has_policy = policy:provincial_diwans_established
+		}
+	}
+
+	fixed_terms_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	fixed_terms_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_45_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -45 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_prestige = 0.01
+		}
+	}
+}
+
+hindustan_reform_treasury_salaries = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_85_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 85
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_90_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 90
+		}
+		custom_tooltip = {
+			text = hindustan_reform_needs_fixed_terms_tt
+			international_organization_has_policy = policy:fixed_terms_established
+		}
+	}
+
+	treasury_salaries_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	treasury_salaries_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_50_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -50 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			payment_to_overlord_modifier = -0.15
+			loyalty_to_overlord = 5
+		}
+	}
+}
+
+hindustan_reform_one_coin = {
+	type = international_organization
+	law_category = centralization
+	requires_vote = no
+	potential = {
+		international_organization_type = international_organization_type:hindustan
+	}
+	allow = {
+		leader_country ?= { can_pay_price = price:hindustan_law_price }
+		custom_tooltip = {
+			text = hindustan_law_needs_authority_100_tt
+			has_variable = hindustan_authority
+			var:hindustan_authority >= 100
+		}
+		custom_tooltip = {
+			text = hindustan_reform_obedient_100_tt
+			has_variable = hindustan_obedient_share
+			var:hindustan_obedient_share >= 100
+		}
+		custom_tooltip = {
+			text = hindustan_reform_needs_treasury_salaries_tt
+			international_organization_has_policy = policy:treasury_salaries_established
+		}
+	}
+
+	one_coin_not_yet = {
+		years = 2
+		price = hindustan_law_price
+	}
+	one_coin_established = {
+		years = 2
+		price = hindustan_law_price
+		on_pay_price = {
+			custom_tooltip = hindustan_law_costs_authority_60_tt
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -60 }
+			}
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_subject_type = governorate
+				is_member_of_international_organization = international_organization:hindustan
+			}
+			loyalty_to_overlord = 10
+		}
+		country_modifier = {
+			potential_trigger = {
+				is_leader_of_international_organization = international_organization:hindustan
+			}
+			monthly_legitimacy = 0.05
+		}
+	}
+}
+

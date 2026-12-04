@@ -1,0 +1,362 @@
+# Actions on the Hindustan panel (author, 2026-12-02).
+#
+# RECALL A GOVERNOR. The court calls a governor back and sends another
+# man: one of its own characters, or (nobody picked) a new man from
+# court. Rotation was the sultanate's tool against a governor who had
+# grown roots, and the summons was also the moment of revolt (Ayn
+# al-Mulk Mahru in 1340; the recall of Qutlugh Khan from the Deccan in
+# 1344).
+#
+# THE RECALL CHAIN (author, 2026-12-03). The action only sends the
+# summons (10 authority). The governor answers it himself, in event
+# governorate.10: he comes, he asks for terms, or he refuses. An AI
+# governor's answer is known before the click: rooted (60 or more) AND
+# disloyal (under 50) refuses; rooted but loyal asks for terms; anyone
+# else comes. Each answer gives the sultan a decision of his own
+# (governorate.11, .12, .4). Events: events/governorate_events.txt.
+#
+# First built as a character interaction; the engine rejected it
+# ("doesn't specify a recipient", log 2026-12-02) and the author wanted
+# it on the organisation anyway. Pattern: khan_decree_actions.txt (the
+# organisation pick), custody_actions.txt (the country list) and
+# zz_create_province_subject_override.txt (the optional character).
+# scope:actor = the seat, scope:target = the governorate,
+# scope:new_governor = the man sent, if one was picked.
+hindustan_recall_governor = {
+	type = internationalorganization
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 12
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		exists = international_organization:hindustan
+		scope:actor = {
+			is_leader_of_international_organization = international_organization:hindustan
+		}
+	}
+
+	allow = {
+		international_organization:hindustan ?= {
+			custom_tooltip = {
+				text = hindustan_recall_not_hereditary_tt
+				NOT = { international_organization_has_policy = policy:governors_hereditary }
+			}
+			custom_tooltip = {
+				text = hindustan_recall_needs_authority_tt
+				OR = {
+					international_organization_has_policy = policy:fixed_terms_established
+					AND = {
+						has_variable = hindustan_authority
+						var:hindustan_authority >= 10
+					}
+				}
+			}
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = {
+			data = name
+		}
+		visible = {
+			international_organization_type = international_organization_type:hindustan
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = country
+		interaction_source_list = {
+			scope:actor = {
+				every_subject = {
+					limit = {
+						is_subject_type = governorate
+					}
+					add_to_list = source
+				}
+			}
+		}
+		target_flag = target
+		name = "hindustan_recall_choose_province"
+		none_available_msg_key = "hindustan_recall_no_province"
+		column = { data = name }
+		enabled = {
+			custom_tooltip = {
+				text = hindustan_recall_recent_tt
+				NOT = { has_variable = governor_recently_posted }
+			}
+			custom_tooltip = {
+				text = hindustan_recall_at_war_tt
+				at_war = no
+			}
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = character
+		source = actor
+		target_flag = new_governor
+		cache_targets = yes
+		allow_null = yes
+		name = "hindustan_recall_choose_man"
+		none_available_msg_key = "hindustan_recall_no_man"
+		column = {
+			data = character_info
+			widget = character_info_for_select_ruler
+		}
+		visible = {
+			can_become_a_ruler = yes
+			is_female = no
+			is_adult = yes
+			is_ruler = no
+			OR = {
+				scope:actor = { court_posts_princes = yes }
+				has_dynasty = no
+				NOT = { exists = scope:actor.ruler }
+				NOT = { dynasty ?= scope:actor.ruler.dynasty }
+			}
+		}
+	}
+
+	effect = {
+		custom_tooltip = hindustan_recall_cost_tt
+		if = {
+			limit = { scope:target = { governor_would_refuse_recall = yes } }
+			custom_tooltip = hindustan_recall_refuses_tt
+		}
+		else = {
+			custom_tooltip = hindustan_recall_obeys_tt
+		}
+		hidden_effect = {
+			if = {
+				limit = { NOT = { international_organization:hindustan = { international_organization_has_policy = policy:fixed_terms_established } } }
+				international_organization:hindustan = {
+					hindustan_change_authority = { BY = -10 }
+				}
+			}
+			scope:actor = { save_scope_as = governorate_court }
+			scope:target = {
+				save_scope_as = target_country
+				# The man named to replace him, if one was picked, waits on
+				# the governor's answer (governorate.10).
+				remove_variable = recall_new_governor
+				if = {
+					limit = { exists = scope:new_governor }
+					set_variable = { name = recall_new_governor value = scope:new_governor }
+				}
+				set_variable = { name = governor_summoned days = 180 }
+				trigger_event_non_silently = governorate.10
+			}
+		}
+	}
+
+	# The AI court rotates a governor who has grown roots while he will
+	# still come, and leaves alone one who would refuse.
+	ai_will_do = {
+		add = -20
+		if = {
+			limit = {
+				scope:target ?= {
+					has_variable = governor_roots
+					var:governor_roots >= 50
+					NOT = { governor_would_refuse_recall = yes }
+				}
+				international_organization:hindustan ?= { var:hindustan_authority >= 30 }
+			}
+			add = 40
+		}
+	}
+}
+
+# DEMAND FEALTY (author, 2026-12-04). The sultan calls on a Hindu ruler
+# anywhere in the subcontinent to hold his land as a client king. 5
+# authority, once in five years. The ruler answers in hindustan.20: he
+# accepts (he becomes a samanta and the court gains a quarter-point of
+# authority for each location he holds) or refuses (the court gets a war
+# reason to subject him, and loses 10 authority for the affront).
+hindustan_demand_fealty = {
+	type = internationalorganization
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 24
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		exists = international_organization:hindustan
+		scope:actor = {
+			is_leader_of_international_organization = international_organization:hindustan
+		}
+	}
+
+	allow = {
+		international_organization:hindustan ?= {
+			custom_tooltip = {
+				text = hindustan_demand_fealty_needs_authority_tt
+				has_variable = hindustan_authority
+				var:hindustan_authority >= 5
+			}
+		}
+		scope:actor = {
+			custom_tooltip = {
+				text = hindustan_demand_fealty_cooldown_tt
+				NOT = { has_variable = hindustan_demand_fealty_cooldown }
+			}
+			at_war = no
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = {
+			data = name
+		}
+		visible = {
+			international_organization_type = international_organization_type:hindustan
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = country
+		interaction_source_list = {
+			every_country = {
+				limit = {
+					exists = capital
+					capital.sub_continent = sub_continent:south_asia
+					religion.group = religion_group:dharmic
+					is_subject = no
+					NOT = { is_at_war_with = scope:actor }
+				}
+				add_to_list = source
+			}
+		}
+		target_flag = target
+		name = "hindustan_demand_fealty_choose"
+		none_available_msg_key = "hindustan_demand_fealty_none"
+		column = { data = name }
+	}
+
+	effect = {
+		custom_tooltip = hindustan_demand_fealty_effect_tt
+		hidden_effect = {
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -5 }
+			}
+			scope:actor = {
+				set_variable = { name = hindustan_demand_fealty_cooldown years = 5 }
+				save_scope_as = governorate_court
+			}
+			scope:target = { save_scope_as = target_country }
+			scope:target = { trigger_event_non_silently = hindustan.20 }
+		}
+	}
+
+	ai_will_do = {
+		add = -50
+	}
+}
+
+# NAME A TARGET FOR HOLY WAR (author, 2026-12-04). The sultan has the war
+# against a non-Muslim ruler of the subcontinent proclaimed: 5 authority,
+# once in five years, and a war reason for the province of that ruler's
+# capital for ten years.
+hindustan_name_holy_war = {
+	type = internationalorganization
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 24
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		exists = international_organization:hindustan
+		scope:actor = {
+			is_leader_of_international_organization = international_organization:hindustan
+		}
+	}
+
+	allow = {
+		international_organization:hindustan ?= {
+			custom_tooltip = {
+				text = hindustan_name_holy_war_needs_authority_tt
+				has_variable = hindustan_authority
+				var:hindustan_authority >= 5
+			}
+		}
+		scope:actor = {
+			custom_tooltip = {
+				text = hindustan_name_holy_war_cooldown_tt
+				NOT = { has_variable = hindustan_name_holy_war_cooldown }
+			}
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = international_organization
+		source = actor
+		target_flag = recipient
+		name = "choose_international_organization"
+		column = {
+			data = name
+		}
+		visible = {
+			international_organization_type = international_organization_type:hindustan
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = country
+		interaction_source_list = {
+			every_country = {
+				limit = {
+					exists = capital
+					capital.sub_continent = sub_continent:south_asia
+					NOT = { religion.group = religion_group:muslim }
+					NOT = { is_subject_of = scope:actor }
+					NOT = { this = scope:actor }
+				}
+				add_to_list = source
+			}
+		}
+		target_flag = target
+		name = "hindustan_name_holy_war_choose"
+		none_available_msg_key = "hindustan_name_holy_war_none"
+		column = { data = name }
+	}
+
+	effect = {
+		custom_tooltip = hindustan_name_holy_war_effect_tt
+		hidden_effect = {
+			international_organization:hindustan = {
+				hindustan_change_authority = { BY = -5 }
+			}
+			scope:actor = {
+				set_variable = { name = hindustan_name_holy_war_cooldown years = 5 }
+				save_scope_as = governorate_court
+			}
+			scope:target = { save_scope_as = target_country }
+			scope:actor = {
+				add_casus_belli = {
+					target = scope:target
+					type = casus_belli:cb_conquer_province
+					province = scope:target.capital.province
+				}
+			}
+		}
+	}
+
+	ai_will_do = {
+		add = -50
+	}
+}

@@ -32,3 +32,16 @@ io_opinion_sarbadar_movement = {
 io_opinion_ulus_chaghatay = {
 	value = 10
 }
+
+# Hindustan: governors and client kings of one seat (log, 2026-12-02: the
+# engine asks for an opinion value for every organisation type).
+io_opinion_hindustan = {
+	value = 5
+}
+
+# A governor refused the court's summons and broke away (generic_actions/
+# hindustan_actions.txt): given both ways.
+governor_refused_summons = {
+	value = -100
+	yearly_decay = 5
+}

@@ -1,0 +1,41 @@
+# Engine-derived per-special-status modifier types for Hindustan (one pair
+# per status in international_organization_special_statuses/hindustan.txt).
+# The engine looks them up for every status and logs "Modifier type
+# definition ... must exist in DB" without them (seen 2026-12-02). Cloned
+# from 04_ulus_chaghatay_modifier_types.txt.
+# Loc: MODIFIER_TYPE_NAME_/DESC_ in hindustan_l_english.yml.
+hindustan_governor_agenda_impact={
+	percent=yes
+	game_data={
+		category=internationalorganization
+	}
+}
+hindustan_governor_can_participate_in_parliament={
+	boolean=yes
+	game_data={
+		category=internationalorganization
+	}
+}
+hindustan_samanta_agenda_impact={
+	percent=yes
+	game_data={
+		category=internationalorganization
+	}
+}
+hindustan_samanta_can_participate_in_parliament={
+	boolean=yes
+	game_data={
+		category=internationalorganization
+	}
+}
+
+# Every price needs a <price>_cost_modifier type (log, 2026-12-02:
+# "Missing modifier type for price"). Form of
+# 03_price_cost_modifier_types.txt.
+hindustan_law_price_cost_modifier={
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}

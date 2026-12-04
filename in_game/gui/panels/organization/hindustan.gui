@@ -1,0 +1,371 @@
+# Hindustan IO panel: the sultan, the governors, the client kings.
+#
+# Engine hook: a file named after the IO key in panels/organization/
+# overrides the theme for that IO. This IO has a leader country, so base
+# common_header.gui draws the header itself (ruler portrait, flag, the
+# HINDUSTAN_SULTAN title, the illustration, and the strip of IO
+# variables: governors / rooted governors / client kings).
+#
+# EVERY construction below is one already running in ulus_chaghatay.gui
+# and eranzamin.gui (read the comments at the top of those before
+# changing anything): lists only through GetGlobalList, one level deep;
+# a list item is a FIXED-SIZE widget with datacontext =
+# "[Scope.GetCountry]" reading per-country variables as
+# Country.MakeScope.GetVariable(...), positioned absolutely; IO variables
+# through ...GetInternationalOrganization.MakeScope.GetVariable(...);
+# cards are base card_common.
+#
+# Data: the ledger written monthly by hindustan_monthly
+# (scripted_effects/30_hindustan_effects.txt), and var:governor_roots
+# from the governorate subject type.
+
+organization_geodiplomatic_theme = {
+
+	# ---TABS (as base ilkhanate.gui: force the Overview on) -------------
+	blockoverride "organization_overview_tab_visible" {}
+	blockoverride "organization_panel_overview_visible" {
+		visible = "[InternationalOrganizationsView.Vars.NotExistOrHasValue( 'organizations', 'overview' )]"
+	}
+	blockoverride "organization_members_tab_down" {
+		down = "[InternationalOrganizationsView.Vars.HasValue( 'organizations', 'members' )]"
+	}
+	blockoverride "organization_panel_members_visible" {
+		visible = "[InternationalOrganizationsView.Vars.HasValue( 'organizations', 'members' )]"
+	}
+	blockoverride "scroll_overview_empty_visible" { visible = no }
+
+	blockoverride "io_main_actions_icon" {
+		texture = "[InternationalOrganizationsView.GetInternationalOrganization.GetIcon]"
+	}
+
+	blockoverride "organization_overview_list_custom_top_extra" {
+
+		# (1: THE SULTAN, his heir, and the Sultan's Authority)
+		card_common = {
+			blockoverride "header_decor_templates" {
+				using = bg_card_header_01_geopolitics
+				using = bg_cabinet_card_frame
+			}
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/flat_icons/great_power_score.dds"
+			}
+			blockoverride "common_header_text" {
+				text = "HIND_SULTAN_CARD"
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					layoutpolicy_horizontal = expanding
+					spacing = 4
+					tooltip = "HIND_SULTAN_CARD_TT"
+					hbox = {
+						layoutpolicy_horizontal = expanding
+						visible = "[InternationalOrganizationsView.GetInternationalOrganization.IsLeaderCountryInPlace]"
+						datacontext = "[InternationalOrganizationsView.GetInternationalOrganization.GetLeaderCountry]"
+						spacing = 8
+
+						country_flag_small = {}
+						text_single = {
+							size = { 200 24 }
+							autoresize = no
+							align = left|nobaseline
+							text = "[Country.GetName]"
+							default_format = "#yellow_titles"
+						}
+						expand = {}
+						text_single = {
+							size = { 220 24 }
+							autoresize = no
+							align = right|nobaseline
+							text = "[Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]"
+						}
+					}
+					hbox = {
+						layoutpolicy_horizontal = expanding
+						visible = "[InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_heir').IsSet]"
+						spacing = 8
+						tooltip = "HIND_HEIR_TT"
+
+						text_single = {
+							autoresize = yes
+							align = left|nobaseline
+							text = "HIND_HEIR_LABEL"
+							default_format = "#subtle_name"
+						}
+						expand = {}
+						text_single = {
+							size = { 300 24 }
+							autoresize = no
+							align = right|nobaseline
+							text = "[InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_heir').GetCharacter.GetShortNameWithNoTooltip]"
+						}
+					}
+					text_single = {
+						visible = "[Not(InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_heir').IsSet)]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "HIND_NO_HEIR"
+						default_format = "#subtle_name"
+					}
+					# The Sultan's Authority: the number, the month's change, a bar.
+					hbox = {
+						layoutpolicy_horizontal = expanding
+						spacing = 8
+						tooltip = "HIND_AUTHORITY_TT"
+
+						text_single = {
+							autoresize = yes
+							align = left|nobaseline
+							text = "HIND_AUTHORITY_LABEL"
+							default_format = "#yellow_titles"
+						}
+						expand = {}
+						text_single = {
+							autoresize = yes
+							align = right|nobaseline
+							text = "[InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority').GetValue|V0]"
+						}
+						text_single = {
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 100"
+						}
+						text_single = {
+							visible = "[InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_monthly').IsSet]"
+							autoresize = yes
+							align = right|nobaseline
+							text = "[InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_monthly').GetValue|2+=]"
+						}
+					}
+					progressbar = {
+						layoutpolicy_horizontal = expanding
+						size = { -1 6 }
+						using = progress_bar_green_alt
+						min = 0
+						max = 1
+						value = "[FixedPointToFloat(InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_bar').GetValue)]"
+						direction = horizontal
+						tooltip = "HIND_AUTHORITY_TT"
+					}
+				}
+			}
+		}
+
+		# (2: THE GOVERNORS, one row each: province, governor, roots, loyalty, and whether he would obey a recall)
+		card_common = {
+			blockoverride "header_decor_templates" {
+				using = bg_card_header_01_brown
+				using = bg_cabinet_card_frame
+			}
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/flat_icons/country.dds"
+			}
+			blockoverride "common_header_text" {
+				text = "HIND_GOVERNORS_CARD"
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					layoutpolicy_horizontal = expanding
+					spacing = 4
+					tooltip = "HIND_GOVERNORS_CARD_TT"
+					widget = {
+						size = { 480 22 }
+						text_single = {
+							parentanchor = left|vcenter
+							position = { 42 0 }
+							size = { 130 20 }
+							autoresize = no
+							align = left|nobaseline
+							fontsize = 12
+							text = "HIND_COL_PROVINCE"
+							default_format = "#subtle_name"
+						}
+						text_single = {
+							parentanchor = left|vcenter
+							position = { 168 0 }
+							size = { 112 20 }
+							autoresize = no
+							align = left|nobaseline
+							fontsize = 12
+							text = "HIND_COL_GOVERNOR"
+							default_format = "#subtle_name"
+						}
+						text_single = {
+							parentanchor = right|vcenter
+							position = { -150 0 }
+							size = { 44 20 }
+							autoresize = no
+							align = right|nobaseline
+							fontsize = 12
+							text = "HIND_COL_ROOTS"
+							default_format = "#subtle_name"
+						}
+						text_single = {
+							parentanchor = right|vcenter
+							position = { -92 0 }
+							size = { 52 20 }
+							autoresize = no
+							align = right|nobaseline
+							fontsize = 12
+							text = "HIND_COL_LOYALTY"
+							default_format = "#subtle_name"
+						}
+						text_single = {
+							parentanchor = right|vcenter
+							position = { -4 0 }
+							size = { 82 20 }
+							autoresize = no
+							align = right|nobaseline
+							fontsize = 12
+							text = "HIND_COL_RECALL"
+							default_format = "#subtle_name"
+						}
+					}
+					text_single = {
+						visible = "[IsDataModelEmpty(GetGlobalList('hindustan_governors'))]"
+						align = left|nobaseline
+						text = "HIND_NO_GOVERNORS"
+						default_format = "#subtle_name"
+					}
+					dynamicgridbox = {
+						flipdirection = yes
+						datamodel_wrap = 1
+						datamodel = "[GetGlobalList('hindustan_governors')]"
+						item = {
+							widget = {
+								datacontext = "[Scope.GetCountry]"
+								size = { 480 30 }
+								tooltip = "HIND_GOVERNOR_ROW_TT"
+								country_flag_small = {
+									parentanchor = left|vcenter
+								}
+								text_single = {
+									parentanchor = left|vcenter
+									position = { 42 0 }
+									size = { 122 24 }
+									autoresize = no
+									align = left|nobaseline
+									text = "[Country.GetName]"
+								}
+								text_single = {
+									parentanchor = left|vcenter
+									position = { 168 0 }
+									size = { 112 24 }
+									autoresize = no
+									align = left|nobaseline
+									text = "[Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]"
+									default_format = "#subtle_name"
+								}
+								text_single = {
+									visible = "[Country.MakeScope.GetVariable('governor_roots').IsSet]"
+									parentanchor = right|vcenter
+									position = { -150 0 }
+									size = { 44 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "[Country.MakeScope.GetVariable('governor_roots').GetValue|0]"
+								}
+								text_single = {
+									visible = "[Country.MakeScope.GetVariable('hind_d_loyalty').IsSet]"
+									parentanchor = right|vcenter
+									position = { -92 0 }
+									size = { 52 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "[Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0]"
+								}
+								text_single = {
+									visible = "[Country.MakeScope.GetVariable('hind_d_refuses').IsSet]"
+									parentanchor = right|vcenter
+									position = { -4 0 }
+									size = { 82 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "HIND_RECALL_REFUSES"
+								}
+								text_single = {
+									visible = "[Country.MakeScope.GetVariable('hind_d_asks').IsSet]"
+									parentanchor = right|vcenter
+									position = { -4 0 }
+									size = { 82 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "HIND_RECALL_TERMS"
+								}
+								text_single = {
+									visible = "[And(Not(Country.MakeScope.GetVariable('hind_d_refuses').IsSet), Not(Country.MakeScope.GetVariable('hind_d_asks').IsSet))]"
+									parentanchor = right|vcenter
+									position = { -4 0 }
+									size = { 82 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "HIND_RECALL_OBEYS"
+									default_format = "#subtle_name"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+		# (3: THE CLIENT KINGS, with their loyalty)
+		card_common = {
+			blockoverride "header_decor_templates" {
+				using = bg_card_header_01_brown
+				using = bg_cabinet_card_frame
+			}
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/flat_icons/country.dds"
+			}
+			blockoverride "common_header_text" {
+				text = "HIND_SAMANTAS_CARD"
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					layoutpolicy_horizontal = expanding
+					spacing = 4
+					tooltip = "HIND_SAMANTAS_CARD_TT"
+					text_single = {
+						visible = "[IsDataModelEmpty(GetGlobalList('hindustan_samantas'))]"
+						align = left|nobaseline
+						text = "HIND_NO_SAMANTAS"
+						default_format = "#subtle_name"
+					}
+					dynamicgridbox = {
+						flipdirection = yes
+						datamodel_wrap = 2
+						datamodel = "[GetGlobalList('hindustan_samantas')]"
+						item = {
+							widget = {
+								datacontext = "[Scope.GetCountry]"
+								size = { 235 30 }
+								tooltip = "HIND_SAMANTA_ROW_TT"
+								country_flag_small = {
+									parentanchor = left|vcenter
+								}
+								text_single = {
+									parentanchor = left|vcenter
+									position = { 42 0 }
+									size = { 130 24 }
+									autoresize = no
+									align = left|nobaseline
+									text = "[Country.GetName]"
+								}
+								text_single = {
+									visible = "[Country.MakeScope.GetVariable('hind_d_loyalty').IsSet]"
+									parentanchor = right|vcenter
+									position = { -6 0 }
+									size = { 50 24 }
+									autoresize = no
+									align = right|nobaseline
+									text = "[Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0]"
+									default_format = "#subtle_name"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

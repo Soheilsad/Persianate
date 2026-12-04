@@ -1,0 +1,171 @@
+# A governor's own moves (author, 2026-12-03). Both are open to the
+# player and the AI; the conditions are the design.
+#
+# THE KHUTBA IN HIS OWN NAME: the distant sultan (Bengal, Ma'bar). A
+# rooted governor whom the court cannot reach, or cannot answer just now,
+# makes himself a sultan in the province he already holds. The court then
+# chooses to punish or to let it pass (governorate.20).
+#
+# THE CLAIM TO THE THRONE: Ala al-Din Khalji from Kara, Ghazi Malik from
+# Dipalpur. A rooted governor near the court's own land with a real army,
+# or a prince of the house anywhere, marches on the capital. He may first
+# promise his backers a law (the three options), and each fellow governor
+# decides whether to stand with him (governorate.22). Taking Delhi from
+# the seat of Hindustan gives him the seat (hindustan.1).
+
+governor_read_khutba = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_subject_type = governorate
+		exists = overlord
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = governor_decision_rooted_tt
+			has_variable = governor_roots
+			var:governor_roots >= 60
+		}
+		custom_tooltip = {
+			text = governor_khutba_opening_tt
+			OR = {
+				has_variable = governor_defiant
+				governor_is_far_from_court = yes
+				governor_court_is_busy = yes
+			}
+		}
+		custom_tooltip = {
+			text = governor_khutba_one_coin_tt
+			NAND = {
+				hindustan_has_reform = { REFORM = one_coin }
+				international_organization:hindustan ?= { var:hindustan_authority >= 30 }
+			}
+		}
+		at_war = no
+	}
+
+	# An AI governor does it when the court is busy and he has no love for it.
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				governor_court_is_busy = yes
+				subject_loyalty < 50
+			}
+			add = 100
+		}
+		if = {
+			limit = { has_variable = governor_defiant }
+			add = 50
+		}
+	}
+
+	option = {
+		name = governor_read_khutba.a
+		ai_chance = { value = 100 }
+		effect = {
+			custom_tooltip = governor_read_khutba_effect_tt
+			save_scope_as = target_country
+			overlord = { save_scope_as = governorate_court }
+			add_country_modifier = {
+				modifier = governorate_khutba_in_own_name
+				years = 20
+				mode = add_and_extend
+			}
+			add_prestige = prestige_severe_bonus
+			hidden_effect = {
+				governorate_break_away = yes
+				scope:governorate_court = {
+					hindustan_seat_authority = { BY = -10 }
+					trigger_event_non_silently = governorate.20
+				}
+			}
+		}
+	}
+}
+
+governor_claim_throne = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_subject_type = governorate
+		exists = overlord
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = governor_decision_rooted_tt
+			has_variable = governor_roots
+			var:governor_roots >= 60
+		}
+		custom_tooltip = {
+			text = governor_claim_near_or_prince_tt
+			OR = {
+				NOT = { governor_is_far_from_court = yes }
+				AND = {
+					exists = ruler
+					exists = overlord.ruler
+					ruler = { has_dynasty = yes dynasty ?= root.overlord.ruler.dynasty }
+				}
+			}
+		}
+		custom_tooltip = {
+			text = governor_claim_strength_tt
+			military_strength >= {
+				value = overlord.military_strength
+				multiply = 0.4
+			}
+		}
+		at_war = no
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = {
+				subject_loyalty < 40
+				OR = {
+					governor_court_is_busy = yes
+					has_variable = governor_defiant
+				}
+				military_strength >= {
+					value = overlord.military_strength
+					multiply = 0.7
+				}
+			}
+			add = 100
+		}
+	}
+
+	# Promise the governors hereditary tenure.
+	option = {
+		name = governor_claim_throne.a
+		ai_chance = { value = 50 }
+		effect = {
+			custom_tooltip = governor_claim_pledge_hereditary_tt
+			set_variable = { name = throne_pledge value = 1 }
+			governor_claim_throne_effect = yes
+		}
+	}
+	# Promise them a lighter share for the court.
+	option = {
+		name = governor_claim_throne.b
+		ai_chance = { value = 40 }
+		effect = {
+			custom_tooltip = governor_claim_pledge_share_tt
+			set_variable = { name = throne_pledge value = 2 }
+			governor_claim_throne_effect = yes
+		}
+	}
+	# Promise nothing.
+	option = {
+		name = governor_claim_throne.c
+		ai_chance = { value = 10 }
+		effect = {
+			custom_tooltip = governor_claim_no_pledge_tt
+			remove_variable = throne_pledge
+			governor_claim_throne_effect = yes
+		}
+	}
+}
