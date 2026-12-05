@@ -367,3 +367,20 @@ hindustan_new_governorate = {
 		}
 	}
 }
+
+# The succession kept alive, monthly (scripted_effects/30_hindustan_effects.txt,
+# sultanic_monthly). Re-declaring monthly_country_pulse extends base's list.
+monthly_country_pulse = {
+	on_actions = {
+		sultanic_monthly_pulse
+	}
+}
+
+sultanic_monthly_pulse = {
+	trigger = {
+		succession_law = heir_selection:sultanic_succession
+	}
+	effect = {
+		sultanic_monthly = yes
+	}
+}

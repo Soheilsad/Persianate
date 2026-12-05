@@ -447,3 +447,8 @@
  hindustan_debug_new_city.title: "DEBUG: A New City"
  hindustan_debug_new_city.desc: "Testing aid. Shows the new-city report for one of our cities."
  hindustan_debug_new_city.a: "Show it."
+ cb_rebel_governor: "Bring the Governor to Heel"
+ cb_rebel_governor_desc: "He held the province by our patent and has thrown it off. It is cheap to make him answer to the court again and dear to take his land for ourselves."
+ war_goal_hindustan_recall_wargoal: "Make him answer to the court again."
+ war_goal_hindustan_recall_wargoal_desc: "Take his capital. Making him a governor again costs an eighth of the usual price; taking his land directly costs half as much again as usual."
+ HINDUSTAN_RECALL_WAR_NAME: "The $FIRSTNAME$ War to Recall $SECONDNAME$"

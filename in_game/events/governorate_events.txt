@@ -875,7 +875,7 @@ governorate.4 = {
 		cancel_subject = scope:target_country
 		add_casus_belli = {
 			target = scope:target_country
-			type = casus_belli:cb_subject_broke_free
+			type = casus_belli:cb_rebel_governor
 			years = 10
 		}
 		add_opinion = {
@@ -998,7 +998,7 @@ governorate.20 = {
 		custom_tooltip = governorate_20_punish_tt
 		add_casus_belli = {
 			target = scope:target_country
-			type = casus_belli:cb_subject_broke_free
+			type = casus_belli:cb_rebel_governor
 			years = 10
 		}
 		add_opinion = {

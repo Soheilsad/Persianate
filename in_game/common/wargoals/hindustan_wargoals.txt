@@ -1,0 +1,20 @@
+# Bringing a governor back (author, 2026-12-05). Base's cb_subject_broke_free
+# carries the generic "superiority" war goal, which prices subjugating the
+# province again like subjugating a stranger. A governor who broke away is
+# the court's own man on the court's own land: making him answer again
+# should be cheap, and taking his land directly dear, which is the mod's
+# point about how Delhi was held. Same shape as eranzamin_reclaim_wargoal.
+hindustan_recall_wargoal = {
+	type = take_capital
+	war_name = "HINDUSTAN_RECALL_WAR_NAME"
+
+	attacker = {
+		conquer_cost = 1.5
+		subjugate_cost = 0.125
+	}
+
+	defender = {
+	}
+
+	ticking_war_score = 0.5
+}

@@ -1,0 +1,13 @@
+# The court's war on a governor who broke away or read the khuṭba in his
+# own name (events/governorate_events.txt grants it; nobody can fabricate
+# it). Replaces base's cb_subject_broke_free there: see
+# wargoals/hindustan_wargoals.txt for why.
+cb_rebel_governor = {
+	create_visible = {
+		always = no
+	}
+
+	speed = 20
+
+	war_goal_type = hindustan_recall_wargoal
+}

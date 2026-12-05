@@ -577,3 +577,106 @@ hindustan_gain_governorate = {
 		remove_variable = hindustan_new_provinces_gain
 	}
 }
+
+# THE SUCCESSION KEPT ALIVE (author, 2026-12-05: Muḥammad died and Delhi sat
+# in an interregnum with no end). Country scope, monthly, for any country
+# under the Succession of the Sultans.
+# - While a sultan sits: remember his house, and if no heir is listed, name
+#   the strongest man of the house (the same score the law uses).
+# - While the throne is empty: seat the strongest man of the remembered
+#   house at once. If the house has nobody left, or three months pass with
+#   the throne still empty for any reason, the army raises one of its own
+#   commanders: the throne cannot stay empty.
+sultanic_monthly = {
+	save_scope_as = sultanic_target
+	if = {
+		limit = {
+			has_ruler = yes
+			ruler = { has_dynasty = yes }
+		}
+		ruler = { dynasty = { save_scope_as = sultanic_house_scope } }
+		set_variable = { name = sultanic_house value = scope:sultanic_house_scope }
+		if = {
+			limit = { has_variable = sultanic_empty_months }
+			remove_variable = sultanic_empty_months
+		}
+		if = {
+			limit = { NOT = { exists = heir } }
+			sultanic_seat_the_heir = yes
+		}
+	}
+	else_if = {
+		limit = { has_ruler = no }
+		if = {
+			limit = { has_variable = sultanic_empty_months }
+			change_variable = { name = sultanic_empty_months add = 1 }
+		}
+		else = {
+			set_variable = { name = sultanic_empty_months value = 1 }
+		}
+		if = {
+			limit = { has_variable = sultanic_house }
+			var:sultanic_house ?= { save_scope_as = sultanic_house_scope }
+			every_character = {
+				limit = {
+					is_alive = yes
+					is_female = no
+					is_ruler = no
+					has_dynasty = yes
+					dynasty ?= scope:sultanic_house_scope
+				}
+				add_to_list = sultanic_empty_candidates
+			}
+			every_subject = {
+				limit = {
+					is_subject_type = governorate
+					exists = ruler
+					ruler = {
+						is_female = no
+						has_dynasty = yes
+						dynasty ?= scope:sultanic_house_scope
+					}
+				}
+				ruler = { add_to_list = sultanic_empty_candidates }
+			}
+			every_in_list = {
+				list = sultanic_empty_candidates
+				save_scope_as = sultanic_candidate
+				set_variable = { name = sultanic_score value = sultanic_score_value }
+			}
+			ordered_in_list = {
+				list = sultanic_empty_candidates
+				order_by = var:sultanic_score
+				max = 1
+				save_scope_as = sultanic_best
+			}
+		}
+		if = {
+			limit = { exists = scope:sultanic_best }
+			scope:sultanic_best = {
+				if = {
+					limit = { is_ruler = no }
+					move_country = scope:sultanic_target
+				}
+			}
+			set_new_ruler = scope:sultanic_best
+			remove_variable = sultanic_empty_months
+		}
+		else_if = {
+			limit = {
+				has_variable = sultanic_empty_months
+				var:sultanic_empty_months >= 3
+			}
+			create_character = {
+				religion = scope:sultanic_target.religion
+				culture = scope:sultanic_target.culture
+				estate = estate_type:amirs_estate
+				female = no
+				age = 40
+				save_scope_as = sultanic_raised_by_the_army
+			}
+			set_new_ruler = scope:sultanic_raised_by_the_army
+			remove_variable = sultanic_empty_months
+		}
+	}
+}
