@@ -1,0 +1,49 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). 
+# The Nāyakas: military chiefs holding land against a quota of horse and a
+# payment. The estate exists only in a state that has made the Muster
+# (Service, third step), where the soldiers pops belong to it
+# (pop_types/00_default.txt, is_nayaka_pop). Built against the nobles: what
+# the nāyakas gain the old houses lose.
+nayaka_estate = {
+	color = estate_nayaka
+
+	tax_per_pop = 60
+	rival = -0.01
+	alliance = 0.01
+
+	revolt_court_language = court_language
+	characters_have_dynasty = always
+	can_generate_mercenary_leaders = yes
+	bank = no
+
+	satisfaction = {
+		land_morale_modifier = 0.05
+		tax_income_efficiency = 0.05
+	}
+
+	high_power = {
+		discipline = 0.025
+		global_levy_recruitment_speed_modifier = 0.2
+		nobles_estate_levy_size = -0.25
+		global_max_control = -0.05
+		monthly_legitimacy = -0.1
+	}
+
+	low_power = {
+		land_morale_modifier = -0.05
+		global_levy_recruitment_speed_modifier = -0.2
+	}
+
+	power = {
+		global_manpower_modifier = 0.05
+	}
+
+	opinion = {
+		add = {
+			desc = "ESTATE_OPINION_BASE"
+			value = "opinion(scope:target)"
+			multiply = 0.30
+		}
+	}
+}

@@ -1,0 +1,132 @@
+# The Nāyakas (author's design, 2026-12-05; docs/design/hindu_states_design.md).
+# History, FROM MEMORY and to be checked before release: the nāyakas were
+# military chiefs who held amaram land against a fixed quota of troops,
+# horse above all, and a fixed payment to the treasury. In theory the king
+# could move a nāyaka from one holding to another; in practice the holdings
+# became hereditary. They built forts, tanks and temples in their own
+# names, served as provincial governors (daṇḍanāyaka), and granted parts of
+# their land on to lesser chiefs. The crown's levers were transfer, audit
+# of the quota and resumption. The detailed evidence is of the sixteenth
+# century (Nuniz, Paes); the scholars' own comparison is with the iqṭāʿ.
+#
+# What the Nāyakas bring before the council. Form follows
+# 10_shaykhi_estate_parliament_issues.txt.
+
+nayaka_confirm_the_holders = {
+	estate = nayaka_estate
+
+	modifier_when_in_debate = {
+		nayaka_estate_target_satisfaction = 0.05
+	}
+
+	allow = {
+		has_variable = pillar_muster
+		NOT = { has_country_modifier = nayaka_holders_confirmed }
+	}
+
+	chance = {
+		add = 1
+		add = {
+			if = {
+				limit = { "estate_power(estate_type:nayaka_estate)" > 0.3 }
+				value = 1
+			}
+		}
+	}
+
+	on_debate_passed = {
+		add_country_modifier = { modifier = nayaka_holders_confirmed years = 10 }
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.15 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+nayaka_pay_for_the_horses = {
+	estate = nayaka_estate
+
+	modifier_when_in_debate = {
+		land_morale_modifier = 0.025
+	}
+
+	allow = {
+		has_variable = pillar_muster
+		NOT = { has_country_modifier = nayaka_horses_paid_for }
+	}
+
+	chance = {
+		add = 1
+	}
+
+	on_debate_passed = {
+		add_gold = { value = monthly_income_total multiply = -3 }
+		add_country_modifier = { modifier = nayaka_horses_paid_for years = 5 }
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.10 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+nayaka_fund_a_campaign = {
+	estate = nayaka_estate
+
+	modifier_when_in_debate = {
+		global_levy_recruitment_speed_modifier = 0.10
+	}
+
+	allow = {
+		has_variable = pillar_muster
+		at_war = no
+		NOT = { has_country_modifier = nayaka_campaign_funded }
+	}
+
+	chance = {
+		add = 1
+	}
+
+	on_debate_passed = {
+		add_country_modifier = { modifier = nayaka_campaign_funded years = 5 }
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.10 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+nayaka_a_seat_at_court = {
+	estate = nayaka_estate
+
+	modifier_when_in_debate = {
+		global_nobles_estate_power = -0.025
+	}
+
+	allow = {
+		has_variable = pillar_muster
+		NOT = { has_country_modifier = nayaka_seat_at_court }
+	}
+
+	chance = {
+		add = 1
+		add = {
+			if = {
+				limit = { "estate_power(estate_type:nayaka_estate)" > 0.4 }
+				value = 2
+			}
+		}
+	}
+
+	on_debate_passed = {
+		add_country_modifier = { modifier = nayaka_seat_at_court years = 10 }
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.20 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.10 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}

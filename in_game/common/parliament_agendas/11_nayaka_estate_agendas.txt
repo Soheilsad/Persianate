@@ -1,0 +1,86 @@
+# The Nāyakas (author's design, 2026-12-05; docs/design/hindu_states_design.md).
+# History, FROM MEMORY and to be checked before release: the nāyakas were
+# military chiefs who held amaram land against a fixed quota of troops,
+# horse above all, and a fixed payment to the treasury. In theory the king
+# could move a nāyaka from one holding to another; in practice the holdings
+# became hereditary. They built forts, tanks and temples in their own
+# names, served as provincial governors (daṇḍanāyaka), and granted parts of
+# their land on to lesser chiefs. The crown's levers were transfer, audit
+# of the quota and resumption. The detailed evidence is of the sixteenth
+# century (Nuniz, Paes); the scholars' own comparison is with the iqṭāʿ.
+#
+# The crown's three levers against the Nāyakas, brought as business before
+# the council: audit, transfer and resumption. Form follows
+# 10_shaykhi_estate_agendas.txt.
+
+pa_nayaka_audit_the_muster = {
+	type = country
+	estate = nayaka_estate
+	importance = 1.5
+	potential = {
+		country_has_estate = estate_type:nayaka_estate
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.15 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.05 }
+		add_country_modifier = { modifier = nayaka_muster_audited years = 8 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } }
+	chance = 10
+}
+
+pa_nayaka_transfer_a_chief = {
+	type = country
+	estate = nayaka_estate
+	importance = 1.5
+	potential = {
+		country_has_estate = estate_type:nayaka_estate
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.15 }
+		add_country_modifier = { modifier = nayaka_chief_transferred years = 8 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } }
+	chance = 10
+}
+
+pa_nayaka_resume_a_holding = {
+	type = country
+	estate = nayaka_estate
+	importance = 1.75
+	potential = {
+		country_has_estate = estate_type:nayaka_estate
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.20 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.10 }
+		# A quarter of what the estate holds comes to the treasury
+		# (inline, as in the precedent, so the tooltip shows it).
+		"estate(estate_type:nayaka_estate)" = { save_scope_as = seize_target }
+		set_local_variable = {
+			name = seized_pool
+			value = {
+				value = scope:seize_target.estate_gold
+				multiply = 0.25
+			}
+		}
+		add_gold_to_estate = {
+			estate_type = estate_type:nayaka_estate
+			value = {
+				value = local_var:seized_pool
+				multiply = -1
+			}
+		}
+		add_gold = { value = local_var:seized_pool }
+		add_country_modifier = { modifier = nayaka_holding_resumed years = 8 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } }
+	chance = 10
+}
+

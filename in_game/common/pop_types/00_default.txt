@@ -185,6 +185,8 @@ soldiers = {
 	# Soldiers in Commonwealth of Martyrs polities are the dervish corps proper —
 	# the ~5,000 mobilized fighters under the Shaykhī network historically.
 	shaykhi_dervishes_estate = { is_shaykhi_pop = yes }
+	# The soldiers of a Hindu state that has made the Muster are its nāyakas (2026-12-05).
+	nayaka_estate = { is_nayaka_pop = yes }
 	dhimmi_estate = { is_dhimmi = yes }
 	tribes_estate = { is_gaelic_clans = yes }
 	cossacks_estate = { is_cossacks = yes } # restored from base 1.4.7 (dropped in the 1.4 rebuild)

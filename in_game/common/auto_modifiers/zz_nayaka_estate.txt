@@ -1,0 +1,16 @@
+# The Nāyaka estate's standing values, as every mod estate has
+# (08_martyrs_auto_modifiers.txt). Live only after the Muster.
+# Weight: the estate sits on SOLDIERS pops (0.0625 a head against the
+# nobles' 25), so on its own it would count for nothing. Its weight comes
+# from amaram land: the tenure's province modifier carries
+# local_nayaka_estate_power = 100 (static_modifiers/23_pillar_modifiers.txt),
+# so the nāyakas are as strong as the land they have been given.
+# NEEDS AN IN-GAME READING of the estate's power share.
+nayaka_base_values = {
+	potential_trigger = {
+		has_variable = pillar_muster
+	}
+
+	nayaka_estate_target_satisfaction = 0.35
+	global_nayaka_estate_power = 0.05
+}

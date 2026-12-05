@@ -1,0 +1,8 @@
+# Naming entry for the Nāyaka estate (form of 03_martyr_estates.txt).
+nayaka_estate = {
+	type = country
+	text = {
+		localization_key = nayaka_estate
+		fallback = yes
+	}
+}
