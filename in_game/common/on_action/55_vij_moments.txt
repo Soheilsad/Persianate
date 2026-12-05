@@ -1,0 +1,147 @@
+# Vijayanagara's moments: the monthly check (events/vijayanagara_moment_events.txt).
+# One moment at most each month, each once (a variable marks it), each when
+# its own conditions hold. Re-declaring monthly_country_pulse extends base's.
+monthly_country_pulse = {
+	on_actions = {
+		vij_moments_pulse
+	}
+}
+
+vij_moments_pulse = {
+	trigger = {
+		tag = VIJ
+		has_variable = pillar_lineage
+	}
+	effect = {
+		# The inheritance completed: a Hoysaḷa kingdom that is our client and
+		# whose line has ended passes to us whole, houses and all.
+		if = {
+			limit = {
+				NOT = { has_variable = vij_m_inherited }
+				c:HSL ?= {
+					is_subject_of = c:VIJ
+					OR = {
+						has_heir = no
+						has_regent = yes
+						has_ruler = no
+					}
+				}
+			}
+			set_variable = vij_m_inherited
+			annex_country = { country = c:HSL }
+			trigger_event_non_silently = vij_moments.24
+		}
+		# 1. The partnership: a year in, while the question is open.
+		if = {
+			limit = {
+				has_variable = vij_question_open
+				NOT = { has_variable = vij_m_partnership }
+				current_year >= 1338
+			}
+			set_variable = vij_m_partnership
+			trigger_event_non_silently = vij_moments.1
+		}
+		# 2. The Hoysaḷa inheritance: Ballāḷa III is no longer on his throne.
+		else_if = {
+			limit = {
+				NOT = { has_variable = vij_m_inheritance }
+				country_exists = c:HSL
+				c:HSL = { is_subject = no }
+				NOT = {
+					character:hsl_veera_ballala_iii_hoysala ?= {
+						is_alive = yes
+						is_ruler = yes
+					}
+				}
+			}
+			set_variable = vij_m_inheritance
+			trigger_event_non_silently = vij_moments.2
+		}
+		# 3. The gathering: Sringeri is ours or a client's, some years in.
+		else_if = {
+			limit = {
+				NOT = { has_variable = vij_m_gathering }
+				current_year >= 1342
+				location:sringeri = {
+					owner ?= {
+						OR = {
+							this = c:VIJ
+							is_subject_of = c:VIJ
+						}
+					}
+				}
+			}
+			set_variable = vij_m_gathering
+			trigger_event_non_silently = vij_moments.3
+		}
+		# 4. The city: the capital still stands by the Tungabhadrā.
+		else_if = {
+			limit = {
+				NOT = { has_variable = vij_m_city }
+				current_year >= 1340
+				capital ?= { this = location:vijayanagar }
+			}
+			set_variable = vij_m_city
+			trigger_event_non_silently = vij_moments.4
+		}
+		# 5. The title: any style earned and not yet taken.
+		else_if = {
+			limit = {
+				NOT = { has_variable = vij_m_title_wait }
+				OR = {
+					AND = {
+						pillar_at_least = { PILLAR = service TIER = 1 }
+						NOT = { has_variable = vij_title_a }
+					}
+					AND = {
+						pillar_at_least = { PILLAR = lineage TIER = 2 }
+						NOT = { has_variable = vij_title_b }
+					}
+					AND = {
+						pillar_at_least = { PILLAR = temple TIER = 2 }
+						NOT = { has_variable = vij_title_c }
+					}
+				}
+			}
+			set_variable = { name = vij_m_title_wait years = 5 }
+			trigger_event_non_silently = vij_moments.5
+		}
+		# 6. The horse road: a port of our own, or Honāvar to bring under us.
+		else_if = {
+			limit = {
+				NOT = { has_variable = vij_m_horse_road }
+				pillar_is = { PILLAR = service TIER = 0 }
+				current_year >= 1340
+				OR = {
+					any_owned_location = { is_coastal = yes }
+					AND = {
+						country_exists = c:HNV
+						c:HNV = { is_subject = no }
+					}
+				}
+			}
+			set_variable = vij_m_horse_road
+			trigger_event_non_silently = vij_moments.6
+		}
+		# 8. The general's throne: after the Muster, the Nāyakas stronger than
+		# the old houses, a ruler of little standing. About one chance in thirty
+		# each month while that lasts.
+		else_if = {
+			limit = {
+				has_variable = pillar_muster
+				NOT = { has_variable = vij_m_general_wait }
+				# Estate power itself (2026-12-05; it was the share of amaram land,
+				# a stand-in): the Nāyakas hold three tenths of the realm's power
+				# or more and outweigh the old houses.
+				"estate_power(estate_type:nayaka_estate)" >= 0.3
+				"estate_power(estate_type:nobles_estate)" < 0.3
+				legitimacy < 50
+			}
+			random = {
+				chance = 3
+				set_variable = { name = vij_m_general_wait years = 15 }
+				trigger_event_non_silently = vij_moments.8
+			}
+		}
+	}
+}

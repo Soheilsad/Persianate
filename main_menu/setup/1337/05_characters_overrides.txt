@@ -578,6 +578,43 @@ character_db = {
 		tag = DLH
 	}
 
+	# The other three Sangama brothers (2026-12-05). Base has only Harihara
+	# and Bukka. The five appear together in the Sringeri record of 1346;
+	# birth years and order are from memory and approximate.
+	vij_kampa_sangama_pw = {
+		first_name = { name = name_kampa }
+		culture = kannadiga
+		religion = hindu
+		birth = vijayanagar
+		birth_date = 1308.1.1
+		father = vij_bhavana_sangama
+		mother = vij_maravve_nayakiti
+		dynasty = sangama_dynasty
+		tag = VIJ
+	}
+	vij_marappa_sangama_pw = {
+		first_name = { name = name_marappa }
+		culture = kannadiga
+		religion = hindu
+		birth = vijayanagar
+		birth_date = 1312.1.1
+		father = vij_bhavana_sangama
+		mother = vij_maravve_nayakiti
+		dynasty = sangama_dynasty
+		tag = VIJ
+	}
+	vij_muddappa_sangama_pw = {
+		first_name = { name = name_muddappa }
+		culture = kannadiga
+		religion = hindu
+		birth = vijayanagar
+		birth_date = 1314.1.1
+		father = vij_bhavana_sangama
+		mother = vij_maravve_nayakiti
+		dynasty = sangama_dynasty
+		tag = VIJ
+	}
+
 	dlh_mubarak_khan_pw = {
 		first_name = { name = name_mubarak_khan }
 		culture = dehlavi

@@ -1,0 +1,640 @@
+# ============================================================
+# What Are You? (Vijayanagara's open question): disaster panel
+#
+# The buttons (the next step of each pillar, and the four answers) are
+# type = disaster actions in generic_actions/what_are_you_actions.txt;
+# the base template draws them in its actions slot.
+#
+# The cards below only read. Everything they show is mirrored onto the
+# country by pillar_mirror and pillar_monthly
+# (scripted_effects/34_pillar_effects.txt):
+#   pillar_lineage / pillar_temple / pillar_service   0 to 3
+#   pillar_d_<pillar>_<n>      set when the pillar is on step n
+#   pillar_d_<pillar>_ready / _wait   can the next step be taken
+#   tenure_share_old / _temple / _amaram / _crown     0 to 1
+#   vij_d_<answer>_ok / _no    is each of the four answers open
+# Only constructions already used by this mod's working panels
+# (seljuk_inheritance.gui, amirs_regency.gui, two_pirs.gui).
+# ============================================================
+
+disaster_panel = {
+
+	blockoverride "disaster_secondary_tab" {
+		margin_top = 10
+		spacing = 5
+		disaster_card_expandable = {
+			blockoverride "header_button_onclick" {
+				onclick = "[LateralView.Vars.Toggle( 'requirements_toggled' )]"
+			}
+			blockoverride "header_text" {
+				text = "END_REQUIREMENTS"
+			}
+			blockoverride "header_icon" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "bottom_content" {
+				TooltipRequirementsList = {
+					textcontext = "[DisasterView.GetDisaster.GetType.GetEndConditions]"
+				}
+			}
+			blockoverride "bottom_content_onclick" {
+				visible = "[LateralView.Vars.Exists( 'requirements_toggled' )]"
+			}
+			blockoverride "icon_replace_visible_yes" {
+				visible = "[LateralView.Vars.Exists( 'requirements_toggled' )]"
+			}
+			blockoverride "icon_replace_visible_not" {
+				visible = "[Not(LateralView.Vars.Exists( 'requirements_toggled' ))]"
+			}
+		}
+	}
+
+	blockoverride "disaster_main_content_subheader" {}
+
+	blockoverride "main_content" {
+
+		# ---- Lineage ----
+		disaster_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					text = "WAY_CARD_LINEAGE"
+					tooltip = "WAY_CARD_LINEAGE_TT"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					margin = { 10 4 }
+					spacing = 4
+					layoutpolicy_horizontal = expanding
+
+					# ---- step held, out of 3 ----
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_lineage').GetValue|V0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 3
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_lineage').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 3"
+						}
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_lineage_1').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_LINEAGE_AT_1"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_LINEAGE_AT_1_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_lineage_2').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_LINEAGE_AT_2"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_LINEAGE_AT_2_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_lineage_3').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_LINEAGE_AT_3"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_LINEAGE_AT_3_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_lineage_ready').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_READY"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_READY_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_lineage_wait').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_WAIT"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_WAIT_TT"
+					}
+				}
+			}
+		}
+
+		# ---- Temple ----
+		disaster_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					text = "WAY_CARD_TEMPLE"
+					tooltip = "WAY_CARD_TEMPLE_TT"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					margin = { 10 4 }
+					spacing = 4
+					layoutpolicy_horizontal = expanding
+
+					# ---- step held, out of 3 ----
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_temple').GetValue|V0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 3
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_temple').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 3"
+						}
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_0').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TEMPLE_AT_0"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_TEMPLE_AT_0_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_1').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TEMPLE_AT_1"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_TEMPLE_AT_1_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_2').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TEMPLE_AT_2"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_TEMPLE_AT_2_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_3').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TEMPLE_AT_3"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_TEMPLE_AT_3_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_ready').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_READY"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_READY_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_temple_wait').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_WAIT"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_WAIT_TT"
+					}
+				}
+			}
+		}
+
+		# ---- Service ----
+		disaster_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					text = "WAY_CARD_SERVICE"
+					tooltip = "WAY_CARD_SERVICE_TT"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					margin = { 10 4 }
+					spacing = 4
+					layoutpolicy_horizontal = expanding
+
+					# ---- step held, out of 3 ----
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_service').GetValue|V0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 3
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_service').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 3"
+						}
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_0').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_SERVICE_AT_0"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_SERVICE_AT_0_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_1').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_SERVICE_AT_1"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_SERVICE_AT_1_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_2').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_SERVICE_AT_2"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_SERVICE_AT_2_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_3').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_SERVICE_AT_3"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_SERVICE_AT_3_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_ready').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_READY"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_READY_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('pillar_d_service_wait').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_STEP_WAIT"
+						default_format = "#subtle_name"
+						tooltip = "WAY_STEP_WAIT_TT"
+					}
+				}
+			}
+		}
+
+		# ---- The land by tenure ----
+		disaster_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					text = "WAY_CARD_LAND"
+					tooltip = "WAY_CARD_LAND_TT"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					margin = { 10 4 }
+					spacing = 4
+					layoutpolicy_horizontal = expanding
+
+					text_single = {
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TENURE_OLD"
+						tooltip = "WAY_TENURE_OLD_TT"
+					}
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_old').GetValue|%0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 1
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_old').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 100%"
+						}
+					}
+					text_single = {
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TENURE_TEMPLE"
+						tooltip = "WAY_TENURE_TEMPLE_TT"
+					}
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_temple').GetValue|%0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 1
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_temple').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 100%"
+						}
+					}
+					text_single = {
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TENURE_AMARAM"
+						tooltip = "WAY_TENURE_AMARAM_TT"
+					}
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_amaram').GetValue|%0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 1
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_amaram').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 100%"
+						}
+					}
+					text_single = {
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_TENURE_CROWN"
+						tooltip = "WAY_TENURE_CROWN_TT"
+					}
+					hbox = {
+						maximumsize = { -1 150 }
+						spacing = 10
+						layoutpolicy_horizontal = expanding
+
+						text_single = {
+							size = { 60 30 }
+							autoresize = yes
+							align = left|nobaseline
+							text = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_crown').GetValue|%0]"
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						progressbar = {
+							visible = yes
+							layoutpolicy_horizontal = expanding
+							size = { -1 6 }
+							using = progress_bar_red_alt
+							min = 0
+							max = 1
+							value = "[FixedPointToFloat(DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('tenure_share_crown').GetValue)]"
+							direction = horizontal
+						}
+
+						divider_flavor_03 = { size = { 8 -1 } }
+
+						text_single = {
+							size = { 40 30 }
+							autoresize = yes
+							align = right|nobaseline
+							raw_text = "/ 100%"
+						}
+					}
+					text_multi = {
+						layoutpolicy_horizontal = expanding
+						autoresize = yes
+						max_width = 440
+						text = "WAY_TENURE_POINTER"
+						default_format = "#subtle_name"
+					}
+				}
+			}
+		}
+
+		# ---- The four answers ----
+		disaster_card_common = {
+			blockoverride "common_header_icon_texture" {
+				texture = "gfx/interface/icons/disasters/end_requirements_green.dds"
+			}
+			blockoverride "common_header_text_full" {
+				text_single = {
+					text = "WAY_CARD_ANSWERS"
+					tooltip = "WAY_CARD_ANSWERS_TT"
+				}
+			}
+			blockoverride "common_bottom_content" {
+				vbox = {
+					margin = { 10 4 }
+					spacing = 4
+					layoutpolicy_horizontal = expanding
+
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_karnata_ok').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_KARNATA_OK"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_ANSWER_KARNATA_OK_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_karnata_no').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_KARNATA_NO"
+						default_format = "#subtle_name"
+						tooltip = "WAY_ANSWER_KARNATA_NO_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_temple_ok').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_TEMPLE_OK"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_ANSWER_TEMPLE_OK_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_temple_no').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_TEMPLE_NO"
+						default_format = "#subtle_name"
+						tooltip = "WAY_ANSWER_TEMPLE_NO_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_sultan_ok').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_SULTAN_OK"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_ANSWER_SULTAN_OK_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_sultan_no').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_SULTAN_NO"
+						default_format = "#subtle_name"
+						tooltip = "WAY_ANSWER_SULTAN_NO_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_empire_ok').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_EMPIRE_OK"
+						default_format = "#yellow_titles"
+						tooltip = "WAY_ANSWER_EMPIRE_OK_TT"
+					}
+					text_single = {
+						visible = "[DisasterView.GetDisaster.GetOwner.MakeScope.GetVariable('vij_d_empire_no').IsSet]"
+						layoutpolicy_horizontal = expanding
+						align = left|nobaseline
+						text = "WAY_ANSWER_EMPIRE_NO"
+						default_format = "#subtle_name"
+						tooltip = "WAY_ANSWER_EMPIRE_NO_TT"
+					}
+					text_multi = {
+						layoutpolicy_horizontal = expanding
+						autoresize = yes
+						max_width = 440
+						text = "WAY_NO_PENALTY"
+						default_format = "#subtle_name"
+					}
+				}
+			}
+		}
+	}
+}

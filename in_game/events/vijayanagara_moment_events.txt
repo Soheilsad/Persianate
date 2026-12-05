@@ -1,0 +1,485 @@
+# Vijayanagara's moments (author's design, docs/design/hindu_states_design.md
+# section 7; audit of base's events in docs/design/vij_events_audit.md).
+# Each comes once, when its conditions do and not on a date; the monthly
+# check is on_action/55_vij_moments.txt. The seventh moment, the Qurʾān
+# before the throne, is base's flavor_vij.22 re-gated (events/DHE/flavor_vij.txt).
+# Historical statements here are from memory and unchecked unless said.
+namespace = vij_moments
+
+# 1. THE PARTNERSHIP. Five brothers, each with a country of his own, and
+# no king among them (the Sringeri record of 1346 names all five).
+vij_moments.1 = {
+	type = country_event
+	title = vij_moments.1.title
+	desc = vij_moments.1.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	option = {
+		name = vij_moments.1.a
+		ai_chance = {
+			factor = 50
+		}
+		add_legitimacy = 10
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.05 }
+		set_variable = vij_one_brother_rules
+	}
+	option = {
+		name = vij_moments.1.b
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = vij_moments_1_shares_tt
+		hidden_effect = {
+			vij_grant_three_seats = yes
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+		add_legitimacy = -5
+		set_variable = vij_kingdom_of_shares
+	}
+}
+
+# 2. BALLĀḶA'S INHERITANCE. Ballāḷa III was killed fighting the sultan of
+# Madurai in 1342-43 and his line ended within a few years; the Hoysaḷa
+# country passed to the Sangamas by about 1346. Whether the brothers had
+# been his own officers is disputed, so the event does not say.
+vij_moments.2 = {
+	type = country_event
+	title = vij_moments.2.title
+	desc = vij_moments.2.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+	immediate = {
+		save_scope_as = vij_country
+		c:HSL ?= { save_scope_as = target_country }
+	}
+	option = {
+		name = vij_moments.2.a
+		ai_chance = {
+			factor = 50
+		}
+		custom_tooltip = vij_moments_2_offer_tt
+		c:HSL ?= { trigger_event_non_silently = vij_moments.21 }
+	}
+	option = {
+		name = vij_moments.2.b
+		ai_chance = {
+			factor = 35
+		}
+		add_casus_belli = {
+			target = c:HSL
+			type = casus_belli:cb_subjugation
+			years = 10
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.1 }
+	}
+	option = {
+		name = vij_moments.2.c
+		ai_chance = {
+			factor = 15
+		}
+		add_prestige = prestige_mild_penalty
+	}
+}
+
+# The Hoysaḷa court's answer.
+vij_moments.21 = {
+	type = country_event
+	title = vij_moments.21.title
+	desc = vij_moments.21.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	option = {
+		name = vij_moments.21.a
+		ai_chance = {
+			factor = 60
+		}
+		# A real inheritance where the line has failed (2026-12-05; this was
+		# client status or a war reason only). If the Hoysaḷa throne has no
+		# heir, or a regent holds it, the lords go over to Vijayanagara
+		# outright and the realm is annexed with its houses in place. If an
+		# heir stands, the kingdom becomes a client first, and passes whole
+		# when the line ends (on_action/55_vij_moments.txt).
+		if = {
+			limit = {
+				OR = {
+					has_heir = no
+					has_regent = yes
+				}
+			}
+			custom_tooltip = vij_moments_21_inherit_tt
+			c:VIJ ?= {
+				annex_country = { country = c:HSL }
+				trigger_event_non_silently = vij_moments.24
+			}
+		}
+		else = {
+			make_subject_of = { target = c:VIJ type = subject_type:samanta }
+			c:VIJ ?= { trigger_event_non_silently = vij_moments.22 }
+		}
+	}
+	option = {
+		name = vij_moments.21.b
+		ai_chance = {
+			factor = 40
+		}
+		c:VIJ ?= {
+			add_casus_belli = {
+				target = c:HSL
+				type = casus_belli:cb_subjugation
+				years = 10
+			}
+			trigger_event_non_silently = vij_moments.23
+		}
+	}
+}
+
+vij_moments.22 = {
+	type = country_event
+	title = vij_moments.22.title
+	desc = vij_moments.22.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.22.a
+		ai_chance = {
+			factor = 100
+		}
+		add_prestige = prestige_mild_bonus
+		add_legitimacy = 10
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+	}
+}
+
+vij_moments.23 = {
+	type = country_event
+	title = vij_moments.23.title
+	desc = vij_moments.23.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	option = {
+		name = vij_moments.23.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# 3. THE GATHERING AT SRINGERI. In 1346 the five brothers and their kin
+# made a joint grant to the monastery there; it is the house's first act
+# as one body. Takes the place of base's flavor_vij.14 and gives the same
+# ruler modifier.
+vij_moments.3 = {
+	type = country_event
+	title = vij_moments.3.title
+	desc = vij_moments.3.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.3.a
+		ai_chance = {
+			factor = 70
+		}
+		if = {
+			limit = { pillar_is = { PILLAR = temple TIER = 0 } }
+			custom_tooltip = vij_moments_3_step_tt
+			pillar_step_temple_1_take = yes
+		}
+		add_legitimacy = 10
+		change_gold_effect = { scale = -2 }
+		ruler ?= {
+			add_character_modifier = {
+				modifier = vij_arirayavibhada
+				years = -1
+				mode = add_and_extend
+			}
+		}
+		hidden_effect = {
+			location:sringeri = {
+				if = {
+					limit = {
+						NOR = {
+							has_building = building_type:temple_lands
+							has_building = building_type:house_seat
+							has_building = building_type:nayaka_holding
+						}
+						owner ?= { this = c:VIJ }
+					}
+					grants_place = { BUILDING = temple_lands }
+				}
+			}
+		}
+	}
+	option = {
+		name = vij_moments.3.b
+		ai_chance = {
+			factor = 30
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.05 }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.05 }
+	}
+}
+
+# 4. THE CITY. The capital grew at Hampi, by the old shrine of Virūpākṣa,
+# through the 1340s and 1350s; the name Vijayanagara comes into use then.
+vij_moments.4 = {
+	type = country_event
+	title = vij_moments.4.title
+	desc = vij_moments.4.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.4.a
+		ai_chance = {
+			factor = 34
+		}
+		capital ?= { add_location_modifier = { modifier = vij_city_of_the_god years = -1 } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = 0.1 }
+	}
+	option = {
+		name = vij_moments.4.b
+		ai_chance = {
+			factor = 33
+		}
+		capital ?= { add_location_modifier = { modifier = vij_city_fortress years = -1 } }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+	}
+	option = {
+		name = vij_moments.4.c
+		ai_chance = {
+			factor = 33
+		}
+		capital ?= { add_location_modifier = { modifier = vij_city_market years = -1 } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = 0.1 }
+	}
+}
+
+# 5. THE TITLE. Harihara and Bukka used a subordinate's title for years.
+# Hindurāya-suratrāṇa appears in the 1350s; the old imperial titles under
+# Harihara II; the kings signed in Virūpākṣa's name. More than one can be
+# held: the event returns after five years while any is still open, each
+# is taken once, and the first raises the country to a kingdom.
+vij_moments.5 = {
+	type = country_event
+	title = vij_moments.5.title
+	desc = vij_moments.5.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.5.a
+		trigger = {
+			pillar_at_least = { PILLAR = service TIER = 1 }
+			NOT = { has_variable = vij_title_a }
+		}
+		ai_chance = {
+			factor = 40
+		}
+		add_prestige = prestige_mild_bonus
+		add_legitimacy = 5
+		set_variable = vij_title_a
+		vij_title_rank = yes
+		set_variable = { name = vij_m_title_wait years = 5 }
+	}
+	option = {
+		name = vij_moments.5.b
+		trigger = {
+			pillar_at_least = { PILLAR = lineage TIER = 2 }
+			NOT = { has_variable = vij_title_b }
+		}
+		ai_chance = {
+			factor = 40
+		}
+		add_prestige = prestige_mild_bonus
+		add_legitimacy = 5
+		set_variable = vij_title_b
+		vij_title_rank = yes
+		set_variable = { name = vij_m_title_wait years = 5 }
+	}
+	option = {
+		name = vij_moments.5.c
+		trigger = {
+			pillar_at_least = { PILLAR = temple TIER = 2 }
+			NOT = { has_variable = vij_title_c }
+		}
+		ai_chance = {
+			factor = 40
+		}
+		add_prestige = prestige_mild_bonus
+		add_legitimacy = 5
+		set_variable = vij_title_c
+		vij_title_rank = yes
+		set_variable = { name = vij_m_title_wait years = 5 }
+	}
+	option = {
+		name = vij_moments.5.d
+		ai_chance = {
+			factor = 10
+		}
+		set_variable = { name = vij_m_title_wait years = 10 }
+	}
+}
+
+# 6. THE HORSE ROAD. Ibn Baṭṭūṭa, on the coast in 1342, says the Muslim
+# ruler of Honāvar already answered to "Haryab" (Harihara). The kings
+# later paid for horses that died on the voyage to keep the shippers coming.
+vij_moments.6 = {
+	type = country_event
+	title = vij_moments.6.title
+	desc = vij_moments.6.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+	option = {
+		name = vij_moments.6.a
+		trigger = {
+			any_owned_location = { is_coastal = yes }
+		}
+		ai_chance = {
+			factor = 60
+		}
+		custom_tooltip = vij_moments_6_step_tt
+		pillar_step_service_1_take = yes
+		change_gold_effect = { scale = -1 }
+		custom_tooltip = vij_moments_6_quarter_tt
+		hidden_effect = {
+			random_owned_location = {
+				limit = {
+					is_coastal = yes
+					OR = {
+						location_rank = location_rank:town
+						location_rank = location_rank:city
+					}
+				}
+				grants_place = { BUILDING = horse_traders_quarter }
+			}
+		}
+	}
+	option = {
+		name = vij_moments.6.b
+		trigger = {
+			country_exists = c:HNV
+			c:HNV = { is_subject = no }
+		}
+		ai_chance = {
+			factor = 60
+		}
+		c:HNV ?= { make_subject_of = { target = c:VIJ type = subject_type:samanta } }
+		custom_tooltip = vij_moments_6_step_tt
+		pillar_step_service_1_take = yes
+	}
+	option = {
+		name = vij_moments.6.c
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 8. THE GENERAL'S THRONE. In 1485 the commander Sāḷuva Narasiṃha took the
+# throne from the last Sangamas, and in 1505 the Tuḷuva commander's son
+# took it from the Sāḷuvas: the built part of the state captured the
+# inherited part. Comes after the Muster, when a fifth of the land is held
+# as amaram and the ruler's legitimacy is under 50.
+vij_moments.8 = {
+	type = country_event
+	title = vij_moments.8.title
+	desc = vij_moments.8.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	immediate = {
+		save_scope_as = vij_country
+	}
+	option = {
+		name = vij_moments.8.a
+		ai_chance = {
+			factor = 60
+		}
+		custom_tooltip = vij_moments_8_new_house_tt
+		hidden_effect = {
+			create_character = {
+				culture = scope:vij_country.culture
+				religion = scope:vij_country.religion
+				estate = estate_type:nayaka_estate
+				female = no
+				age = 40
+				save_scope_as = vij_general
+			}
+			set_new_ruler = scope:vij_general
+		}
+		add_stability = stability_mild_bonus
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.2 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+		set_variable = { name = vij_m_general_wait years = 40 }
+	}
+	option = {
+		name = vij_moments.8.b
+		ai_chance = {
+			factor = 40
+		}
+		add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.3 }
+		add_legitimacy = 10
+		# He does not go home. A pretender rises and the war begins at once
+		# (base's forms: create_rebel with category = pretender, then
+		# start_civil_war in the rebel's scope, as the horde civil war does).
+		custom_tooltip = vij_moments_8_civil_war_tt
+		hidden_effect = {
+			create_rebel = {
+				category = pretender
+				name = vij_general_rebels_name
+				save_scope_as = vij_general_rebel
+			}
+			scope:vij_general_rebel = {
+				start_civil_war = {}
+			}
+		}
+		set_variable = { name = vij_m_general_wait years = 15 }
+	}
+}
+
+# The inheritance itself: the Hoysaḷa realm passes whole to Vijayanagara.
+# Fired for Vijayanagara after the annexation (from .21, or from the monthly
+# check when a client Hoysaḷa line ends).
+vij_moments.24 = {
+	type = country_event
+	title = vij_moments.24.title
+	desc = vij_moments.24.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.24.a
+		add_prestige = prestige_severe_bonus
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+		custom_tooltip = vij_moments_24_seats_tt
+	}
+}

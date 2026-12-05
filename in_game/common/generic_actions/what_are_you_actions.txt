@@ -1,0 +1,552 @@
+# Vijayanagara's disaster panel: the buttons (author, 2026-12-05). The
+# panel (gui/panels/disaster/what_are_you.gui) shows every action of
+# type = disaster whose select_trigger names this disaster. A step's
+# button appears only while it is the next step of its pillar; the four
+# answers are always shown. Conditions and effects are the shared ones in
+# scripted_triggers/33_pillar_step_triggers.txt and
+# scripted_effects/34_pillar_effects.txt.
+
+what_are_you_step_lineage_2 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_lineage
+			var:pillar_lineage = 1
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_lineage_2_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_lineage_2_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_lineage_3 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_lineage
+			var:pillar_lineage = 2
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_lineage_3_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_lineage_3_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_temple_1 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_temple
+			var:pillar_temple = 0
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_temple_1_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_temple_1_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_temple_2 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_temple
+			var:pillar_temple = 1
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_temple_2_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_temple_2_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_temple_3 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_temple
+			var:pillar_temple = 2
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_temple_3_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_temple_3_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_service_1 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_service
+			var:pillar_service = 0
+			OR = {
+				NOT = { has_variable = pillar_service_cap }
+				var:pillar_service_cap >= 1
+			}
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_service_1_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_service_1_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_service_2 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_service
+			var:pillar_service = 1
+			OR = {
+				NOT = { has_variable = pillar_service_cap }
+				var:pillar_service_cap >= 2
+			}
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_service_2_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_service_2_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_step_service_3 = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	potential = {
+		scope:actor = {
+			has_variable = pillar_service
+			var:pillar_service = 2
+			OR = {
+				NOT = { has_variable = pillar_service_cap }
+				var:pillar_service_cap >= 3
+			}
+		
+		}
+	}
+
+	allow = {
+		scope:actor = {
+			pillar_step_service_3_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			pillar_step_service_3_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 100
+	}
+}
+
+what_are_you_answer_karnata = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	allow = {
+		scope:actor = {
+			vij_answer_karnata_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			vij_answer_karnata_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 20
+	}
+}
+
+what_are_you_answer_temple = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	allow = {
+		scope:actor = {
+			vij_answer_temple_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			vij_answer_temple_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 20
+	}
+}
+
+what_are_you_answer_sultan = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	allow = {
+		scope:actor = {
+			vij_answer_sultan_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			vij_answer_sultan_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 20
+	}
+}
+
+what_are_you_answer_empire = {
+	type = disaster
+	show_message = no
+
+	ai_tick = monthly
+	ai_tick_frequency = 6
+	automation_tick = never
+	automation_tick_frequency = 12
+
+	allow = {
+		scope:actor = {
+			vij_answer_empire_allowed = yes
+		}
+	}
+
+	select_trigger = {
+		looking_for_a = disaster
+		name = "choose_disaster"
+		target_flag = recipient
+		column = {
+			data = name
+		}
+		visible = {
+			disaster_type = disaster_type:what_are_you
+			disaster_is_active = yes
+		}
+	}
+
+	effect = {
+		scope:actor = {
+			vij_answer_empire_take = yes
+		}
+	}
+
+	ai_will_do = {
+		add = 20
+	}
+}
+

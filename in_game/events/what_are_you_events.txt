@@ -1,0 +1,21 @@
+# Vijayanagara's open question (disasters/07_what_are_you.txt).
+namespace = what_are_you
+
+# The opening: where the kingdom stands in 1337, and the three roads.
+# Fired once from the disaster's on_start.
+what_are_you.1 = {
+	type = country_event
+	title = what_are_you.1.title
+	desc = what_are_you.1.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = exterior
+		10 = regular
+	}
+	option = {
+		name = what_are_you.1.a
+		# Opens the question; the disaster follows at the first monthly check.
+		set_variable = vij_question_open
+		custom_tooltip = what_are_you_1_where_tt
+	}
+}

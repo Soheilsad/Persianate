@@ -1,0 +1,29 @@
+# What the capital was built for (vij_moments.4). One of the three, for good.
+
+vij_city_of_the_god = {
+	game_data = {
+		category = location
+	}
+	local_clergy_estate_power = 1.0
+	local_monthly_prosperity = 0.002
+	local_unrest = -0.1
+}
+
+vij_city_fortress = {
+	game_data = {
+		category = location
+	}
+	local_defensive = 0.25
+	local_garrison_size = 0.5
+	local_hostile_attrition = 1
+}
+
+vij_city_market = {
+	game_data = {
+		category = location
+	}
+	local_monthly_prosperity = 0.004
+	local_population_capacity_modifier = 0.2
+	local_burghers_estate_power = 1.0
+}
+
