@@ -1,9 +1,11 @@
 colors = {
 	# Goods
 	goods_dates = rgb { 150 92 38 } # Dryland Fruit (in_game/common/goods/02_dates.txt)
+	goods_war_horses = rgb { 96 62 48 } # War Horses (in_game/common/goods/03_war_horses.txt)
 
 	# Estate Colors
 	estate_diwan = rgb { 128 0 128 } # Purple for Bureaucracy
+	estate_nayaka = rgb { 196 120 30 } # Nāyakas (saffron)
 	
 	# Vegetation Colors
 	terrain_qanat = rgb { 100 200 100 } # Drier green

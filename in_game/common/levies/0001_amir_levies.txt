@@ -3,6 +3,10 @@ INJECT:levy_mailed_knights = {
 	country_allow = {
 		NOT = {country_has_estate = estate_type:amirs_estate}
 	}
+	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
+		levy_not_for_chiefs = yes
+	}
 }
 
 levy_amir_cavalry = {
@@ -12,6 +16,7 @@ levy_amir_cavalry = {
 		country_has_estate = estate_type:amirs_estate
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_1_traditions
 	}
 	
@@ -26,6 +31,7 @@ levy_frontier_amir_cavalry = {
 		country_has_estate = estate_type:amirs_estate
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_2_renaissance
 	}
 	
@@ -38,6 +44,7 @@ levy_reformed_amir_cavalry = {
 		country_has_estate = estate_type:amirs_estate
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_3_discovery
 	}
 	

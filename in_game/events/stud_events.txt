@@ -1,0 +1,71 @@
+# Studs that become breeding districts (on_action/51_stud_graduation.txt
+# picks the location and saves it as scope:stud_location).
+namespace = stud_events
+
+# The district turns to horses.
+stud_events.1 = {
+	type = country_event
+	title = stud_events.1.title
+	desc = stud_events.1.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = scope:stud_location
+	}
+	option = {
+		name = stud_events.1.a
+		ai_chance = {
+			factor = 80
+		}
+		scope:stud_location = {
+			change_raw_material = goods:horses
+		}
+	}
+	option = {
+		name = stud_events.1.b
+		ai_chance = {
+			factor = 20
+		}
+		custom_tooltip = stud_events_declined_tt
+		scope:stud_location = {
+			set_variable = stud_graduation_declined
+		}
+	}
+}
+
+# The district turns to war horses.
+stud_events.2 = {
+	type = country_event
+	title = stud_events.2.title
+	desc = stud_events.2.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	trigger = {
+		exists = scope:stud_location
+	}
+	option = {
+		name = stud_events.2.a
+		ai_chance = {
+			factor = 90
+		}
+		scope:stud_location = {
+			change_raw_material = goods:war_horses
+		}
+	}
+	option = {
+		name = stud_events.2.b
+		ai_chance = {
+			factor = 10
+		}
+		custom_tooltip = stud_events_declined_tt
+		scope:stud_location = {
+			set_variable = stud_graduation_declined
+		}
+	}
+}

@@ -1,0 +1,139 @@
+# War horses (author, 2026-12-04): a cavalry levy can be raised only where
+# war horses are produced in, or traded into, the pop's market
+# (scripted_triggers/31_war_horse_triggers.txt). GENERATED from base 1.4.9;
+# re-derive after a base patch.
+
+INJECT:levy_provincial_cavalry = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+INJECT:levy_gendarmerie = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+INJECT:levy_teulu = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+REPLACE:levy_order_knights = {
+	size = levy_generic_noble_cavalry_size
+
+	allowed_pop_type = nobles
+
+	allow = {
+
+		has_war_horses_for_levy = yes
+
+		levy_not_for_chiefs = yes
+		location ?= {
+			OR = {
+				owner ?= { modifier:can_raise_crusader_levies = yes }
+				modifier:can_raise_crusader_levies = yes
+			}
+		}
+	}
+
+	unit = a_order_knights_levy
+}
+
+INJECT:levy_noble_cavalry = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+INJECT:levy_cavaliers = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+INJECT:levy_late_cavaliers = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+REPLACE:levy_order_knights_2 = {
+	size = levy_generic_noble_cavalry_size
+
+	allowed_pop_type = nobles
+
+	allow = {
+
+		has_war_horses_for_levy = yes
+
+		levy_not_for_chiefs = yes
+		location ?= {
+			OR = {
+				owner ?= { modifier:can_raise_crusader_levies = yes }
+				modifier:can_raise_crusader_levies = yes
+			}
+		}
+	}
+
+	unit = a_order_knights_2_levy
+}
+
+INJECT:levy_plated_knights = {
+	allow = {
+		has_war_horses_for_levy = yes
+		levy_not_for_chiefs = yes
+	}
+}
+
+REPLACE:levy_zenati_horse = {
+	size = levy_maghrebi_tribal_cavalry_size
+	allowed_pop_type = tribesmen
+
+	allowed_culture = zenati
+
+	country_allow = {
+		has_dlc = "d009_across_the_pillars"
+	}
+
+	allow = {
+
+		has_war_horses_for_levy = yes
+
+		levy_not_for_chiefs = yes
+		has_dlc = "d009_across_the_pillars"
+	}
+
+	unit = a_zenata_cavalry
+}
+
+REPLACE:levy_naiba_contingents = {
+	size = levy_generic_infantry_size
+	allowed_pop_type = tribesmen
+
+	allowed_culture = tunisian
+	allowed_culture = algerian
+	allowed_culture = eastern_amazigh
+
+	country_allow = {
+		has_dlc = "d009_across_the_pillars"
+	}
+
+	allow = {
+
+		has_war_horses_for_levy = yes
+
+		levy_not_for_chiefs = yes
+		has_dlc = "d009_across_the_pillars"
+	}
+
+	unit = a_hilali_bedouin_cavalry
+}

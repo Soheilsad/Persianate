@@ -64,6 +64,10 @@ tribal_pasture = {
 			climate = arid
 			climate = cold_arid
 			climate = continental
+			# 2026-12-04: most of Azerbaijan, Anatolia and Kurdistan is semi-arid
+			# on the map, and the herds are now the main source of war horses.
+			climate = cold_semi_arid
+			climate = hot_semi_arid
 		}
 		OR = {
 			vegetation = grasslands
@@ -71,13 +75,14 @@ tribal_pasture = {
 			vegetation = seasonal_irrigated ## will stress it less
 		}
 		num_pop_type:tribesmen > 5.0
-		local_control < 0.33
+		# local_control < 0.33	# off for now (author, 2026-12-04)
 
 
 	}
 
 	possible_production_methods = {
 		tribal_pasture_grazing
+		tribal_pasture_riding_herds	# back in (author, 2026-12-05): both kinds, and the tribesmen now want both
 		tribal_livestock_production
 	}
 
@@ -121,14 +126,22 @@ steppe_tribal_pasture = {
 		OR = {
 			region = region:khorasan_region
 			region = region:steppes_region
+			# 2026-12-04: the nomad zone's horse districts came off the map
+			# (laborers working horses there was false); the herds supply them.
+			region = region:mongolia_region
+			region = region:xinjiang_region
 		}
 		OR = {
 			climate = cold_arid
 			climate = continental
+			climate = cold_semi_arid
+			climate = subpolar
+			climate = arid
 		}
 		OR = {
 			vegetation = grasslands
 			vegetation = sparse 
+			vegetation = desert
 		}
 		num_pop_type:tribesmen > 1
 		
@@ -138,6 +151,7 @@ steppe_tribal_pasture = {
 
 	possible_production_methods = {
 		steppe_tribal_pasture_grazing
+		steppe_tribal_pasture_riding_herds
 		steppe_tribal_livestock_production
 	}
 
@@ -254,7 +268,7 @@ registered_pasture = {
 
 	unique_production_methods = {
 		registered_grazing = {
-			produced = horses
+			produced = war_horses	# war horses since 2026-12-04
 			output = 0.5
 
 			category = building_maintenance

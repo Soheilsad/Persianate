@@ -992,6 +992,19 @@ building_manager = {
 	dye_fields = { tag = KHF level = 1 location = salameh }	# much madder at Khwaf, p. 152; 30k people
 	rose_gardens = { tag = INJ level = 2 location = firuzabad }	# rose-water superior to that of all other lands, p. 117; 21k people
 	rose_gardens = { tag = ATQ level = 1 location = nusaybin }	# the finest roses in all Iran, p. 105; 52k people
+	# Studs of 1337 (author, 2026-12-04). Where the evidence for war-horse
+	# breeding is regional and names no place the map can carry, the
+	# country starts with a stud building, not a district
+	# (docs/design/horse_locations/). Setup ignores the charger stud's
+	# climate rule, which is the point for England, France and Lombardy.
+	war_horse_stud = { tag = CAS level = 2 location = cordoba }	# Andalusia, Castile's breeding centre; Cortes export bans 1301-51
+	horse_breeders = { tag = CAS level = 1 location = ecija }	# the same, ordinary stock
+	war_horse_stud = { tag = ARA level = 1 location = zaragoza }	# English buyers "in Aragon and Navarre", 1282-1319; no town named
+	war_horse_stud = { tag = NAV level = 1 location = tudela }	# the same; the trade crossed at Roncevaux
+	war_horse_stud = { tag = PAV level = 1 location = pavia }	# "Lombardy": 20 war horses and 12 mares bought for England, 1309; no stud named
+	war_horse_stud = { tag = FRA level = 1 location = senlis }	# the king's stud (two stallions, 25 mares under Philippe VI); place not known, royal domain
+	war_horse_stud = { tag = ENG level = 1 location = oxford }	# the royal studs of Woodstock and Cornbury
+	war_horse_stud = { tag = ENG level = 1 location = windsor }	# the royal stud at Windsor
 	dryland_orchard = { tag = KRT level = 1 location = qala_naw }	# the pistachio forest of Badghis, p. 151; 12k people
 	dryland_orchard = { tag = KRT level = 1 location = kusk }	# the pistachio forest of Badghis, p. 151; 12k people
 	dryland_orchard = { tag = GRG level = 1 location = semnan }	# pomegranates, pistachios and figs, p. 157; 27k people

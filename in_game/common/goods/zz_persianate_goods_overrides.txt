@@ -452,6 +452,8 @@ REPLACE:wool = {
 		}
 		OR = {
 			climate = cold_arid
+			climate = cold_semi_arid	# 1.4.7 split these two out of arid and cold_arid; base never updated its lists
+			climate = hot_semi_arid
 			climate = arid
 			climate = mediterranean
 			climate = oceanic
@@ -498,6 +500,8 @@ REPLACE:wheat = {
 			climate = mediterranean
 			climate = oceanic
 			climate = cold_arid
+			climate = cold_semi_arid	# 1.4.7 split these two out of arid and cold_arid; base never updated its lists
+			climate = hot_semi_arid
 		}
 	}
 
@@ -605,6 +609,8 @@ REPLACE:millet = {
 			climate = oceanic
 			climate = arid
 			climate = cold_arid
+			climate = cold_semi_arid	# 1.4.7 split these two out of arid and cold_arid; base never updated its lists
+			climate = hot_semi_arid
 		}
 	}
 
@@ -721,7 +727,10 @@ REPLACE:beeswax = {
 }
 
 # Persianate: no food value; transport_cost 0.5 (horses walk to market)
-REPLACE:horses = { #War Horses
+# 2026-12-04: this is now the ORDINARY horse. War horses are their own good
+# (03_war_horses.txt); nobles want both, so their demand here drops from
+# base's 0.25 to 0.15 and the other 0.1 is for war horses.
+REPLACE:horses = {
 	method = farming
 	category = raw_material
 	color = goods_horses
@@ -741,6 +750,8 @@ REPLACE:horses = { #War Horses
 		}
 		OR = {
 			climate = cold_arid
+			climate = cold_semi_arid	# 1.4.7 split these two out of arid and cold_arid; base never updated its lists
+			climate = hot_semi_arid
 			climate = arid
 			climate = mediterranean
 			climate = oceanic
@@ -750,7 +761,11 @@ REPLACE:horses = { #War Horses
 	}
 
 	demand_add = {
-		nobles =  0.25
+		nobles = 0.15
+		# 2026-12-05 (author): a herding household keeps a string of horses
+		# to ride, to milk and to carry the tents. Tribesmen far outnumber
+		# nobles, so this small figure is most of the demand on the steppe.
+		tribesmen = 0.02
 	}
 
 	origin_in_old_world = yes

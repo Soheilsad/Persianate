@@ -1,0 +1,25 @@
+# Location scope. Three levels of steppe pasture, free and at once, where
+# the location has an owner (on_action/52_nomad_zone_pastures.txt).
+nomad_zone_seed_pasture = {
+	if = {
+		limit = { exists = owner }
+		construct_building = {
+			cost_multiplier = 0
+			cost_multiplier_reason = "game_concept_event"
+			instant = yes
+			building_type = building_type:steppe_tribal_pasture
+		}
+		construct_building = {
+			cost_multiplier = 0
+			cost_multiplier_reason = "game_concept_event"
+			instant = yes
+			building_type = building_type:steppe_tribal_pasture
+		}
+		construct_building = {
+			cost_multiplier = 0
+			cost_multiplier_reason = "game_concept_event"
+			instant = yes
+			building_type = building_type:steppe_tribal_pasture
+		}
+	}
+}

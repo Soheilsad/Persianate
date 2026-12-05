@@ -1,0 +1,110 @@
+# War horses (author, 2026-12-04).
+
+# Pop scope, used in a levy's `allow`: a cavalry levy needs war horses
+# produced in, or traded into, the pop's market. It is a yes or no test
+# (a levy's allow cannot scale with the supply). The year test is a grace
+# for the start: markets have produced and traded nothing on the first
+# day, and wars scripted for 1337 would otherwise open with no cavalry.
+has_war_horses_for_levy = {
+	OR = {
+		current_year < 1338
+		location ?= {
+			market ?= {
+				OR = {
+					is_produced_in_market = goods:war_horses
+					is_traded_in_market = goods:war_horses
+				}
+			}
+		}
+	}
+}
+
+# Location scope: where chargers can be bred on purpose (author's rulings,
+# 2026-12-04). Open ground that is not steep, and one of two kinds of
+# country:
+# - dry country: arid, cold arid or either semi-arid climate. True desert
+#   counts only in Arabia, the land of the Arabian horse (nearly all of it
+#   is desert on the map), so that the Sahara does not qualify;
+# - Mediterranean country, but only where war-horse breeding is attested,
+#   because the map's "mediterranean" covers a very wide range of lands:
+#   Andalusia and Granada, the Maghreb, Syria and the Jazira, and the
+#   Angevin stud country of Apulia and the Basilicata. Greece, Provence,
+#   the rest of Italy and the rest of Iberia do not qualify.
+# Everywhere else war horses are imported, or come when a stud farm
+# matures (the second graduation event).
+war_horse_breeding_country = {
+	OR = {
+		topography = flatland
+		topography = plateau
+		topography = hills
+	}
+	NOR = {
+		vegetation = jungle
+		vegetation = forest
+		vegetation = woods
+	}
+	OR = {
+		AND = {
+			OR = {
+				climate = arid
+				climate = cold_arid
+				climate = cold_semi_arid
+				climate = hot_semi_arid
+			}
+			OR = {
+				NOT = { vegetation = desert }
+				region = region:arabia_region
+			}
+		}
+		AND = {
+			climate = mediterranean
+			NOT = { vegetation = desert }
+			OR = {
+				area = area:andalusia_area
+				area = area:granada_area
+				region = region:maghreb_region
+				region = region:crescent_region
+				area = area:apulia_area
+				area = area:basilicata_area
+			}
+		}
+	}
+}
+
+# Location scope: where a mature stud farm may in time turn its district
+# to war horses (the second graduation event). Wider than the rule above:
+# any temperate country, which lets Europe earn it slowly.
+war_horse_graduation_country = {
+	NOR = {
+		climate = arctic
+		climate = subpolar
+		climate = tropical
+		vegetation = jungle
+		topography = mountains
+		topography = wetlands
+	}
+}
+
+# Location scope: a stud grown to three quarters of what the location can
+# hold, in a district that is not already a war-horse district and whose
+# owner has not said no before.
+stud_can_graduate = {
+	NOT = { has_variable = stud_graduation_declined }
+	NOT = { raw_material = goods:war_horses }
+	OR = {
+		stud_farm_is_mature = yes
+		charger_stud_is_mature = yes
+	}
+}
+stud_farm_is_mature = {
+	location_building_level = {
+		building_type = building_type:horse_breeders
+		value >= stud_graduation_level
+	}
+}
+charger_stud_is_mature = {
+	location_building_level = {
+		building_type = building_type:war_horse_stud
+		value >= stud_graduation_level
+	}
+}

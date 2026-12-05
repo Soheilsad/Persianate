@@ -1,0 +1,66 @@
+# Studs that become breeding districts (author, 2026-12-04).
+# A stud grown to three quarters of its cap has about one chance in a
+# hundred each month (taken here as 11 in a hundred each year) of turning
+# its district's raw material, and a country sees this at most once in
+# fifteen years. Two distinct events: to ordinary horses, or to war horses.
+#   stud farm, district not yet horses: horses, or one time in three war
+#       horses where the country is temperate enough;
+#   stud farm, district already horses: war horses, same climate test;
+#   charger stud: war horses.
+# Re-declaring yearly_country_pulse extends base's list (see
+# 25_horde_reach_hooks.txt).
+yearly_country_pulse = {
+	on_actions = {
+		stud_graduation_pulse
+	}
+}
+
+stud_graduation_pulse = {
+	trigger = {
+		NOT = { has_variable = stud_graduation_cooldown }
+		any_owned_location = {
+			stud_can_graduate = yes
+		}
+	}
+	effect = {
+		random = {
+			chance = 11
+			random_owned_location = {
+				limit = { stud_can_graduate = yes }
+				save_scope_as = stud_location
+			}
+			if = {
+				limit = {
+					scope:stud_location = { charger_stud_is_mature = yes }
+				}
+				set_variable = { name = stud_graduation_cooldown years = 15 }
+				trigger_event_non_silently = stud_events.2
+			}
+			else_if = {
+				limit = {
+					scope:stud_location = {
+						raw_material = goods:horses
+						war_horse_graduation_country = yes
+					}
+				}
+				set_variable = { name = stud_graduation_cooldown years = 15 }
+				trigger_event_non_silently = stud_events.2
+			}
+			else_if = {
+				limit = {
+					scope:stud_location = { NOT = { raw_material = goods:horses } }
+				}
+				set_variable = { name = stud_graduation_cooldown years = 15 }
+				random_list = {
+					2 = { trigger_event_non_silently = stud_events.1 }
+					1 = {
+						trigger = {
+							scope:stud_location = { war_horse_graduation_country = yes }
+						}
+						trigger_event_non_silently = stud_events.2
+					}
+				}
+			}
+		}
+	}
+}

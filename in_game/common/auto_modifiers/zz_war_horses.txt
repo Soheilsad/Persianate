@@ -1,0 +1,13 @@
+# War horses (author, 2026-12-04). Two always-on grants, the way base
+# bundles fruit and livestock into country_base_values:
+# - every country may work a war-horse district it holds (a new good is
+#   on nobody's list otherwise: "we lack the Advances required");
+# - horse districts yield less than base's. Base scattered 330 of them and
+#   the mod keeps 137, but the ordinary horse now has only the nobility,
+#   the caravanserai and the studs to buy it, so the districts would flood
+#   the markets at base's rate. A quarter off; a number to tune in play.
+war_horses_base_values = {
+	requires_real = no
+	can_extract_war_horses = yes
+	global_horses_output_modifier = -0.25
+}

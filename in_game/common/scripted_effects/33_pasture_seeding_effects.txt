@@ -1,0 +1,41 @@
+# Country scope: one tribal pasture in each rural location of the Iranian
+# lands that has the grazing and a tribe of more than 10,000 on it, and
+# no pasture yet (events/persianate_cleanup_events.txt).
+# 2026-12-04, author: the control test (under 40%) is switched off for
+# now, here and on the building. CHB's Azerbaijan started with no pasture
+# although its control is near zero, so the cause is still not known.
+seed_tribal_pastures = {
+	every_owned_rural_location = {
+		limit = {
+			OR = {
+				region = region:persia_region
+				region = region:khorasan_region
+				region = region:caucasus_region
+				area = area:cappadocia_area
+				area = area:iraq_arabi_area # Baghdad/Iraq
+				area = area:jazira_area # Mosul and surroundings
+			}
+			OR = {
+				climate = arid
+				climate = cold_arid
+				climate = continental
+				# the building allows the semi-arid climates (most of
+				# Azerbaijan and Kurdistan on the map since 1.4.7)
+				climate = cold_semi_arid
+				climate = hot_semi_arid
+			}
+			OR = {
+				vegetation = grasslands
+				vegetation = seasonal_irrigated ## will stress it less
+			}
+			num_pop_type:tribesmen > 10.0
+			NOT = { has_building = building_type:tribal_pasture }
+		}
+		construct_building = {
+			building_type = building_type:tribal_pasture
+			cost_multiplier = 0
+			cost_multiplier_reason = "game_concept_event"
+			instant = yes
+		}
+	}
+}

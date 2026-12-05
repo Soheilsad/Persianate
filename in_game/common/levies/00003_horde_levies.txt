@@ -49,4 +49,7 @@ REPLACE:levy_steppe_horde = {
 	}
 
 	unit = a_steppe_horde
+	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
+	}
 }

@@ -163,8 +163,12 @@ persianate_cleanup.1 = {
 		every_country = {
 
 			limit = {
-				OR = {
-					capital = {
+				# 2026-12-05: the OR used to sit OUTSIDE capital, so the list inside
+				# was read as "in Persia AND Khorasan AND the Caucasus AND ...",
+				# which no capital is. Nothing below ever ran for anyone: no
+				# women for the estates, no pastures.
+				capital ?= {
+					OR = {
 						region = region:persia_region
 						region = region:khorasan_region
 						region = region:caucasus_region
@@ -172,7 +176,6 @@ persianate_cleanup.1 = {
 						area = area:iraq_arabi_area # Baghdad/Iraq
 						area = area:jazira_area # Mosul and surroundings
 					}
-
 				}
 			}
 			save_scope_as = persianate_country
@@ -194,38 +197,11 @@ persianate_cleanup.1 = {
 			}
 
 			### now, we also want to add the pastures.
-			every_owned_rural_location = {
-
-				limit = {
-					OR = {
-						region = region:persia_region
-						region = region:khorasan_region
-						region = region:caucasus_region
-						area = area:cappadocia_area
-						area = area:iraq_arabi_area # Baghdad/Iraq
-						area = area:jazira_area # Mosul and surroundings
-					}
-					OR = {
-						climate = arid
-						climate = cold_arid
-						climate = continental
-					}
-					OR = {
-						vegetation = grasslands
-						vegetation = seasonal_irrigated ## will stress it less
-					}
-					num_pop_type:tribesmen > 10.0
-					local_control < 0.4
-				}
-				construct_building = {
-					building_type = building_type:tribal_pasture
-					cost_multiplier = 0
-					cost_multiplier_reason = "game_concept_event"
-					
-					instant = yes
-				}
-
-			}
+			# The rule is scripted_effects/33_pasture_seeding_effects.txt, and it
+			# runs twice: here, and again ten days in (persianate_cleanup.2) for
+			# any location still without one, in case pops are not ready on day one.
+			seed_tribal_pastures = yes
+			trigger_event_silently = { id = persianate_cleanup.2 days = 10 }
 
 		}
 
@@ -233,4 +209,20 @@ persianate_cleanup.1 = {
 
 
 
+}
+
+
+# Second pass of the pasture seeding, ten days in (2026-12-04). Country
+# scope: fired for each country that got the first pass.
+persianate_cleanup.2 = {
+	type = country_event
+	hidden = yes
+
+	title = empty_text # hidden: base's silent-event form
+	desc = empty_text
+	outcome = neutral
+
+	immediate = {
+		seed_tribal_pastures = yes
+	}
 }

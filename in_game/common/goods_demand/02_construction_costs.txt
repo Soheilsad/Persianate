@@ -58,7 +58,19 @@ REPLACE:caravanserai_building_construction = {
 horde_appointee_construction = {
 	masonry = 3
 	tools = 3
-	horses = 3
+	war_horses = 3	# war horses since 2026-12-04
 	fine_cloth = 3
+	category = building_construction
+}
+
+# Charger stud (building_types/0017_studs.txt): base's stud farm cost with
+# war horses for the breeding stock.
+war_horse_stud_construction = {
+	masonry = 0.5
+	lumber = 0.2
+	wheat = 0.25
+	horses = 0.15
+	war_horses = 0.1
+
 	category = building_construction
 }

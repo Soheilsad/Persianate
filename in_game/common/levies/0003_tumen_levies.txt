@@ -5,6 +5,7 @@ levy_tumen_cavalry = {
 		modifier:has_nizam_ul_mulk_chancery = yes
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_1_traditions
         root.location = {
             has_building = building_type:tamma_garrison

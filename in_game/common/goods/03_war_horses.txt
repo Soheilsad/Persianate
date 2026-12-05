@@ -1,0 +1,32 @@
+# War Horses (author, 2026-12-04). Base has one horse good, scattered like
+# a farm animal and labelled "#War Horses" in its own file. The mod splits
+# it: base's `horses` is the ordinary horse (riding, pack and plough), and
+# this is the mount a cavalryman fights on, destrier and steppe horse alike
+# (one good for both is the author's accepted simplification for now).
+# It comes from a few named districts on the map, from the herds of the
+# pastoral tribes (building_types/0012_pastoral_buildings.txt) and from
+# the charger stud (building_types/0017_studs.txt). All cavalry demand,
+# standing and levied, is for this good.
+war_horses = {
+	method = farming
+	category = raw_material
+	color = goods_war_horses
+
+	default_market_price = 6
+	transport_cost = 0.5	# they walk to market, as horses do
+
+	# Kept wide on purpose: this only says where the map may carry the good
+	# without an error. Where a charger stud may stand is the building's rule.
+	location_potential = {
+		NOT = { vegetation = jungle }
+		NOT = { climate = arctic }
+	}
+
+	demand_add = {
+		nobles = 0.1
+		tribesmen = 0.005	# every grown man of the tribe is a mounted fighter (2026-12-05)
+	}
+
+	origin_in_old_world = yes
+	custom_tags = { old_world_goods }
+}

@@ -1,0 +1,36 @@
+# The charger stud's two methods (building_types/0017_studs.txt).
+war_horse_stud_maintenance = {
+	icon_type = building_type
+	icon = war_horse_stud
+	produced = war_horses
+	output = 0.6
+	wheat = 1.2
+	horses = 0.4		# the mares
+	war_horses = 0.1	# the stallions: stock has to come from somewhere
+	debug_max_profit = rural_profit_margin
+	category = building_maintenance
+}
+
+# The same numbers as base's stud farm.
+war_horse_stud_ordinary = {
+	icon_type = building_type
+	icon = horse_breeders
+	produced = horses
+	output = 1
+	wheat = 1.563
+	horses = 0.313
+	debug_max_profit = rural_profit_margin
+	category = building_maintenance
+}
+
+# The Horse Traders' Quarter (building_types/0018_horse_traders_quarter.txt):
+# cloth for war horses. Dear on purpose: the kings paid for the dead ones too.
+horse_traders_quarter_maintenance = {
+	icon_type = building_type
+	icon = horse_traders_quarter
+	produced = war_horses
+	output = 0.8
+	cloth = 1.6
+	fine_cloth = 0.4
+	category = building_maintenance
+}

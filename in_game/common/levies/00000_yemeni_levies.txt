@@ -48,8 +48,8 @@ levy_yemeni_tribal_horse = {
 		location = {
 			market = {
 				OR = {
-					is_produced_in_market = goods:horses
-					is_traded_in_market = goods:horses
+					is_produced_in_market = goods:war_horses
+					is_traded_in_market = goods:war_horses
 				}
 			}
 		}

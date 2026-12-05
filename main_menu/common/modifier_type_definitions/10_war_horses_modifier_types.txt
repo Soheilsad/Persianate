@@ -1,0 +1,72 @@
+# Modifier types for the War Horses good. Base defines the same ten for
+# every good; a new good needs its own (see 08_dates_modifier_types.txt).
+can_extract_war_horses = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}
+
+ban_exports_of_war_horses = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}
+
+ban_imports_of_war_horses = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_war_horses_output_modifier = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_war_horses_output_modifier = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+global_war_horses_pop_demand = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+war_horses_impacts_inflation = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+
+war_horses_used_for_minting = {
+	boolean = yes
+	game_data = {
+		category = country
+	}
+}
+
+local_war_horses_establishment_speed = {
+	percent = yes
+	game_data = {
+		category = location
+	}
+}
+
+global_war_horses_establishment_speed = {
+	percent = yes
+	game_data = {
+		category = country
+	}
+}
+

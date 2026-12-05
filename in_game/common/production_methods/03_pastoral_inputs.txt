@@ -8,14 +8,29 @@
 # Shared between tribal_pasture and amirs_herd — the recipe is the
 # same; the buildings differ only in scale.
 
+# 2026-12-04: the herds raise WAR horses (the steppe horse is the mount the
+# tribesman fights on), a little more than before since the nomad zone's
+# horse districts left the map. A second way to run the same pasture
+# raises ordinary riding and pack horses for sale, more of them.
 tribal_pasture_grazing = {
-	produced = horses
-	output  = 1.8
+	produced = war_horses
+	output  = 2.0
 	category = building_maintenance
 }
 steppe_tribal_pasture_grazing = {
+	produced = war_horses
+	output  = 0.6
+	category = building_maintenance
+}
+
+tribal_pasture_riding_herds = {
 	produced = horses
-	output  = 0.45
+	output  = 3.0
+	category = building_maintenance
+}
+steppe_tribal_pasture_riding_herds = {
+	produced = horses
+	output  = 0.9
 	category = building_maintenance
 }
 

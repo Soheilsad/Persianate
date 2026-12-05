@@ -1,0 +1,107 @@
+# Studs (author, 2026-12-04). Two buildings, because a production method
+# can only be gated by country and the difference here is the land:
+#
+#   horse_breeders (Stud Farm, base's building, rewritten): ordinary horses
+#     from horses and fodder. Base allowed it in three climates only
+#     (Europe and China); now anywhere but the arctic, wherever horses
+#     already reach the market.
+#
+#   war_horse_stud (Charger Stud, new): the author's stud with two methods.
+#     War horses from horses, fodder and a few war horses as breeding
+#     stock; or ordinary horses, as the stud farm makes them. Only in the
+#     country named by war_horse_breeding_country, and only where war
+#     horses already reach the market, so the stock has to be bought first.
+#
+# A stud farm grown to three quarters of its cap may in time turn its
+# district into a horse district, or more rarely a war-horse district
+# (events/stud_events.txt). That is how the rest of the world, Europe
+# above all, comes by a breeding country of its own.
+
+REPLACE:horse_breeders = {
+	audio_tier = 1
+	is_foreign = no
+	pop_type = laborers
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+
+	employment_size = rural_peasant_produce_employment
+
+	category = rgo_building_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	location_potential = {
+		market ?= {
+			OR = {
+				is_produced_in_market = goods:horses
+				is_traded_in_market = goods:horses
+			}
+		}
+	}
+
+	allow = {
+		NOT = { climate = arctic }
+	}
+
+	unique_production_methods = {
+		horse_breeders_maintenance = {
+			icon_type = building_type
+			icon = horse_breeders
+			produced = horses
+			output = 1
+			wheat = 1.563
+			horses = 0.313
+			debug_max_profit = rural_profit_margin
+			category = building_maintenance
+		}
+	}
+
+	build_time = rural_build_time
+
+	construction_demand = horse_breeders_construction
+}
+
+war_horse_stud = {
+	audio_tier = 1
+	is_foreign = no
+	pop_type = laborers
+	max_levels = rural_building_cap
+	startup_ramp_target = rural_startup_ramp_target
+
+	employment_size = rural_peasant_produce_employment
+
+	category = rgo_building_category
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	# The market test sits in `allow`, not `location_potential`: the game
+	# applies location_potential to buildings placed at the start and threw
+	# out the studs at Cordoba, Tudela and Senlis (first load, 2026-12-04),
+	# whose markets had no war horses yet. `allow` only gates new building.
+	allow = {
+		war_horse_breeding_country = yes
+		market ?= {
+			OR = {
+				is_produced_in_market = goods:war_horses
+				is_traded_in_market = goods:war_horses
+			}
+		}
+	}
+
+	# One slot, two ways to run it (production_methods/04_stud_inputs.txt):
+	# breed for war, or fall back on ordinary horses when chargers do not pay.
+	possible_production_methods = {
+		war_horse_stud_maintenance
+		war_horse_stud_ordinary
+	}
+
+	build_time = rural_build_time
+
+	construction_demand = war_horse_stud_construction
+}

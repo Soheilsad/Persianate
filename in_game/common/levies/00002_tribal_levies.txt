@@ -7,8 +7,8 @@ REPLACE:levy_tribal_cavalry= {
 		location = {
 			market = {
 				OR = {
-					is_produced_in_market = goods:horses 
-					is_traded_in_market = goods:horses 
+					is_produced_in_market = goods:war_horses 
+					is_traded_in_market = goods:war_horses 
 				}
 			}
 		}
@@ -47,6 +47,7 @@ levy_nomadic_tribes = {
 		modifier:has_nizam_ul_mulk_chancery = yes
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_1_traditions
 		culture = { 
 			OR = {
@@ -67,6 +68,7 @@ levy_turkoman_tribes = {
 		modifier:has_nizam_ul_mulk_chancery = yes
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_2_renaissance
 		culture = { 
 			OR = {
@@ -86,6 +88,7 @@ levy_qizilbash_tribes = {
 		modifier:has_nizam_ul_mulk_chancery = yes
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		current_age = age_3_discovery
 		culture = { 
 			OR = {
@@ -170,6 +173,7 @@ levy_iranic_tribal_retinue = {
 		}
 	}
 	allow = {
+		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
 		culture = {
 			has_culture_group = culture_group:iranian_group
 		}

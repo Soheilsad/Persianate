@@ -13,7 +13,7 @@
 
 iqta_grant_maintenance = {
 	# Cavalry retinue
-	horses    = 0.1  # the herd that mounts the askar
+	war_horses = 0.1  # the herd that mounts the askar (war horses since 2026-12-04)
 	weaponry  = 0.2  # sabres, lance heads, bows, mail
 	leather   = 0.2  # saddles, harness, lamellar
 	cloth     = 0.2  # uniforms, banners, tent felts

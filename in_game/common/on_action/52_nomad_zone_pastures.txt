@@ -1,0 +1,96 @@
+# The herds of the nomad zone (author, 2026-12-04). The horse districts of
+# the steppe, Mongolia, Xinjiang and herding Khorasan came off the map
+# (laborers working a horse farm there was false) and became livestock or
+# wool. The horses come from the tribes' pastures instead, and so that the
+# zone does not open the game with none, each of the 79 former districts
+# starts with three levels of steppe pasture, raising war horses.
+# The list is generated from the map change; keep the two together.
+on_game_start = {
+	on_actions = {
+		nomad_zone_pastures_start
+	}
+}
+
+nomad_zone_pastures_start = {
+	effect = {
+		location:aksay = { nomad_zone_seed_pasture = yes }
+		location:alashakhan = { nomad_zone_seed_pasture = yes }
+		location:aqmecit = { nomad_zone_seed_pasture = yes }
+		location:arzgir = { nomad_zone_seed_pasture = yes }
+		location:avraga = { nomad_zone_seed_pasture = yes }
+		location:bakanas = { nomad_zone_seed_pasture = yes }
+		location:balakovo = { nomad_zone_seed_pasture = yes }
+		location:bannoye = { nomad_zone_seed_pasture = yes }
+		location:barchuk = { nomad_zone_seed_pasture = yes }
+		location:barkul = { nomad_zone_seed_pasture = yes }
+		location:belaya_glina = { nomad_zone_seed_pasture = yes }
+		location:berestyn = { nomad_zone_seed_pasture = yes }
+		location:berezhnovka = { nomad_zone_seed_pasture = yes }
+		location:bereznehuvate = { nomad_zone_seed_pasture = yes }
+		location:bolshaya_gribanovka = { nomad_zone_seed_pasture = yes }
+		location:buir_nuur = { nomad_zone_seed_pasture = yes }
+		location:burqin = { nomad_zone_seed_pasture = yes }
+		location:chinggil = { nomad_zone_seed_pasture = yes }
+		location:chuluutyn = { nomad_zone_seed_pasture = yes }
+		location:copa = { nomad_zone_seed_pasture = yes }
+		location:dahra_sasykkol = { nomad_zone_seed_pasture = yes }
+		location:dandybay = { nomad_zone_seed_pasture = yes }
+		location:dubovskoye = { nomad_zone_seed_pasture = yes }
+		location:hailar = { nomad_zone_seed_pasture = yes }
+		location:hryshyne = { nomad_zone_seed_pasture = yes }
+		location:iki_burul = { nomad_zone_seed_pasture = yes }
+		location:kabyrga = { nomad_zone_seed_pasture = yes }
+		location:kamenskaya = { nomad_zone_seed_pasture = yes }
+		location:karabay = { nomad_zone_seed_pasture = yes }
+		location:karakorum = { nomad_zone_seed_pasture = yes }
+		location:karasay = { nomad_zone_seed_pasture = yes }
+		location:karaturgay = { nomad_zone_seed_pasture = yes }
+		location:kayrakty = { nomad_zone_seed_pasture = yes }
+		location:khalkh = { nomad_zone_seed_pasture = yes }
+		location:koksala = { nomad_zone_seed_pasture = yes }
+		location:krasny_kut_pontic = { nomad_zone_seed_pasture = yes }
+		location:kuytun = { nomad_zone_seed_pasture = yes }
+		location:levokumskoye = { nomad_zone_seed_pasture = yes }
+		location:lysychansk = { nomad_zone_seed_pasture = yes }
+		location:manturovo_kursk = { nomad_zone_seed_pasture = yes }
+		location:menen = { nomad_zone_seed_pasture = yes }
+		location:mokrous = { nomad_zone_seed_pasture = yes }
+		location:nagavskaya = { nomad_zone_seed_pasture = yes }
+		location:naraan_chilaun = { nomad_zone_seed_pasture = yes }
+		location:novoselitskoye = { nomad_zone_seed_pasture = yes }
+		location:okhtyrka = { nomad_zone_seed_pasture = yes }
+		location:orda_bazar = { nomad_zone_seed_pasture = yes }
+		location:ozinki = { nomad_zone_seed_pasture = yes }
+		location:pavlovskaya = { nomad_zone_seed_pasture = yes }
+		location:perelyub = { nomad_zone_seed_pasture = yes }
+		location:pokrovsk = { nomad_zone_seed_pasture = yes }
+		location:qira = { nomad_zone_seed_pasture = yes }
+		location:ran = { nomad_zone_seed_pasture = yes }
+		location:sadovoye_kalmykia = { nomad_zone_seed_pasture = yes }
+		location:sargau = { nomad_zone_seed_pasture = yes }
+		location:sarykopa = { nomad_zone_seed_pasture = yes }
+		location:sazanbay = { nomad_zone_seed_pasture = yes }
+		location:sloviansk = { nomad_zone_seed_pasture = yes }
+		location:smai_samkai = { nomad_zone_seed_pasture = yes }
+		location:solkhat = { nomad_zone_seed_pasture = yes }
+		location:sonaly = { nomad_zone_seed_pasture = yes }
+		location:sozak = { nomad_zone_seed_pasture = yes }
+		location:talas = { nomad_zone_seed_pasture = yes }
+		location:talowski = { nomad_zone_seed_pasture = yes }
+		location:tamsabulag = { nomad_zone_seed_pasture = yes }
+		location:tasuktul = { nomad_zone_seed_pasture = yes }
+		location:teel = { nomad_zone_seed_pasture = yes }
+		location:uguumur = { nomad_zone_seed_pasture = yes }
+		location:ulan_hua = { nomad_zone_seed_pasture = yes }
+		location:uzemchin = { nomad_zone_seed_pasture = yes }
+		location:vilshana = { nomad_zone_seed_pasture = yes }
+		location:yashkul = { nomad_zone_seed_pasture = yes }
+		location:yegorlykskaya = { nomad_zone_seed_pasture = yes }
+		location:zavetnoye = { nomad_zone_seed_pasture = yes }
+		location:zavkhan = { nomad_zone_seed_pasture = yes }
+		location:zhanybek = { nomad_zone_seed_pasture = yes }
+		location:zhaushikumtobe = { nomad_zone_seed_pasture = yes }
+		location:zolotari = { nomad_zone_seed_pasture = yes }
+		location:zyyn_tar_nuur = { nomad_zone_seed_pasture = yes }
+	}
+}

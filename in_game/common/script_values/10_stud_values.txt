@@ -1,0 +1,7 @@
+# Location scope: three quarters of the rural building cap, and never
+# less than two levels (a single paddock is not a breeding country).
+stud_graduation_level = {
+	value = rural_building_cap
+	multiply = 0.75
+	min = 2
+}
