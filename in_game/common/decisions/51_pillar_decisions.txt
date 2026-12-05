@@ -1,0 +1,250 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). The steps of each pillar, taken
+# once and in order. Lineage 1 is where every such state starts.
+
+pillar_lineage_2 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_lineage
+		var:pillar_lineage = 1
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_lineage_2_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_lineage_2.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_lineage_2_take = yes
+		}
+	}
+}
+
+pillar_lineage_3 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_lineage
+		var:pillar_lineage = 2
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_lineage_3_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_lineage_3.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_lineage_3_take = yes
+		}
+	}
+}
+
+pillar_temple_1 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_temple
+		var:pillar_temple = 0
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_temple_1_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_temple_1.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_temple_1_take = yes
+		}
+	}
+}
+
+pillar_temple_2 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_temple
+		var:pillar_temple = 1
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_temple_2_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_temple_2.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_temple_2_take = yes
+		}
+	}
+}
+
+pillar_temple_3 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_temple
+		var:pillar_temple = 2
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_temple_3_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_temple_3.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_temple_3_take = yes
+		}
+	}
+}
+
+pillar_service_1 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_service
+		var:pillar_service = 0
+		OR = {
+			NOT = { has_variable = pillar_service_cap }
+			var:pillar_service_cap >= 1
+		}
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_service_1_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_service_1.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_service_1_take = yes
+		}
+	}
+}
+
+pillar_service_2 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_service
+		var:pillar_service = 1
+		OR = {
+			NOT = { has_variable = pillar_service_cap }
+			var:pillar_service_cap >= 2
+		}
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_service_2_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_service_2.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_service_2_take = yes
+		}
+	}
+}
+
+pillar_service_3 = {
+	decision_category = country_specific_decisions
+
+	# Vijayanagara takes its steps from its disaster panel while its
+	# question is open; everyone else, and Vijayanagara afterwards, here.
+	potential = {
+		has_variable = pillar_service
+		var:pillar_service = 2
+		OR = {
+			NOT = { has_variable = pillar_service_cap }
+			var:pillar_service_cap >= 3
+		}
+	
+		NOT = { has_variable = vij_question_open }
+	}
+
+	allow = {
+		pillar_step_service_3_allowed = yes
+	}
+
+	ai_will_do = {
+		value = 10
+	}
+
+	option = {
+		name = pillar_service_3.a
+		ai_chance = { value = 100 }
+		effect = {
+			pillar_step_service_3_take = yes
+		}
+	}
+}
+
+# Vijayanagara's four answers are buttons on its disaster panel
+# (generic_actions/what_are_you_actions.txt).

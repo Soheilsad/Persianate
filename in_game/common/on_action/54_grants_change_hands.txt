@@ -1,0 +1,82 @@
+# The Hindu grants when land changes hands (author, 2026-12-05).
+# A Seat of a House and Temple Lands belong to Hindu states; under a
+# Muslim ruler seated in India the same places are a Seat of a Hindu Chief
+# and a Protected Temple, which feed the protected communities' estate and
+# not the amīrs or the ʿulamāʾ (Brahmins there are in that estate). Each
+# pair of buildings is closed to the other kind of ruler, so without this
+# the building would simply be lost at a conquest. It is the same house
+# and the same temple under a new master: the building is exchanged, one
+# level for the old one whatever its level was.
+# root = the location, scope:winner = the new owner.
+on_location_changed_owner = {
+	on_actions = {
+		grants_change_hands
+	}
+}
+
+grants_change_hands = {
+	trigger = {
+		OR = {
+			has_building = building_type:house_seat
+			has_building = building_type:temple_lands
+			has_building = building_type:nayaka_holding
+			has_building = building_type:subject_chief_seat
+			has_building = building_type:protected_temple
+		}
+	}
+	effect = {
+		# Marks the exchange so that the buildings' demolition costs are not
+		# charged for it.
+		set_variable = { name = grant_changing_hands days = 5 }
+		# A sultan takes Hindu land.
+		if = {
+			limit = {
+				scope:winner ?= {
+					NOT = { is_pillar_state = yes }
+					religion.group = religion_group:muslim
+				}
+			}
+			if = {
+				limit = { has_building = building_type:house_seat }
+				destroy_building = "building(building_type:house_seat|owner)"
+				grants_place = { BUILDING = subject_chief_seat }
+			}
+			if = {
+				limit = { has_building = building_type:nayaka_holding }
+				destroy_building = "building(building_type:nayaka_holding|owner)"
+				grants_place = { BUILDING = subject_chief_seat }
+			}
+			if = {
+				limit = { has_building = building_type:temple_lands }
+				destroy_building = "building(building_type:temple_lands|owner)"
+				grants_place = { BUILDING = protected_temple }
+			}
+		}
+		# A Hindu state takes the land, from a sultan or from another Hindu state.
+		else_if = {
+			limit = {
+				scope:winner ?= { is_pillar_state = yes }
+			}
+			# A holding taken by a Hindu state that has not made the Muster: a
+			# nāyaka whose king is gone is a local lord like any other.
+			if = {
+				limit = {
+					has_building = building_type:nayaka_holding
+					scope:winner ?= { NOT = { has_variable = pillar_muster } }
+				}
+				destroy_building = "building(building_type:nayaka_holding|owner)"
+				grants_place = { BUILDING = house_seat }
+			}
+			if = {
+				limit = { has_building = building_type:subject_chief_seat }
+				destroy_building = "building(building_type:subject_chief_seat|owner)"
+				grants_place = { BUILDING = house_seat }
+			}
+			if = {
+				limit = { has_building = building_type:protected_temple }
+				destroy_building = "building(building_type:protected_temple|owner)"
+				grants_place = { BUILDING = temple_lands }
+			}
+		}
+	}
+}

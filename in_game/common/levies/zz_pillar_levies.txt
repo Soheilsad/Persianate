@@ -1,0 +1,329 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). What their pops raise, one levy per
+# age. Base's noble cavalry levies are closed to these states
+# (levy_not_for_chiefs in levies/zz_war_horse_levies.txt).
+
+# The lords on foot. Every pillar state, everywhere: this is the fallback.
+# A Seat of a House makes the local levy much larger (+30% a level).
+levy_chiefs_host = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_1_traditions
+	}
+	unit = a_chiefs_host
+}
+
+levy_chiefs_host_2 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_2_renaissance
+	}
+	unit = a_chiefs_host_2
+}
+
+levy_chiefs_host_3 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_3_discovery
+	}
+	unit = a_chiefs_host_3
+}
+
+levy_chiefs_host_4 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_4_reformation
+	}
+	unit = a_chiefs_host_4
+}
+
+levy_chiefs_host_5 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_5_absolutism
+	}
+	unit = a_chiefs_host_5
+}
+
+levy_chiefs_host_6 = {
+	size = levy_generic_noble_cavalry_size
+	allowed_pop_type = nobles
+	country_allow = {
+		is_pillar_state = yes
+	}
+	allow = {
+		current_age = age_6_revolutions
+	}
+	unit = a_chiefs_host_6
+}
+
+# Rajput houses: shock cavalry on ordinary horses of their own, at twice the amīrs' rate (0.6 against 0.3). The nobles here are the whole kin of the house, a broad land-holding warrior class.
+levy_clan_horse = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_1_traditions
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse
+}
+
+levy_clan_horse_2 = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_2_renaissance
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse_2
+}
+
+levy_clan_horse_3 = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_3_discovery
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse_3
+}
+
+levy_clan_horse_4 = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_4_reformation
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse_4
+}
+
+levy_clan_horse_5 = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_5_absolutism
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse_5
+}
+
+levy_clan_horse_6 = {
+	size = 0.6
+	allowed_pop_type = nobles
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_6_revolutions
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_horse_6
+}
+
+# Their soldiers and the tribesmen of their country ride too, as light horse.
+levy_clan_riders = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_1_traditions
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders
+}
+
+levy_clan_riders_2 = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_2_renaissance
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders_2
+}
+
+levy_clan_riders_3 = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_3_discovery
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders_3
+}
+
+levy_clan_riders_4 = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_4_reformation
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders_4
+}
+
+levy_clan_riders_5 = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_5_absolutism
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders_5
+}
+
+levy_clan_riders_6 = {
+	size = 0.3
+	allowed_pop_type = soldiers
+	allowed_pop_type = tribesmen
+	country_allow = {
+		has_variable = pillar_rajput
+	}
+	allow = {
+		current_age = age_6_revolutions
+		has_horses_for_levy = yes
+	}
+	unit = a_clan_riders_6
+}
+
+# Service, third step: the nāyakas' quota of horse, raised only where a
+# Nāyaka's Holding stands (the holding brings its own soldiers).
+levy_nayaka_horse = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_1_traditions
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse
+}
+
+levy_nayaka_horse_2 = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_2_renaissance
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse_2
+}
+
+levy_nayaka_horse_3 = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_3_discovery
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse_3
+}
+
+levy_nayaka_horse_4 = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_4_reformation
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse_4
+}
+
+levy_nayaka_horse_5 = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_5_absolutism
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse_5
+}
+
+levy_nayaka_horse_6 = {
+	size = 0.75
+	allowed_pop_type = soldiers
+	country_allow = {
+		has_variable = pillar_muster
+	}
+	allow = {
+		current_age = age_6_revolutions
+		has_war_horses_for_levy = yes
+		location ?= { has_building = building_type:nayaka_holding }
+	}
+	unit = a_nayaka_horse_6
+}
+

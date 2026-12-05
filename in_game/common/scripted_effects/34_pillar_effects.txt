@@ -1,0 +1,595 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). 
+
+# Country scope. pillar_first = { PILLAR = temple } takes tier 1;
+# pillar_raise = { PILLAR = temple FROM = 1 TO = 2 } the later ones.
+pillar_first = {
+	set_variable = { name = pillar_$PILLAR$ value = 1 }
+	add_country_modifier = { modifier = pillar_$PILLAR$_1 years = -1 }
+}
+pillar_raise = {
+	set_variable = { name = pillar_$PILLAR$ value = $TO$ }
+	remove_country_modifier = pillar_$PILLAR$_$FROM$
+	add_country_modifier = { modifier = pillar_$PILLAR$_$TO$ years = -1 }
+}
+
+# Country scope, monthly: how the land is held, counted by what stands in
+# each location (building_types/0019_hindu_grants.txt). Shares are of
+# locations, 0 to 1; the variable names are older than the buildings.
+pillar_monthly = {
+	# A Rajput house gets a War Band beside each Rāja's Seat it starts with
+	# (once: later ones are built by the player or the AI).
+	if = {
+		limit = {
+			has_variable = pillar_rajput
+			NOT = { has_variable = clan_war_bands_seeded }
+			any_owned_location = { has_building = building_type:house_seat }
+		}
+		set_variable = clan_war_bands_seeded
+		every_owned_location = {
+			limit = {
+				has_building = building_type:house_seat
+				NOT = { has_building = building_type:clan_war_band }
+			}
+			grants_place = { BUILDING = clan_war_band }
+		}
+	}
+	set_local_variable = { name = t_all value = 0 }
+	set_local_variable = { name = t_old value = 0 }
+	set_local_variable = { name = t_temple value = 0 }
+	set_local_variable = { name = t_amaram value = 0 }
+	every_owned_location = {
+		change_local_variable = { name = t_all add = 1 }
+		if = { limit = { has_building = building_type:house_seat } change_local_variable = { name = t_old add = 1 } }
+		if = { limit = { has_building = building_type:temple_lands } change_local_variable = { name = t_temple add = 1 } }
+		if = { limit = { has_building = building_type:nayaka_holding } change_local_variable = { name = t_amaram add = 1 } }
+	}
+	if = {
+		limit = { local_var:t_all > 0 }
+		set_variable = { name = tenure_share_old value = { value = local_var:t_old divide = local_var:t_all } }
+		set_variable = { name = tenure_share_temple value = { value = local_var:t_temple divide = local_var:t_all } }
+		# the count itself, for the temples' credit (auto_modifiers/zz_temple_credit.txt)
+		set_variable = { name = temple_lands_count value = local_var:t_temple }
+		set_variable = { name = tenure_share_amaram value = { value = local_var:t_amaram divide = local_var:t_all } }
+		# Crown land is the rest; counted for the disaster panel.
+		set_variable = { name = tenure_share_crown value = { value = local_var:t_all subtract = local_var:t_old subtract = local_var:t_temple subtract = local_var:t_amaram divide = local_var:t_all } }
+	}
+	pillar_mirror = yes
+}
+
+# Country scope, at the start.
+pillar_start = {
+	set_variable = { name = pillar_lineage value = 1 }
+	add_country_modifier = { modifier = pillar_lineage_1 years = -1 }
+	set_variable = { name = pillar_temple value = 0 }
+	set_variable = { name = pillar_service value = 0 }
+	# The Rajput houses: a settled answer, and horse of their own. Every
+	# other state starts as a kingdom of its houses; the start hook then
+	# corrects the few that are something else.
+	if = {
+		limit = { is_rajput_house_by_seat = yes }
+		pillar_make_rajput = yes
+	}
+	else = {
+		hindu_reform_set = { REFORM = hindu_houses_reform }
+	}
+	pillar_monthly = yes
+}
+
+# Country scope, once, when the Muster is made: the estate starts with
+# three chiefs so that it has men to seat and to command (the form is the
+# working one in on_action/02_estate_seeding.txt).
+nayaka_estate_begin = {
+	if = {
+		limit = { NOT = { has_variable = nayaka_estate_seeded } }
+		set_variable = nayaka_estate_seeded
+		create_character = {
+			estate = estate_type:nayaka_estate
+			age = { min = 30 max = 50 }
+			culture = root.culture
+			religion = root.religion
+			adm = { 20 50 }
+			dip = { 20 50 }
+			mil = { 50 80 }
+		}
+		create_character = {
+			estate = estate_type:nayaka_estate
+			age = { min = 25 max = 40 }
+			culture = root.culture
+			religion = root.religion
+			adm = { 30 60 }
+			dip = { 20 50 }
+			mil = { 40 70 }
+		}
+		create_character = {
+			estate = estate_type:nayaka_estate
+			age = { min = 20 max = 30 }
+			culture = root.culture
+			religion = root.religion
+			adm = { 10 40 }
+			dip = { 10 40 }
+			mil = { 40 80 }
+		}
+	}
+}
+
+# ---- The steps and the answers themselves (country scope), shared by the
+# decisions and by the buttons on Vijayanagara's disaster panel. ----
+pillar_step_lineage_2_take = {
+	pillar_raise = { PILLAR = lineage FROM = 1 TO = 2 }
+
+	pillar_mirror = yes
+}
+pillar_step_lineage_3_take = {
+	pillar_raise = { PILLAR = lineage FROM = 2 TO = 3 }
+
+	pillar_mirror = yes
+}
+pillar_step_temple_1_take = {
+	pillar_first = { PILLAR = temple }
+
+	pillar_mirror = yes
+}
+pillar_step_temple_2_take = {
+	pillar_raise = { PILLAR = temple FROM = 1 TO = 2 }
+
+	pillar_mirror = yes
+}
+pillar_step_temple_3_take = {
+	pillar_raise = { PILLAR = temple FROM = 2 TO = 3 }
+
+	pillar_mirror = yes
+}
+pillar_step_service_1_take = {
+	pillar_first = { PILLAR = service }
+
+	pillar_mirror = yes
+}
+pillar_step_service_2_take = {
+	pillar_raise = { PILLAR = service FROM = 1 TO = 2 }
+	# The horsemen themselves: base's Muslim riders (a standing regiment,
+	# recruited only in Muslim-majority locations, drawing war horses like
+	# any cavalry). The mod's own levy unit of the same idea is removed.
+	unlock_unit_effect = { type = a_muslim_riders_vijay }
+	if = {
+		limit = { pillar_at_most = { PILLAR = temple TIER = 1 } }
+		custom_tooltip = pillar_service_2_strain_tt
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.2 }
+		add_legitimacy = -10
+	}
+
+	pillar_mirror = yes
+}
+pillar_step_service_3_take = {
+	pillar_raise = { PILLAR = service FROM = 2 TO = 3 }
+	set_variable = pillar_muster
+	nayaka_estate_begin = yes
+	custom_tooltip = pillar_service_3_estate_tt
+	add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+
+	pillar_mirror = yes
+	# Base's Nayankara System reform now belongs to the Muster.
+	if = {
+		limit = {
+			OR = {
+				culture = culture:kannadiga
+				culture = culture:telugu
+			}
+			NOT = { has_reform = government_reform:nayankara_system }
+		}
+		add_reform = government_reform:nayankara_system
+	}
+}
+vij_answer_karnata_take = {
+	remove_variable = vij_question_open
+	add_country_modifier = { modifier = vij_answer_karnata years = -1 }
+	hindu_reform_set = { REFORM = hindu_houses_reform }
+	set_country_rank = country_rank:rank_kingdom
+	custom_tooltip = vij_answer_closes_tt
+
+}
+vij_answer_temple_take = {
+	remove_variable = vij_question_open
+	add_country_modifier = { modifier = vij_answer_temple years = -1 }
+	hindu_reform_set = { REFORM = hindu_gods_kingdom_reform }
+	set_country_rank = country_rank:rank_kingdom
+	custom_tooltip = vij_answer_closes_tt
+
+}
+vij_answer_sultan_take = {
+	remove_variable = vij_question_open
+	add_country_modifier = { modifier = vij_answer_sultan years = -1 }
+	hindu_reform_set = { REFORM = hindu_sultan_reform }
+	set_country_rank = country_rank:rank_kingdom
+	custom_tooltip = vij_answer_closes_tt
+
+}
+vij_answer_empire_take = {
+	remove_variable = vij_question_open
+	add_country_modifier = { modifier = vij_answer_empire years = -1 }
+	hindu_reform_set = { REFORM = hindu_three_thrones_reform }
+	set_country_rank = country_rank:rank_empire
+	custom_tooltip = vij_answer_closes_tt
+
+}
+
+# Country scope: what the disaster panel reads (gui/panels/disaster/
+# what_are_you.gui). A panel can show or hide a line by whether a variable
+# is set, so the state is written as flags: which step each pillar is on,
+# whether its next step can be taken, and which answers are open. Run
+# monthly and after every step.
+pillar_mirror = {
+	if = { limit = { has_variable = pillar_d_lineage_0 } remove_variable = pillar_d_lineage_0 }
+	if = { limit = { has_variable = pillar_d_lineage_1 } remove_variable = pillar_d_lineage_1 }
+	if = { limit = { has_variable = pillar_d_lineage_2 } remove_variable = pillar_d_lineage_2 }
+	if = { limit = { has_variable = pillar_d_lineage_3 } remove_variable = pillar_d_lineage_3 }
+	if = { limit = { has_variable = pillar_d_lineage_ready } remove_variable = pillar_d_lineage_ready }
+	if = { limit = { has_variable = pillar_d_lineage_wait } remove_variable = pillar_d_lineage_wait }
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 0 } }
+		set_variable = pillar_d_lineage_0
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 1 } }
+		set_variable = pillar_d_lineage_1
+		if = {
+			limit = { pillar_step_lineage_2_allowed = yes }
+			set_variable = pillar_d_lineage_ready
+		}
+		else = {
+			set_variable = pillar_d_lineage_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 2 } }
+		set_variable = pillar_d_lineage_2
+		if = {
+			limit = { pillar_step_lineage_3_allowed = yes }
+			set_variable = pillar_d_lineage_ready
+		}
+		else = {
+			set_variable = pillar_d_lineage_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 3 } }
+		set_variable = pillar_d_lineage_3
+	}
+	if = { limit = { has_variable = pillar_d_temple_0 } remove_variable = pillar_d_temple_0 }
+	if = { limit = { has_variable = pillar_d_temple_1 } remove_variable = pillar_d_temple_1 }
+	if = { limit = { has_variable = pillar_d_temple_2 } remove_variable = pillar_d_temple_2 }
+	if = { limit = { has_variable = pillar_d_temple_3 } remove_variable = pillar_d_temple_3 }
+	if = { limit = { has_variable = pillar_d_temple_ready } remove_variable = pillar_d_temple_ready }
+	if = { limit = { has_variable = pillar_d_temple_wait } remove_variable = pillar_d_temple_wait }
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 0 } }
+		set_variable = pillar_d_temple_0
+		if = {
+			limit = { pillar_step_temple_1_allowed = yes }
+			set_variable = pillar_d_temple_ready
+		}
+		else = {
+			set_variable = pillar_d_temple_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 1 } }
+		set_variable = pillar_d_temple_1
+		if = {
+			limit = { pillar_step_temple_2_allowed = yes }
+			set_variable = pillar_d_temple_ready
+		}
+		else = {
+			set_variable = pillar_d_temple_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 2 } }
+		set_variable = pillar_d_temple_2
+		if = {
+			limit = { pillar_step_temple_3_allowed = yes }
+			set_variable = pillar_d_temple_ready
+		}
+		else = {
+			set_variable = pillar_d_temple_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 3 } }
+		set_variable = pillar_d_temple_3
+	}
+	if = { limit = { has_variable = pillar_d_service_0 } remove_variable = pillar_d_service_0 }
+	if = { limit = { has_variable = pillar_d_service_1 } remove_variable = pillar_d_service_1 }
+	if = { limit = { has_variable = pillar_d_service_2 } remove_variable = pillar_d_service_2 }
+	if = { limit = { has_variable = pillar_d_service_3 } remove_variable = pillar_d_service_3 }
+	if = { limit = { has_variable = pillar_d_service_ready } remove_variable = pillar_d_service_ready }
+	if = { limit = { has_variable = pillar_d_service_wait } remove_variable = pillar_d_service_wait }
+	if = {
+		limit = { pillar_is = { PILLAR = service TIER = 0 } }
+		set_variable = pillar_d_service_0
+		if = {
+			limit = { pillar_step_service_1_allowed = yes }
+			set_variable = pillar_d_service_ready
+		}
+		else = {
+			set_variable = pillar_d_service_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = service TIER = 1 } }
+		set_variable = pillar_d_service_1
+		if = {
+			limit = { pillar_step_service_2_allowed = yes }
+			set_variable = pillar_d_service_ready
+		}
+		else = {
+			set_variable = pillar_d_service_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = service TIER = 2 } }
+		set_variable = pillar_d_service_2
+		if = {
+			limit = { pillar_step_service_3_allowed = yes }
+			set_variable = pillar_d_service_ready
+		}
+		else = {
+			set_variable = pillar_d_service_wait
+		}
+	}
+	if = {
+		limit = { pillar_is = { PILLAR = service TIER = 3 } }
+		set_variable = pillar_d_service_3
+	}
+	if = { limit = { has_variable = vij_d_karnata_ok } remove_variable = vij_d_karnata_ok }
+	if = { limit = { has_variable = vij_d_karnata_no } remove_variable = vij_d_karnata_no }
+	if = {
+		limit = { vij_answer_karnata_allowed = yes }
+		set_variable = vij_d_karnata_ok
+	}
+	else = {
+		set_variable = vij_d_karnata_no
+	}
+	if = { limit = { has_variable = vij_d_temple_ok } remove_variable = vij_d_temple_ok }
+	if = { limit = { has_variable = vij_d_temple_no } remove_variable = vij_d_temple_no }
+	if = {
+		limit = { vij_answer_temple_allowed = yes }
+		set_variable = vij_d_temple_ok
+	}
+	else = {
+		set_variable = vij_d_temple_no
+	}
+	if = { limit = { has_variable = vij_d_sultan_ok } remove_variable = vij_d_sultan_ok }
+	if = { limit = { has_variable = vij_d_sultan_no } remove_variable = vij_d_sultan_no }
+	if = {
+		limit = { vij_answer_sultan_allowed = yes }
+		set_variable = vij_d_sultan_ok
+	}
+	else = {
+		set_variable = vij_d_sultan_no
+	}
+	if = { limit = { has_variable = vij_d_empire_ok } remove_variable = vij_d_empire_ok }
+	if = { limit = { has_variable = vij_d_empire_no } remove_variable = vij_d_empire_no }
+	if = {
+		limit = { vij_answer_empire_allowed = yes }
+		set_variable = vij_d_empire_ok
+	}
+	else = {
+		set_variable = vij_d_empire_no
+	}
+}
+
+
+# ---------------------------------------------------------------------
+# Seeding the grants at the start (on_action/53_pillar_hooks.txt).
+# ---------------------------------------------------------------------
+grant_build = {
+	construct_building = {
+		cost_multiplier = 0
+		cost_multiplier_reason = "game_concept_event"
+		instant = yes
+		building_type = building_type:$BUILDING$
+	}
+}
+
+# Location scope: a real temple town. Temple Lands under a Hindu ruler, a
+# protected temple under a Muslim one seated in India.
+grant_seed_temple_town = {
+	if = {
+		limit = { owner ?= { is_pillar_state = yes } }
+		grant_build = { BUILDING = temple_lands }
+	}
+	else_if = {
+		limit = {
+			owner ?= {
+				religion.group = religion_group:muslim
+				capital ?= { sub_continent = sub_continent:south_asia }
+			}
+		}
+		grant_build = { BUILDING = protected_temple }
+	}
+}
+
+# Country scope, a pillar state: a Seat of a House wherever the nobles are
+# more than a handful (over 50; about two locations in three of Hindu
+# India), the capital excepted. Rajput houses lower the bar (over 30).
+grant_seed_seats = {
+	every_owned_location = {
+		limit = {
+			# a Rajput house's capital is its seat (Amber, Chittor); elsewhere the
+			# capital is the crown's own
+			OR = {
+				is_capital = no
+				owner ?= { has_variable = pillar_rajput }
+			}
+			NOR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+				has_building = building_type:temple_lands
+				has_building = building_type:house_seat
+			}
+			OR = {
+				num_pop_type:nobles > 0.05
+				AND = {
+					owner ?= { has_variable = pillar_rajput }
+					num_pop_type:nobles > 0.03
+				}
+			}
+		}
+		grant_build = { BUILDING = house_seat }
+	}
+}
+
+# Country scope, Orissa: the god's country. Temple Lands wherever the
+# clergy are many (over 500), before the seats are placed.
+grant_seed_orissa_temples = {
+	every_owned_location = {
+		limit = {
+			num_pop_type:clergy > 0.5
+			NOT = { has_building = building_type:temple_lands }
+		}
+		grant_build = { BUILDING = temple_lands }
+	}
+}
+
+# Country scope, a Muslim state seated in India: the middling Hindu
+# chiefs left in place in large Hindu-majority rural districts (over
+# 100,000 peasants; about one such district in four).
+grant_seed_subject_chiefs = {
+	every_owned_rural_location = {
+		limit = {
+			is_capital = no
+			dominant_religion = religion:hindu
+			num_pop_type:peasants > 100
+			NOR = {
+				has_building = building_type:protected_temple
+				has_building = building_type:subject_chief_seat
+			}
+		}
+		grant_build = { BUILDING = subject_chief_seat }
+	}
+}
+
+# Country-less scope (called once at the start, after the pillars are set,
+# because the seats' rule reads who is a Rajput house). Temple towns
+# first, by name, whoever holds them; then Orissa's temple country; then
+# the seats of the houses in every pillar state; then the Hindu chiefs
+# left in place under Delhi, its governors and the other sultans.
+grants_seed_all = {
+	location:puri = { grant_seed_temple_town = yes }
+	location:bhuban = { grant_seed_temple_town = yes }
+	location:kataka = { grant_seed_temple_town = yes }
+	location:jajnagar = { grant_seed_temple_town = yes }
+	location:khurda = { grant_seed_temple_town = yes }
+	location:kalinganagara = { grant_seed_temple_town = yes }
+	location:visakhapatnam = { grant_seed_temple_town = yes }
+	location:srisailam = { grant_seed_temple_town = yes }
+	location:tirupati = { grant_seed_temple_town = yes }
+	location:kalahasti = { grant_seed_temple_town = yes }
+	location:kanchipuram = { grant_seed_temple_town = yes }
+	location:tiruvannamalai = { grant_seed_temple_town = yes }
+	location:srirangam = { grant_seed_temple_town = yes }
+	location:thanjavur = { grant_seed_temple_town = yes }
+	location:madurai = { grant_seed_temple_town = yes }
+	location:ramesvaram = { grant_seed_temple_town = yes }
+	location:kanyakumari = { grant_seed_temple_town = yes }
+	location:thrissur = { grant_seed_temple_town = yes }
+	location:vijayanagar = { grant_seed_temple_town = yes }
+	location:sringeri = { grant_seed_temple_town = yes }
+	location:udupi = { grant_seed_temple_town = yes }
+	location:belur = { grant_seed_temple_town = yes }
+	location:shravanabelagola = { grant_seed_temple_town = yes }
+	location:somnath = { grant_seed_temple_town = yes }
+	location:dwarka = { grant_seed_temple_town = yes }
+	location:palitana = { grant_seed_temple_town = yes }
+	location:nasik = { grant_seed_temple_town = yes }
+	location:kolhapur = { grant_seed_temple_town = yes }
+	location:ujjain = { grant_seed_temple_town = yes }
+	location:khajuraho = { grant_seed_temple_town = yes }
+	location:deogarh = { grant_seed_temple_town = yes }
+	location:mathura = { grant_seed_temple_town = yes }
+	location:prayag = { grant_seed_temple_town = yes }
+	location:varanasi = { grant_seed_temple_town = yes }
+	location:awadh = { grant_seed_temple_town = yes }
+	location:gaya = { grant_seed_temple_town = yes }
+	location:badrinath = { grant_seed_temple_town = yes }
+	location:osian = { grant_seed_temple_town = yes }
+	location:hajo = { grant_seed_temple_town = yes }
+	c:ORI ?= { grant_seed_orissa_temples = yes }
+	every_country = {
+		limit = { is_pillar_state = yes }
+		grant_seed_seats = yes
+		pillar_monthly = yes
+	}
+	every_country = {
+		limit = {
+			NOT = { is_pillar_state = yes }
+			religion.group = religion_group:muslim
+			capital ?= { sub_continent = sub_continent:south_asia }
+		}
+		grant_seed_subject_chiefs = yes
+	}
+}
+
+# Location scope: one free level of a grant building, at once
+# (on_action/54_grants_change_hands.txt).
+grants_place = {
+	construct_building = {
+		cost_multiplier = 0
+		cost_multiplier_reason = "game_concept_event"
+		instant = yes
+		building_type = building_type:$BUILDING$
+	}
+}
+
+# Vijayanagara's moments (events/vijayanagara_moment_events.txt).
+# Country scope: a Rāja's Seat in up to three locations that hold no grant.
+vij_grant_three_seats = {
+	random_owned_location = {
+		limit = {
+			is_capital = no
+			NOR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+				has_building = building_type:house_seat
+				has_building = building_type:temple_lands
+				has_building = building_type:nayaka_holding
+			}
+		}
+		grants_place = { BUILDING = house_seat }
+	}
+	random_owned_location = {
+		limit = {
+			is_capital = no
+			NOR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+				has_building = building_type:house_seat
+				has_building = building_type:temple_lands
+				has_building = building_type:nayaka_holding
+			}
+		}
+		grants_place = { BUILDING = house_seat }
+	}
+	random_owned_location = {
+		limit = {
+			is_capital = no
+			NOR = {
+				location_rank = location_rank:city
+				location_rank = location_rank:megalopolis
+				has_building = building_type:house_seat
+				has_building = building_type:temple_lands
+				has_building = building_type:nayaka_holding
+			}
+		}
+		grants_place = { BUILDING = house_seat }
+	}
+}
+
+# Country scope: the first title taken makes the lordship a kingdom.
+vij_title_rank = {
+	if = {
+		limit = { country_rank = country_rank:rank_duchy }
+		set_country_rank = country_rank:rank_kingdom
+	}
+}

@@ -1,0 +1,118 @@
+# Giving and changing the reforms of the Hindu states
+# (government_reforms/zz_hindu_state_reforms.txt). Country scope.
+
+# Drops whichever of them the state holds.
+hindu_reform_clear = {
+	if = {
+		limit = { has_reform = government_reform:hindu_houses_reform }
+		remove_reform = government_reform:hindu_houses_reform
+	}
+	if = {
+		limit = { has_variable = holds_hindu_houses_reform }
+		remove_variable = holds_hindu_houses_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:hindu_gods_kingdom_reform }
+		remove_reform = government_reform:hindu_gods_kingdom_reform
+	}
+	if = {
+		limit = { has_variable = holds_hindu_gods_kingdom_reform }
+		remove_variable = holds_hindu_gods_kingdom_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:hindu_sultan_reform }
+		remove_reform = government_reform:hindu_sultan_reform
+	}
+	if = {
+		limit = { has_variable = holds_hindu_sultan_reform }
+		remove_variable = holds_hindu_sultan_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:hindu_three_thrones_reform }
+		remove_reform = government_reform:hindu_three_thrones_reform
+	}
+	if = {
+		limit = { has_variable = holds_hindu_three_thrones_reform }
+		remove_variable = holds_hindu_three_thrones_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:rajput_clan_brotherhood_reform }
+		remove_reform = government_reform:rajput_clan_brotherhood_reform
+	}
+	if = {
+		limit = { has_variable = holds_rajput_clan_brotherhood_reform }
+		remove_variable = holds_rajput_clan_brotherhood_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:orissa_gods_deputy_reform }
+		remove_reform = government_reform:orissa_gods_deputy_reform
+	}
+	if = {
+		limit = { has_variable = holds_orissa_gods_deputy_reform }
+		remove_variable = holds_orissa_gods_deputy_reform
+	}
+	if = {
+		limit = { has_reform = government_reform:telugu_warrior_houses_reform }
+		remove_reform = government_reform:telugu_warrior_houses_reform
+	}
+	if = {
+		limit = { has_variable = holds_telugu_warrior_houses_reform }
+		remove_variable = holds_telugu_warrior_houses_reform
+	}
+}
+
+# hindu_reform_set = { REFORM = hindu_houses_reform }
+hindu_reform_set = {
+	hindu_reform_clear = yes
+	set_variable = holds_$REFORM$
+	add_reform = government_reform:$REFORM$
+}
+
+# A Rajput house: Lineage complete from the start, horse of its own, and
+# the Service pillar open only to its first step.
+pillar_make_rajput = {
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 1 } }
+		pillar_raise = { PILLAR = lineage FROM = 1 TO = 3 }
+	}
+	set_variable = pillar_rajput
+	set_variable = { name = pillar_service_cap value = 1 }
+	hindu_reform_set = { REFORM = rajput_clan_brotherhood_reform }
+
+	# The kin of the house on the map (author, 2026-12-05: after the engine's
+	# own fill, Amber had about 20 nobles to 60,000 peasants, so the clan
+	# horse had nobody to ride it). The Rajputs were a broad land-holding
+	# warrior class, several in every hundred people and not a court
+	# nobility. Added to every location of a Rajput house at the start:
+	# nobles to 3% of its people, and soldiers to 2% (their riders; no Hindu
+	# location had any).
+	save_scope_as = rajput_house
+	every_owned_location = {
+		add_pop = {
+			culture = scope:rajput_house.culture
+			religion = scope:rajput_house.religion
+			type = pop_type:nobles
+			size = { value = total_population multiply = 0.03 }
+		}
+		add_pop = {
+			culture = scope:rajput_house.culture
+			religion = scope:rajput_house.religion
+			type = pop_type:soldiers
+			size = { value = total_population multiply = 0.02 }
+		}
+	}
+}
+
+# Orissa in 1337: the god's kingdom already, two steps along. Three of
+# its land starts thick with Temple Lands, which is what the second Temple
+# step itself asks for.
+pillar_make_orissa = {
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 0 } }
+		pillar_first = { PILLAR = temple }
+		pillar_raise = { PILLAR = temple FROM = 1 TO = 2 }
+	}
+	grant_seed_orissa_temples = yes
+	hindu_reform_set = { REFORM = orissa_gods_deputy_reform }
+	pillar_monthly = yes
+}

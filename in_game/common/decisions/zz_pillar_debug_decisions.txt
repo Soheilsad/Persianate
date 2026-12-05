@@ -1,0 +1,115 @@
+# DEBUG decisions for the pillars. REMOVE before release.
+
+pillar_debug_lineage = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		has_variable = pillar_lineage
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = pillar_debug_lineage.a
+		ai_chance = { value = 0 }
+		effect = {
+			if = {
+				limit = { pillar_is = { PILLAR = lineage TIER = 0 } }
+				pillar_first = { PILLAR = lineage }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = lineage TIER = 1 } }
+				pillar_raise = { PILLAR = lineage FROM = 1 TO = 2 }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = lineage TIER = 2 } }
+				pillar_raise = { PILLAR = lineage FROM = 2 TO = 3 }
+			}
+		}
+	}
+}
+
+pillar_debug_temple = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		has_variable = pillar_temple
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = pillar_debug_temple.a
+		ai_chance = { value = 0 }
+		effect = {
+			if = {
+				limit = { pillar_is = { PILLAR = temple TIER = 0 } }
+				pillar_first = { PILLAR = temple }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = temple TIER = 1 } }
+				pillar_raise = { PILLAR = temple FROM = 1 TO = 2 }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = temple TIER = 2 } }
+				pillar_raise = { PILLAR = temple FROM = 2 TO = 3 }
+			}
+		}
+	}
+}
+
+pillar_debug_service = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		is_ai = no
+		has_variable = pillar_service
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = pillar_debug_service.a
+		ai_chance = { value = 0 }
+		effect = {
+			if = {
+				limit = { pillar_is = { PILLAR = service TIER = 0 } }
+				pillar_first = { PILLAR = service }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = service TIER = 1 } }
+				pillar_raise = { PILLAR = service FROM = 1 TO = 2 }
+			}
+			else_if = {
+				limit = { pillar_is = { PILLAR = service TIER = 2 } }
+				pillar_raise = { PILLAR = service FROM = 2 TO = 3 }
+			}
+			if = {
+				limit = { pillar_is = { PILLAR = service TIER = 3 } }
+				set_variable = pillar_muster
+				nayaka_estate_begin = yes
+			}
+		}
+	}
+}
+

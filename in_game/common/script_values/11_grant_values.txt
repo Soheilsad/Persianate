@@ -1,0 +1,24 @@
+# Location scope: how high a grant may be built follows its pillar's step
+# (never below 1, so that what stands at the start stays valid).
+house_seat_max_level = {
+	value = 1
+	if = {
+		limit = { owner ?= { has_variable = pillar_lineage var:pillar_lineage >= 2 } }
+		add = 1
+	}
+	if = {
+		limit = { owner ?= { has_variable = pillar_lineage var:pillar_lineage >= 3 } }
+		add = 1
+	}
+}
+temple_lands_max_level = {
+	value = 1
+	if = {
+		limit = { owner ?= { has_variable = pillar_temple var:pillar_temple >= 2 } }
+		add = 1
+	}
+	if = {
+		limit = { owner ?= { has_variable = pillar_temple var:pillar_temple >= 3 } }
+		add = 1
+	}
+}

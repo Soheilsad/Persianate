@@ -1,0 +1,16 @@
+# The temples' credit (author's design, 2026-12-05). The great temples lent
+# their endowments at interest, so a kingdom thick with temple land can
+# borrow more and more cheaply. Each location of Temple Lands adds 2% to
+# what the country can borrow and takes 0.2% off the interest; the count is
+# mirrored onto the country monthly (temple_lands_count, pillar_monthly).
+# This sits beside what the Temple steps themselves give.
+temple_credit_standing = {
+	potential_trigger = {
+		has_variable = temple_lands_count
+	}
+	scales_with = {
+		value = var:temple_lands_count
+	}
+	total_loan_capacity_modifier = 0.02
+	bank_interest = -0.002
+}

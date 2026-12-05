@@ -1,0 +1,97 @@
+# Changing the reform of a Hindu state that has built a pillar to its
+# third step (government_reforms/zz_hindu_state_reforms.txt). Not for
+# Vijayanagara while its question is open: its answers are on its panel.
+
+hindu_reform_change_houses = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		has_variable = pillar_lineage
+		NOT = { has_variable = vij_question_open }
+		NOT = { has_variable = holds_hindu_houses_reform }
+		NOT = { has_variable = pillar_rajput }
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = pillar_need_lineage_3_tt
+			pillar_at_least = { PILLAR = lineage TIER = 3 }
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindu_reform_change_houses.a
+		ai_chance = { value = 100 }
+		effect = {
+			hindu_reform_set = { REFORM = hindu_houses_reform }
+			add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.1 }
+		}
+	}
+}
+
+hindu_reform_change_gods = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		has_variable = pillar_lineage
+		NOT = { has_variable = vij_question_open }
+		NOT = { has_variable = holds_hindu_gods_kingdom_reform }
+		NOT = { has_variable = holds_orissa_gods_deputy_reform }
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = pillar_need_temple_3_tt
+			pillar_at_least = { PILLAR = temple TIER = 3 }
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindu_reform_change_gods.a
+		ai_chance = { value = 100 }
+		effect = {
+			hindu_reform_set = { REFORM = hindu_gods_kingdom_reform }
+			add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.1 }
+		}
+	}
+}
+
+hindu_reform_change_sultan = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		has_variable = pillar_lineage
+		NOT = { has_variable = vij_question_open }
+		NOT = { has_variable = holds_hindu_sultan_reform }
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = pillar_need_service_3_tt
+			pillar_at_least = { PILLAR = service TIER = 3 }
+		}
+	}
+
+	ai_will_do = {
+		value = 0
+	}
+
+	option = {
+		name = hindu_reform_change_sultan.a
+		ai_chance = { value = 100 }
+		effect = {
+			hindu_reform_set = { REFORM = hindu_sultan_reform }
+			add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.1 }
+			add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.1 }
+		}
+	}
+}
+

@@ -1,0 +1,272 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). Their armies. Each unit has a version
+# for every age (suffix _2 to _6), so that it keeps pace with its neighbours.
+
+# The lords and their retainers on foot. Every pillar state's nobles.
+a_chiefs_host = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_1_traditions_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+a_chiefs_host_2 = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_2_renaissance_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+a_chiefs_host_3 = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_3_discovery_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+a_chiefs_host_4 = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_4_reformation_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+a_chiefs_host_5 = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_5_absolutism_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+a_chiefs_host_6 = {
+	category = army_heavy_infantry
+
+	copy_from = a_age_6_revolutions_heavy_infantry
+
+	buildable = no
+	levy = yes
+}
+
+# The Rajput houses' shock cavalry: the kin of the house, no archery.
+a_clan_horse = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_1_traditions_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_horse_2 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_2_renaissance_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_horse_3 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_3_discovery_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_horse_4 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_4_reformation_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_horse_5 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_5_absolutism_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_horse_6 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_6_revolutions_heavy_cavalry
+
+	initiative = 2					# the charge
+	morale_damage_taken = -0.2		# they do not leave the field
+	strength_damage_taken = 0.1		# lance, sword and little armour
+
+	buildable = no
+	levy = yes
+}
+
+# The Rajput houses' lesser riders, from the soldiers and the tribesmen.
+a_clan_riders = {
+	category = army_light_cavalry
+
+	copy_from = a_age_1_traditions_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_riders_2 = {
+	category = army_light_cavalry
+
+	copy_from = a_age_2_renaissance_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_riders_3 = {
+	category = army_light_cavalry
+
+	copy_from = a_age_3_discovery_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_riders_4 = {
+	category = army_light_cavalry
+
+	copy_from = a_age_4_reformation_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_riders_5 = {
+	category = army_light_cavalry
+
+	copy_from = a_age_5_absolutism_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+a_clan_riders_6 = {
+	category = army_light_cavalry
+
+	copy_from = a_age_6_revolutions_light_cavalry
+
+	buildable = no
+	levy = yes
+}
+
+# The nāyakas' own cavalry: the quota of horse owed for amaram land.
+a_nayaka_horse = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_1_traditions_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+
+a_nayaka_horse_2 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_2_renaissance_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+
+a_nayaka_horse_3 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_3_discovery_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+
+a_nayaka_horse_4 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_4_reformation_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+
+a_nayaka_horse_5 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_5_absolutism_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+
+a_nayaka_horse_6 = {
+	category = army_heavy_cavalry
+
+	copy_from = a_age_6_revolutions_heavy_cavalry
+
+	initiative = 1
+	morale_damage_taken = -0.1		# a mustered, inspected quota
+	strength_damage_taken = -0.1	# imported war horses and good armour
+
+	buildable = no
+	levy = yes
+}
+

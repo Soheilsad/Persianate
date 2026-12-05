@@ -1,0 +1,143 @@
+# The Hindu states: conditions of each pillar's steps and of Vijayanagara's
+# four answers. One trigger per step, shared by the decision
+# (decisions/51_pillar_decisions.txt) and by the button on the disaster
+# panel (generic_actions/what_are_you_actions.txt), so the two cannot drift.
+# Country scope.
+
+pillar_step_lineage_2_allowed = {
+	custom_tooltip = {
+		text = pillar_lineage_2_share_tt
+		has_variable = tenure_share_old
+		var:tenure_share_old >= 0.4
+	}
+	legitimacy >= 50
+
+}
+
+pillar_step_lineage_3_allowed = {
+	custom_tooltip = {
+		text = pillar_lineage_3_share_tt
+		has_variable = tenure_share_old
+		var:tenure_share_old >= 0.4
+	}
+	stability >= 50
+
+}
+
+pillar_step_temple_1_allowed = {
+	custom_tooltip = {
+		text = pillar_temple_1_share_tt
+		has_variable = tenure_share_temple
+		var:tenure_share_temple > 0
+	}
+
+}
+
+pillar_step_temple_2_allowed = {
+	custom_tooltip = {
+		text = pillar_temple_2_share_tt
+		has_variable = tenure_share_temple
+		var:tenure_share_temple >= 0.2
+	}
+	legitimacy >= 60
+
+}
+
+pillar_step_temple_3_allowed = {
+	custom_tooltip = {
+		text = pillar_temple_3_share_tt
+		has_variable = tenure_share_temple
+		var:tenure_share_temple >= 0.33
+	}
+	stability >= 50
+
+}
+
+pillar_step_service_1_allowed = {
+	custom_tooltip = {
+		text = pillar_service_1_coast_tt
+		any_owned_location = { is_coastal = yes }
+	}
+
+}
+
+pillar_step_service_2_allowed = {
+	custom_tooltip = {
+		text = pillar_service_2_horses_tt
+		capital ?= { market ?= { OR = { is_produced_in_market = goods:war_horses is_traded_in_market = goods:war_horses } } }
+	}
+
+}
+
+pillar_step_service_3_allowed = {
+	custom_tooltip = {
+		text = pillar_service_3_horses_tt
+		capital ?= { market ?= { OR = { is_produced_in_market = goods:war_horses is_traded_in_market = goods:war_horses } } }
+	}
+
+}
+
+vij_answer_karnata_allowed = {
+	custom_tooltip = {
+		text = pillar_need_lineage_3_tt
+		pillar_at_least = { PILLAR = lineage TIER = 3 }
+	}
+	custom_tooltip = {
+		text = pillar_low_temple_tt
+		pillar_at_most = { PILLAR = temple TIER = 1 }
+	}
+	custom_tooltip = {
+		text = pillar_low_service_tt
+		pillar_at_most = { PILLAR = service TIER = 1 }
+	}
+
+}
+
+vij_answer_temple_allowed = {
+	custom_tooltip = {
+		text = pillar_need_temple_3_tt
+		pillar_at_least = { PILLAR = temple TIER = 3 }
+	}
+	custom_tooltip = {
+		text = pillar_low_lineage_tt
+		pillar_at_most = { PILLAR = lineage TIER = 1 }
+	}
+	custom_tooltip = {
+		text = pillar_low_service_tt
+		pillar_at_most = { PILLAR = service TIER = 1 }
+	}
+
+}
+
+vij_answer_sultan_allowed = {
+	custom_tooltip = {
+		text = pillar_need_service_3_tt
+		pillar_at_least = { PILLAR = service TIER = 3 }
+	}
+	custom_tooltip = {
+		text = pillar_low_lineage_tt
+		pillar_at_most = { PILLAR = lineage TIER = 1 }
+	}
+	custom_tooltip = {
+		text = pillar_low_temple_tt
+		pillar_at_most = { PILLAR = temple TIER = 1 }
+	}
+
+}
+
+vij_answer_empire_allowed = {
+	custom_tooltip = {
+		text = pillar_need_lineage_2_tt
+		pillar_at_least = { PILLAR = lineage TIER = 2 }
+	}
+	custom_tooltip = {
+		text = pillar_need_temple_2_tt
+		pillar_at_least = { PILLAR = temple TIER = 2 }
+	}
+	custom_tooltip = {
+		text = pillar_need_service_2_tt
+		pillar_at_least = { PILLAR = service TIER = 2 }
+	}
+
+}
+

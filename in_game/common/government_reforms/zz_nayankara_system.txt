@@ -1,15 +1,17 @@
 # The nayankara system, Vijayanagara's assignment of land to warrior
-# chiefs (nayakas) against the upkeep of troops, above all horsemen
-# (author, 2026-12-03: "so it actually fields cavalry armies, else it's
-# a pushover"). Base 1.4.9's entry (government_reforms/
-# country_specific.txt) gives the nobles satisfaction and nothing
-# military. In the game a noble pop already raises heavy cavalry (base
-# levy_mailed_knights), so the lever is how many of them answer the
-# muster: +50% to the nobles' levy, a first value for the author's
-# review. Base's entry otherwise unchanged; re-derive after a patch.
+# chiefs (nāyakas) against a quota of troops, above all horsemen. The
+# evidence for it is mostly 16th century, and in 1337 there were no
+# nāyakas at all, so the reform now needs the Muster (the third step of
+# the Service pillar, which creates the Nāyaka estate) and is given with
+# it (scripted_effects/34_pillar_effects.txt). Base hands it out at the
+# start; the start hook takes it away (on_action/53_pillar_hooks.txt).
+# The +50% noble levy tried here on 2026-12-03 is gone: the author
+# rejected it, and the cavalry now comes from the Nāyaka estate's levy.
+# Base 1.4.9's entry otherwise unchanged; re-derive after a patch.
 REPLACE:nayankara_system = {
 	age = age_1_traditions
 	potential = {
+		has_variable = pillar_muster
 		OR = {
 			culture = culture:kannadiga
 			culture = culture:telugu
@@ -24,7 +26,6 @@ REPLACE:nayankara_system = {
 		nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
 		can_assume_fort_command = yes
 		ennoble_price_cost_modifier = -1
-		nobles_estate_levy_size = 0.5
 	}
 	major = yes
 	years = 2

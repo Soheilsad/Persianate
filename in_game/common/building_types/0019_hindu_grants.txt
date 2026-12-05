@@ -1,0 +1,392 @@
+# Grants of the Hindu states (author's ruling, 2026-12-05;
+# docs/design/hindu_states_design.md section 3). To whom is this place
+# given? The answer stands in the location as a building, one of three,
+# and a location with none is the crown's own. The country's answer is
+# simply what its land looks like.
+#
+#   house_seat      Seat of a House: an old lineage or under-king holds it
+#   temple_lands    Temple Lands: an endowment, up to a great temple centre
+#   nayaka_holding  Nāyaka's Holding (amaram), after the Muster; the iqṭāʿ
+#                   grant (03_iqta_grant.txt) is the model
+#
+# Two more stand for the same things under a Muslim ruler, where they
+# must not feed the amīrs or the ʿulamāʾ:
+#   subject_chief_seat  a Hindu chief left in place under the sultan
+#   protected_temple    a temple left standing and taxed
+#
+# The crown builds them (that is the grant); estates cannot. The highest
+# level follows the pillar's step (script_values/11_grant_values.txt).
+
+house_seat = {
+	is_foreign = no
+	max_levels = house_seat_max_level
+	pop_type = nobles
+	employment_size = 0.05
+	category = government_category
+	AI_ignore_available_worker_flag = yes
+	important_for_AI = yes
+
+	rural_settlement = yes
+	town = yes
+	city = no
+	megalopolis = no
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		house_seat_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		is_pillar_state = yes
+	}
+	location_potential = {
+		NOR = {
+			has_building = building_type:temple_lands
+			has_building = building_type:nayaka_holding
+		}
+	}
+
+	modifier = {
+		local_levy_size_modifier = 0.3
+		local_garrison_size = 0.2
+		local_max_control = 0.05
+		local_nobles_estate_power = 0.5
+		local_nobles_desired_pop = 0.05
+		# 2026-12-05 (author): a garrison figure alone did not slow Delhi down.
+		# The seat is a hill fort: one fort level (in raw_modifier below, as
+		# base's small fort has it), a quarter more defensiveness per level (base's forts use 0.1 to
+		# 0.25) and attrition on a besieger in that country.
+		local_defensive = 0.25
+		local_hostile_attrition = 1
+		# the house holds its peasants
+		local_peasant_enfranchisment = -0.05
+		local_peasants_estate_power = -0.25
+	}
+
+	# Once per building, whatever its level (base's small fort has it here).
+	raw_modifier = {
+		fort_level = 1
+	}
+
+	# Resuming an old house's seat. Far heavier than revoking an iqṭāʿ: see the note inside.
+	# Not charged when the building is only being exchanged at a conquest
+	# (on_action/54_grants_change_hands.txt marks the location first).
+	on_destroyed = {
+		if = {
+			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			owner ?= {
+				# Author, 2026-12-05: this is not a contract cancelled, as an
+				# iqṭāʿ is. It is a house that may have ruled for three hundred
+				# years, and claims three thousand, put off its land. Every
+				# other house reads it as a threat to itself.
+				add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.3 }
+				add_legitimacy = -5
+				add_country_modifier = { modifier = grant_houses_alarmed years = 10 mode = add_and_extend }
+			}
+			location ?= {
+				add_location_modifier = { modifier = grant_house_dispossessed years = 30 }
+			}
+		}
+	}
+}
+
+temple_lands = {
+	is_foreign = no
+	max_levels = temple_lands_max_level
+	pop_type = clergy
+	employment_size = 0.1
+	category = religious_category
+	AI_ignore_available_worker_flag = yes
+	important_for_AI = yes
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		temple_lands_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		is_pillar_state = yes
+	}
+	location_potential = {
+		NOR = {
+			has_building = building_type:house_seat
+			has_building = building_type:nayaka_holding
+		}
+	}
+
+	# Per instance, on the whole country: the temples lend, and what they
+	# hold can be assessed. Small each, large as a carpet.
+	raw_modifier = {
+		# Credit moved off the building (author, 2026-12-05: base has no building
+		# that carries loan capacity, so it likely does nothing here). It is now
+		# auto_modifiers/zz_temple_credit.txt, scaled by the count of temple lands.
+		clergy_estate_max_tax = 0.005
+	}
+	modifier = {
+		local_monthly_prosperity = 0.002
+		local_monthly_development = 0.005
+		local_population_capacity_modifier = 0.1
+		local_clergy_estate_power = 0.5
+		local_clergy_desired_pop = 0.25
+		local_unrest = -0.05
+		local_levy_size_modifier = -0.15
+	}
+
+	# Taking back what was given to the god: the clergy, the ruler's standing, and fifteen bad years locally.
+	# Not charged when the building is only being exchanged at a conquest
+	# (on_action/54_grants_change_hands.txt marks the location first).
+	on_destroyed = {
+		if = {
+			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			owner ?= {
+				add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.1 }
+				add_legitimacy = -5
+			}
+			location ?= {
+				add_location_modifier = { modifier = grant_temple_resumed years = 15 }
+			}
+		}
+	}
+}
+
+nayaka_holding = {
+	is_foreign = no
+	max_levels = 3
+	pop_type = soldiers
+	employment_size = 0.25
+	category = military_category
+	AI_ignore_available_worker_flag = yes
+	important_for_AI = yes
+
+	rural_settlement = yes
+	town = yes
+	city = no
+	megalopolis = no
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		nayaka_holding_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		has_variable = pillar_muster
+	}
+	location_potential = {
+		NOR = {
+			has_building = building_type:house_seat
+			has_building = building_type:temple_lands
+		}
+	}
+
+	modifier = {
+		local_levy_size_modifier = 0.2
+		local_soldiers_desired_pop = 0.05
+		local_max_control = -0.05
+		local_nobles_estate_power = -0.25
+		# Soldiers pops weigh almost nothing in estate power beside nobles
+		# (0.0625 a pop against 25), so the holding has to carry the estate.
+		local_nayaka_estate_power = 50
+	}
+
+	# The chief brings his own men: without them there is nobody to muster
+	# (no Hindu state has soldiers pops at the start).
+	on_built = {
+		location = {
+			add_pop = {
+				culture = root.owner.culture
+				religion = root.owner.religion
+				type = pop_type:soldiers
+				size = { value = 0.25 }
+			}
+		}
+	}
+
+	# Resuming a holding was the crown's right in theory, so it is the cheapest of the three: the estate grumbles and the place is unsettled for five years.
+	# Not charged when the building is only being exchanged at a conquest
+	# (on_action/54_grants_change_hands.txt marks the location first).
+	on_destroyed = {
+		if = {
+			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			owner ?= {
+				add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.05 }
+			}
+			location ?= {
+				add_location_modifier = { modifier = grant_holding_resumed years = 5 }
+			}
+		}
+	}
+}
+
+subject_chief_seat = {
+	is_foreign = no
+	max_levels = 1
+	pop_type = peasants
+	employment_size = 0.05
+	category = government_category
+	AI_ignore_available_worker_flag = yes
+
+	rural_settlement = yes
+	town = no
+	city = no
+	megalopolis = no
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		house_seat_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		NOT = { is_pillar_state = yes }
+		religion.group = religion_group:muslim
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	location_potential = {
+		NOT = { has_building = building_type:protected_temple }
+	}
+
+	modifier = {
+		local_levy_size_modifier = 0.3
+		local_unrest = -0.1
+		local_max_control = -0.1
+		local_dhimmi_estate_power = 0.5
+	}
+
+	# Putting down a Hindu chief inside the sultanate.
+	# Not charged when the building is only being exchanged at a conquest
+	# (on_action/54_grants_change_hands.txt marks the location first).
+	on_destroyed = {
+		if = {
+			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			owner ?= {
+				add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.05 }
+			}
+			location ?= {
+				add_location_modifier = { modifier = grant_chief_put_down years = 10 }
+			}
+		}
+	}
+}
+
+protected_temple = {
+	is_foreign = no
+	max_levels = 1
+	pop_type = peasants
+	employment_size = 0.05
+	category = religious_category
+	AI_ignore_available_worker_flag = yes
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		temple_lands_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		NOT = { is_pillar_state = yes }
+		religion.group = religion_group:muslim
+		capital ?= { sub_continent = sub_continent:south_asia }
+	}
+	location_potential = {
+		NOT = { has_building = building_type:subject_chief_seat }
+	}
+
+	raw_modifier = {
+		dhimmi_estate_max_tax = 0.005
+	}
+	modifier = {
+		local_monthly_prosperity = 0.002
+		local_unrest = -0.1
+		local_dhimmi_estate_power = 0.5
+	}
+
+	# Pulling down a temple that stood under protection. No gain is paid for it, so it cannot be farmed by rebuilding.
+	# Not charged when the building is only being exchanged at a conquest
+	# (on_action/54_grants_change_hands.txt marks the location first).
+	on_destroyed = {
+		if = {
+			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			owner ?= {
+				add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.1 }
+			}
+			location ?= {
+				add_location_modifier = { modifier = grant_temple_pulled_down years = 15 }
+			}
+		}
+	}
+}
+
+# The War Band of a Rajput house (author, 2026-12-05: soldiers with nothing
+# to employ them demote, so the riders added at the start would have
+# drained away). It stands beside a Rāja's Seat and keeps the house's
+# riders in service: it employs soldiers, holds their share of the people
+# up, and is fed on ordinary horses, of which there are plenty.
+clan_war_band = {
+	is_foreign = no
+	max_levels = 2
+	pop_type = soldiers
+	employment_size = 0.5
+	category = military_category
+	AI_ignore_available_worker_flag = yes
+	important_for_AI = yes
+
+	rural_settlement = yes
+	town = yes
+	city = no
+	megalopolis = no
+
+	forbidden_for_estates = yes
+	build_time = estate_build_time
+	price = iqta_price
+	destroyable_building = yes
+
+	possible_production_methods = {
+		clan_war_band_maintenance
+	}
+	construction_demand = estate_construct_building
+
+	country_potential = {
+		has_variable = pillar_rajput
+	}
+	location_potential = {
+		has_building = building_type:house_seat
+	}
+
+	modifier = {
+		local_soldiers_desired_pop = 0.05
+		local_levy_size_modifier = 0.1
+	}
+}

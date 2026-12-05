@@ -1,0 +1,60 @@
+# The Hindu states: three pillars (author's design, 2026-12-05;
+# docs/design/hindu_states_design.md). 
+
+# Country scope: a Dharmic state seated in South Asia.
+is_pillar_state = {
+	religion.group = religion_group:dharmic
+	capital ?= { sub_continent = sub_continent:south_asia }
+}
+
+# Country scope. pillar_at_least = { PILLAR = service TIER = 2 }
+pillar_at_least = {
+	has_variable = pillar_$PILLAR$
+	var:pillar_$PILLAR$ >= $TIER$
+}
+pillar_is = {
+	has_variable = pillar_$PILLAR$
+	var:pillar_$PILLAR$ = $TIER$
+}
+pillar_at_most = {
+	OR = {
+		NOT = { has_variable = pillar_$PILLAR$ }
+		var:pillar_$PILLAR$ <= $TIER$
+	}
+}
+
+# Pop scope, in a levy's allow: the soldiers of a state that has made the
+# muster are its nāyakas (pop_types/00_default.txt puts them in the estate).
+is_nayaka_pop = {
+	owner ?= { has_variable = pillar_muster }
+}
+
+# Pop scope, in the allow of base's noble cavalry levies: the lords of a
+# pillar state do not ride as knights. Its mounted arm is built, step by
+# step, on the Service pillar (levies/zz_pillar_levies.txt).
+levy_not_for_chiefs = {
+	NOT = { owner ?= { is_pillar_state = yes } }
+}
+
+# Pop scope: ordinary horses in the market (the Rajput clan horse).
+has_horses_for_levy = {
+	location ?= {
+		market ?= {
+			OR = {
+				is_produced_in_market = goods:horses
+				is_traded_in_market = goods:horses
+			}
+		}
+	}
+}
+
+# Country scope: a Hindu house seated in Rajputana, other than the Bhil
+# chiefdoms. On the 1337 map that is Mewar, Marwar, Jaisalmer, Jalor,
+# Mandore, Amber, Hadoti, Gwalior and the smaller houses round them, of
+# seven different cultures, so the seat is the test and not the culture.
+# Three Rajput houses seated in Gujarat (Idar, Champaner, Junagadh) are
+# added by tag at the start (on_action/53_pillar_hooks.txt).
+is_rajput_house_by_seat = {
+	capital ?= { area = area:rajputana_area }
+	NOT = { culture = culture:bhil }
+}

@@ -1,0 +1,29 @@
+# Upkeep of the Hindu states' grants (building_types/0019_hindu_grants.txt).
+house_seat_maintenance = {
+	cloth = 0.05
+	weaponry = 0.05
+	category = building_maintenance
+}
+
+temple_lands_maintenance = {
+	cloth = 0.05
+	incense = 0.02
+	category = building_maintenance
+}
+
+# The iqṭāʿ grant's bill, a little lighter: horse above all.
+nayaka_holding_maintenance = {
+	war_horses = 0.1
+	weaponry = 0.2
+	leather = 0.2
+	cloth = 0.1
+	category = building_maintenance
+}
+
+# The Rajput war band: mounts and arms for the house's riders.
+clan_war_band_maintenance = {
+	horses = 0.2
+	weaponry = 0.05
+	leather = 0.05
+	category = building_maintenance
+}
