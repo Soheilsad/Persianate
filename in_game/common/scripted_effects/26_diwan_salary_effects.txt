@@ -13,27 +13,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -56,27 +47,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -99,27 +81,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -142,27 +115,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -185,27 +149,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -228,27 +183,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.006
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_office_sinecures } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_persian_bureaucratic_tradition } } add = 0.15 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:sahib_diwan_plenipotentiary } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_tax_farming } } subtract = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_mavajib_cash_pay } } add = 0.25 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_merit_examinations } } add = 0.1 }
-						if = { limit = { root = { has_estate_privilege = estate_privilege:diwan_provincial_auditors } } add = 0.1 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_department_salary min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -271,21 +217,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.003
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
-					multiply = {
-						value = 1
-						if = { limit = { root = { has_estate_privilege = estate_privilege:mustawfi_al_mamalik } } add = 0.25 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_istifa_salary_modifier min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -308,17 +251,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.003
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_ishraf_salary_modifier min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -341,17 +285,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.003
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_insha_salary_modifier min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -374,17 +319,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.003
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_arz_salary_modifier min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier
@@ -407,17 +353,18 @@ diwan_pay_department_salaries = {
 			name = diwan_dept_salary
 			value = {
 				value = 5 # base price:maintain_bureaucracy_price
-				multiply = { # 1 + the department's maintenance_price_modifier
+				multiply = {
 					value = root.country_economical_base
 					multiply = 0.003
-					multiply = {
-						value = 1
-						if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
-						else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
-						else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
-					}
 					add = 1
 				}
+				multiply = {
+					value = 1
+					if = { limit = { root = { country_rank_level <= 1 } } multiply = 0.4 }
+					else_if = { limit = { root = { country_rank_level = 2 } } multiply = 0.67 }
+					else_if = { limit = { root = { country_rank_level >= 4 } } multiply = 1.2 }
+				}
+				multiply = { value = 1 add = root.modifier:diwan_sadarat_salary_modifier min = 0.25 }
 				multiply = { value = entrenchment divide = 100 add = 1 } # the engine's cost factor
 				multiply = bureaucracy_maintenance
 				multiply = { # the age's bureaucracy_maintenance_multiplier

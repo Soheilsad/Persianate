@@ -26,9 +26,12 @@ sahib_diwan_plenipotentiary = {
 	# legitimates and the amirs grumble.
 	allow = {
 		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		any_current_bureaucracy = {
-			OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
-			entrenchment >= 70
+		custom_tooltip = {
+			text = diwan_needs_entrenched_department_tt
+			any_current_bureaucracy = {
+				OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+				entrenchment >= 70
+			}
 		}
 	}
 
@@ -54,12 +57,8 @@ sahib_diwan_plenipotentiary = {
 		monthly_legitimacy = -0.15
 		monthly_political_influence_gain_modifier = -0.15
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		persianate_diwan_bureaucracy_impact_modifier = 0.33
-		mamluk_diwan_bureaucracy_impact_modifier = 0.33
-		indian_diwan_bureaucracy_impact_modifier = 0.33
-		yemeni_diwan_bureaucracy_impact_modifier = 0.33
-		timurid_diwan_bureaucracy_impact_modifier = 0.33
-		niyaba_diwan_bureaucracy_impact_modifier = 0.33
+		diwan_department_size = 0.33
+		diwan_department_salary = 0.1
 		diwan_rot_pressure = 0.25
 	}
 
@@ -96,6 +95,7 @@ mustawfi_al_mamalik = {
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_istifa_salary_modifier = 0.25
 		diwan_istifa_bureaucracy_impact_modifier = 0.5
 	}
 }
@@ -126,6 +126,7 @@ persianate_mint_administration = {
 		burghers_estate_target_satisfaction = -0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_istifa_salary_modifier = 0.1
 		diwan_istifa_bureaucracy_impact_modifier = 0.15
 	}
 }
@@ -158,6 +159,7 @@ mongol_persian_documentary_synthesis = {
 		monthly_towards_innovative = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_insha_salary_modifier = 0.1
 		diwan_insha_bureaucracy_impact_modifier = 0.15
 	}
 }
@@ -174,9 +176,12 @@ diwan_mavajib_cash_pay = {
 
 	allow = {
 		# An office needs its department (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		any_current_bureaucracy = {
-			OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
-			bureaucracy_maintenance >= 0.8
+		custom_tooltip = {
+			text = diwan_needs_paid_department_tt
+			any_current_bureaucracy = {
+				OR = { bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy }
+				bureaucracy_maintenance >= 0.8
+			}
 		}
 		# Dissolve-step gate: while the Matter of Tork runs, the estates
 		# must consent (amirs/diwan/tribes >= 50% satisfaction).
@@ -216,6 +221,7 @@ diwan_mavajib_cash_pay = {
 		monthly_towards_centralization = 0.10
 		monthly_towards_tazik = 0.10
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_department_salary = 0.25
 		diwan_rot_resistance = 0.15
 	}
 
@@ -271,6 +277,7 @@ diwan_barid_intelligence = {
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_ishraf_salary_modifier = 0.25
 		diwan_ishraf_bureaucracy_impact_modifier = 0.5
 	}
 }
@@ -426,6 +433,7 @@ diwan_tazik_command_of_arms = {
 		amirs_estate_target_satisfaction = -0.10
 		global_amirs_estate_power = -0.15
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_arz_salary_modifier = 0.15
 		diwan_arz_bureaucracy_impact_modifier = 0.25
 	}
 }
@@ -464,6 +472,7 @@ diwan_qanun_codification = {
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_insha_salary_modifier = 0.15
 		diwan_insha_bureaucracy_impact_modifier = 0.33
 	}
 }

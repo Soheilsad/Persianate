@@ -116,6 +116,20 @@ for item in "${INCLUDE[@]}"; do
     cp -R "$src" "$STAGE_DIR/"
 done
 
+# Release hygiene, on the STAGED copy only (2026-12-08); the live folder keeps both.
+#  - Debug decisions (zz_*debug*) are development tools and must not ship.
+#  - The image generator used to leave a .png beside each .dds; the game logs
+#    errors for some of them and they add ~20 MB. A .png is dropped only where
+#    a .dds of the same name stands beside it.
+if [[ "${KEEP_DEBUG:-0}" != "1" ]]; then
+    find "$STAGE_DIR/in_game/common/decisions" -name 'zz_*debug*.txt' -print -delete 2>/dev/null | sed 's|.*/|not shipped (debug): |'
+fi
+PNG_DROPPED=0
+while IFS= read -r -d '' png; do
+    if [[ -f "${png%.png}.dds" ]]; then rm -f "$png"; PNG_DROPPED=$((PNG_DROPPED+1)); fi
+done < <(find "$STAGE_DIR/main_menu/gfx" "$STAGE_DIR/in_game/gfx" -name '*.png' -print0 2>/dev/null)
+echo "not shipped: $PNG_DROPPED leftover .png files with a .dds beside them"
+
 # Game-branch versioning (Steam Workshop item versions, enabled for EU5):
 # one item carries a 1.3 build and a 1.4 build, each tagged on the item's
 # Change Notes page. metadata.json is gitignored, so it does not follow
@@ -124,7 +138,7 @@ done
 # 1.4 went live; 1.3-legacy keeps the last 1.3 build uploadable.
 BRANCH="$(git -C "$SRC_DIR" branch --show-current)"
 case "$BRANCH" in
-    public-main|1.4-dev) GAME_VERSION="1.4.7" ;;
+    public-main|1.4-dev) GAME_VERSION="1.4.9" ;;
     1.3-legacy)          GAME_VERSION="1.3.11" ;;
     *)                   GAME_VERSION="" ;;
 esac

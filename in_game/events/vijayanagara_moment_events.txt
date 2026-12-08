@@ -79,6 +79,8 @@ vij_moments.2 = {
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.1 }
 		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL }
 		c:HSL ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ } }
+		custom_tooltip = vij_hoysala_break_ties_tt
+		hidden_effect = { vij_hoysala_break_ties = yes }
 	}
 	option = {
 		name = vij_moments.2.c
@@ -143,6 +145,7 @@ vij_moments.21 = {
 		}
 		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ }
 		c:VIJ ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL } }
+		hidden_effect = { vij_hoysala_break_ties = yes }
 	}
 }
 
@@ -460,6 +463,8 @@ vij_moments.25 = {
 		custom_tooltip = vij_moments_25_cb_tt
 		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL }
 		c:HSL ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ } }
+		custom_tooltip = vij_hoysala_break_ties_tt
+		hidden_effect = { vij_hoysala_break_ties = yes }
 	}
 	option = {
 		name = vij_moments.25.b

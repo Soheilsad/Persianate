@@ -33,32 +33,14 @@ Three patterns recur:
 
 ## The privileges and the dīwān's departments
 
-!!! warning "New — not yet verified in play"
-    Added on 2026-11-29. Where the tables below list cabinet efficiency, tax efficiency or control for the privileges named here, those lines have moved into the departments; the dials replace them.
+Since November 2026 many administrative privileges work through [the paid dīwān](paid-diwan.md) instead of carrying a bonus of their own. In the tables below:
 
-Since the dīwān became a paid department (see [Persianate Sultanate](persianate-sultanate.md#the-diwan-as-a-paid-department)), many dīwān privileges act on a department instead of granting a flat bonus. Each can turn three dials: **size** (the department's impact, bonus and penalty alike), **salary**, and **rot** (pressure or resistance).
+- **Department** is the realm's main department (the Great Dīwān, the Dīwān-i Wizārat and so on). A named office, such as the Accounts or the Muster, is one of the six [specialist offices](paid-diwan.md#the-specialist-offices).
+- **Size** is how much the department does, for good and ill. **Salary** is what it costs.
+- **Rot pressure** and **rot resistance** push the corruption of every department up or down.
+- **Needs** an office means you cannot grant the privilege until that office is open.
 
-| Privilege | Department | Size | Salary | Rot |
-|-|-|-|-|-|
-| Office Sinecures | main department | +25% | +25% | pressure +0.25 (and +10% cabinet efficiency in the department) |
-| Persian Bureaucratic Tradition | main | +25% | +15% | resistance +0.15 |
-| Ṣāḥib-Dīwān Plenipotentiary | main | +33% | +10% | pressure +0.25 |
-| Tax Farming | main | −15% | −25% | pressure +0.15 |
-| Mavājib Cash Pay | main | | +25% | resistance +0.15 |
-| Merit Examinations | main | | +10% | resistance +0.20 |
-| Provincial Auditors | main | | +10% | resistance +0.10 |
-| A Free Hand over the Villages | main | +15% | | pressure +0.15 |
-| Mustawfī al-Mamālik | the Accounts | +50% | +25% (of the Accounts) | |
-| Persianate Mint Administration | the Accounts | +15% | | |
-| Dīwān al-Barīd | the Inspectorate | +50% | | |
-| Qānūn Codification | the Chancery | +33% | | |
-| Mongol-Persian Documentary Synthesis | the Chancery | +15% | | |
-| Amīr al-Umarāʾ | the Muster | +50% | | pressure +0.10 |
-| Tāzīk Command of Arms | the Muster | +25% | | |
-| Waqf Administration | the Endowments | +50% | | |
-| Royal Workshops, State Monopolies | the Crown Estates | +25% each | | |
-
-**Gates.** A privilege that is an office needs its department before it can be granted: Mustawfī al-Mamālik and Mint Administration need the Accounts; Dīwān al-Barīd the Inspectorate; Qānūn Codification and Documentary Synthesis the Chancery; Tāzīk Command of Arms and Amīr al-Umarāʾ the Muster; Waqf Administration the Endowments; Royal Workshops the Crown Estates. Ṣāḥib-Dīwān needs a main department at entrenchment 70 or more; Mavājib Cash Pay a main department funded at 80% or more; Merit Examinations needs Meritocracy embraced.
+A privilege tied to an office you have not opened does nothing for it. The whole set is compared side by side [on the dīwān's page](paid-diwan.md#privileges-shape-the-diwan).
 
 ## Where a Persianate Sultanate starts
 
@@ -78,29 +60,29 @@ Available to any country that has the estate. All of them move the realm +0.05 a
 | Privilege | Effects |
 |-|-|
 | **Land Registers** | Sat +5%, power +50%; Amirs power −10%; tax efficiency +5%; cabinet efficiency +5%; peasants max tax +5%; urban +5%, rural +2%; centralization +0.1; more noble pops wanted in cities |
-| **Tax Farming** | Sat +3%, power +60%; tax efficiency +5%; monthly prosperity −0.002; Dīwān max tax −5%; privilege revocation cost +25%; decentralization +0.05 |
-| **Merit Examinations** | Sat +6%, power +35%; research speed +5%; cabinet efficiency +5%; cost of replacing a cabinet member −10%; innovative +0.1 |
-| **Provincial Auditors** | Sat +6%, power +40%; urban +5%, rural +2%; stability decay −0.00015; policy change cost −10%; centralization +0.1 |
-| **Office Sinecures** | Sat +10%, power +75%; cabinet efficiency +10%; tax efficiency +5%; Dīwān max tax −5%; revocation cost +33%; policy change cost +15%; monthly development −0.00025 |
-| **State Monopolies** | Sat +6%, power +50%; production efficiency +5%; export efficiency +5%; burghers: max tax +2.5%, sat −5%, power −10% |
-| **Persian Bureaucratic Tradition** | Farsi, Khorasani or Tajik primary culture only. Sat +8%, power +100%; cabinet efficiency +15%; urban +5%, rural +2%; stability cost efficiency +10%; Dīwān max tax −5%; revocation cost +50%; policy change cost +20% |
-| **Waqf Administration** | Sat +4%, power +10%; tax efficiency +10%; clergy power −15%; Dīwān max tax −15%; centralization +0.05 |
-| **Royal Workshops (Karkhana)** | Sat +4%, power +10%; production efficiency +10%; burghers power −15%; mercantilism +0.1 |
+| **Tax Farming** | Sat +3%, power +60%; department size −15%, salary −25%; rot pressure +0.15; monthly prosperity −0.002; Dīwān max tax −5%; privilege revocation cost +25%; decentralization +0.05 |
+| **Merit Examinations** | Needs Meritocracy embraced. Sat +6%, power +35%; rot resistance +0.20; department salary +10%; research speed +5%; cost of replacing a cabinet member −10%; innovative +0.1 |
+| **Provincial Auditors** | Sat +6%, power +40%; rot resistance +0.10; department salary +10%; stability decay −0.00015; policy change cost −10%; centralization +0.1 |
+| **Office Sinecures** | Sat +10%, power +75%; department size +25% and +10% cabinet efficiency from the department; salary +25%; rot pressure +0.25; Dīwān max tax −5%; revocation cost +33%; policy change cost +15%; monthly development −0.00025 |
+| **State Monopolies** | Sat +6%, power +50%; the Crown Estates' size +25%, salary +15%; burghers: max tax +2.5%, sat −5%, power −10% |
+| **Persian Bureaucratic Tradition** | Farsi, Khorasani or Tajik primary culture only. Sat +8%, power +100%; department size +25%, salary +15%; rot resistance +0.15; stability cost efficiency +10%; Dīwān max tax −5%; revocation cost +50%; policy change cost +20% |
+| **Waqf Administration** | Needs the Endowments. Sat +4%, power +10%; the Endowments' size +50%, salary +25%; clergy power −15%; Dīwān max tax −15%; centralization +0.05 |
+| **Royal Workshops (Karkhana)** | Needs the Crown Estates. Sat +4%, power +10%; the Crown Estates' size +25%, salary +15%; burghers power −15%; mercantilism +0.1 |
 | **Collective Responsibility** | Sat +5%, power +10%; Amirs power −15%; peasants: max tax +5%, sat −10%; integration speed −10%; centralization +0.1 |
 
 ### Persianate Sultanate privileges
 
 | Privilege | Condition | Effects |
 |-|-|-|
-| **Ṣāḥib-Dīwān Plenipotentiary** | PS only | Sat +10%, power +100%; cabinet efficiency +15%; urban +5%, rural +2%; policy change cost −10%; Dīwān max tax −7.5%; Amirs: power −15%, sat −10%; **monthly legitimacy −0.15; PI gain −15%**; centralization +0.1; Tazik +0.1 |
-| **Mustawfī al-Mamālik** | PS only | Sat +5%, power +50%; tax efficiency +15%; urban +5%, rural +2%; stability decay −0.0001; PI gain +10%; Dīwān max tax −5%; centralization +0.05; Tazik +0.05 |
-| **Persianate Mint Administration** | PS only | Sat +3%, power +33%; minting income +15%; monthly inflation −0.0005; urban +5%; burghers: power −15%, sat −5%; Tazik +0.05 |
-| **Mongol-Persian Documentary Synthesis** | PS only | Sat +2.5%, power +25%; research speed +5%; cultural tradition +5%; diplomatic reputation +1; PI gain +10%; innovative +0.05; Tazik +0.05 |
-| **Mavājib Cash Pay** ‡ | PS only. Rival: Hereditary Tuyul | Sat +10%, power +100%; rural +8%; manpower +10%; land morale +0.05; army maintenance efficiency −15%; tax efficiency −5%; Amirs: max tax +10%, power −20%, sat −10%, and an immediate −10% satisfaction on granting; centralization +0.1; Tazik +0.1 |
-| **Dīwān al-Barīd** | PS only. Rival: Exemption from Audit | Sat +3%, power +33%; urban +5%, rural +2%; cabinet efficiency +5%; cost of replacing a cabinet member −10%; max tax +5% for Amirs, burghers and peasants; Dīwān max tax −5%; Amirs power −10%; centralization +0.05; Tazik +0.05 |
+| **Ṣāḥib-Dīwān Plenipotentiary** | PS only. Needs a department at entrenchment 70 | Sat +10%, power +100%; department size +33%, salary +10%; rot pressure +0.25; policy change cost −10%; Dīwān max tax −7.5%; Amirs: power −15%, sat −10%; **monthly legitimacy −0.15; PI gain −15%**; centralization +0.1; Tazik +0.1 |
+| **Mustawfī al-Mamālik** | PS only. Needs the Accounts | Sat +5%, power +50%; the Accounts' size +50%, salary +25%; stability decay −0.0001; PI gain +10%; Dīwān max tax −5%; centralization +0.05; Tazik +0.05 |
+| **Persianate Mint Administration** | PS only. Needs the Accounts | Sat +3%, power +33%; the Accounts' size +15%, salary +10%; minting income +15%; monthly inflation −0.0005; burghers: power −15%, sat −5%; Tazik +0.05 |
+| **Mongol-Persian Documentary Synthesis** | PS only. Needs the Chancery | Sat +2.5%, power +25%; the Chancery's size +15%, salary +10%; research speed +5%; cultural tradition +5%; diplomatic reputation +1; PI gain +10%; innovative +0.05; Tazik +0.05 |
+| **Mavājib Cash Pay** ‡ | PS only. Rival: Hereditary Tuyul. Needs a department paid at 80% or more | Sat +10%, power +100%; rot resistance +0.15; department salary +25%; rural +8%; manpower +10%; land morale +0.05; army maintenance efficiency −15%; tax efficiency −5%; Amirs: max tax +10%, power −20%, sat −10%, and an immediate −10% satisfaction on granting; centralization +0.1; Tazik +0.1 |
+| **Dīwān al-Barīd** | PS only. Rival: Exemption from Audit. Needs the Inspectorate | Sat +3%, power +33%; the Inspectorate's size +50%, salary +25%; cost of replacing a cabinet member −10%; max tax +5% for Amirs, burghers and peasants; Dīwān max tax −5%; Amirs power −10%; centralization +0.05; Tazik +0.05 |
 | **Muṣādara Right** | PS only. Rival: Soyurghal Grants. Cannot currently be revoked | Grants *The Right of the Monarch to Confiscate*. Power +50%; target satisfaction: Dīwān +5%, peasants +5%, clergy −2.5%, burghers −7.5%, Amirs −10%; Amirs power −25%; max tax +5% for every estate; estate enrichment −20%; bank interest +5%; loan capacity −25%; monthly development −0.001; centralization +0.1; absolutism +0.1; Tazik +0.05. See [the Dīwān estate](diwan-estate.md) |
-| **Qānūn Codification** | PS only. Rival: Tribal ʿUrf Jurisdiction | Sat +5%, power +75%; cabinet efficiency +10%; urban +5%; stability cost efficiency +10%; PI gain +10%; clergy: power −15%, sat −10%; centralization +0.05; Tazik +0.05 |
-| **Tāzīk Command of Arms** ‡ | PS only | **Dīwān characters may lead armies.** Sat +10%, power +75%; cabinet efficiency +10%; Amirs: sat −10%, power −15%; centralization +0.05; Tazik +0.1 |
+| **Qānūn Codification** | PS only. Rival: Tribal ʿUrf Jurisdiction. Needs the Chancery | Sat +5%, power +75%; the Chancery's size +33%, salary +15%; stability cost efficiency +10%; PI gain +10%; clergy: power −15%, sat −10%; centralization +0.05; Tazik +0.05 |
+| **Tāzīk Command of Arms** ‡ | PS only. Needs the Muster | **Dīwān characters may lead armies.** Sat +10%, power +75%; the Muster's size +25%, salary +15%; Amirs: sat −10%, power −15%; centralization +0.05; Tazik +0.1 |
 | **Mulk Protection Charter** | PS only. Age of Reformation or later. Not with the Muṣādara Right | Monthly prosperity +0.01; monthly development +0.0075; max tax: Dīwān −30%, Amirs −20%, burghers −10%; **monthly legitimacy −0.30**; sat: burghers +10%, Amirs +10%, Dīwān −2.5%; Dīwān power −10% |
 | **Inviolable Endowments** | PS only | Sat +10%, power +3%; clergy sat +2.5%; monthly legitimacy +0.025; revocation cost +50%. Permits the Grand Aʿyān Waqf, and blocks the court's Decree: Reclaim the Illegal Waqf |
 | **Dīwān al-ʿArḍ** | PS only. Needs the Ghulām Corps reform or the ghulām effort of the Matter of Tork. Rival: Amir-Held Commands | Allows Ghulam Barracks. Sat +5%, power +20%; cabinet efficiency −5%; Amirs sat −10%; Amirs rebel growth +0.005 a month; centralization +0.05; Tazik +0.05 |
@@ -129,7 +111,7 @@ Available to any country that has the estate.
 | Privilege | Condition | Effects |
 |-|-|-|
 | **Soyurghal Grants** | PS only. Rival: Muṣādara Right | Sat +10%, power +100%; Amirs max tax −20%; tax efficiency −10%; rural −8%, urban −2.5%; integration speed −20%; Dīwān: sat −10%, power −20%; Turk +0.1; decentralization +0.1 |
-| **Amīr al-Umarāʾ** | PS only | Sat +5%, power +50%; army tradition from battles +25%; land morale +0.05; heavy and light cavalry power +10%; Dīwān power −10%; cabinet efficiency −5%; PI gain −10%; Turk +0.1 |
+| **Amīr al-Umarāʾ** | PS only. Needs the Muster | Sat +5%, power +50%; the Muster's size +50%, salary +25%; rot pressure +0.10; army tradition from battles +25%; land morale +0.05; Dīwān power −10%; cabinet efficiency −5%; PI gain −10%; Turk +0.1 |
 | **Yarligh-Tarkhan** | PS only | Sat +5%, power +50%; Amirs max tax −10%; tax efficiency −7.5%; rural −5%, urban −1%; Dīwān sat −5%; Turk +0.05 |
 | **Universal Tarkhan** | PS only | Sat +15%, power +100%; **Amirs max tax −100%**; tax efficiency −5%; Dīwān: sat −15%, power −25%; Turk +0.15; decentralization +0.2 |
 | **Quriltai Convocation** | PS only | Sat +2.5%, power +25%; monthly legitimacy +0.05; Amirs levy size +15%; tribes levy size +10%; decentralization +0.05; Turk +0.05 |
@@ -223,6 +205,7 @@ The estate action that spends it is **Summon the Amirs' Tümens**: 15 political 
 ## Practical notes
 
 - Read the max-tax entries before the headline effects. Five chancery privileges later, the Dīwān may be nearly untaxable and the burghers and peasants carrying the difference; the amir list does the same for the Amirs, ending in Universal Tarkhan, which removes them from the tax base altogether.
+- Read the department entries together, not one by one. Size makes the dīwān do more, pressure spoils it, and the two often come in the same grant. Take resistance before size. See [The paid dīwān](paid-diwan.md).
 - Power is cumulative and large. A single +100% privilege on top of the demographic bases can tip an estate into its "powerful" effects, good and bad.
 - The two line-crossing privileges are the strongest single moves on the Turk vs Tazik value available from the panel, and each costs the other elite 10% satisfaction and 15% power.
 - The three waqf charters buy satisfaction and legitimacy cheaply, and each one surrenders the court's power to dissolve endowments.

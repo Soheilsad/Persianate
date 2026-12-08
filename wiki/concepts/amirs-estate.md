@@ -68,6 +68,8 @@ At game start every Persianate Sultanate receives two amir characters of the cou
 
 Where a country has an Amirs estate, its noble pops raise amir cavalry levies in place of the base game's mailed knights; the units themselves are covered under [the military system](military-system.md). Several privileges raise the size of the amirs' and the tribes' levies.
 
+The chancery's [departments](paid-diwan.md) reach the amirs too. A main department left unpaid or rotten cuts amir levies by up to 30% in a kingdom, as the muster rolls lapse. **The Muster** is the office that looks after them (+10% cavalry power, +7.5% discipline), and neglected it fills the rolls with phantom horsemen. The amirs dislike the main department and the Accounts, the Inspectorate, the Muster and the Crown Estates.
+
 ## Retinues: the amirs' own regiments
 
 1.4 lets an estate keep a private army bought from its own treasury. The amirs gain that right through the privilege **Right to Retinue**, which both Persianate starting templates hold from 1337.

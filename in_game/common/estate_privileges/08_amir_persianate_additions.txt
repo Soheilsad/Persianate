@@ -75,6 +75,7 @@ amir_al_umara = {
 		monthly_political_influence_gain_modifier = -0.10
 		monthly_towards_turk = 0.10
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_arz_salary_modifier = 0.25
 		diwan_arz_bureaucracy_impact_modifier = 0.5
 		diwan_rot_pressure = 0.1
 	}

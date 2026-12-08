@@ -18,6 +18,7 @@ The mod is under active development on Europa Universalis V **1.4.7**. This page
 | The Beglerbeg's Regency (Golden Horde) | Everything. It is the newest system and has not been run in play at all | [The Beglerbeg's Regency](../concepts/beglerbegs-regency.md) |
 | Chaghatay culture and the steppe privileges | The culture's pops, characters and culture lists at the start; Hereditary Tümens and Bound to the Tümen; the Kurultai rule; the tribes in horde parliaments | [Demography and cultures](../concepts/demography-and-cultures.md#chaghatay), [Hordes](../concepts/hordes.md) |
 | Starting culture lists | Accepted and tolerated cultures assigned at game start, and their upkeep | [Demography and cultures](../concepts/demography-and-cultures.md) |
+| The paid dīwān | The departments themselves have been checked in play. Still unseen: the size and salary that privileges set, whether a small realm's salary falls as low as it should, the cabinet efficiency Office Sinecures adds, scaling by rank, the privileges' requirements, and the pay reaching the estates | [The paid dīwān](../concepts/paid-diwan.md) |
 | The Amirs' private armies | Retinue regiments and Summon the Amirs' Tümens | [The Amirs estate](../concepts/amirs-estate.md) |
 | The Matter of Tork's new paths | The Great Raid, Release the March and the closing proclamation | [The Matter of Tork](../concepts/matter-of-tork.md) |
 | Waqf and *iqṭāʿ* decay | Whether the estates build endowments, Unaudited Iqṭāʿ and Tuyul on their own, and the yearly reassessment | [Buildings](../concepts/buildings.md) |
@@ -48,6 +49,8 @@ The mod is under active development on Europa Universalis V **1.4.7**. This page
 ### Estates and the Maẓālim
 
 - **Muṣādara Right** cannot be revoked once granted, which leaves the Mulk Protection Charter and Soyurghal Grants out of reach. Muṣādara always falls on a Dīwān minister, whatever its tooltip says.
+- **A closed main department comes back.** Closing it costs 50 stability, and within a year it is refounded for nothing, at entrenchment 10. That makes closing it a way to wipe out its rot.
+- The estate events **The Supremacy of the Pen** and **Demands of the Sword** offer Merit Examinations and Amīr al-Umarāʾ without checking for Meritocracy or the Muster.
 - Burghers hold no seat in the Majlis-e Mazalim, so their cases and petitions may never come up.
 - Parliament event rewards still pay in the 1.3 currencies rather than political influence.
 

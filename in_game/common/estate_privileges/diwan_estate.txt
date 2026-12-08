@@ -55,12 +55,8 @@ diwan_tax_farming = {
 		monthly_towards_decentralization = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		persianate_diwan_bureaucracy_impact_modifier = -0.15
-		mamluk_diwan_bureaucracy_impact_modifier = -0.15
-		indian_diwan_bureaucracy_impact_modifier = -0.15
-		yemeni_diwan_bureaucracy_impact_modifier = -0.15
-		timurid_diwan_bureaucracy_impact_modifier = -0.15
-		niyaba_diwan_bureaucracy_impact_modifier = -0.15
+		diwan_department_size = -0.15
+		diwan_department_salary = -0.25
 		diwan_rot_pressure = 0.15
 	}
 }
@@ -86,6 +82,7 @@ diwan_merit_examinations = {
 		monthly_towards_innovative = 0.1
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_department_salary = 0.1
 		diwan_rot_resistance = 0.2
 	}
 }
@@ -113,6 +110,7 @@ diwan_provincial_auditors = {
 		monthly_towards_centralization = 0.1
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_department_salary = 0.1
 		diwan_rot_resistance = 0.1
 	}
 }
@@ -139,12 +137,9 @@ diwan_office_sinecures = {
 		global_monthly_development = -0.00025 ### tiny issue.
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		persianate_diwan_bureaucracy_impact_modifier = 0.25
-		mamluk_diwan_bureaucracy_impact_modifier = 0.25
-		indian_diwan_bureaucracy_impact_modifier = 0.25
-		yemeni_diwan_bureaucracy_impact_modifier = 0.25
-		timurid_diwan_bureaucracy_impact_modifier = 0.25
-		niyaba_diwan_bureaucracy_impact_modifier = 0.25
+		diwan_department_size = 0.25
+		diwan_department_salary = 0.25
+		pure_tooltip_entry = diwan_sinecures_cabinet_tt
 		diwan_rot_pressure = 0.25
 	}
 }
@@ -174,6 +169,7 @@ diwan_state_monopolies = {
 		global_burghers_estate_power = -0.10
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_khass_salary_modifier = 0.15
 		diwan_khass_bureaucracy_impact_modifier = 0.25
 	}
 }
@@ -211,12 +207,8 @@ diwan_persian_bureaucratic_tradition = {
 		change_policy_cost_modifier = 0.20
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
-		persianate_diwan_bureaucracy_impact_modifier = 0.25
-		mamluk_diwan_bureaucracy_impact_modifier = 0.25
-		indian_diwan_bureaucracy_impact_modifier = 0.25
-		yemeni_diwan_bureaucracy_impact_modifier = 0.25
-		timurid_diwan_bureaucracy_impact_modifier = 0.25
-		niyaba_diwan_bureaucracy_impact_modifier = 0.25
+		diwan_department_size = 0.25
+		diwan_department_salary = 0.15
 		diwan_rot_resistance = 0.15
 	}
 }
@@ -246,6 +238,7 @@ diwan_waqf_administration = {
 		monthly_towards_centralization = 0.05
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_sadarat_salary_modifier = 0.25
 		diwan_sadarat_bureaucracy_impact_modifier = 0.5
 	}
 }
@@ -276,6 +269,7 @@ diwan_royal_workshops = {
 		monthly_towards_mercantilism = 0.1
 		monthly_towards_tazik = 0.05
 		# The privilege as a dial on the dīwān (paid dīwān, 2026-11-29; docs/design/diwan_full_design.md §5)
+		diwan_khass_salary_modifier = 0.15
 		diwan_khass_bureaucracy_impact_modifier = 0.25
 	}
 }

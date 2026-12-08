@@ -112,6 +112,8 @@ The Amirs build these themselves on top of an existing grant. They are how a rev
 | On completion | −0.25 toward Türk; Dīwān −1%, Amirs +1% | −0.5 toward Türk; Dīwān −2%, Amirs +2% |
 | You may demolish it when | Local control is above 70% (Amirs −5%) | Local control is above 90% (Amirs −10%) |
 
+While the **Inspectorate** office is open, grants slip off the register half as often (see [The paid dīwān](paid-diwan.md#the-specialist-offices)).
+
 The first Unaudited Iqṭāʿ in the realm announces itself with the event **The Audit That Never Came**. The remedy short of raising control is the [maẓālim court](mazalim-court.md)'s **Decree: Reopen the Audit**, which forces about a quarter of the unaudited grants back onto the register at a quarter of the usual resentment, moves the realm +0.5 toward Tāzīk and gives +5 legitimacy. It cannot touch a Tuyul.
 
 ## Waqf endowments
@@ -142,7 +144,9 @@ In addition:
 - The same share shelters the estate's treasury from you: muṣādara and corruption fines take that much less, up to a ceiling of 90%.
 - The first endowment in the realm fires the event **Given to God, Forever**.
 
-**Getting rid of them.** Demolishing a waqf costs the owning estate 2.5% satisfaction (5% for a grand one) and the clergy 1% (2%). While the matching charter is in force the endowments cannot be demolished at all. The maẓālim court's **Decree: Reclaim the Illegal Waqf** dissolves the waqf in roughly a fifth of the locations that have one, at a quarter of the usual resentment and with +5 legitimacy, but it is only available while you hold the Muṣādara Right and **no** charter has been granted to any estate. The charters are attractive (each gives its estate +10% satisfaction equilibrium and +0.025 monthly legitimacy) and that is the trap.
+The **Endowments** office of [the paid dīwān](paid-diwan.md#the-specialist-offices) takes a quarter off the share for all three.
+
+**Getting rid of them.** The base game's **Reduction** no longer touches waqf: land given to God cannot be resumed like a crown grant. Demolishing a waqf costs the owning estate 2.5% satisfaction (5% for a grand one) and the clergy 1% (2%). While the matching charter is in force the endowments cannot be demolished at all. The maẓālim court's **Decree: Reclaim the Illegal Waqf** dissolves the waqf in roughly a fifth of the locations that have one, at a quarter of the usual resentment and with +5 legitimacy, but it is only available while you hold the Muṣādara Right and **no** charter has been granted to any estate. The charters are attractive (each gives its estate +10% satisfaction equilibrium and +0.025 monthly legitimacy) and that is the trap.
 
 ## Qanāts
 

@@ -106,3 +106,72 @@ diwan_khass_bureaucracy_impact_modifier = {
 		category=country
 	}
 }
+
+# The dials privileges turn on the dīwān (2026-12-08). One pair for the
+# main department, whichever of the six it is, so a privilege shows one
+# line and not six; one salary per specialist office. Read by the scale
+# and price blocks tools/build_diwan_departments.py writes.
+
+diwan_department_size = {
+	color=neutral
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_department_salary = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_istifa_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_ishraf_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_arz_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_insha_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_sadarat_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}
+
+diwan_khass_salary_modifier = {
+	color=bad
+	percent=yes
+	game_data={
+		category=country
+	}
+}

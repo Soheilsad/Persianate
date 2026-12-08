@@ -1072,3 +1072,22 @@ holdings_from_three = {
 	random_owned_location = { limit = { has_building = building_type:$FROM$ is_capital = no NOT = { has_building = building_type:nayaka_holding } } holding_take_this_location = yes }
 	random_owned_location = { limit = { has_building = building_type:$FROM$ is_capital = no NOT = { has_building = building_type:nayaka_holding } } holding_take_this_location = yes }
 }
+
+# No scope needed. Vijayanagara has chosen to press the Hoysaḷa claim (author,
+# 2026-12-08): any alliance or guarantee between the two ends at once, and no
+# truce stands in the way, so the war reason can be used.
+vij_hoysala_break_ties = {
+	if = {
+		limit = { country_exists = c:VIJ country_exists = c:HSL }
+		c:VIJ = {
+			if = {
+				limit = { is_allied_with = { target = c:HSL } }
+				remove_relation = { type = relation_type:alliance first = c:VIJ second = c:HSL }
+			}
+			remove_relation = { type = relation_type:guarantee first = c:VIJ second = c:HSL }
+			remove_relation = { type = relation_type:guarantee first = c:HSL second = c:VIJ }
+			remove_truce_with = c:HSL
+		}
+		c:HSL = { remove_truce_with = c:VIJ }
+	}
+}

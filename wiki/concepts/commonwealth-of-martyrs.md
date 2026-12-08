@@ -200,7 +200,7 @@ A single line of later reforms turns the vow into a clerical state. Each require
 
 | Reform | Age | Requires | Main effects |
 |-|-|-|-|
-| **The Niyāba ʿĀmma Charter** | 2 | Chancery of the Vow privilege | Grants the chancery apparatus that the rest of the mod's administrative content keys on; cancels the −30% Dīwān power; +10% cabinet efficiency, +5% maximum control, +5% tax efficiency |
+| **The Niyāba ʿĀmma Charter** | 2 | Chancery of the Vow privilege | Grants the chancery apparatus that the rest of the mod's administrative content keys on; cancels the −30% Dīwān power; +10% cabinet efficiency; +2 bureaucracy slots and a department of its own, [**The Dīwān**](paid-diwan.md) (+5% tax efficiency and +5% maximum control when paid) |
 | **Usūlī Consolidation** | 2 | The Charter | +30% clergy power, +15% cabinet efficiency, +10% maximum control, +10% research speed, −15% Shaykhī power |
 | **Marjaʿiyya** | 3 | Usūlī Consolidation | +50% clergy power, +20% cabinet efficiency, +15% maximum control, +0.20 monthly legitimacy, +3 tolerance of the true faith, −25% Sufyānī and −10% Shaykhī power |
 | **Wilāyat-i Faqīh** | 4 | Marjaʿiyya | +75% clergy power, +25% cabinet efficiency, +25% maximum control, +0.15 monthly devotion, +5 tolerance of the true faith, −50% Sufyānī and −25% Shaykhī power, −10% manpower, −20% improve relations |

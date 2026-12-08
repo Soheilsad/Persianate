@@ -174,7 +174,10 @@ ghazi_lord_has_yasa_law = {
 
 
 ### ghazi lord without good sharia enforcement
-ghazi_lord_has_yasa_law = {
+### (was a second ghazi_lord_has_yasa_law, so the game dropped it; renamed 2026-12-08)
+### ghazi_burden.170 makes him choose within a year. Same test as the
+### scripted trigger ghazi_is_lax: keep the two in step.
+ghazi_lord_lax_hisba = {
 	potential_trigger = {
 		government_type = government_type:persianate_sultanate
 

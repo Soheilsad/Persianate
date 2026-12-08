@@ -21,6 +21,8 @@ namespace = ghazi_burden
 #                     Mardin-style ruling against yasa-holders
 #   .160–.162     frontier designation assemblies (caucasus / rum
 #                     / hindustan)
+#   .170          The Wine and the Sword: a ghazi whose taverns are
+#                     open must choose (outside the disaster too)
 #   .200          Sword of Islam (Vindicated)
 #   .201          Dervish Rising (Broken-formal — strips legacies,
 #                     strips reform, generative clause feeds the
@@ -1015,6 +1017,97 @@ ghazi_burden.203 = {
 		name = ghazi_burden.203.a
 		add_legitimacy = -15
 		add_prestige = -25
+	}
+}
+
+# ---170 THE WINE AND THE SWORD — the open bazaar called out -------
+# Not part of the disaster: it answers the modifier
+# ghazi_lord_lax_hisba (auto_modifiers/03), under ghazi_sultanate or
+# dar_al_jihad, from the yearly pulse in on_action/06_ghazi_hooks.txt
+# (author, 2026-12-08). Become the muhtasib-king, give up the claim, or
+# keep both and lose 30 legitimacy. The wine tax was real revenue, and the
+# contradiction is Hafez's Shiraz: Mubariz al-Din, invested from Cairo
+# and fighting under a fatwa, shut the taverns Abu Ishaq had left open.
+ghazi_burden.170 = {
+	type = country_event
+	title = ghazi_burden.170.title
+	desc = ghazi_burden.170.desc
+	outcome = negative
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+
+	trigger = {
+		ghazi_is_lax = yes
+	}
+
+	immediate = {
+		set_variable = ghazi_lax_called_out
+	}
+
+	# Keep the title: half measures will not do, so the throne itself
+	# becomes the censor (author). Closed to a realm that has sworn the
+	# murid bond, as the policy is (laws/008_muhtasab_laws.txt).
+	option = {
+		name = ghazi_burden.170.a
+		trigger = {
+			NOT = { has_variable = matter_sufi_synthesis }
+		}
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 2
+				OR = {
+					ai_personality = ai_personality:ai_aggressive
+					ai_personality = ai_personality:ai_expansionist
+					ai_personality = ai_personality:ai_defensive
+				}
+			}
+		}
+		add_policy = policy:muhtasib_regime
+	}
+
+	# Keep the taverns: give up the claim
+	option = {
+		name = ghazi_burden.170.b
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 4
+				OR = {
+					ai_personality = ai_personality:ai_friendly
+					ai_personality = ai_personality:ai_isolationist
+				}
+			}
+		}
+		custom_tooltip = ghazi_burden.170.b.tt
+		if = {
+			limit = { has_reform = government_reform:ghazi_sultanate }
+			remove_reform = government_reform:ghazi_sultanate
+		}
+		if = {
+			limit = { has_reform = government_reform:dar_al_jihad }
+			remove_reform = government_reform:dar_al_jihad
+		}
+	}
+
+	# Keep both, and be known for it
+	option = {
+		name = ghazi_burden.170.c
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 5
+				ai_personality = ai_personality:ai_opportunistic
+			}
+			modifier = {
+				factor = 0
+				legitimacy <= 35
+			}
+		}
+		custom_tooltip = ghazi_burden.170.c.tt
+		add_legitimacy = -30
 	}
 }
 

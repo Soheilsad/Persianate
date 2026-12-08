@@ -354,3 +354,13 @@
  ghazi_burden.500.a: "Close the taverns. Smash the wine jars. The bazaar's vice will be the first lesson."
  ghazi_burden.500.b: "Disperse the suspect shaykhs. The ghulāt circles, the unsanctioned khānaqāhs, will not be permitted."
  ghazi_burden.500.c: "Move on the other branch. Their mosques transferred, their preachers escorted out, their endowments redirected."
+
+ # ghazi_burden.170: the ghāzī whose taverns are open (the modifier
+ # ghazi_lord_lax_hisba) is made to choose.
+ ghazi_burden.170.title: "The Wine and the Sword"
+ ghazi_burden.170.desc: "It was said from the pulpit on a Friday. The preacher had just blessed us as the sword of the faith. Then he asked the congregation to follow him, and led them out of the mosque and down the great street, past the open taverns, to the office where our own clerks collect the tax on wine. There he read the ledger aloud. The last entry was the pay of our volunteers.\n\nWe have made war on other men for being bad Muslims. The men who ride for us have begun to ask who keeps the accounts at home. The jurists want an answer, and they will not be put off: we may keep the taverns, or we may keep the title."
+ ghazi_burden.170.a: "Bring me the keys to the taverns. I will seal the doors with my own hand, and God help the man who thirsts."
+ ghazi_burden.170.b: "Take the title down, then. I ruled better before I was holy."
+ ghazi_burden.170.b.tt: "We give up the claim to holy war. If nothing else answers whose name is read on Friday, our legitimacy will be unsettled."
+ ghazi_burden.170.c: "The preacher eats from that tax too. Remind him, and pour."
+ ghazi_burden.170.c.tt: "We keep both the taverns and the title. The question will not be put to us again unless we mend our ways and lapse a second time."

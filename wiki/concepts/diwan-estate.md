@@ -39,7 +39,7 @@ Clergy never join the Dīwān. The jurists and the bureaucrats are separate esta
 | Persianate Bureaucracy reform | +25% Dīwān power, +5% target satisfaction |
 | **Persian, the Tongue of the Diwan** | +5% target satisfaction while Persian is the court language |
 | Dīwān of the Realms (capital building) | +50% Dīwān power, +10% political influence gain (see [Buildings](buildings.md)) |
-| Privileges | Every Dīwān privilege adds power; see [Estate privileges](estate-privileges.md) |
+| Privileges | Most Dīwān privileges add power; see [Estate privileges](estate-privileges.md) |
 
 The counterweight is the Amirs' **Tribal Power Base**, which scales with tribesmen. A settled, urban realm leans toward the pen by its demography alone; a realm full of tribal pops leans toward the sword whatever you grant.
 
@@ -64,6 +64,12 @@ The estate's effects scale with its satisfaction and with how far its power stan
 | Others' max tax | | Burghers +10%, clergy +15%, peasants +5% | Burghers, clergy and peasants −10% each |
 
 The last two rows are the estate's character in miniature. A powerful chancery squeezes everyone else harder and shelters itself; a weak one is squeezed and cannot squeeze.
+
+## The Dīwān's pay
+
+The Dīwān staffs the realm's [departments](paid-diwan.md), and their salaries are paid into its coffers every month (the Endowments pay the clergy; the Crown Estates pay no one). Pay the departments well and you fill the treasury that muṣādara and the court's cases draw on. Pay them badly and the officials help themselves: estate enrichment rises and the Dīwān's own tax ceiling falls.
+
+The Dīwān likes its main department, the Accounts, the Muster and the Chancery. It dislikes the Inspectorate, which watches it, and the Endowments, which belong to the ʿulamāʾ.
 
 ## The pen and the sword
 
@@ -93,6 +99,8 @@ Once a year, if the Dīwān is locked out or two or more non-dīwān members sit
 |-|-|
 | "The sultan's kin sit where the sultan pleases. Open the registers or lose your hands." | −20 legitimacy, −25% Dīwān satisfaction, and **The Dīwān Spurned** for ten years: −10% tax efficiency, −10% Dīwān target satisfaction, −10% cabinet efficiency. The AI never takes this. |
 | "Clear the table. Seat the pen." | Outsiders are dismissed until the Dīwān holds a strict majority of the occupied seats; dīwān characters fill the vacancies (new ones are created if none are free) and a dīwān man becomes head of the cabinet if none presides. +10% Dīwān satisfaction, −10% crown satisfaction. |
+
+Naming a head of the cabinet costs a chancery state 25 political influence, half the usual price.
 
 The practical lesson: seat a dīwān character as head of the cabinet and keep at most one outsider beside the chancery men.
 
@@ -137,7 +145,7 @@ Once a year, in any state holding the Muṣādara Right, the endowments are reas
 - a standing drag that grows with that share: lower Dīwān max tax, lower tax efficiency and loan capacity, faster estate enrichment and a stronger clergy;
 - the **shelter**: the same share, capped at 90%, is subtracted from everything muṣādara and the Dīwān's court cases can seize.
 
-The more you confiscate, the more is endowed, and the less the next confiscation yields. The court's **Decree: Reclaim the Illegal Waqf** is the way back; the waqf charter privileges close that road. See [Buildings](buildings.md) for the endowments themselves.
+The more you confiscate, the more is endowed, and the less the next confiscation yields. Opening the [Endowments](paid-diwan.md#the-specialist-offices) office takes a quarter off the reassessed share, the drag and the shelter alike. The court's **Decree: Reclaim the Illegal Waqf** is the way back; the waqf charter privileges close that road. See [Buildings](buildings.md) for the endowments themselves.
 
 ### The Treasury Runs Dry
 
@@ -162,6 +170,7 @@ While the Dīwān holds at least 25% of estate power, three events can come up o
 ## Playing with the Dīwān
 
 - Put a dīwān man at the head of the cabinet from the first month. The difference between A Vizier of the Pen and The Chancery Locked Out is 40 points of cabinet efficiency and 20 of tax efficiency.
+- Pay the department in full, and choose the privileges that act on it with care: [The paid dīwān](paid-diwan.md) shows what each does.
 - A strong, content Dīwān pays for itself: tax efficiency, cabinet efficiency, control. Its price is that it shelters its own wealth, so the tax you gain comes from burghers, clergy and peasants.
 - Treat muṣādara as an emergency reserve. Each use shrinks the next one and leaves endowments behind that cost you every month.
 - A Dīwān-leaning realm has few amirs content to fight for it. Watch the [Amirs](amirs-estate.md) before a war, not during it.

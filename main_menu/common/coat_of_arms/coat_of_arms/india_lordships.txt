@@ -89,7 +89,7 @@ KYN = { # Kalyana
 	color1 = "red"
 	color2 = "white"
 	colored_emblem = {
-		texture = "ce_boar_passant.dds"
+		texture = "ce_boar_head.dds"
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
@@ -125,7 +125,7 @@ CTD = { # Chitradurga
 	color1 = "green"
 	color2 = "white"
 	colored_emblem = {
-		texture = "ce_bull_passant.dds"
+		texture = "ce_bull_head.dds"
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
@@ -137,7 +137,7 @@ BNV = { # Banavasi
 	color1 = "blue"
 	color2 = "white"
 	colored_emblem = {
-		texture = "ce_lion_crowned_wide.dds"
+		texture = "ce_elephant_statant.dds"
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
@@ -173,7 +173,7 @@ RHN = { # Rahon
 	color1 = "yellow"
 	color2 = "white"
 	colored_emblem = {
-		texture = "ce_bow_arrow.dds"
+		texture = "ce_bow_in_fess.dds"
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }

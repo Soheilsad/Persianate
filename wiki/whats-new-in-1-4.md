@@ -20,6 +20,13 @@ Much of this is recent and has not yet been played through. [Known issues and sy
 - **Goods**: tar is gathered at Baku, horses are no longer food and are cheaper to move, glass is no longer needed to build a town, trade range is +300 worldwide, and Herāt has a market.
 - **Persia** as a formable now requires the legitimacy wager and the Matter of Tork settled; **Iran o Toran** is a new formable.
 
+## The Persianate state, November 2026
+
+- **The dīwān draws a salary.** Every chancery state now has a department of its own, such as the Great Dīwān or Delhi's Dīwān-i Wizārat. Tax efficiency and control moved into it from the reforms, and it gives them only while it is paid. An old office under pressure rots. See [the paid dīwān](concepts/paid-diwan.md).
+- **Six specialist offices** replace the base game's bureaucracies for a Persianate Sultanate: the Accounts, the Inspectorate, the Muster, the Chancery, the Endowments and the Crown Estates.
+- **Eighteen privileges now work through the departments.** They make them larger, dearer, cheaper, more corrupt or more honest, where they used to give cabinet efficiency, tax efficiency, control or production outright. Many need an office open before you can grant them. See [estate privileges](concepts/estate-privileges.md).
+- **Reduction no longer destroys waqf**, and naming a head of the cabinet costs a chancery state 25 political influence instead of 50.
+
 ## The succession of Erānzamīn
 
 - **The Erānzamīn organisation has its own panel**: the Five Seats, the Khans in Custody, a Notables tab, and four roles for its 73 members. See [the Erānzamīn organisation](concepts/eranzamin-organisation.md).

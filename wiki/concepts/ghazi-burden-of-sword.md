@@ -127,6 +127,18 @@ The last two are the two poles of the mod's religious politics: enforcement as t
 
 The **Ḥisba Office** is a one-level building for towns and cities, open to any Muslim realm: +5% local maximum control, +5% local conversion speed, more Clergy power and some Burghers unrest.
 
+### A ghāzī of the open bazaar
+
+A realm that claims the *ghazā* (Ghāzī Sultanate or Sword of the Sharīʿa) while leaving the *ḥisba* lax is **A Ghāzī of the Open Bazaar**: −0.1 legitimacy and −0.05 prestige a month, −10% levy size and −10% manpower, on top of the policy's own effects. Within a year the event **The Wine and the Sword** makes it choose:
+
+| Choice | Result |
+|-|-|
+| Seal the taverns | The law becomes **The Muhtasib-King**. Not offered to a realm that has sworn the murīd bond |
+| Take the title down | The Ghāzī Sultanate or Sword of the Sharīʿa reform is lost, and with it the realm's answer to the legitimacy question |
+| Keep both | −30 legitimacy |
+
+A realm that keeps both is not asked again unless it mends its ways and lapses a second time.
+
 ## Signs and omens
 
 Three events fire once each as legitimacy falls: **The Preacher Cools** at 35, **The Friday Khutba Turns Colder** at 20, and **Bī-Ghazā** — "without *ghazā*" — at 10. Each lets you buy some warmth back with gold or endure it.

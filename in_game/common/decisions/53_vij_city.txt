@@ -1,7 +1,7 @@
 # A City by the River: Vijayanagara founds its capital (author, 2026-12-06).
 # Until then the court sits at Anegondi and Vijayanagar is a fort town by an
 # old shrine. Founding it costs a year's income, in peace, by a house that
-# has already become something (one pillar at its second step). The capital
+# has already become something (two pillars at their second step, or one at its third). The capital
 # moves, the town becomes a city, and the event asks what it is built round.
 vij_found_the_city = {
 	decision_category = country_specific_decisions
@@ -14,12 +14,28 @@ vij_found_the_city = {
 	allow = {
 		owns = location:vijayanagar
 		at_war = no
+		# 2026-12-08 (author's test as Delhi): the AI had founded the city by April
+		# 1339, a year after taking Kin in the Provinces. One pillar at its second
+		# step was too little. Now two pillars at their second step, or one at its
+		# third: a house that has built on more than one thing.
 		custom_tooltip = {
 			text = vij_city_pillar_tt
 			OR = {
-				pillar_at_least = { PILLAR = lineage TIER = 2 }
-				pillar_at_least = { PILLAR = temple TIER = 2 }
-				pillar_at_least = { PILLAR = service TIER = 2 }
+				AND = {
+					pillar_at_least = { PILLAR = lineage TIER = 2 }
+					pillar_at_least = { PILLAR = temple TIER = 2 }
+				}
+				AND = {
+					pillar_at_least = { PILLAR = lineage TIER = 2 }
+					pillar_at_least = { PILLAR = service TIER = 2 }
+				}
+				AND = {
+					pillar_at_least = { PILLAR = temple TIER = 2 }
+					pillar_at_least = { PILLAR = service TIER = 2 }
+				}
+				pillar_at_least = { PILLAR = lineage TIER = 3 }
+				pillar_at_least = { PILLAR = temple TIER = 3 }
+				pillar_at_least = { PILLAR = service TIER = 3 }
 			}
 		}
 		custom_tooltip = {

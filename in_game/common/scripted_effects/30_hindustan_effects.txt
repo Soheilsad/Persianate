@@ -634,9 +634,26 @@ sultanic_monthly = {
 			limit = { has_variable = sultanic_empty_months }
 			remove_variable = sultanic_empty_months
 		}
+		# The failsafe names a man only when the law itself has produced no heir for
+		# three months running (author, 2026-12-08). It used to act in the first
+		# month it saw no heir, and a man named by script reads as the sultan's own
+		# choice: "Designated Heir (Ruler's Choice)", with the +200 that goes with it.
 		if = {
 			limit = { NOT = { exists = heir } }
-			sultanic_seat_the_heir = yes
+			if = {
+				limit = { has_variable = sultanic_no_heir_months }
+				change_variable = { name = sultanic_no_heir_months add = 1 }
+			}
+			else = { set_variable = { name = sultanic_no_heir_months value = 1 } }
+			if = {
+				limit = { var:sultanic_no_heir_months >= 3 }
+				sultanic_seat_the_heir = yes
+				remove_variable = sultanic_no_heir_months
+			}
+		}
+		else_if = {
+			limit = { has_variable = sultanic_no_heir_months }
+			remove_variable = sultanic_no_heir_months
 		}
 	}
 	else_if = {

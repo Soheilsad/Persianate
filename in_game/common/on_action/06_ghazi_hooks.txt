@@ -347,3 +347,37 @@ ghazi_burden_on_location_changed_owner_win = {
 		}
 	}
 }
+
+# ============================================================
+# The Wine and the Sword (ghazi_burden.170). Modifiers do not
+# announce themselves, so the yearly pulse looks for a lax ghazi:
+# the event comes within a year of ghazi_lord_lax_hisba. Once per
+# lapse; mending the hisba or dropping the claim clears the mark.
+# ============================================================
+yearly_country_pulse = {
+	on_actions = {
+		ghazi_lax_hisba_pulse
+	}
+}
+
+ghazi_lax_hisba_pulse = {
+	trigger = {
+		OR = {
+			ghazi_is_lax = yes
+			has_variable = ghazi_lax_called_out
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				ghazi_is_lax = yes
+				NOT = { has_variable = ghazi_lax_called_out }
+			}
+			trigger_event_non_silently = ghazi_burden.170
+		}
+		else_if = {
+			limit = { ghazi_is_lax = no }
+			remove_variable = ghazi_lax_called_out
+		}
+	}
+}

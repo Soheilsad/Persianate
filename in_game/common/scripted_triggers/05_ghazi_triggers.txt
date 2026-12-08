@@ -188,3 +188,15 @@ ghazi_can_launch_internal_campaign = {
 	}
 	var:ghazi_internal_campaigns < 3
 }
+
+# Country scope. Claims the ghaza while the taverns stand open: the same
+# test as the modifier ghazi_lord_lax_hisba (auto_modifiers/03). Keep
+# the two in step. Read by ghazi_burden.170 and its yearly pulse.
+ghazi_is_lax = {
+	government_type = government_type:persianate_sultanate
+	OR = {
+		has_reform = government_reform:ghazi_sultanate
+		has_reform = government_reform:dar_al_jihad
+	}
+	has_policy = lax_hisba_enforcement
+}
