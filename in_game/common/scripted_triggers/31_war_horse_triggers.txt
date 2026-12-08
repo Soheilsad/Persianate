@@ -8,12 +8,12 @@
 has_war_horses_for_levy = {
 	OR = {
 		current_year < 1338
+		# Author, 2026-12-05: the horses have to be there, not merely a trade
+		# route on paper. At least one unit of supply in the pop's market
+		# (base's own form: "goods_supply_in_market(goods:silver)" > 0).
 		location ?= {
 			market ?= {
-				OR = {
-					is_produced_in_market = goods:war_horses
-					is_traded_in_market = goods:war_horses
-				}
+				"goods_supply_in_market(goods:war_horses)" >= 1
 			}
 		}
 	}
@@ -106,5 +106,15 @@ charger_stud_is_mature = {
 	location_building_level = {
 		building_type = building_type:war_horse_stud
 		value >= stud_graduation_level
+	}
+}
+
+# Country scope: war horses are really for sale in the capital's market,
+# at least one unit of supply. The Service steps of the Hindu states need
+# this; nothing makes the horses for them (the Horse Traders' Quarter, which
+# turned cloth into war horses, was taken out on the author's ruling).
+war_horses_in_capital_market = {
+	capital.market ?= {
+		"goods_supply_in_market(goods:war_horses)" >= 1
 	}
 }

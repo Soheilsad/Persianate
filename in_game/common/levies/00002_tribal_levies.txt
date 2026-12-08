@@ -89,7 +89,12 @@ levy_qizilbash_tribes = {
 	}
 	allow = {
 		has_war_horses_for_levy = yes	# war horses in the market (author, 2026-12-04)
-		current_age = age_3_discovery
+		# 2026-12-05 (observer run): this tier used to close when the third age ended, and
+		# the pops fell back to base's first-age noble cavalry. Author's ruling: it
+		# should not stay good for ever, but it must keep existing. From its age
+		# onward the same unit is raised, and falls behind on its own.
+		NOT = { current_age = age_1_traditions }
+		NOT = { current_age = age_2_renaissance }
 		culture = { 
 			OR = {
 				has_culture_group = culture_group:turkic_group

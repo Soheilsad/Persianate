@@ -1,0 +1,144 @@
+# Issues the Hindu lords raise in the maẓālim (author, 2026-12-05). The
+# nobles estate in a dīwān state is the off-register nobility, shown as
+# "Hindu Lords" in India. These two are open only in the dīwān council and
+# only to a country that has left chiefs in their seats (chief_seats_count,
+# mirrored monthly). Base's noble issues stay closed to this council.
+
+# Confirm what we hold. Passed: the lords are content and settle higher for
+# ten years; the crown's reach in the country shrinks a little while it lasts.
+lords_confirm_our_holdings = {
+	estate = nobles_estate
+
+	modifier_when_in_debate = {
+		nobles_estate_target_satisfaction = 0.05
+	}
+
+	allow = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 3
+		NOT = { has_country_modifier = lords_holdings_confirmed }
+	}
+
+	chance = { add = 10 }
+
+	on_debate_passed = {
+		add_country_modifier = { modifier = lords_holdings_confirmed years = 10 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+# Remit the assessment after a bad year. Passed: the treasury forgoes a
+# month of income, once; the lords are content and settle higher for five
+# years.
+lords_remit_the_assessment = {
+	estate = nobles_estate
+
+	modifier_when_in_debate = {
+		nobles_estate_target_satisfaction = 0.05
+	}
+
+	allow = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 3
+		NOT = { has_country_modifier = lords_assessment_remitted }
+	}
+
+	chance = { add = 10 }
+
+	on_debate_passed = {
+		add_gold = {
+			value = monthly_income_total
+			multiply = -1
+		}
+		add_country_modifier = { modifier = lords_assessment_remitted years = 5 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+# ---------------------------------------------------------------------
+# THE CROWN'S DECREE: Reckoning with the Chiefs (2026-12-05).
+# The author asked for "issues that remove it". Built on Reopen the Audit
+# (02_crown_estate_parliament_issues.txt, audit_unaudited_iqta): when the
+# decree passes, each Seat of a Hindu Chief has one chance in four of
+# being removed by judgment. Each removal goes through the building's
+# lawful path (lords -2%, a five-year mark on the location); the decree
+# itself costs the lords a further 10%.
+# ---------------------------------------------------------------------
+reckoning_with_the_chiefs = {
+	estate = crown_estate
+
+	modifier_when_in_debate = {
+		# The chiefs pay up while their cases are being heard.
+		tax_income_efficiency = 0.05
+	}
+
+	allow = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+
+	chance = 25
+
+	on_debate_passed = {
+		every_owned_location = {
+			limit = { has_building = building_type:subject_chief_seat }
+			random = {
+				chance = 25
+				lords_remove_this_chief_by_judgment = yes
+			}
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.10 }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = 0.05 }
+		add_legitimacy = 5
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+# THE AMĪRS' PETITION: the chiefs' land should be theirs. One chief is
+# removed by judgment and his district assigned as an iqṭāʿ (the grant
+# appears where the building's own rules allow it).
+amirs_assign_the_chiefs_lands = {
+	estate = amirs_estate
+
+	modifier_when_in_debate = {
+		amirs_estate_target_satisfaction = 0.05
+	}
+
+	allow = {
+		parliament_type = parliament_type:diwan_council
+		country_has_estate = estate_type:amirs_estate
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+
+	chance = { add = 10 }
+
+	on_debate_passed = {
+		random_owned_location = {
+			limit = { has_building = building_type:subject_chief_seat }
+			lords_remove_this_chief_by_judgment = yes
+			grants_place = { BUILDING = iqta_grant }
+		}
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = 0.05 }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.10 }
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+

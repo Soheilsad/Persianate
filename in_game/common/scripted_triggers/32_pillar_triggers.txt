@@ -58,3 +58,21 @@ is_rajput_house_by_seat = {
 	capital ?= { area = area:rajputana_area }
 	NOT = { culture = culture:bhil }
 }
+
+# Location scope: surveyed land (author, 2026-12-05: "surveyed land should
+# have 2/3rd of the penalties"). The cadastral survey and the dīwān's
+# offices raise Statecraft in a location; at 50 or more the chancery treats
+# it as on the register (the same line the dīwān buildings and iqṭāʿ grants
+# use, statecraft_present_enough_for_diwan). The crown knows what is there
+# and who holds it, so taking a grant back costs two thirds.
+grant_land_is_surveyed = {
+	institution_progress:diwan_statecraft >= 50
+}
+
+# Pop scope (pop_types/00_default.txt, nobles): a noble of a location that
+# carries a Nāyaka's Holding, in a state that has made the Muster.
+is_nayaka_noble_pop = {
+	owner ?= { has_variable = pillar_muster }
+	location ?= { has_building = building_type:nayaka_holding }
+}
+

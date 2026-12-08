@@ -13,19 +13,28 @@ REPLACE:nayankara_system = {
 	potential = {
 		has_variable = pillar_muster
 		OR = {
-			culture = culture:kannadiga
-			culture = culture:telugu
+			# by language since the split of the two cultures (2026-12-06)
+			culture.language = language:kannada_language
+			culture.language = language:telugu_language
 		}
 		OR = {
 			religion.group = religion_group:dharmic
 			religion.group = religion_group:buddhist
 		}
 	}
+	# 2026-12-07 (author: "makes no sense in terms of what it gives"). Base's
+	# set pleased the nobles, pushed towards plutocracy and made ennobling
+	# free: nothing to do with chiefs who hold land against a number of horse.
+	# Now: the horse is cheaper to keep because the holders keep it, the
+	# Nāyakas are content, the old houses are not, the holders command the
+	# forts, and power drifts out to them.
 	country_modifier = {
-		monthly_towards_plutocracy = societal_value_monthly_move
-		nobles_estate_target_satisfaction = medium_permanent_target_satisfaction
+		army_light_cavalry_maintenance_cost_modifier = -0.15
+		army_heavy_cavalry_maintenance_cost_modifier = -0.15
+		nayaka_estate_target_satisfaction = 0.1
+		nobles_estate_target_satisfaction = -0.05
 		can_assume_fort_command = yes
-		ennoble_price_cost_modifier = -1
+		monthly_towards_decentralization = societal_value_monthly_move
 	}
 	major = yes
 	years = 2

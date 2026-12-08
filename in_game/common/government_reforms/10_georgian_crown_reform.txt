@@ -1,0 +1,80 @@
+# =====================================================================
+# THE GEORGIAN CROWN — the Council of Viziers (savaziro)
+#
+# Georgia's own state, smaller than the Persianate chancery but present
+# (author, 2026-12-02: Georgia's weakness is institutional, and its
+# magnitude was too much). Base gives Georgia only the generic Eastern
+# European feudal kit, against neighbours with the chancery reform, paid
+# departments, amīr cavalry at 0.3 and tümens.
+#
+# - The savaziro: from David IV the crown ruled through a council of
+#   vaziri on the Seljuk model, led by the chancellor-bishop of
+#   Chqondidi, with the commander-in-chief (amirspasalari), treasurer and
+#   major-domo. About half the chancery reform.
+# - A militarised realm: the aznauri noble horse (noble levy 0.1 → 0.25),
+#   the free highland communities of the Dzeglis Deba, who owe service
+#   and hold the passes (tribal levy 0.02 → 0.1, the mod's Zagros hill
+#   tribe rate), and the monaspa royal guard (heavy cavalry, discipline).
+# - Its own terrain: hills, mountains and plateau of the Caucasus held
+#   by the crown defend better and starve invaders (base magnitudes from
+#   the mountain fortress buildings: +25% defensive, +1 hostile attrition).
+#
+# Granted to Georgia at start (on_action/50_georgian_crown_start.txt);
+# open to any Orthodox Georgian monarchy.
+# =====================================================================
+
+georgian_crown_reform = {
+	government = monarchy
+	unique = yes
+
+	potential = {
+		religion = religion:orthodox
+		OR = {
+			culture = culture:georgian_culture
+			culture = { merged_culture_group_contains_culture = culture:georgian_culture }
+		}
+	}
+
+	country_modifier = {
+		# The council of viziers
+		country_cabinet_efficiency = 0.05
+		tax_income_efficiency = 0.05
+		monthly_towards_centralization = societal_value_tiny_monthly_move
+		# The banners: aznauri horse and the highland communities
+		nobles_estate_levy_size = 1.5
+		tribes_estate_levy_size = 4
+		# The monaspa
+		army_heavy_cavalry_power = 0.10
+		discipline = 0.05
+	}
+
+	location_modifier = {
+		potential_trigger = {
+			custom_tooltip = {
+				text = georgian_crown_highlands_tt
+				region = region:caucasus_region
+				OR = {
+					topography = mountains
+					topography = hills
+					topography = plateau
+				}
+			}
+		}
+		local_defensive = 0.25
+		local_hostile_attrition = 1
+	}
+
+	ai_will_do = {
+		value = 50
+		if = {
+			limit = { ai_personality = ai_personality:ai_aggressive }
+			add = 25
+		}
+		if = {
+			limit = { ai_personality = ai_personality:ai_cautious }
+			add = 50
+		}
+	}
+
+	years = 5
+}

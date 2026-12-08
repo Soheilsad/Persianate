@@ -69,18 +69,53 @@ governor_is_far_from_court = {
 	NOT = { any_neighbor_country = { this = prev.overlord } }
 }
 
-# In the scope of a governorate. The court cannot easily answer: it is at
-# war, or (for the seat of Hindustan) its authority is under 30.
+# In the scope of a governorate. The court cannot answer him.
+# History of this rule: it was once true whenever the court was at war at
+# all, and every governor left in the court's first war (observer run,
+# 2026-12-05). The author's ruling: it is about the STATE of the war and of
+# the court's arms, not the fact of a war. The court cannot answer when
+#   - its authority is under 30, or
+#   - it is at war and the war is going badly (war exhaustion over a
+#     quarter of its limit), or
+#   - it has too little military power to overawe him: his own strength is
+#     at least half the court's.
 governor_court_is_busy = {
 	exists = overlord
 	OR = {
-		overlord = { at_war = yes }
 		AND = {
 			exists = international_organization:hindustan
 			overlord = { is_leader_of_international_organization = international_organization:hindustan }
 			international_organization:hindustan = {
 				has_variable = hindustan_authority
 				var:hindustan_authority < 30
+			}
+		}
+		overlord = {
+			at_war = yes
+			war_exhaustion_percentage > 0.25
+		}
+		# 2026-12-07 (author): "at least half the court" made no sense by itself,
+		# since the court can bring its whole strength to bear. He dares when he
+		# is the stronger outright, or when he has half the court's strength AND
+		# the court is in a war it is losing.
+		military_strength > overlord.military_strength
+		AND = {
+			military_strength >= {
+				value = overlord.military_strength
+				multiply = 0.5
+			}
+			# "Not winning" (author, 2026-12-07): zero would count a war in which
+			# nothing has happened yet. Clearly losing (under -25), or a war more
+			# than three years old in which the court is behind at all.
+			overlord = {
+				at_war = yes
+				OR = {
+					lowest_war_score < -25
+					AND = {
+						lowest_war_score < 0
+						any_current_war = { war_length_in_years > 3 }
+					}
+				}
 			}
 		}
 	}
@@ -93,3 +128,21 @@ hindustan_has_reform = {
 	is_member_of_international_organization = international_organization:hindustan
 	international_organization:hindustan = { international_organization_has_policy = policy:$REFORM$_established }
 }
+
+# Country scope: may found Hindustan again (hindustan.31). No such
+# organisation exists; a Muslim ruler seated in South Asia, nobody's
+# subject, of the rank of a kingdom or more, who owns Delhi and has at
+# least one governor.
+can_found_hindustan_again = {
+	NOT = { exists = international_organization:hindustan }
+	religion.group = religion_group:muslim
+	capital ?= { sub_continent = sub_continent:south_asia }
+	is_subject = no
+	owns = location:delhi
+	OR = {
+		country_rank = country_rank:rank_kingdom
+		country_rank = country_rank:rank_empire
+	}
+	any_subject = { is_subject_type = governorate }
+}
+

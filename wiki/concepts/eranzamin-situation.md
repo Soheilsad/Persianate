@@ -100,11 +100,13 @@ Some realms have only one door:
 
 | Realm | Their answer | Effects |
 |-|-|-|
-| Chobanids (CHB) | Sati Beg is kept as their khan | +5 legitimacy; they already hold the Chinggisid Regency; **Consolidating Opportunistic Acquisition** for 20 years (Tribes levy size −50%, Amirs levy size −25%, fading) |
+| Chobanids (CHB) | Sati Beg is kept as their khan | +5 legitimacy; they already hold the Chinggisid Regency |
 | Jalayirids (JAL) | Muḥammad Khan is kept as their khan | +5 legitimacy; they already hold the Chinggisid Regency |
 | Gurgan (GRG), Hüleguids (HLG) | *I am the Khan by right of blood* | +15 legitimacy. A Borjigin needs no fiction |
 | Sarbadars and any [Commonwealth of Martyrs](commonwealth-of-martyrs.md) | the gallows' answer: coin in the Hidden Imam's name | +10 devotion; both wings of the dyarchy approve |
 | *Ṭarīqa* orders | *We claim no throne* | +5 legitimacy |
+
+**The Chobanids pay for their throne, whichever road they choose.** The day after the choice, *The Opportunist's Throne* tells how Hasan-i Kūchak took Tabrēz in the confusion after Abū Saʿīd's death, by rallying his grandfather Chupan's old followers. It gives **Newly Seized Land** for 20 years, fading: tribal levies −50%, amīr levies −25%. The tümens that rode for Chupan ride for him; the rest of the ulus comes late.
 
 The AI weighs the options by strength and composition: the regency is not for the weak (the AI never takes it below a middling army), realms with many Turkic or Mongol subjects lean to the regency and away from the *farr*, a strong Dīwān pulls toward the *farr*, non-Muslim or heterodox neighbours pull toward the *ghazā*, and the weakest realms overwhelmingly defer.
 

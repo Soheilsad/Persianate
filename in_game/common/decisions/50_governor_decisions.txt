@@ -29,11 +29,17 @@ governor_read_khutba = {
 		}
 		custom_tooltip = {
 			text = governor_khutba_opening_tt
+			# Distance from the court is no longer an opening by itself: it is
+			# true of most provinces for ever, so it gated nothing.
 			OR = {
 				has_variable = governor_defiant
-				governor_is_far_from_court = yes
 				governor_court_is_busy = yes
 			}
+		}
+		# A loyal governor does not do this.
+		custom_tooltip = {
+			text = governor_khutba_disloyal_tt
+			subject_loyalty < 50
 		}
 		custom_tooltip = {
 			text = governor_khutba_one_coin_tt

@@ -11,7 +11,28 @@ pillar_step_lineage_2_allowed = {
 		var:tenure_share_old >= 0.4
 	}
 	legitimacy >= 50
-
+	# Earned (2026-12-06): princes can only be given provinces if there is a
+	# house to give them to. A married ruler with an heir.
+	custom_tooltip = {
+		text = pillar_lineage_2_house_tt
+		ruler ?= { is_married = yes }
+		has_heir = yes
+	}
+	# A little effort (author, 2026-12-07): the houses kept content for a year
+	# running, and half a year's income to set the princes up.
+	custom_tooltip = {
+		text = pillar_lineage_2_content_tt
+		has_variable = pillar_houses_months
+		var:pillar_houses_months >= 12
+	}
+	custom_tooltip = {
+		text = pillar_lineage_2_gold_tt
+		# no root here: the panel calls this from inside scope:actor
+		gold >= {
+			value = monthly_income_trade_and_tax
+			multiply = 6
+		}
+	}
 }
 
 pillar_step_lineage_3_allowed = {
@@ -21,7 +42,26 @@ pillar_step_lineage_3_allowed = {
 		var:tenure_share_old >= 0.4
 	}
 	stability >= 50
-
+	# Earned: another house is actually bound to ours, as a client or by marriage.
+	custom_tooltip = {
+		text = pillar_lineage_3_bound_tt
+		OR = {
+			num_subjects >= 1
+			any_country = { has_royal_marriage_with = root }
+		}
+	}
+	# Vijayanagara: the old kingdom's houses first.
+	trigger_if = {
+		limit = { tag = VIJ }
+		custom_tooltip = {
+			text = pillar_lineage_3_hoysala_tt
+			OR = {
+				has_variable = vij_m_inherited
+				NOT = { country_exists = c:HSL }
+				c:HSL ?= { is_subject_of = c:VIJ }
+			}
+		}
+	}
 }
 
 pillar_step_temple_1_allowed = {
@@ -40,7 +80,12 @@ pillar_step_temple_2_allowed = {
 		var:tenure_share_temple >= 0.2
 	}
 	legitimacy >= 60
-
+	# Earned: two endowments of our own making, not only the ones we found.
+	custom_tooltip = {
+		text = pillar_temple_2_granted_tt
+		has_variable = temples_granted
+		var:temples_granted >= 2
+	}
 }
 
 pillar_step_temple_3_allowed = {
@@ -50,33 +95,76 @@ pillar_step_temple_3_allowed = {
 		var:tenure_share_temple >= 0.33
 	}
 	stability >= 50
-
+	# Earned: one great temple, built up to its second level.
+	custom_tooltip = {
+		text = pillar_temple_3_great_tt
+		any_owned_location = { "location_building_level(building_type:temple_lands)" >= 2 }
+	}
 }
 
 pillar_step_service_1_allowed = {
 	custom_tooltip = {
 		text = pillar_service_1_coast_tt
-		any_owned_location = { is_coastal = yes }
+		pillar_has_a_port = yes
 	}
-
+	# Earned: the horses have actually kept coming, a year without a break.
+	custom_tooltip = {
+		text = pillar_service_1_horses_tt
+		has_variable = pillar_port_months
+		var:pillar_port_months >= 12
+	}
+}
+# Country scope: a port of our own or of a subject.
+pillar_has_a_port = {
+	OR = {
+		any_owned_location = { is_coastal = yes }
+		any_subject = { any_owned_location = { is_coastal = yes } }
+	}
 }
 
 pillar_step_service_2_allowed = {
 	custom_tooltip = {
 		text = pillar_service_2_horses_tt
-		capital ?= { market ?= { OR = { is_produced_in_market = goods:war_horses is_traded_in_market = goods:war_horses } } }
+		war_horses_in_capital_market = yes
 	}
-
+	# Earned, not taken (author, 2026-12-06): at least three standing cavalry
+	# regiments kept for two years running with no loan outstanding. Counted
+	# monthly in pillar_monthly (scripted_effects/34_pillar_effects.txt).
+	custom_tooltip = {
+		text = pillar_service_2_kept_tt
+		has_variable = pillar_horse_months
+		var:pillar_horse_months >= 24
+	}
 }
-
+# Country scope, this month: the horsemen are in pay and the treasury is clean.
+pillar_horsemen_kept_now = {
+	num_loans < 1
+	any_country_sub_unit = {
+		count > 2
+		is_levy = no
+		OR = {
+			sub_unit_category = sub_unit_category:army_heavy_cavalry
+			sub_unit_category = sub_unit_category:army_light_cavalry
+		}
+	}
+}
 pillar_step_service_3_allowed = {
 	custom_tooltip = {
 		text = pillar_service_3_horses_tt
-		capital ?= { market ?= { OR = { is_produced_in_market = goods:war_horses is_traded_in_market = goods:war_horses } } }
+		war_horses_in_capital_market = yes
 	}
-
+	# Earned (author, 2026-12-06): the land must already be given out. Nāyaka's
+	# Holdings on a tenth of our locations, which Horsemen in Pay now allows.
+	custom_tooltip = {
+		text = pillar_service_3_share_tt
+		has_variable = tenure_share_amaram
+		var:tenure_share_amaram >= 0.1
+	}
 }
 
+# 2026-12-07 (author): a single answer needs its own pillar at three and
+# AHEAD of the other two (they may stand at two). It used to need the others
+# at one or below, which the first Lineage step closed for good.
 vij_answer_karnata_allowed = {
 	custom_tooltip = {
 		text = pillar_need_lineage_3_tt
@@ -84,11 +172,11 @@ vij_answer_karnata_allowed = {
 	}
 	custom_tooltip = {
 		text = pillar_low_temple_tt
-		pillar_at_most = { PILLAR = temple TIER = 1 }
+		pillar_at_most = { PILLAR = temple TIER = 2 }
 	}
 	custom_tooltip = {
 		text = pillar_low_service_tt
-		pillar_at_most = { PILLAR = service TIER = 1 }
+		pillar_at_most = { PILLAR = service TIER = 2 }
 	}
 
 }
@@ -100,32 +188,40 @@ vij_answer_temple_allowed = {
 	}
 	custom_tooltip = {
 		text = pillar_low_lineage_tt
-		pillar_at_most = { PILLAR = lineage TIER = 1 }
+		pillar_at_most = { PILLAR = lineage TIER = 2 }
 	}
 	custom_tooltip = {
 		text = pillar_low_service_tt
-		pillar_at_most = { PILLAR = service TIER = 1 }
+		pillar_at_most = { PILLAR = service TIER = 2 }
 	}
 
 }
 
 vij_answer_sultan_allowed = {
 	custom_tooltip = {
+		text = vij_need_sultan_beaten_tt
+		has_variable = took_land_from_a_sultan
+	}
+	custom_tooltip = {
 		text = pillar_need_service_3_tt
 		pillar_at_least = { PILLAR = service TIER = 3 }
 	}
 	custom_tooltip = {
 		text = pillar_low_lineage_tt
-		pillar_at_most = { PILLAR = lineage TIER = 1 }
+		pillar_at_most = { PILLAR = lineage TIER = 2 }
 	}
 	custom_tooltip = {
 		text = pillar_low_temple_tt
-		pillar_at_most = { PILLAR = temple TIER = 1 }
+		pillar_at_most = { PILLAR = temple TIER = 2 }
 	}
 
 }
 
 vij_answer_empire_allowed = {
+	custom_tooltip = {
+		text = vij_need_city_tt
+		has_variable = vij_city_founded
+	}
 	custom_tooltip = {
 		text = pillar_need_lineage_2_tt
 		pillar_at_least = { PILLAR = lineage TIER = 2 }
@@ -141,3 +237,45 @@ vij_answer_empire_allowed = {
 
 }
 
+
+# Location scope: a place the first holdings can be found in.
+holding_seed_candidate = {
+	is_capital = no
+	location_rank = location_rank:rural_settlement
+	sub_continent = sub_continent:south_asia
+	NOR = {
+		has_building = building_type:nayaka_holding
+		has_building = building_type:subject_chief_seat
+		has_building = building_type:protected_temple
+	}
+}
+
+# The king's styles (vij_moments.5), each earned by a deed (author, 2026-12-06).
+vij_style_sultan_earned = {
+	pillar_at_least = { PILLAR = service TIER = 1 }
+	has_variable = took_land_from_a_sultan
+}
+vij_style_seas_earned = {
+	pillar_at_least = { PILLAR = lineage TIER = 2 }
+	vij_holds_west_coast = yes
+	vij_holds_east_coast = yes
+}
+vij_style_god_earned = {
+	pillar_at_least = { PILLAR = temple TIER = 2 }
+	OR = {
+		pillar_at_least = { PILLAR = temple TIER = 3 }
+		location:vijayanagar = { has_location_modifier = vij_city_of_the_god }
+	}
+}
+vij_holds_west_coast = {
+	OR = {
+		any_owned_location = { is_coastal = yes OR = { area = area:konkan_area area = area:malabar_area } }
+		any_subject = { any_owned_location = { is_coastal = yes OR = { area = area:konkan_area area = area:malabar_area } } }
+	}
+}
+vij_holds_east_coast = {
+	OR = {
+		any_owned_location = { is_coastal = yes OR = { area = area:andhra_area area = area:tamil_land_area area = area:orissa_area } }
+		any_subject = { any_owned_location = { is_coastal = yes OR = { area = area:andhra_area area = area:tamil_land_area area = area:orissa_area } } }
+	}
+}

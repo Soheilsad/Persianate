@@ -13,6 +13,7 @@ vij_moments_pulse = {
 		has_variable = pillar_lineage
 	}
 	effect = {
+		vij_hoysala_succession_check = yes
 		# The inheritance completed: a Hoysaḷa kingdom that is our client and
 		# whose line has ended passes to us whole, houses and all.
 		if = {
@@ -41,22 +42,8 @@ vij_moments_pulse = {
 			set_variable = vij_m_partnership
 			trigger_event_non_silently = vij_moments.1
 		}
-		# 2. The Hoysaḷa inheritance: Ballāḷa III is no longer on his throne.
-		else_if = {
-			limit = {
-				NOT = { has_variable = vij_m_inheritance }
-				country_exists = c:HSL
-				c:HSL = { is_subject = no }
-				NOT = {
-					character:hsl_veera_ballala_iii_hoysala ?= {
-						is_alive = yes
-						is_ruler = yes
-					}
-				}
-			}
-			set_variable = vij_m_inheritance
-			trigger_event_non_silently = vij_moments.2
-		}
+		# 2. The Hoysaḷa inheritance is no longer in this chain: it is judged at
+		# each Hoysaḷa succession (vij_hoysala_succession_check, below).
 		# 3. The gathering: Sringeri is ours or a client's, some years in.
 		else_if = {
 			limit = {
@@ -82,6 +69,8 @@ vij_moments_pulse = {
 				capital ?= { this = location:vijayanagar }
 			}
 			set_variable = vij_m_city
+			# only reached if the court never moved to Anegondi at the start
+			set_variable = vij_city_founded
 			trigger_event_non_silently = vij_moments.4
 		}
 		# 5. The title: any style earned and not yet taken.
@@ -90,15 +79,15 @@ vij_moments_pulse = {
 				NOT = { has_variable = vij_m_title_wait }
 				OR = {
 					AND = {
-						pillar_at_least = { PILLAR = service TIER = 1 }
+						vij_style_sultan_earned = yes
 						NOT = { has_variable = vij_title_a }
 					}
 					AND = {
-						pillar_at_least = { PILLAR = lineage TIER = 2 }
+						vij_style_seas_earned = yes
 						NOT = { has_variable = vij_title_b }
 					}
 					AND = {
-						pillar_at_least = { PILLAR = temple TIER = 2 }
+						vij_style_god_earned = yes
 						NOT = { has_variable = vij_title_c }
 					}
 				}
@@ -106,23 +95,8 @@ vij_moments_pulse = {
 			set_variable = { name = vij_m_title_wait years = 5 }
 			trigger_event_non_silently = vij_moments.5
 		}
-		# 6. The horse road: a port of our own, or Honāvar to bring under us.
-		else_if = {
-			limit = {
-				NOT = { has_variable = vij_m_horse_road }
-				pillar_is = { PILLAR = service TIER = 0 }
-				current_year >= 1340
-				OR = {
-					any_owned_location = { is_coastal = yes }
-					AND = {
-						country_exists = c:HNV
-						c:HNV = { is_subject = no }
-					}
-				}
-			}
-			set_variable = vij_m_horse_road
-			trigger_event_non_silently = vij_moments.6
-		}
+		# 6. (The Horse Road moment is gone, author 2026-12-06: it handed over
+		# Horses by Sea for owning a port. The step is earned on the panel now.)
 		# 8. The general's throne: after the Muster, the Nāyakas stronger than
 		# the old houses, a ruler of little standing. About one chance in thirty
 		# each month while that lasts.

@@ -1268,6 +1268,9 @@ flavor_vij.22 = {
 	# and choosing it TAKES the step (the panel button does the same without
 	# the event; the unit is unlocked either way, in the step's own effect).
 	trigger = {
+		# only while the step is still to be taken (2026-12-07: it fired after the
+		# panel button too, and charged the temples a second time)
+		pillar_is = { PILLAR = service TIER = 1 }
 		pillar_step_service_2_allowed = yes
 		religion = religion:hindu
 	}

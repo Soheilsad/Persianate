@@ -5,6 +5,12 @@
 # tie has ended leaves by the organisation's auto_leave_trigger.
 hindustan_monthly = {
 	save_temporary_scope_as = hind_io
+	# Five years' grace for a seat that loses Delhi (the organisation's
+	# auto_disband_trigger reads this).
+	if = {
+		limit = { leader_country ?= { owns = location:delhi } }
+		set_variable = { name = hindustan_seat_grace years = 5 }
+	}
 	if = {
 		limit = { exists = leader_country }
 		leader_country = {
@@ -61,6 +67,10 @@ hindustan_monthly = {
 	set_variable = { name = hindustan_reform_count value = local_var:hind_reforms }
 	set_local_variable = { name = hind_loyal value = 0 }
 	set_local_variable = { name = hind_g value = 0 }
+	# Governors seated outside the area of the sultan's own capital: the
+	# authority's standing gain comes from them and from nothing else.
+	set_local_variable = { name = hind_far value = 0 }
+	leader_country ?= { save_scope_as = hind_seat }
 	set_local_variable = { name = hind_r value = 0 }
 	set_local_variable = { name = hind_s value = 0 }
 	set_local_variable = { name = hind_x value = 0 }
@@ -128,6 +138,13 @@ hindustan_monthly = {
 			change_local_variable = { name = hind_g add = 1 }
 			if = {
 				limit = {
+					exists = scope:hind_seat
+					capital ?= { NOT = { area = scope:hind_seat.capital.area } }
+				}
+				change_local_variable = { name = hind_far add = 1 }
+			}
+			if = {
+				limit = {
 					has_variable = governor_roots
 					var:governor_roots >= 60
 				}
@@ -138,7 +155,7 @@ hindustan_monthly = {
 			change_local_variable = { name = hind_s add = 1 }
 		}
 	}
-	# The Sultan's Authority: +0.10 a month; plus or minus up to 0.20 for
+	# The Sultan's Authority: +0.0125 a month per governor outside the capital's area; plus or minus up to 0.20 for
 	# the seat's legitimacy ((legitimacy - 50) / 250); -0.05 for each
 	# governor who would refuse a recall; -0.10 while governorships are
 	# hereditary. The month's change is kept for the panel.
@@ -146,7 +163,11 @@ hindustan_monthly = {
 		limit = { NOT = { has_variable = hindustan_authority } }
 		set_variable = { name = hindustan_authority value = 40 }
 	}
-	set_local_variable = { name = hind_auth value = 0.10 }
+	# No flat gain (author, 2026-12-06). The old +0.10 a month is divided
+	# among the eight governorates of 1337: +0.0125 for each governor seated
+	# outside the area of the sultan's capital. A court with eight such
+	# governors gains what it always did; a court with none gains nothing.
+	set_local_variable = { name = hind_auth value = { value = local_var:hind_far multiply = 0.0125 } }
 	if = {
 		limit = { exists = leader_country }
 		change_local_variable = {
@@ -180,7 +201,7 @@ hindustan_monthly = {
 		}
 	}
 	# The month's terms one by one, for the panel's tooltip.
-	set_variable = { name = hindustan_authority_base value = 0.10 }
+	set_variable = { name = hindustan_authority_base value = { value = local_var:hind_far multiply = 0.0125 } }
 	set_variable = { name = hindustan_auth_legit value = 0 }
 	if = {
 		limit = { exists = leader_country }
@@ -212,6 +233,19 @@ hindustan_monthly = {
 				divide = local_var:hind_g
 				multiply = 100
 			}
+		}
+	}
+	# A court with no governor left commands nobody (observer run: authority
+	# climbed to 100 over seventy years with a governor count of zero). With
+	# none, authority sinks by a quarter-point a month to 30 and stays there.
+	if = {
+		limit = { local_var:hind_g < 1 }
+		if = {
+			limit = { var:hindustan_authority > 30 }
+			set_local_variable = { name = hind_auth value = -0.25 }
+		}
+		else = {
+			set_local_variable = { name = hind_auth value = 0 }
 		}
 	}
 	set_variable = { name = hindustan_authority_monthly value = local_var:hind_auth }
@@ -680,3 +714,37 @@ sultanic_monthly = {
 		}
 	}
 }
+
+# HINDUSTAN FOUNDED AGAIN (author, 2026-12-05). Country scope: the ruler who
+# takes the option in hindustan.31. Base's own form for founding an
+# organisation by script (the Red Turbans, the Ikkō sect): create it, add
+# the founder, make him leader, set its policies. The laws are the ones the
+# game starts with, no reform taken; authority starts at 25, lower than
+# Delhi's 40 in 1337, because this is a court beginning again. The
+# governors and client kings are enrolled by hindustan_monthly.
+hindustan_found_again = {
+	save_scope_as = hindustan_refounder
+	set_variable = hindustan_admitted
+	create_international_organization = {
+		type = international_organization_type:hindustan
+		save_scope_as = hindustan_refounded
+	}
+	scope:hindustan_refounded = {
+		add_country_to_international_organization = scope:hindustan_refounder
+		set_leader_country = scope:hindustan_refounder
+		add_policy_to_international_organization = policy:governors_appointed
+		add_policy_to_international_organization = policy:princes_in_the_provinces
+		add_policy_to_international_organization = policy:court_share_customary
+		add_policy_to_international_organization = policy:samantas_tribute_only
+		add_policy_to_international_organization = policy:newswriters_not_yet
+		add_policy_to_international_organization = policy:muster_roll_not_yet
+		add_policy_to_international_organization = policy:provincial_diwans_not_yet
+		add_policy_to_international_organization = policy:fixed_terms_not_yet
+		add_policy_to_international_organization = policy:treasury_salaries_not_yet
+		add_policy_to_international_organization = policy:one_coin_not_yet
+		set_variable = { name = hindustan_authority value = 25 }
+		set_variable = { name = hindustan_seat_grace years = 5 }
+		hindustan_monthly = yes
+	}
+}
+

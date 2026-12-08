@@ -16,18 +16,19 @@ ulus_authority_floor = 10
 ulus_authority_triumphant = 45
 
 # ---- the month (added to authority; all while no regency stands) ----
-ulus_authority_month_adult = 0.03          # a grown khan on the felt
-ulus_authority_month_quriltai = 0.05       # the first decree stands
+ulus_authority_month_adult = 0             # was 0.03: no flat gain (author, 2026-12-06; observer run: 70 by 1355)
+ulus_authority_month_quriltai = 0.02       # was 0.05
 ulus_authority_month_per_pledged = 0.02    # each lord pledged to the seat
 ulus_authority_month_crown = 0.04          # his crown outweighs his own begs
+ulus_authority_month_per_weak_house = 0.01  # each house under half the khan's own weight (author, 2026-12-06)
 ulus_authority_month_per_defiant = -0.10   # each house in open defiance
 ulus_authority_month_child = -0.05         # a child or a regent on the felt
 
 # ---- deeds ----
-ulus_authority_war_won = 8
+ulus_authority_war_won = 5				# was 8
 ulus_authority_war_lost = -10
-ulus_authority_great_battle = 1
-ulus_authority_decree_obeyed_by_all = 3
+ulus_authority_great_battle = 0.5		# was 1
+ulus_authority_decree_obeyed_by_all = 0	# was 3: a decree now costs authority, it does not pay it
 ulus_authority_decree_failed = -15
 ulus_authority_house_broken = 10
 ulus_authority_house_won_over = 2

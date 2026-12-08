@@ -17,8 +17,15 @@ diwan_council = {
 		peasants_estate_can_participate_in_parliament = yes
 		tribes_estate_can_participate_in_parliament = yes
 		# Nobles participate by default. that is not correct. they DO NOT exist.
-		nobles_estate_can_participate_in_parliament = no
-		nobles_estate_blocked_from_parliament = yes
+		# 2026-12-05 (author): the Hindu Lords sit in the maẓālim of a country
+		# that has left chiefs in their seats, and nowhere else. The bar that
+		# stood here (can_participate = no, blocked_from_parliament = yes) now
+		# lives in auto_modifiers/zz_hereditary_lords_shut_out.txt, which applies
+		# it to every dīwān council WITHOUT a Seat of a Hindu Chief, so Iran and
+		# Anatolia are as they were. Their weight is their estate's power and
+		# nothing else. Their cases are in parliament_agendas/
+		# 12_hindu_lords_agendas.txt, their petitions and the decree against
+		# them in parliament_issues/12_hindu_lords_issues.txt.
 		# Agenda Impact is higher against elites.
 		amirs_estate_agenda_impact = 0.25
 		clergy_estate_agenda_impact = 0.25

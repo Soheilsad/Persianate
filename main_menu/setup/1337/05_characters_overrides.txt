@@ -590,6 +590,9 @@ character_db = {
 		father = vij_bhavana_sangama
 		mother = vij_maravve_nayakiti
 		dynasty = sangama_dynasty
+		adm = 50
+		dip = 45
+		mil = 55
 		tag = VIJ
 	}
 	vij_marappa_sangama_pw = {
@@ -601,6 +604,9 @@ character_db = {
 		father = vij_bhavana_sangama
 		mother = vij_maravve_nayakiti
 		dynasty = sangama_dynasty
+		adm = 55
+		dip = 50
+		mil = 50
 		tag = VIJ
 	}
 	vij_muddappa_sangama_pw = {
@@ -612,7 +618,29 @@ character_db = {
 		father = vij_bhavana_sangama
 		mother = vij_maravve_nayakiti
 		dynasty = sangama_dynasty
+		adm = 45
+		dip = 45
+		mil = 45
 		tag = VIJ
+	}
+
+	# Ballāḷa III's son (author, 2026-12-06). Base gives the king no child, and he
+	# starts at 87: he died within months in both observer games and the empty
+	# throne went to Vijayanagara in March 1338. Virūpākṣa Ballāḷa was crowned
+	# beside his father in 1340 and reigned as Ballāḷa IV from 1343 to about
+	# 1346. His birth year is not recorded; 1300 is an estimate.
+	hsl_virupaksha_ballala_iv_pw = {
+		first_name = { name = name_virupaksha_pw.name_ballala }
+		culture = kannadiga
+		religion = hindu
+		birth = dvarasamudra
+		birth_date = 1300.1.1
+		father = hsl_veera_ballala_iii_hoysala
+		dynasty = hoysala_dynasty
+		adm = 35
+		dip = 35
+		mil = 40
+		tag = HSL
 	}
 
 	dlh_mubarak_khan_pw = {

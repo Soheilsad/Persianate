@@ -65,29 +65,6 @@ cb_ghozva = {
 }
 
 
-
-cb_eranzamin_succession = {
-
-	create_visible = {
-		is_member_of_international_organization = international_organization:eranzamin
-		scope:target = {
-			is_member_of_international_organization = international_organization:eranzamin
-		}
-	}
-
-	declare_enabled = {
-		is_member_of_international_organization = international_organization:eranzamin
-		scope:target = {
-			is_member_of_international_organization = international_organization:eranzamin
-		}
-	}
-
-	speed = 20
-
-	war_goal_type = eranzamin_succession_wargoal
-}
-
-
 cb_unite_iran = {
 	create_visible = {
 		OR = {
@@ -119,4 +96,33 @@ cb_unite_iran = {
 	speed = 20
 
 	war_goal_type = eranzamin_succession_wargoal
+}
+
+
+# ---Reclaiming a realm that renounced the Ilkhan (author, 2026-12-04) ---
+# Design: scripted_triggers/18_eranzamin_secession_triggers.txt. A
+# non-Muslim member that left when there was no one clear khan may be
+# brought back as a vassal by whoever holds a khan in custody or has
+# vindicated the Farr-i Īzadī. Cheap to subjugate, dear to conquer: the
+# claim is to allegiance, not to land. Made a vassal, it rejoins.
+cb_eranzamin_reclaim_seceded = {
+	create_visible = {
+		eranzamin_may_reclaim = yes
+		scope:target = {
+			has_variable = eranzamin_seceded
+			is_subject = no
+		}
+	}
+
+	declare_enabled = {
+		eranzamin_may_reclaim = yes
+		scope:target = {
+			has_variable = eranzamin_seceded
+			is_subject = no
+		}
+	}
+
+	speed = 20
+
+	war_goal_type = eranzamin_reclaim_wargoal
 }

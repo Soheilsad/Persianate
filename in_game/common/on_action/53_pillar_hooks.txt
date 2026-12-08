@@ -42,7 +42,38 @@ pillar_game_start = {
 		# king, five brothers, and no answer yet.
 		c:VIJ ?= {
 			set_country_rank = country_rank:rank_duchy
+			# No city yet (author, 2026-12-06: "Vijayanagar the city already
+			# exists"). Harihara's seat in 1337 was Anegondi, across the river;
+			# the city was built opposite it over the following decades. The
+			# court starts at Anegondi and Vijayanagar as a fort town; the
+			# decision A City by the River founds it (decisions/53_vij_city.txt).
+			if = {
+				limit = { owns = location:anegandi owns = location:vijayanagar }
+				set_capital = location:anegandi
+				# (Vijayanagar's rank is set in 07_cities_and_buildings_overrides.txt: demoting it
+				# here left it a town with a city's buildings, far too rich; author, 2026-12-07.)
+				# the camp of the frontier wardens (building_types/0019_hindu_grants.txt)
+				location:anegandi = { grants_place = { BUILDING = sangama_camp } }
+			}
 			change_heir_selection = heir_selection:tribal_oldest_male
+			# The two elder brothers are base characters with no abilities set, so they
+			# rolled anew each game. Fixed here (author, 2026-12-06); the three the mod
+			# adds carry theirs in 05_characters_overrides.txt. A base character entry
+			# cannot be overridden, so the roll is corrected to the figure.
+			hidden_effect = {
+			character:vij_harihara_sangama ?= {
+				save_scope_as = fixed_brother
+				add_adm = { value = { add = 65 subtract = scope:fixed_brother.adm } }
+				add_dip = { value = { add = 60 subtract = scope:fixed_brother.dip } }
+				add_mil = { value = { add = 60 subtract = scope:fixed_brother.mil } }
+			}
+			character:vij_bukka_raya_sangama ?= {
+				save_scope_as = fixed_brother
+				add_adm = { value = { add = 60 subtract = scope:fixed_brother.adm } }
+				add_dip = { value = { add = 55 subtract = scope:fixed_brother.dip } }
+				add_mil = { value = { add = 80 subtract = scope:fixed_brother.mil } }
+			}
+			}
 			# Day one: the event that lays out where the kingdom stands. Its
 			# option opens the question (vij_question_open), and the disaster
 			# starts from that at the first monthly check: the game has no
@@ -53,6 +84,8 @@ pillar_game_start = {
 		}
 		# The grants on the map (scripted_effects/34_pillar_effects.txt).
 		grants_seed_all = yes
+		# The seats of the lordships, by name (generated: scripted_effects/36_india_split_effects.txt).
+		lordship_seed_all_seats = yes
 	}
 }
 

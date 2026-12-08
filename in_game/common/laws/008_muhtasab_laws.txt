@@ -132,7 +132,8 @@ hisba_law = {
 			global_levy_size_modifier = 0.25 
 			land_morale_modifier = 0.25                  # [verify key]
 			monthly_religious_influence = 0.10
-			global_pop_conversion_speed_modifier = 0.25  # the realm made orthodox by the stick
+			# conversion bonus removed (author, 2026-12-06): the ḥisba polices the
+			# market and the morals of Muslims; it does not convert anyone.
 			burghers_estate_target_satisfaction = -0.10 # [verify key]
 			tax_income_efficiency = -0.05
 			global_monthly_prosperity = -0.001           # Hafez's complaint, quantified

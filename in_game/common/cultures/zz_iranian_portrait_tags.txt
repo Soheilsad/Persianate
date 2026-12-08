@@ -1,0 +1,71 @@
+# Iranian cultures get their portrait tag (tools/build_iranian_ethnicities.py).
+# The full base tag list is restated, so the result is the same whether
+# INJECT appends to tags or replaces them.
+
+INJECT:farsi_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:khorasani_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:tajik_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:dehwar_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:achomi_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:baloch_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:afghan_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:pamiri_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:ormur_culture = {
+	tags = { iranian_east_central_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:kurdish_culture = {
+	tags = { iranian_west_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:lur_culture = {
+	tags = { iranian_west_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:zaza_culture = {
+	tags = { iranian_west_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:gilak_culture = {
+	tags = { iranian_north_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:mazanderani_culture = {
+	tags = { iranian_north_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:talysh_culture = {
+	tags = { iranian_north_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:semnani_culture = {
+	tags = { iranian_north_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}
+
+INJECT:adhari_culture = {
+	tags = { iranian_north_gfx persian_gfx persianate_gfx middle_east_gfx afrasian_gfx }
+}

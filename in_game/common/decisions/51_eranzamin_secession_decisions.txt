@@ -1,0 +1,53 @@
+# =====================================================================
+# ERĀNZAMĪN — renounce the allegiance to the Ilkhan (author, 2026-12-04)
+# Design: scripted_triggers/18_eranzamin_secession_triggers.txt.
+# George V of Georgia stopped paying the Mongols' tribute in the 1330s,
+# once there was no Ilkhan worth paying it to.
+# =====================================================================
+
+eranzamin_renounce_allegiance = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		eranzamin_may_secede = yes
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = eranzamin_renounce_vacancy_tt
+			eranzamin_khan_vacancy_long = yes
+		}
+		at_war = no
+	}
+
+	ai_will_do = {
+		value = 0
+		if = {
+			limit = { ai_personality = ai_personality:ai_aggressive }
+			add = 50
+		}
+		if = {
+			limit = { ai_personality = ai_personality:ai_cautious }
+			subtract = 50
+		}
+	}
+
+	option = {
+		name = eranzamin_renounce_allegiance.a
+		ai_chance = { value = 100 }
+		effect = {
+			custom_tooltip = eranzamin_renounce_allegiance_effect_tt
+			set_variable = eranzamin_seceded
+			add_prestige = prestige_severe_bonus
+			hidden_effect = {
+				# Its vassals in the organisation go with it.
+				every_subject = {
+					limit = { is_member_of_international_organization = international_organization:eranzamin }
+					set_variable = eranzamin_seceded
+					international_organization:eranzamin = { remove_country_from_international_organization = prev }
+				}
+				international_organization:eranzamin = { remove_country_from_international_organization = root }
+			}
+		}
+	}
+}

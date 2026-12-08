@@ -154,9 +154,20 @@ ghazi_can_resolve_dervish_rising = {
 # DOCTRINE LAPSES — sustained low legitimacy WITHOUT the rising's
 # preconditions. The quiet failure.
 ghazi_can_resolve_doctrine_lapse = {
-	var:ghazi_low_months >= 60
-	# If the rising's gate would fire, defer to it.
-	NOT = { ghazi_can_resolve_dervish_rising = yes }
+	OR = {
+		AND = {
+			var:ghazi_low_months >= 60
+			NOT = { ghazi_can_resolve_dervish_rising = yes }
+		}
+		# 2026-12-05, observer run 1337-1600: seven landed countries sat in
+		# the disaster for 58 to 263 years (the Muzaffarids 3,154 months, from
+		# 1337 to the end) because a state that kept its legitimacy up, won no
+		# two great wars and bordered no infidel met none of the four exits.
+		# After thirty years with no other ending the claim simply lapses:
+		# nobody has seen the ghazā it promised. Guardian (300 months, on the
+		# frontier) is polled first, so a true marcher state still gets it.
+		var:ghazi_burden_months >= 360
+	}
 }
 
 # ---------- Internal campaign gate -------------------------------

@@ -559,3 +559,91 @@ hindustan.22 = {
 		custom_tooltip = hindustan_22_tt
 	}
 }
+
+# THE LOST PROVINCE (author, 2026-12-05). From memory, to be checked: Ma'bar,
+# the far south with its seat at Madurai, was Delhi's province until its
+# governor Jalāl al-Dīn Aḥsan made himself sultan in 1335. Muḥammad b.
+# Tughluq marched to punish him; sickness broke the army near Warangal and
+# he turned back, and never tried again. In 1337 that is two years old.
+# It is the mod's own lesson put in front of the player early: this is what
+# a governor's breakaway looks like when the court does not answer it.
+# root = Delhi. Fired once, five months into the game.
+hindustan.30 = {
+	type = country_event
+	title = hindustan.30.title
+	desc = hindustan.30.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = angry
+	}
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+		country_exists = c:MAB
+		c:MAB = { is_subject = no }
+	}
+	# Bring it back: the governor's war reason (cheap to make him answer
+	# again, dear to take his land). A province recovered as a governorate
+	# pays its authority through the standing rule for new governorates.
+	option = {
+		name = hindustan.30.a
+		ai_chance = {
+			factor = 30
+		}
+		add_casus_belli = {
+			target = c:MAB
+			type = casus_belli:cb_rebel_governor
+			years = 15
+		}
+		custom_tooltip = hindustan_30_cb_tt
+	}
+	# Let it go, as the sultan did. The court is seen to have lost a
+	# province and done nothing.
+	option = {
+		name = hindustan.30.b
+		ai_chance = {
+			factor = 70
+		}
+		custom_tooltip = hindustan_30_let_go_tt
+		hindustan_seat_authority = { BY = -5 }
+		set_variable = hindustan_mabar_let_go
+	}
+}
+
+# HINDUSTAN FOUNDED AGAIN. root = a Muslim ruler seated in India who holds
+# Delhi, is a kingdom or more, and has a governor, while no organisation
+# of Hindustan exists (on_action/49_hindustan_hooks.txt).
+hindustan.31 = {
+	type = country_event
+	title = hindustan.31.title
+	desc = hindustan.31.desc
+	outcome = positive
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		can_found_hindustan_again = yes
+	}
+	option = {
+		name = hindustan.31.a
+		ai_chance = {
+			factor = 90
+		}
+		custom_tooltip = hindustan_31_found_tt
+		hidden_effect = {
+			remove_variable = hindustan_refounding_declined
+			hindustan_found_again = yes
+		}
+		add_prestige = prestige_mild_bonus
+	}
+	option = {
+		name = hindustan.31.b
+		ai_chance = {
+			factor = 10
+		}
+		custom_tooltip = hindustan_31_decline_tt
+	}
+}
+

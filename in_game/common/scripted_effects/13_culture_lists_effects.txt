@@ -110,17 +110,17 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_accepted_culture = culture:kyrgyz_culture } } add_accepted_culture = culture:kyrgyz_culture grant_culture_bonus_advances = culture:kyrgyz_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:uzbek_culture } } add_accepted_culture = culture:uzbek_culture grant_culture_bonus_advances = culture:uzbek_culture }
 	}
-	# DEC (dehlavi 0.01%): A marathi (69.1% 4.139) | T kannadiga (18.74% 1.538) | 5.677 / 7.0
+	# DEC (dehlavi 0.01%): A marathi (69.1% 4.139) | T kuntala_kannadiga (13.79% 1.509) | 5.648 / 7.0
 	c:DEC ?= {
 		if = { limit = { NOT = { has_accepted_culture = culture:marathi_culture } } add_accepted_culture = culture:marathi_culture grant_culture_bonus_advances = culture:marathi_culture }
-		if = { limit = { NOT = { has_tolerated_culture = culture:kannadiga } NOT = { has_accepted_culture = culture:kannadiga } } add_tolerated_culture = culture:kannadiga }
+		if = { limit = { NOT = { has_tolerated_culture = culture:kuntala_kannadiga } NOT = { has_accepted_culture = culture:kuntala_kannadiga } } add_tolerated_culture = culture:kuntala_kannadiga }
 	}
 	# DIL (turkish 8.24%): A turkoman (2.56% 0.759) | T - | 0.759 / 1.0
 	c:DIL ?= {
 		if = { limit = { has_tolerated_culture = culture:kurdish_culture } remove_tolerated_culture = culture:kurdish_culture }
 		if = { limit = { NOT = { has_accepted_culture = culture:turkoman_culture } } add_accepted_culture = culture:turkoman_culture grant_culture_bonus_advances = culture:turkoman_culture }
 	}
-	# DLH (dehlavi 0.17%): A haryanvi (9.94% 1.594), punjabi (28.24% 3.316), awadhi (18.99% 3.25), braji (11.36% 3.134), bhojpuri (12.67% 3.171) | T - | 14.465 / 12.0
+	# DLH (dehlavi 0.17%): A haryanvi (9.94% 1.594), punjabi (17.17% 3.232), awadhi (18.99% 3.25), braji (11.36% 3.134), bhojpuri (12.67% 3.171) | T - | 14.381 / 12.0
 	c:DLH ?= {
 		if = { limit = { has_tolerated_culture = culture:punjabi } remove_tolerated_culture = culture:punjabi }
 		if = { limit = { has_tolerated_culture = culture:braji } remove_tolerated_culture = culture:braji }
@@ -236,9 +236,10 @@ culture_lists_apply_start = {
 		if = { limit = { NOT = { has_tolerated_culture = culture:armenian_culture } NOT = { has_accepted_culture = culture:armenian_culture } } add_tolerated_culture = culture:armenian_culture }
 		if = { limit = { NOT = { has_tolerated_culture = culture:oirat_culture } NOT = { has_accepted_culture = culture:oirat_culture } } add_tolerated_culture = culture:oirat_culture }
 	}
-	# IFR (dehlavi 0.0%): A punjabi (57.01% 3.382) | T afghan (37.88% 1.608) | 4.99 / 7.0
+	# IFR (dehlavi 0.0%): A multani (32.09% 3.322) | T pothwari (24.92% 1.087), afghan (37.88% 1.608) | 6.017 / 7.0
 	c:IFR ?= {
-		if = { limit = { NOT = { has_accepted_culture = culture:punjabi } } add_accepted_culture = culture:punjabi grant_culture_bonus_advances = culture:punjabi }
+		if = { limit = { NOT = { has_accepted_culture = culture:multani } } add_accepted_culture = culture:multani grant_culture_bonus_advances = culture:multani }
+		if = { limit = { NOT = { has_tolerated_culture = culture:pothwari } NOT = { has_accepted_culture = culture:pothwari } } add_tolerated_culture = culture:pothwari }
 		if = { limit = { NOT = { has_tolerated_culture = culture:afghan_culture } NOT = { has_accepted_culture = culture:afghan_culture } } add_tolerated_culture = culture:afghan_culture }
 	}
 	# IHB (talysh 92.51%): A adhari (7.49% 0.938) | T - | 0.938 / 3.0

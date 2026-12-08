@@ -1,0 +1,27 @@
+# Iranian portrait tags (tools/build_iranian_ethnicities.py). Priority
+# 350 outranks persian_gfx (300), which base maps to indian_ethnicity.
+# Tags are only fallbacks for asset lookup, so clothing keeps persian_gfx.
+
+iranian_east_central_gfx = {
+	priority = 350
+	culture_tag = iranian_east_central_gfx
+	ethnicities = {
+		10 = iranian_east_central_ethnicity
+	}
+}
+
+iranian_west_gfx = {
+	priority = 350
+	culture_tag = iranian_west_gfx
+	ethnicities = {
+		10 = iranian_west_ethnicity
+	}
+}
+
+iranian_north_gfx = {
+	priority = 350
+	culture_tag = iranian_north_gfx
+	ethnicities = {
+		10 = iranian_north_ethnicity
+	}
+}

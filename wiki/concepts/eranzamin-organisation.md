@@ -33,7 +33,7 @@ Membership is wider than contention. Christian members are in the organisation, 
 | Who may join later | an independent country of at least duchy rank whose **capital** is in the region. Owning a border province does not qualify — this keeps Cairo and other neighbours out |
 | Who may be invited | the same: a country seated in the region |
 | Who is barred | the amirs of [Ulus Chaghatay](ulus-chaghatay.md), who answer a living khan of their own |
-| Leaving | **not possible.** A member cannot abandon the roll, and is never expelled. A member that kneels to another power stays a member and is filed as a sworn client |
+| Leaving | **not possible for Muslim members.** A member cannot abandon the roll, and is never expelled. A member that kneels to another power stays a member and is filed as a sworn client. The one exception: a non-Muslim member may renounce the Īlkhān once there has been no one clear khān for ten years (see below) |
 | The end | the organisation dissolves the moment the succession situation ends, by victory or by running out of time |
 
 Members may freely declare war on one another; the organisation gives no military access and calls nobody into anyone's defence.
@@ -143,12 +143,24 @@ For the ledger they are alike: the client's land and its voice count for its ove
 
 An overlord at peace who wants to rearrange a bloc's map can use **Cede an Area** on any subject: every location he holds in one area — one that borders the subject or lies in its home area, and never his own capital's — passes to the subject in a single act. No cores are granted with it.
 
+## Renouncing the Īlkhān
+
+!!! warning "New — not yet verified in play"
+    Added on 2026-12-04.
+
+Georgia, Armenia and the other non-Muslim realms owed the Īlkhān tribute and troops. When there is no single Īlkhān to owe them to, they may stop paying, as George V of Georgia did in the 1330s.
+
+- **The clock.** The panel header shows **Without One Khān**: the months since Ērānzamīn last had exactly one clear khān. A clear khān is a single independent member that holds a khān in custody or is a prince of the blood. In 1337 there are several, so the clock runs from the start. It resets to 0 whenever one khān stands alone.
+- **The decision.** At 120 months, an independent non-Muslim member may take **Renounce the Īlkhān** (not while at war). It leaves the organisation with its vassals and gains 15 prestige.
+- **The price.** Every member that holds a khān in custody or has vindicated the Farr-i Īzadī gains **Reclaim the Īlkhān's Vassal** against it. The war makes it a vassal for a quarter of the usual war score (0.125 against base's 0.5), while taking its land costs three times the usual.
+- **The return.** A renegade made the vassal of a member rejoins the organisation within a month, and its own vassals follow it back a month later.
+
 ## Practical advice
 
 - **Check the Five Seats before you plan a war.** The Overview tells you at a glance which house holds each seat and whether a vassal is sitting on one you will need in your own hands.
 - **Watch the Consolidation bar, not the map.** The leader's 24-month clock is the best warning that someone is about to open their consolidation Matter and turn from warlord into claimant.
 - **A big bloc is not a big share.** Allies inflate the bloc count but not the share of the realm. Subjects do both.
 - **The Khan-Makers and Chinggisid Claimants are the regent's enemy list.** For a realm under the Chinggisid Regency, every other regent and every Borjigin-ruled member is a rival custody dragging its legitimacy down (see [The Borrowed Mandate](borrowed-mandate.md)).
-- **You cannot resign.** A member that tires of the contest can defer — become a governorate, swear to someone stronger — but it stays on the roll until the question is settled.
+- **You cannot resign** (unless you are a non-Muslim realm and the throne has stood empty for ten years). A member that tires of the contest can defer — become a governorate, swear to someone stronger — but it stays on the roll until the question is settled.
 
 See also: [The Succession of Erānzamīn](eranzamin-situation.md), [The Borrowed Mandate](borrowed-mandate.md), [The Ilkhanate Governorate](ilkhanate-governorate.md), [The Matter of Tork](matter-of-tork.md), [Government reforms](government-reforms.md), [Countries and tags](../reference/countries-and-tags.md), [Known issues](../reference/known-issues.md).

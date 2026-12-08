@@ -1,0 +1,47 @@
+# =====================================================================
+# ERĀNZAMĪN — leaving the organisation (author, 2026-12-04)
+#
+# A non-Muslim member on the periphery (Georgia, Armenia and the like)
+# owed allegiance to the Ilkhan. When there has been no ONE clear khan
+# for ten years, it may renounce that allegiance and leave. Whoever
+# holds a khan in custody, or has vindicated the Farr-i Īzadī, may then
+# bring it back as a vassal cheaply (cb_eranzamin_reclaim_seceded); a
+# vassal of a member rejoins on its own (eranzamin_secession_monthly).
+# Files: scripted_effects/27, decisions/51, casus_belli/eranzamin.txt,
+# wargoals/eranzamin_wargoals.txt, international_organizations/eranzamin.txt.
+# =====================================================================
+
+# Country scope. An independent member that holds a khan or is one:
+# the two khan bases of the notables ledger (09_eranzamin_io_triggers).
+eranzamin_is_khan_head = {
+	is_subject = no
+	OR = {
+		eranzamin_is_khan_maker = yes
+		eranzamin_is_chinggisid_claimant = yes
+	}
+}
+
+# Country scope. Ten years (120 months) without one clear khan.
+eranzamin_khan_vacancy_long = {
+	international_organization:eranzamin ?= {
+		has_variable = eranzamin_khan_vacancy_months
+		var:eranzamin_khan_vacancy_months >= 120
+	}
+}
+
+# Country scope. Who may renounce the allegiance at all.
+eranzamin_may_secede = {
+	is_member_of_international_organization = international_organization:eranzamin
+	is_subject = no
+	NOT = { religion.group = religion_group:muslim }
+}
+
+# Country scope (the actor). Who may bring a seceded realm back.
+eranzamin_may_reclaim = {
+	NOT = { has_global_variable = eranzamin_succession_resolved }
+	is_member_of_international_organization = international_organization:eranzamin
+	OR = {
+		eranzamin_is_khan_maker = yes
+		has_variable = farr_proof_vindicated_permanent
+	}
+}

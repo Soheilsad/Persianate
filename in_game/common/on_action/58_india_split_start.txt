@@ -1,0 +1,26 @@
+# The split of Tamil, Telugu, Kannadiga and Punjabi (tools/india_culture_split.py):
+# at the start, a state that accepts or tolerates one of the four old cultures
+# does the same for the pieces of it that it rules. Re-declaring on_game_start
+# extends the mod's other start hooks.
+
+on_game_start = {
+	on_actions = {
+		india_split_start
+	}
+}
+
+india_split_start = {
+	effect = {
+		culture_split_characters = yes
+		# Vijayanagara's own people were split in three; accepting the other two
+		# later would cost it dearly for nothing (author, 2026-12-06).
+		c:VIJ ?= {
+			if = { limit = { NOT = { has_accepted_culture = culture:kuntala_kannadiga } } add_accepted_culture = culture:kuntala_kannadiga }
+			if = { limit = { NOT = { has_accepted_culture = culture:malnad_kannadiga } } add_accepted_culture = culture:malnad_kannadiga }
+		}
+		every_country = {
+			limit = { capital ?= { sub_continent = sub_continent:south_asia } }
+			culture_split_carry_lists = yes
+		}
+	}
+}

@@ -1,0 +1,17 @@
+# The nobles estate in a Persianate sultanate is the off-register nobility.
+# It is barred from the maẓālim, as the council's own definition used to say
+# (parliament_types/01_diwan_parliament.txt), EXCEPT where the country has
+# left Hindu chiefs in their seats: there the lords sit, bring their
+# petitions and answer their cases (author, 2026-12-05). The bar is this
+# modifier, present whenever no Seat of a Hindu Chief stands.
+hereditary_lords_shut_out = {
+	potential_trigger = {
+		government_type = government_type:persianate_sultanate
+		NAND = {
+			has_variable = chief_seats_count
+			var:chief_seats_count >= 1
+		}
+	}
+	nobles_estate_can_participate_in_parliament = no
+	nobles_estate_blocked_from_parliament = yes
+}

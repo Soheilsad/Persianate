@@ -11,6 +11,7 @@
 monthly_country_pulse = {
 	on_actions = {
 		custody_governorate_pulse
+		landless_overlord_cleanup_pulse
 		peasant_non_levying_pulse
 		peasant_non_levying_cleanup_pulse
 		waqf_estate_income_hook
@@ -34,6 +35,7 @@ custody_governorate_pulse = {
 			any_international_organization_member = {
 				NOT = { this = root }
 				has_reform = government_reform:chinggisid_regency
+				num_locations > 0
 			}
 		}
 	}
@@ -125,5 +127,29 @@ waqf_estate_income_hook = {
 	}
 	effect = {
 		waqf_estate_income_pulse = yes
+	}
+}
+
+# A subject whose overlord owns no land is freed (2026-12-05, observer run: the Chobanids (114 locations) became the ulus_governorate of AAA56 on 1390.2.10, two weeks after it lost its last land, and stayed its subject to 1600:
+# rank capped, out of the contender ranking, unable to win Ērānzamīn. How
+# the tie was made was not established; none of the three scripts that
+# create an ulus governorate tested that the lord held land, and they do
+# now. This is the net under them.)
+landless_overlord_cleanup_pulse = {
+	trigger = {
+		is_subject = yes
+		# Only the mod's own subject types: base has landless overlords of its
+		# own (the Hanseatic ties show up in the same saves) and those stay.
+		OR = {
+			is_subject_type = ulus_governorate
+			is_subject_type = governorate
+			is_subject_type = samanta
+		}
+		exists = overlord
+		overlord = { num_locations < 1 }
+	}
+	effect = {
+		save_scope_as = freed_subject
+		overlord = { cancel_subject = scope:freed_subject }
 	}
 }

@@ -1,0 +1,182 @@
+# Cases against the Hindu Lords in the maẓālim (author's correction,
+# 2026-12-05: "Agendas, for Mazalim system, are cases against a particular
+# estate"). Built on the amīrs' cases (08_amirs_estate_agendas.txt): each
+# is the nobles estate's agenda in the dīwān council, an accusation of
+# which the lords are themselves the subject. Taking one up costs them
+# satisfaction, lifts every other estate by a fifth of its own share of
+# power, sometimes takes from their treasury, and leaves something behind.
+# The nobles estate in a dīwān state is the off-register nobility ("Hindu
+# Lords"); it is seated only while the country holds Seats of a Hindu
+# Chief (chief_seats_count, mirrored monthly), so these cannot come up
+# anywhere else.
+# History, from memory: rāʾīs, rāṇas and rāwats kept in place under the
+# sultanate paid an assessment, kept order and brought their own men; the
+# chroniclers' complaints against them are these five.
+# The two grave cases carry the lawful removal: one chief is removed by
+# judgment (lords_remove_a_chief_by_judgment), at the third-cost path of
+# the building's own on_destroyed and its five-year mark.
+
+pa_lords_case_assessment_withheld = {
+	type = country
+	estate = nobles_estate
+	importance = 1.85
+	potential = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = { add = { value = "estate_power(estate_type:amirs_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = { add = { value = "estate_power(estate_type:diwan_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = { add = { value = "estate_power(estate_type:clergy_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:peasants_estate value = { add = { value = "estate_power(estate_type:peasants_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = { add = { value = "estate_power(estate_type:burghers_estate)" multiply = 0.2 } } }
+		"estate(estate_type:nobles_estate)" = { save_scope_as = seize_target }
+		set_local_variable = {
+			name = seized_pool
+			value = {
+				value = scope:seize_target.estate_gold
+				multiply = 0.25
+			}
+		}
+		add_gold_to_estate = {
+			estate_type = estate_type:nobles_estate
+			value = {
+				value = local_var:seized_pool
+				multiply = -1
+			}
+		}
+		add_gold = local_var:seized_pool
+		add_country_modifier = { modifier = diwan_reform_tax_efficiency years = 5 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } } # 1.4: script value, `base =` is rejected
+	chance = 10
+}
+
+pa_lords_case_fugitives_sheltered = {
+	type = country
+	estate = nobles_estate
+	importance = 2.5
+	potential = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.20 }
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = { add = { value = "estate_power(estate_type:amirs_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = { add = { value = "estate_power(estate_type:diwan_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = { add = { value = "estate_power(estate_type:clergy_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:peasants_estate value = { add = { value = "estate_power(estate_type:peasants_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = { add = { value = "estate_power(estate_type:burghers_estate)" multiply = 0.2 } } }
+		lords_remove_a_chief_by_judgment = yes
+		add_country_modifier = { modifier = justice_capital_moderate years = 5 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } } # 1.4: script value, `base =` is rejected
+	chance = 10
+}
+
+pa_lords_case_fort_without_leave = {
+	type = country
+	estate = nobles_estate
+	importance = 2.5
+	potential = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.20 }
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = { add = { value = "estate_power(estate_type:amirs_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = { add = { value = "estate_power(estate_type:diwan_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = { add = { value = "estate_power(estate_type:clergy_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:peasants_estate value = { add = { value = "estate_power(estate_type:peasants_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = { add = { value = "estate_power(estate_type:burghers_estate)" multiply = 0.2 } } }
+		lords_remove_a_chief_by_judgment = yes
+		add_country_modifier = { modifier = justice_capital_small years = 5 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } } # 1.4: script value, `base =` is rejected
+	chance = 10
+}
+
+pa_lords_case_boundary_taken = {
+	type = country
+	estate = nobles_estate
+	importance = 1.85
+	potential = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = { add = { value = "estate_power(estate_type:amirs_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = { add = { value = "estate_power(estate_type:diwan_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = { add = { value = "estate_power(estate_type:clergy_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:peasants_estate value = { add = { value = "estate_power(estate_type:peasants_estate)" multiply = 0.2 } add = 0.05 } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = { add = { value = "estate_power(estate_type:burghers_estate)" multiply = 0.2 } } }
+		random_owned_location = {
+			limit = { is_capital = no }
+			add_location_modifier = { modifier = amir_purge_raw_output years = 10 }
+		}
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } } # 1.4: script value, `base =` is rejected
+	chance = 10
+}
+
+pa_lords_case_road_tolls = {
+	type = country
+	estate = nobles_estate
+	importance = 1.85
+	potential = {
+		parliament_type = parliament_type:diwan_council
+		has_variable = chief_seats_count
+		var:chief_seats_count >= 1
+	}
+	on_accept = {
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+		add_estate_satisfaction = { type = estate_type:amirs_estate value = { add = { value = "estate_power(estate_type:amirs_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = { add = { value = "estate_power(estate_type:diwan_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = { add = { value = "estate_power(estate_type:clergy_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:peasants_estate value = { add = { value = "estate_power(estate_type:peasants_estate)" multiply = 0.2 } } }
+		add_estate_satisfaction = { type = estate_type:burghers_estate value = { add = { value = "estate_power(estate_type:burghers_estate)" multiply = 0.2 } add = 0.10 } }
+
+		# The toll-chests emptied: two parts to the merchants, one to the crown.
+		"estate(estate_type:nobles_estate)" = { save_scope_as = seize_target }
+		set_local_variable = {
+			name = seized_pool
+			value = {
+				value = scope:seize_target.estate_gold
+				multiply = 0.30
+			}
+		}
+		add_gold_to_estate = {
+			estate_type = estate_type:nobles_estate
+			value = {
+				value = local_var:seized_pool
+				multiply = -1
+			}
+		}
+		add_gold_to_estate = {
+			estate_type = estate_type:burghers_estate
+			value = { value = local_var:seized_pool multiply = 0.6667 }
+		}
+		add_gold = { value = local_var:seized_pool multiply = 0.3333 }
+
+		add_country_modifier = { modifier = amir_purge_trade_buff years = 10 }
+	}
+	can_bribe = { can_bribe_default_trigger = yes }
+	on_bribe = { on_bribe_default_effect = yes }
+	ai_will_do = { add = { value = 100 desc = BASE_VALUE } } # 1.4: script value, `base =` is rejected
+	chance = 10
+}
+

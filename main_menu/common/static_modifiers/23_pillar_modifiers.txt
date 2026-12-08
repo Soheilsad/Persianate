@@ -157,9 +157,9 @@ grant_house_dispossessed = {
 	game_data = {
 		category = location
 	}
-	local_unrest = 0.3
-	local_levy_size_modifier = -0.5
-	local_max_control = -0.2
+	local_unrest = 0.15
+	local_levy_size_modifier = -0.3
+	local_max_control = -0.1
 }
 
 # On the country, for ten years after any house is dispossessed (extended by
@@ -201,4 +201,81 @@ grant_temple_pulled_down = {
 	}
 	local_unrest = 0.2
 	local_monthly_prosperity = -0.002
+}
+
+# The same marks on SURVEYED land: two thirds of each figure (and applied
+# for two thirds of the time).
+
+grant_house_dispossessed_surveyed = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.1
+	local_levy_size_modifier = -0.2
+	local_max_control = -0.067
+}
+
+grant_temple_resumed_surveyed = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.1
+	local_monthly_prosperity = -0.0013
+}
+
+grant_holding_resumed_surveyed = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.033
+}
+
+grant_chief_put_down_surveyed = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.1
+	local_max_control = -0.033
+}
+
+grant_temple_pulled_down_surveyed = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.133
+	local_monthly_prosperity = -0.0013
+}
+
+# Removed by a judgment of the maẓālim: a third, for five years.
+
+grant_chief_put_down_by_judgment = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.05
+	local_max_control = -0.017
+}
+
+grant_temple_pulled_down_by_judgment = {
+	game_data = {
+		category = location
+	}
+	local_unrest = 0.067
+}
+
+# The Hindu lords in the maẓālim (parliament_issues/12_hindu_lords_issues.txt).
+
+lords_holdings_confirmed = {
+	game_data = {
+		category = country
+	}
+	nobles_estate_target_satisfaction = 0.05
+	global_max_control = -0.02
+}
+
+lords_assessment_remitted = {
+	game_data = {
+		category = country
+	}
+	nobles_estate_target_satisfaction = 0.05
 }

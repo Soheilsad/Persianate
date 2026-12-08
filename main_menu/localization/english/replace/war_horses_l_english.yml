@@ -41,7 +41,7 @@
  stud_events.2.b: "The land stays as it is."
  stud_events_declined_tt: "This [location|e] will not be offered the change again."
  # Levies
- LEVY_REQUIREMENT_WAR_HORSES: "Only [pops|e] in a [market|e] where [ShowGoodsName('war_horses')] are produced or traded can be levied as [SUBUNITDEFINITION.GetName]."
+ LEVY_REQUIREMENT_WAR_HORSES: "Only [pops|e] in a [market|e] with at least one unit of [ShowGoodsName('war_horses')] on sale can be levied as [SUBUNITDEFINITION.GetName]."
  levy_noble_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$"
  levy_teulu_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$"
  levy_order_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$"

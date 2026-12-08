@@ -19,6 +19,9 @@ on_game_start = {
 #   Gujarat, Malwa, Bihar                                     20
 hindustan_start = {
 	effect = {
+		# Ma'bar, the province lost in 1335: Delhi hears the matter put to it
+		# five months in, clear of the first day's other events.
+		c:DLH ?= { trigger_event_non_silently = { id = hindustan.30 days = 150 } }
 		# Rajab, Firuz's father, died when Firuz was a child; base leaves him
 		# alive and he stood second in the line (author's test, 2026-12-02).
 		character:dlh_rajab ?= {
@@ -53,8 +56,7 @@ hindustan_start = {
 		# (author, 2026-12-04: the governors of 1337 had no amirs to speak
 		# of, so none came near the strength a claimant needs). Statecraft
 		# 60 in the capital and 30 in the rest of its province; an iqta
-		# grant in the capital and in the two most populous other places
-		# of the province.
+		# grant in the three most populous rural places of the province.
 		every_country = {
 			limit = {
 				is_subject_type = governorate
@@ -66,12 +68,6 @@ hindustan_start = {
 				change_institution_progress = {
 					type = institution:diwan_statecraft
 					value = 60
-				}
-				construct_building = {
-					cost_multiplier = 0
-					cost_multiplier_reason = "game_concept_event"
-					instant = yes
-					building_type = building_type:iqta_grant
 				}
 				province = {
 					every_location_in_province = {
@@ -85,12 +81,17 @@ hindustan_start = {
 						}
 					}
 					ordered_location_in_province = {
+						# 2026-12-07 (author): the grants went on the governor's own town and
+						# on the province's biggest places, towns too. An iqta is rural land and
+						# an amir settles on it; in a town it raises no amirs. The three most
+						# populous RURAL places of the capital's province, never the capital.
 						limit = {
 							owner ?= scope:hind_seed_governor
 							NOT = { this = scope:hind_seed_capital }
+							location_rank = location_rank:rural_settlement
 						}
 						order_by = population
-						max = 2
+						max = 3
 						construct_building = {
 							cost_multiplier = 0
 							cost_multiplier_reason = "game_concept_event"
@@ -384,3 +385,26 @@ sultanic_monthly_pulse = {
 		sultanic_monthly = yes
 	}
 }
+
+# Hindustan founded again (author, 2026-12-05). Asked monthly, so that it
+# comes "the moment" such a ruler appoints a governor and also if he has
+# one already; a ruler who declines is not asked again for ten years.
+monthly_country_pulse = {
+	on_actions = {
+		hindustan_refounding_pulse
+	}
+}
+
+hindustan_refounding_pulse = {
+	trigger = {
+		owns = location:delhi
+		NOT = { has_variable = hindustan_refounding_declined }
+		can_found_hindustan_again = yes
+	}
+	effect = {
+		# asked once; the event's options clear or keep this
+		set_variable = { name = hindustan_refounding_declined years = 10 }
+		trigger_event_non_silently = hindustan.31
+	}
+}
+

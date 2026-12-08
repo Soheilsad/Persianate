@@ -11,10 +11,16 @@
 # the sultanate Hindu, one more route to the Hindu-ruled India the author
 # kept seeing. The base religious-factions action only REDUCES religious
 # rebels, so the cap cannot break it.
+# 2026-12-06: nationalist risings are back ON. With Tamil, Telugu, Kannadiga
+# and Punjabi split by country (tools/india_culture_split.py) a culture's
+# movement is two or three provinces, and its demand in India is now a lord's
+# autonomy (rebel_demands/00_pw_indian_lordships.txt), which is what the
+# risings of the 1330s were. Only the religious movement stays pinned: it is
+# one pan-Hindu movement per country and base's concession converts the state.
+# The key keeps its old name so that saves and loc still resolve.
 india_no_nationalist_revolts = {
 	potential_trigger = {
 		capital ?= { sub_continent = sub_continent:south_asia }
 	}
-	monthly_nationalist_rebel_growth = -0.05
 	monthly_religious_rebel_growth = -0.05
 }

@@ -1,0 +1,25 @@
+# =====================================================================
+# THE GEORGIAN CROWN — Georgia starts with its Council of Viziers
+# (government_reforms/10_georgian_crown_reform.txt). Re-declaring
+# on_game_start EXTENDS it (Paradox merges on_actions).
+# =====================================================================
+
+on_game_start = {
+	on_actions = {
+		georgian_crown_start
+	}
+}
+
+georgian_crown_start = {
+	effect = {
+		c:GEO ?= {
+			if = {
+				limit = {
+					government_type = government_type:monarchy
+					NOT = { has_reform = government_reform:georgian_crown_reform }
+				}
+				add_reform = government_reform:georgian_crown_reform
+			}
+		}
+	}
+}

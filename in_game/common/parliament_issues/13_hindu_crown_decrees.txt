@@ -1,0 +1,84 @@
+# Two crown decrees of a Hindu state that has horsemen in pay (author,
+# 2026-12-06). Nearly all southern land is held by a house or a temple, and
+# taking one seat back by hand costs the lords 30%. A decree takes three at
+# once for one price and gives them to the Nāyakas, a holding of the same
+# level in each. Each decree once in 25 years.
+
+punish_disobedient_houses = {
+	estate = crown_estate
+
+	modifier_when_in_debate = {
+		# The houses answer their summons while the matter is open.
+		global_army_levy_size_modifier = 0.05
+	}
+
+	allow = {
+		is_pillar_state = yes
+		OR = {
+			has_variable = pillar_horsemen
+			has_variable = pillar_muster
+		}
+		NOT = { has_variable = houses_punished_recently }
+		any_owned_location = {
+			count > 2
+			is_capital = no
+			has_building = building_type:house_seat
+		}
+	}
+
+	chance = 25
+
+	on_debate_passed = {
+		set_variable = { name = houses_punished_recently years = 25 }
+		custom_tooltip = punish_disobedient_houses_tt
+		hidden_effect = { holdings_from_three = { FROM = house_seat } }
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.30 }
+		if = {
+			limit = { country_has_estate = estate_type:nayaka_estate }
+			add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.10 }
+		}
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}
+
+resume_temple_villages = {
+	estate = crown_estate
+
+	modifier_when_in_debate = {
+		tax_income_efficiency = 0.05
+	}
+
+	allow = {
+		is_pillar_state = yes
+		OR = {
+			has_variable = pillar_horsemen
+			has_variable = pillar_muster
+		}
+		NOT = { has_variable = temples_resumed_recently }
+		any_owned_location = {
+			count > 2
+			is_capital = no
+			has_building = building_type:temple_lands
+		}
+	}
+
+	chance = 25
+
+	on_debate_passed = {
+		set_variable = { name = temples_resumed_recently years = 25 }
+		custom_tooltip = resume_temple_villages_tt
+		hidden_effect = { holdings_from_three = { FROM = temple_lands } }
+		add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.15 }
+		if = {
+			limit = { country_has_estate = estate_type:nayaka_estate }
+			add_estate_satisfaction = { type = estate_type:nayaka_estate value = 0.10 }
+		}
+	}
+
+	on_debate_failed = {
+		parliament_debate_failed_effect = yes
+	}
+}

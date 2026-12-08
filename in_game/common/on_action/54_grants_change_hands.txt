@@ -11,6 +11,23 @@
 on_location_changed_owner = {
 	on_actions = {
 		grants_change_hands
+		hoysala_land_comes_whole
+		sultan_land_taken
+	}
+}
+
+# Hoysaḷa land taken by Vijayanagara in a war between them comes in as the
+# peaceful inheritance does: integrated, its houses in place (author,
+# 2026-12-06). The mark is set monthly while the two are at war
+# (vij_hoysala_succession_check).
+hoysala_land_comes_whole = {
+	trigger = {
+		has_variable = hoysala_inheritance_land
+		scope:winner ?= { tag = VIJ }
+	}
+	effect = {
+		change_integration_level = integrated
+		remove_variable = hoysala_inheritance_land
 	}
 }
 
@@ -25,9 +42,10 @@ grants_change_hands = {
 		}
 	}
 	effect = {
-		# Marks the exchange so that the buildings' demolition costs are not
-		# charged for it.
+		# Marks the exchange: the buildings' can_destroy tests this variable, so
+		# nothing but this exchange and the resuming actions can remove them.
 		set_variable = { name = grant_changing_hands days = 5 }
+		scope:winner ?= { set_variable = { name = grants_changing_hands_now days = 5 } }
 		# A sultan takes Hindu land.
 		if = {
 			limit = {
@@ -36,20 +54,22 @@ grants_change_hands = {
 					religion.group = religion_group:muslim
 				}
 			}
+			# the war band has no house to serve
+			if = {
+				limit = { has_building = building_type:clan_war_band }
+				destroy_building = "building(building_type:clan_war_band|owner)"
+			}
 			if = {
 				limit = { has_building = building_type:house_seat }
-				destroy_building = "building(building_type:house_seat|owner)"
-				grants_place = { BUILDING = subject_chief_seat }
+				grants_exchange = { FROM = house_seat TO = subject_chief_seat }
 			}
 			if = {
 				limit = { has_building = building_type:nayaka_holding }
-				destroy_building = "building(building_type:nayaka_holding|owner)"
-				grants_place = { BUILDING = subject_chief_seat }
+				grants_exchange = { FROM = nayaka_holding TO = subject_chief_seat }
 			}
 			if = {
 				limit = { has_building = building_type:temple_lands }
-				destroy_building = "building(building_type:temple_lands|owner)"
-				grants_place = { BUILDING = protected_temple }
+				grants_exchange = { FROM = temple_lands TO = protected_temple }
 			}
 		}
 		# A Hindu state takes the land, from a sultan or from another Hindu state.
@@ -62,21 +82,33 @@ grants_change_hands = {
 			if = {
 				limit = {
 					has_building = building_type:nayaka_holding
-					scope:winner ?= { NOT = { has_variable = pillar_muster } }
+					scope:winner ?= { NOR = { has_variable = pillar_muster has_variable = pillar_horsemen } }
 				}
-				destroy_building = "building(building_type:nayaka_holding|owner)"
-				grants_place = { BUILDING = house_seat }
+				grants_exchange = { FROM = nayaka_holding TO = house_seat }
 			}
 			if = {
 				limit = { has_building = building_type:subject_chief_seat }
-				destroy_building = "building(building_type:subject_chief_seat|owner)"
-				grants_place = { BUILDING = house_seat }
+				grants_exchange = { FROM = subject_chief_seat TO = house_seat }
 			}
 			if = {
 				limit = { has_building = building_type:protected_temple }
-				destroy_building = "building(building_type:protected_temple|owner)"
-				grants_place = { BUILDING = temple_lands }
+				grants_exchange = { FROM = protected_temple TO = temple_lands }
 			}
 		}
+	}
+}
+
+# A Hindu state takes land from a sultanate: the deed behind the style
+# "Sultān among Hindu Kings" (scripted_triggers/33_pillar_step_triggers.txt).
+sultan_land_taken = {
+	trigger = {
+		scope:winner ?= {
+			is_pillar_state = yes
+			NOT = { has_variable = took_land_from_a_sultan }
+		}
+		scope:loser ?= { religion.group = religion_group:muslim }
+	}
+	effect = {
+		scope:winner = { set_variable = took_land_from_a_sultan }
 	}
 }

@@ -36,7 +36,18 @@ ulus_decree_1 = {
 		international_organization:ulus_chaghatay ?= {
 			custom_tooltip = {
 				text = ulus_decree_needs_authority_1_tt
-				var:ulus_authority >= 20
+				var:ulus_authority >= 30	# was 20; raised to the decree's own cost
+			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_1_tt
+				always = yes
 			}
 			custom_tooltip = {
 				text = ulus_decree_not_failed_lately_tt
@@ -172,7 +183,18 @@ ulus_decree_2 = {
 		international_organization:ulus_chaghatay ?= {
 			custom_tooltip = {
 				text = ulus_decree_needs_authority_2_tt
-				var:ulus_authority >= 30
+				var:ulus_authority >= 35	# was 30; raised to the decree's own cost
+			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_2_tt
+				always = yes
 			}
 			custom_tooltip = {
 				text = ulus_decree_not_failed_lately_tt
@@ -310,6 +332,17 @@ ulus_decree_3 = {
 				text = ulus_decree_needs_authority_3_tt
 				var:ulus_authority >= 40
 			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_3_tt
+				always = yes
+			}
 			custom_tooltip = {
 				text = ulus_decree_not_failed_lately_tt
 				NOT = { has_variable = ulus_decree_failed }
@@ -445,6 +478,17 @@ ulus_decree_4 = {
 			custom_tooltip = {
 				text = ulus_decree_needs_authority_4_tt
 				var:ulus_authority >= 50
+			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_4_tt
+				always = yes
 			}
 			custom_tooltip = {
 				text = ulus_decree_not_failed_lately_tt
@@ -582,6 +626,17 @@ ulus_decree_5 = {
 				text = ulus_decree_needs_authority_5_tt
 				var:ulus_authority >= 60
 			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_5_tt
+				always = yes
+			}
 			custom_tooltip = {
 				text = ulus_decree_not_failed_lately_tt
 				NOT = { has_variable = ulus_decree_failed }
@@ -717,6 +772,17 @@ ulus_decree_6 = {
 			custom_tooltip = {
 				text = ulus_decree_needs_authority_6_tt
 				var:ulus_authority >= 75
+			}
+			# 2026-12-06 (observer run: the khan passed five decrees and annexed
+			# every house by 1366): a decree now costs authority and five years
+			# must pass between decrees (scripted_effects/24, ulus_proclaim_decree).
+			custom_tooltip = {
+				text = ulus_decree_wait_tt
+				NOT = { has_variable = ulus_decree_wait }
+			}
+			custom_tooltip = {
+				text = ulus_decree_cost_6_tt
+				always = yes
 			}
 			custom_tooltip = {
 				text = ulus_decree_no_defiance_tt

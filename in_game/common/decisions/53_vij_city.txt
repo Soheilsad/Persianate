@@ -1,0 +1,51 @@
+# A City by the River: Vijayanagara founds its capital (author, 2026-12-06).
+# Until then the court sits at Anegondi and Vijayanagar is a fort town by an
+# old shrine. Founding it costs a year's income, in peace, by a house that
+# has already become something (one pillar at its second step). The capital
+# moves, the town becomes a city, and the event asks what it is built round.
+vij_found_the_city = {
+	decision_category = country_specific_decisions
+
+	potential = {
+		tag = VIJ
+		NOT = { has_variable = vij_city_founded }
+	}
+
+	allow = {
+		owns = location:vijayanagar
+		at_war = no
+		custom_tooltip = {
+			text = vij_city_pillar_tt
+			OR = {
+				pillar_at_least = { PILLAR = lineage TIER = 2 }
+				pillar_at_least = { PILLAR = temple TIER = 2 }
+				pillar_at_least = { PILLAR = service TIER = 2 }
+			}
+		}
+		custom_tooltip = {
+			text = vij_city_gold_tt
+			gold >= {
+				value = root.monthly_income_trade_and_tax
+				multiply = 12
+			}
+		}
+	}
+
+	ai_will_do = {
+		value = 100
+	}
+
+	option = {
+		name = vij_found_the_city.a
+		ai_chance = { value = 100 }
+		effect = {
+			add_gold = { value = root.monthly_income_trade_and_tax multiply = -12 }
+			set_variable = vij_city_founded
+			set_variable = vij_m_city
+			set_capital = location:vijayanagar
+			location:vijayanagar = { change_location_rank = location_rank:city }
+			add_prestige = prestige_severe_bonus
+			trigger_event_non_silently = vij_moments.4
+		}
+	}
+}

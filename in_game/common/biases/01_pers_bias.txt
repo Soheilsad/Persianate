@@ -42,6 +42,13 @@ io_opinion_hindustan = {
 # A governor refused the court's summons and broke away (generic_actions/
 # hindustan_actions.txt): given both ways.
 governor_refused_summons = {
-	value = -100
+	value = -200	# author, 2026-12-07: -100 left the two too friendly to fight
 	yearly_decay = 5
+}
+
+# Vijayanagara has pressed its claim to the Hoysaḷa kingdom (2026-12-06):
+# both ways, so the two are no longer friends who cannot fight.
+opinion_hoysala_claim_pressed = {
+	value = -100
+	yearly_decay = 2
 }

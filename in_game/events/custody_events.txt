@@ -47,7 +47,11 @@ custody.31 = {
 	# governors swear readily; strong ones do not.
 	option = {
 		name = custody.31.a
-		trigger = { exists = var:custody_demanding_lord }
+		trigger = {
+			exists = var:custody_demanding_lord
+			# the lord must still hold land when the answer comes (2026-12-05)
+			var:custody_demanding_lord ?= { num_locations > 0 }
+		}
 		ai_chance = {
 			factor = 20
 			modifier = { factor = 4  military_strength < 5 }
@@ -175,6 +179,9 @@ custody.30 = {
 				limit = {
 					NOT = { this = root }
 					has_reform = government_reform:chinggisid_regency
+					# 2026-12-05, observer run: the Chobanids (114 locations) became the ulus_governorate of AAA56 on 1390.2.10, two weeks after it lost its last land, and stayed its subject to 1600.
+					# A lord with no land is no lord.
+					num_locations > 0
 				}
 				add_to_list = custody_steward_list
 			}

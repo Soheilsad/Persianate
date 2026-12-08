@@ -1,0 +1,16 @@
+# The tribes do not settle while Ērānzamīn is contested (author, 2026-12-06).
+# Observer run 1337-1600: tribesmen in Persia fell from 1.67 million (15% of
+# the people) in 1355 to 820,000 by 1449 and 63,000 by 1600, at a steady
+# rate from the first year, so that the Matter of Tork (750,000 in one
+# realm) was out of anyone's reach by the 1440s. The author: "Tribes weren't
+# really 'settling' in any reasonable numbers in 1337-1500."
+# While the succession is open, the members of Ērānzamīn do not promote
+# tribesmen into other classes at all (base's own switch for this).
+eranzamin_tribes_hold = {
+	potential_trigger = {
+		is_situation_active = situation:eranzamin_succession
+		exists = international_organization:eranzamin
+		is_member_of_international_organization = international_organization:eranzamin
+	}
+	block_tribal_promotion = yes
+}

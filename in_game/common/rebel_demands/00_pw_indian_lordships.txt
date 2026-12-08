@@ -1,0 +1,37 @@
+# A rising of one of India's split cultures wants its own lord back, not a
+# nation (author, 2026-12-06: the main demand is autonomy, a client kingdom in
+# one locale; local, never pan-Hindu). Read before base's default demand,
+# which only accepts the culture.
+#
+# Conceding sets up again every lordship of the rebels' culture that does not
+# stand and whose country the state holds, each on its own province, as a
+# Hindu-ruled client (base's samanta). If there is none to set up, the base
+# concession applies: the culture is accepted.
+# The lordships and the effect: tools/india_culture_split.py.
+pw_indian_lordship_demand = {
+	trigger = {
+		rebel_category = nationalist
+		owner ?= { capital ?= { sub_continent = sub_continent:south_asia } }
+		OR = {
+			culture.language = language:tamil_language
+			culture.language = language:telugu_language
+			culture.language = language:kannada_language
+			culture.language = language:punjabi_language
+		}
+	}
+	concession_effect = {
+		pacify_rebel_pops = yes
+		culture = { save_scope_as = nationalist_culture }
+		owner = {
+			lordship_release_for_culture = yes
+			if = {
+				limit = {
+					NOT = { has_local_variable = lordship_released }
+					NOT = { has_accepted_culture = scope:nationalist_culture }
+				}
+				add_accepted_culture = scope:nationalist_culture
+			}
+			change_societal_value = { type = centralization_vs_decentralization value = societal_value_minor_move_to_right }
+		}
+	}
+}

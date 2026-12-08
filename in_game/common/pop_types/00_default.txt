@@ -19,6 +19,11 @@ nobles = {
 	sufyani_notables_estate = { is_sufyani_pop = yes }
 	diwan_estate = { is_diwan_pop = yes }
 	amirs_estate = { is_amir_pop = yes }
+	# The lords of a Nāyaka's Holding are nāyakas (author, 2026-12-06: with
+	# soldiers alone the estate held under 1% of power). A noble pop in a
+	# location that carries a holding, in a state that has made the Muster,
+	# sits in the Nāyaka estate and not with the old houses.
+	nayaka_estate = { is_nayaka_noble_pop = yes }
 
 	# NO dhimmi rung for noble pops: a non-Muslim LORD is not his
 	# community's protected commoner — he is a hereditary rights holder.

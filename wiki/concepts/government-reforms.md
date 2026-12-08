@@ -88,6 +88,19 @@ These are sketches, not rails.
 - **The Safavid road.** A Sufi order rising in arms → The Khurūj → The Crowned Murshid (see [Tariqa orders](tariqa-orders.md)), or a Türk-leaning state → Mushaʿshaʿ Messianism.
 - **The governor's road.** Ilkhanate Governorate, fealty to a steward, and patience. See [Ilkhanate Governorate](ilkhanate-governorate.md).
 
+## Georgia: the Council of Viziers
+
+!!! warning "New — not yet verified in play"
+    Added on 2026-12-02.
+
+Georgia is not a Persianate Sultanate, but it faces the same cavalry states with a weaker state of its own. Base gives it only the generic Eastern European feudal kit. The **Council of Viziers** (*savaziro*) gives it a smaller version of the chancery, an army shaped for its mountains, and the mountains themselves.
+
+| Reform | Who | Implementation | Effects |
+|-|-|-|-|
+| **The Council of Viziers** | Georgia from the start; any Orthodox Georgian monarchy | 5 years | +5% cabinet efficiency, +5% tax efficiency, a slight pull toward centralization. Noble levies +150% (the aznauri horse: 0.1 → 0.25 per noble), tribal levies +400% (the highland communities: 0.02 → 0.1). +10% heavy cavalry, +5% discipline (the *monaspa*, the royal guard). Every hill, mountain and plateau location it holds in the Caucasus: +25% defensiveness, +1 hostile attrition. |
+
+The council was real. From David IV the Georgian crown ruled through a council of viziers on the Seljuk model, led by the chancellor-bishop of Chqondidi, with the commander-in-chief (*amirspasalari*), the treasurer and the master of the household. George V had just reunited the kingdom and regulated the royal court.
+
 ## Reforms covered on other pages
 
 ### Other Persianate Sultanate reforms

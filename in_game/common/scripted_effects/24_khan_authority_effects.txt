@@ -71,6 +71,7 @@ ulus_change_authority = {
 # monthly_effect). Nothing moves during a regency: there is no khan
 # whose authority it would be.
 ulus_authority_monthly = {
+	ulus_empty_throne_check = yes
 	if = {
 		limit = { NOT = { has_variable = ulus_authority } }
 		ulus_authority_init = yes
@@ -105,6 +106,20 @@ ulus_authority_monthly = {
 		every_international_organization_member = {
 			limit = { has_variable = ulus_pledged_to_khan }
 			change_local_variable = { name = ulus_auth_step add = ulus_authority_month_per_pledged }
+		}
+		# Each house much weaker than the khan (under half his own weight): it
+		# has no choice but to hear him (author, 2026-12-06).
+		every_international_organization_member = {
+			limit = {
+				NOT = { this = scope:ulus_khan_now }
+				has_variable = ulus_weight_eff
+				scope:ulus_khan_now = { has_variable = ulus_weight_eff }
+				var:ulus_weight_eff < {
+					value = scope:ulus_khan_now.var:ulus_weight_eff
+					multiply = 0.5
+				}
+			}
+			change_local_variable = { name = ulus_auth_step add = ulus_authority_month_per_weak_house }
 		}
 		every_international_organization_member = {
 			limit = { has_variable = ulus_defiant }
@@ -335,6 +350,13 @@ ulus_house_made_tarkhan = {
 # IO scope: the khan proclaims decree $LEVEL$ (1..5).
 ulus_proclaim_decree = {
 	ulus_chaghatay_rebuild_ledger = yes
+	# The price and the wait (author, 2026-12-06): proclaiming costs 5
+	# authority for each step of the ladder plus 25 (30, 35, 40, 45, 50, 55:
+	# the author raised every cost by 20), whether the decree stands or is refused, and no other decree can
+	# be proclaimed for five years.
+	change_variable = { name = ulus_authority add = { value = $LEVEL$ multiply = -5 subtract = 25 } }
+	ulus_change_authority = { AMOUNT = 0 }
+	set_variable = { name = ulus_decree_wait years = 5 }
 	leader_country = { save_scope_as = ulus_decreeing_khan }
 	if = {
 		limit = { var:ulus_decree_against > var:ulus_decree_for }
@@ -515,3 +537,48 @@ ulus_authority_init = {
 	ulus_change_authority = { AMOUNT = 0 }
 	ulus_chaghatay_rebuild_ledger = yes
 }
+
+# THE KHAN'S HOUSE NEVER SIMPLY ENDS (author, 2026-12-06). Observer run: after
+# the khan annexed every house in 1366 the ulus had no ruler from 1371 to
+# 1383. The author: "If a Borjigin khanate ends up without an heir, we jump
+# to the regency state, since there is precisely zero chance of a true no
+# Borjigin": some prince of the line is always to be found, and the question
+# is only who holds him. IO scope, monthly. With the seat empty and no
+# regency standing, the amīrs' regency opens in the usual way (a kingmaker
+# is polled, a puppet khan found and seated). If no house is left to be
+# kingmaker, a boy of the line is raised on the felt all the same and the
+# khan's authority falls to its floor, so the throne is never empty.
+ulus_empty_throne_check = {
+	if = {
+		limit = {
+			NOT = { has_variable = ulus_regency }
+			exists = leader_country
+			leader_country = { has_ruler = no }
+		}
+		leader_country = { save_scope_as = ulus_old_seat }
+		ulus_begin_regency = yes
+		if = {
+			limit = {
+				NOT = { has_variable = ulus_regency }
+				leader_country = { has_ruler = no }
+			}
+			leader_country = {
+				create_character = {
+					culture = scope:ulus_old_seat.culture
+					religion = scope:ulus_old_seat.religion
+					dynasty = dynasty:borjigin_dynasty
+					female = no
+					age = 12
+					save_scope_as = ulus_found_prince
+				}
+				set_new_ruler = scope:ulus_found_prince
+			}
+			if = {
+				limit = { has_variable = ulus_authority }
+				set_variable = { name = ulus_authority value = ulus_authority_floor }
+				ulus_change_authority = { AMOUNT = 0 }
+			}
+		}
+	}
+}
+

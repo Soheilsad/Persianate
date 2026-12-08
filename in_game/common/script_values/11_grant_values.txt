@@ -22,3 +22,11 @@ temple_lands_max_level = {
 		add = 1
 	}
 }
+
+# Character scope: the three abilities added up (0 to 300).
+ruler_ability_sum = {
+	value = adm
+	add = dip
+	add = mil
+}
+

@@ -16,7 +16,7 @@ The court uses the base game's parliament machinery, with its own rules.
 |-|-|
 | Who holds it | Countries with the Persianate Sultanate government. Both starting forms begin with it. |
 | Who is seated | Clergy, Dīwān, Amirs, peasants and Tribes. The court's rules do not seat the burghers (see the note under their cases). |
-| Who is barred | The base Nobility cannot participate. |
+| Who is barred | The base Nobility cannot participate, with one exception: where the country has left Hindu chiefs in their seats, the **Hindu Lords** sit (see *The Hindu Lords* below). Their weight is their estate's power; they get no added impact. |
 | Weight of the elites | Agendas of the Amirs and the clergy carry +25% impact; those of the Dīwān +10%. |
 
 The base game's Western parliament events never fire for the Majlis-e Mazalim.
@@ -190,6 +190,30 @@ Persianate Sultanate only. These weigh least in the debate.
 | **Harboring Deserters** | 12% | Amirs +5%; you gain 6 months of manpower |
 | **The Kadkhudā's Levy** | 10% | Dīwān +3%; Fair Assessment 5 years |
 | **False Petitions** | 10% | Small Justice Capital 5 years |
+
+### Against the Hindu Lords
+
+Only where the country holds at least one Seat of a Hindu Chief. Each such seat adds to the lords' power locally, and that power is their whole weight in the court. The two grave cases remove one chief **by judgment**: the seat is taken at a third of the cost of a seizure (the lords lose a further 2%) and its location carries a five-year mark instead of the ten-year one.
+
+| Case | Lords lose | Seized | Also |
+|-|-|-|-|
+| **The Assessment Withheld** | 15% | 25% | Dīwān +5%; Reformed Tax Code 5 years |
+| ● **Fugitives Sheltered** | 20% | | One chief removed by judgment; Amirs +5%, peasants +5%; Moderate Justice Capital 5 years |
+| ● **A Fort without Leave** | 20% | | One chief removed by judgment; Amirs +5%; Small Justice Capital 5 years |
+| **The Boundary Moved** | 15% | | Amirs +5%, peasants +5%; Restored Peasant Lands in one location |
+| **Tolls on the Road** | 15% | 30% | Burghers +10%; Protected Caravans 10 years |
+
+**The decree against them.** *Reckoning with the Chiefs* (weight 25; +5% tax efficiency while debated): when passed, each Seat of a Hindu Chief has a 25% chance of removal by judgment; the lords lose 10% satisfaction beyond the 2% for each seat; Dīwān +5%; +5 legitimacy.
+
+**Petitions touching them** (weight 10 each):
+
+| Petition | Estate | While debated | When passed |
+|-|-|-|-|
+| **Confirm the Lords' Holdings** (needs three chiefs' seats) | Hindu Lords | Lords target satisfaction +5% | Lords +10%; 10 years of *The Lords' Holdings Confirmed* |
+| **Remit the Assessment** (needs three chiefs' seats) | Hindu Lords | Lords target satisfaction +5% | Costs 1 month of income; lords +10%; 5 years of *The Assessment Remitted* |
+| **Assign the Chiefs' Lands** | Amirs | Amirs target satisfaction +5% | One chief removed by judgment and his district assigned as an iqṭāʿ where possible; Amirs +5%, lords −10% |
+
+The protected communities are not seated, so Protected Temples have no cases or decree of their own.
 
 ## Muṣādara in the court
 

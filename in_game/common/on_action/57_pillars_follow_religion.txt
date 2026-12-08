@@ -1,0 +1,42 @@
+# The pillars follow the state's religion (author, 2026-12-05;
+# scripted_effects/34_pillar_effects.txt, pillars_follow_the_state).
+# - At once, when a country changes religion (base hook: root = country,
+#   scope:old_religion). Re-declaring it here adds to base's own effect.
+# - Yearly, for everyone, as the net: a Hindu state founded after the start
+#   (the start hook was the only place the pillars were ever given), a
+#   capital moved in or out of South Asia, or a change the hook missed.
+on_religion_changed = {
+	on_actions = {
+		pillars_follow_religion
+	}
+}
+
+pillars_follow_religion = {
+	effect = {
+		pillars_follow_the_state = yes
+	}
+}
+
+yearly_country_pulse = {
+	on_actions = {
+		pillars_follow_yearly
+	}
+}
+
+pillars_follow_yearly = {
+	trigger = {
+		OR = {
+			AND = {
+				is_pillar_state = yes
+				NOT = { has_variable = pillar_lineage }
+			}
+			AND = {
+				NOT = { is_pillar_state = yes }
+				has_variable = pillar_lineage
+			}
+		}
+	}
+	effect = {
+		pillars_follow_the_state = yes
+	}
+}

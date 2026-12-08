@@ -988,11 +988,32 @@ governorate.20 = {
 	# Punish him.
 	option = {
 		name = governorate.20.a
+		# 2026-12-07 (author): for the AI, to punish is to march at once, so the
+		# choice is weighed. A court whose authority is low wants a demonstration;
+		# one already at war, or facing a governor stronger than itself, thinks
+		# twice.
 		ai_chance = {
-			factor = 60
+			factor = 50
 			modifier = {
-				factor = 0.2
+				factor = 2
+				international_organization:hindustan ?= { has_variable = hindustan_authority var:hindustan_authority < 50 }
+			}
+			modifier = {
+				factor = 2
+				international_organization:hindustan ?= { has_variable = hindustan_authority var:hindustan_authority < 30 }
+			}
+			modifier = {
+				factor = 0.5
 				at_war = yes
+			}
+			modifier = {
+				factor = 0.25
+				at_war = yes
+				lowest_war_score < 0
+			}
+			modifier = {
+				factor = 0.25
+				scope:target_country = { military_strength > root.military_strength }
 			}
 		}
 		custom_tooltip = governorate_20_punish_tt
@@ -1009,12 +1030,20 @@ governorate.20 = {
 			target = scope:target_country
 			modifier = governor_refused_summons
 		}
+		# An AI court that punishes does not sit on the claim: it marches.
+		if = {
+			limit = { is_ai = yes }
+			declare_war_with_cb = {
+				target = scope:target_country
+				type = casus_belli:cb_rebel_governor
+			}
+		}
 	}
 	# Let it pass.
 	option = {
 		name = governorate.20.b
 		ai_chance = {
-			factor = 40
+			factor = 50
 		}
 		custom_tooltip = governorate_20_ignore_tt
 		hindustan_seat_authority = { BY = -15 }

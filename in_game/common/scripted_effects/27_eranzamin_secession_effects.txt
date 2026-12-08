@@ -1,0 +1,48 @@
+# =====================================================================
+# ERĀNZAMĪN — the khan clock and the return of seceded vassals
+# (scripted_triggers/18_eranzamin_secession_triggers.txt has the design)
+# Called monthly from the organisation's monthly_effect (IO scope).
+# =====================================================================
+
+eranzamin_secession_monthly = {
+	# The clock, on the IO (shown in the header): months since there
+	# was exactly one clear khan. Capped at 120 (ten years).
+	if = {
+		limit = {
+			any_international_organization_member = { eranzamin_is_khan_head = yes }
+			NOT = {
+				any_international_organization_member = {
+					count >= 2
+					eranzamin_is_khan_head = yes
+				}
+			}
+		}
+		set_variable = { name = eranzamin_khan_vacancy_months value = 0 }
+	}
+	else = {
+		set_variable = {
+			name = eranzamin_khan_vacancy_months
+			value = {
+				value = 0
+				if = {
+					limit = { has_variable = eranzamin_khan_vacancy_months }
+					value = var:eranzamin_khan_vacancy_months
+				}
+				add = 1
+				max = 120
+			}
+		}
+	}
+
+	# A seceded realm made the vassal of a member rejoins. Its own
+	# seceded vassals follow a month later, once their overlord is back.
+	every_country = {
+		limit = {
+			has_variable = eranzamin_seceded
+			is_subject = yes
+			overlord ?= { is_member_of_international_organization = international_organization:eranzamin }
+		}
+		remove_variable = eranzamin_seceded
+		international_organization:eranzamin = { add_country_to_international_organization = prev }
+	}
+}

@@ -54,6 +54,49 @@ pillar_monthly = {
 		# Crown land is the rest; counted for the disaster panel.
 		set_variable = { name = tenure_share_crown value = { value = local_var:t_all subtract = local_var:t_old subtract = local_var:t_temple subtract = local_var:t_amaram divide = local_var:t_all } }
 	}
+	# Kin in the Provinces is earned by keeping the houses content: months in a
+	# row with the nobles at half satisfaction or better. Only until it is taken.
+	if = {
+		limit = { has_variable = pillar_lineage var:pillar_lineage < 2 }
+		if = {
+			limit = { estate_satisfaction:nobles_estate >= 0.5 }
+			if = {
+				limit = { has_variable = pillar_houses_months }
+				change_variable = { name = pillar_houses_months add = 1 }
+			}
+			else = { set_variable = { name = pillar_houses_months value = 1 } }
+		}
+		else = { set_variable = { name = pillar_houses_months value = 0 } }
+	}
+	# Horses by Sea is earned by the horses actually arriving: months in a
+	# row with a port and war horses on sale in the capital's market.
+	if = {
+		limit = { has_variable = pillar_service var:pillar_service < 1 }
+		if = {
+			limit = { pillar_has_a_port = yes war_horses_in_capital_market = yes }
+			if = {
+				limit = { has_variable = pillar_port_months }
+				change_variable = { name = pillar_port_months add = 1 }
+			}
+			else = { set_variable = { name = pillar_port_months value = 1 } }
+		}
+		else = { set_variable = { name = pillar_port_months value = 0 } }
+	}
+	# Horsemen in Pay is earned by keeping the horsemen: months in a row with
+	# three standing cavalry regiments and no loan. A month that fails starts
+	# the count again. Only counted until the step is taken.
+	if = {
+		limit = { has_variable = pillar_service var:pillar_service < 2 }
+		if = {
+			limit = { pillar_horsemen_kept_now = yes }
+			if = {
+				limit = { has_variable = pillar_horse_months }
+				change_variable = { name = pillar_horse_months add = 1 }
+			}
+			else = { set_variable = { name = pillar_horse_months value = 1 } }
+		}
+		else = { set_variable = { name = pillar_horse_months value = 0 } }
+	}
 	pillar_mirror = yes
 }
 
@@ -116,68 +159,115 @@ nayaka_estate_begin = {
 # ---- The steps and the answers themselves (country scope), shared by the
 # decisions and by the buttons on Vijayanagara's disaster panel. ----
 pillar_step_lineage_2_take = {
-	pillar_raise = { PILLAR = lineage FROM = 1 TO = 2 }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 1 } }
+		pillar_raise = { PILLAR = lineage FROM = 1 TO = 2 }
+		add_gold = { value = monthly_income_trade_and_tax multiply = -6 }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_lineage_3_take = {
-	pillar_raise = { PILLAR = lineage FROM = 2 TO = 3 }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = lineage TIER = 2 } }
+		pillar_raise = { PILLAR = lineage FROM = 2 TO = 3 }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_temple_1_take = {
-	pillar_first = { PILLAR = temple }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 0 } }
+		pillar_first = { PILLAR = temple }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_temple_2_take = {
-	pillar_raise = { PILLAR = temple FROM = 1 TO = 2 }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 1 } }
+		pillar_raise = { PILLAR = temple FROM = 1 TO = 2 }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_temple_3_take = {
-	pillar_raise = { PILLAR = temple FROM = 2 TO = 3 }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = temple TIER = 2 } }
+		pillar_raise = { PILLAR = temple FROM = 2 TO = 3 }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_service_1_take = {
-	pillar_first = { PILLAR = service }
+	# never twice: an event and the panel can both reach this
+	if = {
+		limit = { pillar_is = { PILLAR = service TIER = 0 } }
+		pillar_first = { PILLAR = service }
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_service_2_take = {
-	pillar_raise = { PILLAR = service FROM = 1 TO = 2 }
-	# The horsemen themselves: base's Muslim riders (a standing regiment,
-	# recruited only in Muslim-majority locations, drawing war horses like
-	# any cavalry). The mod's own levy unit of the same idea is removed.
-	unlock_unit_effect = { type = a_muslim_riders_vijay }
+	# never twice: an event and the panel can both reach this
 	if = {
-		limit = { pillar_at_most = { PILLAR = temple TIER = 1 } }
-		custom_tooltip = pillar_service_2_strain_tt
-		add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.2 }
-		add_legitimacy = -10
-	}
+		limit = { pillar_is = { PILLAR = service TIER = 1 } }
+		pillar_raise = { PILLAR = service FROM = 1 TO = 2 }
+		# The horsemen themselves: base's Muslim riders (a standing regiment,
+		# recruited only in Muslim-majority locations, drawing war horses like
+		# any cavalry). The mod's own levy unit of the same idea is removed.
+		unlock_unit_effect = { type = a_muslim_riders_vijay }
+		# From here land can be given to the captains (the Nāyaka's Holding), and
+		# the Muster asks for a tenth of the realm to be held that way first.
+		set_variable = pillar_horsemen
+		custom_tooltip = pillar_service_2_holdings_tt
+		# Nearly all southern land is held by a house or a temple, so the first
+		# holdings are found for the captains at once and at no cost (author,
+		# 2026-12-06): three rural locations near the capital.
+		custom_tooltip = pillar_service_2_seed_tt
+		hidden_effect = {
+			holding_seed_one = yes
+			holding_seed_one = yes
+			holding_seed_one = yes
+		}
+		if = {
+			limit = { pillar_at_most = { PILLAR = temple TIER = 1 } }
+			custom_tooltip = pillar_service_2_strain_tt
+			add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.2 }
+			add_legitimacy = -10
+		}
 
-	pillar_mirror = yes
+		pillar_mirror = yes
+	}
 }
 pillar_step_service_3_take = {
-	pillar_raise = { PILLAR = service FROM = 2 TO = 3 }
-	set_variable = pillar_muster
-	nayaka_estate_begin = yes
-	custom_tooltip = pillar_service_3_estate_tt
-	add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
-
-	pillar_mirror = yes
-	# Base's Nayankara System reform now belongs to the Muster.
+	# never twice: an event and the panel can both reach this
 	if = {
-		limit = {
-			OR = {
-				culture = culture:kannadiga
-				culture = culture:telugu
+		limit = { pillar_is = { PILLAR = service TIER = 2 } }
+		pillar_raise = { PILLAR = service FROM = 2 TO = 3 }
+		set_variable = pillar_muster
+		nayaka_estate_begin = yes
+		muster_seed_statecraft = yes
+		custom_tooltip = pillar_service_3_estate_tt
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.15 }
+
+		pillar_mirror = yes
+		# Base's Nayankara System reform now belongs to the Muster.
+		if = {
+			limit = {
+				OR = {
+					culture.language = language:kannada_language
+					culture.language = language:telugu_language
+				}
+				NOT = { has_reform = government_reform:nayankara_system }
 			}
-			NOT = { has_reform = government_reform:nayankara_system }
+			add_reform = government_reform:nayankara_system
 		}
-		add_reform = government_reform:nayankara_system
 	}
 }
 vij_answer_karnata_take = {
@@ -384,6 +474,9 @@ pillar_mirror = {
 # Seeding the grants at the start (on_action/53_pillar_hooks.txt).
 # ---------------------------------------------------------------------
 grant_build = {
+	# marks the location so that buildings which can only be placed by
+	# script (the chief's seat, the protected temple) pass their rule
+	set_variable = { name = grant_being_placed days = 5 }
 	construct_building = {
 		cost_multiplier = 0
 		cost_multiplier_reason = "game_concept_event"
@@ -459,7 +552,8 @@ grant_seed_subject_chiefs = {
 	every_owned_rural_location = {
 		limit = {
 			is_capital = no
-			dominant_religion = religion:hindu
+			dominant_religion.group = religion_group:dharmic
+			sub_continent = sub_continent:south_asia
 			num_pop_type:peasants > 100
 			NOR = {
 				has_building = building_type:protected_temple
@@ -534,6 +628,9 @@ grants_seed_all = {
 # Location scope: one free level of a grant building, at once
 # (on_action/54_grants_change_hands.txt).
 grants_place = {
+	# marks the location so that buildings which can only be placed by
+	# script (the chief's seat, the protected temple) pass their rule
+	set_variable = { name = grant_being_placed days = 5 }
 	construct_building = {
 		cost_multiplier = 0
 		cost_multiplier_reason = "game_concept_event"
@@ -592,4 +689,386 @@ vij_title_rank = {
 		limit = { country_rank = country_rank:rank_duchy }
 		set_country_rank = country_rank:rank_kingdom
 	}
+}
+
+# THE HOYSAḶA SUCCESSION (author's ruling, 2026-12-05). Country scope:
+# Vijayanagara, monthly. It used to hang on one character, Ballāḷa III; now
+# every change on the Hoysaḷa throne is judged, by what follows it:
+#   1. nobody (no ruler, or a regent): the lords look for a protector, and
+#      Vijayanagara gets the inheritance event (vij_moments.2);
+#   2. a weak king (abilities summing under 100, or the crown holding under
+#      a tenth of the realm's power, or an army under half of ours): a war
+#      reason that conquers or subjugates at a quarter of the usual cost
+#      (vij_moments.25). No client status is offered;
+#   3. a strong king: nothing happens.
+# A sitting ruler is marked once seen, so each reign is judged once. Only
+# while the Hoysaḷa kingdom stands and is nobody's subject; an empty throne
+# is offered at most once in five years.
+vij_hoysala_succession_check = {
+	if = {
+		limit = {
+			country_exists = c:HSL
+			c:HSL = { is_subject = no }
+		}
+		# While we are at war with them, what we take of that country is taken
+		# as its heirs (on_action/54_grants_change_hands.txt integrates it).
+		if = {
+			limit = { is_at_war_with = c:HSL }
+			c:HSL = {
+				every_owned_location = { set_variable = { name = hoysala_inheritance_land years = 3 } }
+			}
+		}
+		# The reign the game starts with is not a succession.
+		if = {
+			limit = { NOT = { has_variable = vij_hsl_first_reign_seen } }
+			set_variable = vij_hsl_first_reign_seen
+			c:HSL = { ruler ?= { set_variable = vij_seen_on_hoysala_throne } }
+		}
+		# The throne falls empty while our armies are in the country (author,
+		# 2026-12-06): no second offer. The war is over and the lords come in.
+		else_if = {
+			limit = {
+				is_at_war_with = c:HSL
+				c:HSL = {
+					OR = {
+						has_ruler = no
+						has_regent = yes
+					}
+				}
+			}
+			set_variable = vij_m_inherited
+			c:HSL = { every_owned_location = { set_variable = { name = hoysala_inheritance_land years = 3 } } }
+			annex_country = { country = c:HSL }
+			every_owned_location = {
+				limit = { has_variable = hoysala_inheritance_land }
+				change_integration_level = integrated
+			}
+			trigger_event_non_silently = vij_moments.26
+		}
+		else_if = {
+			limit = {
+				c:HSL = {
+					OR = {
+						has_ruler = no
+						has_regent = yes
+					}
+				}
+				NOT = { has_variable = vij_hsl_vacancy_offered }
+			}
+			set_variable = { name = vij_hsl_vacancy_offered years = 5 }
+			c:HSL = { ruler ?= { set_variable = vij_seen_on_hoysala_throne } }
+			trigger_event_non_silently = vij_moments.2
+		}
+		else_if = {
+			limit = {
+				c:HSL = {
+					has_ruler = yes
+					has_regent = no
+					ruler = { NOT = { has_variable = vij_seen_on_hoysala_throne } }
+				}
+			}
+			c:HSL = { ruler = { set_variable = vij_seen_on_hoysala_throne } }
+			if = {
+				limit = {
+					c:HSL = {
+						OR = {
+							ruler = { ruler_ability_sum < 100 }
+							"estate_power(estate_type:crown_estate)" < 0.1
+							military_strength < {
+								value = c:VIJ.military_strength
+								multiply = 0.5
+							}
+						}
+					}
+				}
+				trigger_event_non_silently = vij_moments.25
+			}
+		}
+	}
+}
+
+# STATECRAFT COMES WITH THE MUSTER (author, 2026-12-05: "statecraft should be
+# tied to vijayanagar and nayaka"). A muster roll is a register: a state
+# that holds chiefs to a fixed number of horse and a fixed payment has to
+# write down who holds what and what it yields, which is the sultanates'
+# administrative learning arriving with their way of war. Country scope,
+# once, when the Muster is taken: Statecraft 60 in the capital and 30 in the
+# rest of its province (the figures Delhi's governorates start with).
+# After that each Nāyaka's Holding carries it (on_action/56_nayaka_statecraft.txt).
+# A Hindu state that comes to embrace the institution gets its advances and
+# may run the cadastral survey; the dīwān buildings stay closed to it (they
+# ask for the persianate_sultanate government).
+muster_seed_statecraft = {
+	save_scope_as = muster_state
+	capital ?= {
+		save_scope_as = muster_capital
+		change_institution_progress = {
+			type = institution:diwan_statecraft
+			value = 60
+		}
+		province = {
+			every_location_in_province = {
+				limit = {
+					owner ?= scope:muster_state
+					NOT = { this = scope:muster_capital }
+				}
+				change_institution_progress = {
+					type = institution:diwan_statecraft
+					value = 30
+				}
+			}
+		}
+	}
+}
+
+# Country scope, monthly, for a Muslim ruler's country that has Seats of a
+# Hindu Chief: the count, capped at ten, for the lords' weight in the maẓālim
+# (the lords' issues in parliament_issues/12_hindu_lords_issues.txt ask for it).
+lords_count_chief_seats = {
+	set_local_variable = { name = lords_seats value = 0 }
+	every_owned_location = {
+		limit = { has_building = building_type:subject_chief_seat }
+		change_local_variable = { name = lords_seats add = 1 }
+	}
+	if = {
+		limit = { local_var:lords_seats > 10 }
+		set_local_variable = { name = lords_seats value = 10 }
+	}
+	set_variable = { name = chief_seats_count value = local_var:lords_seats }
+}
+
+# Country scope. One Seat of a Hindu Chief is removed BY JUDGMENT of the
+# maẓālim: the location is marked first, so the building's own on_destroyed
+# charges the lawful third (lords -2%) and leaves the five-year mark, not
+# the cost of a seizure. Used by the lords' grave cases
+# (parliament_agendas/12_hindu_lords_agendas.txt).
+lords_remove_a_chief_by_judgment = {
+	random_owned_location = {
+		limit = { has_building = building_type:subject_chief_seat }
+		set_variable = { name = grant_by_judgment days = 5 }
+		destroy_building = "building(building_type:subject_chief_seat|owner)"
+	}
+}
+
+# Location scope: the same, for a location already chosen.
+lords_remove_this_chief_by_judgment = {
+	set_variable = { name = grant_by_judgment days = 5 }
+	destroy_building = "building(building_type:subject_chief_seat|owner)"
+}
+
+# ---------------------------------------------------------------------
+# The two systems follow the state's religion (author, 2026-12-05, after
+# the observer run: Ma'bar was Hindu for two centuries as a sultanate with
+# no pillars; Satgaon built temple lands on top of its protected temples;
+# Sunni Champaner kept its pillars and raised Rajput clan horse).
+# ---------------------------------------------------------------------
+
+# Country scope: a state that is no longer a pillar state lays the whole
+# system down.
+pillar_end = {
+	if = { limit = { has_country_modifier = pillar_lineage_1 } remove_country_modifier = pillar_lineage_1 }
+	if = { limit = { has_country_modifier = pillar_lineage_2 } remove_country_modifier = pillar_lineage_2 }
+	if = { limit = { has_country_modifier = pillar_lineage_3 } remove_country_modifier = pillar_lineage_3 }
+	if = { limit = { has_country_modifier = pillar_temple_1 } remove_country_modifier = pillar_temple_1 }
+	if = { limit = { has_country_modifier = pillar_temple_2 } remove_country_modifier = pillar_temple_2 }
+	if = { limit = { has_country_modifier = pillar_temple_3 } remove_country_modifier = pillar_temple_3 }
+	if = { limit = { has_country_modifier = pillar_service_1 } remove_country_modifier = pillar_service_1 }
+	if = { limit = { has_country_modifier = pillar_service_2 } remove_country_modifier = pillar_service_2 }
+	if = { limit = { has_country_modifier = pillar_service_3 } remove_country_modifier = pillar_service_3 }
+	hindu_reform_clear = yes
+	if = { limit = { has_variable = pillar_lineage } remove_variable = pillar_lineage }
+	if = { limit = { has_variable = pillar_temple } remove_variable = pillar_temple }
+	if = { limit = { has_variable = pillar_service } remove_variable = pillar_service }
+	if = { limit = { has_variable = pillar_service_cap } remove_variable = pillar_service_cap }
+	if = { limit = { has_variable = pillar_rajput } remove_variable = pillar_rajput }
+	if = { limit = { has_variable = pillar_muster } remove_variable = pillar_muster }
+	if = { limit = { has_variable = vij_question_open } remove_variable = vij_question_open }
+	if = { limit = { has_variable = temple_lands_count } remove_variable = temple_lands_count }
+}
+
+# Location scope: the grant standing here is made to match the present
+# owner, as at a conquest (on_action/54_grants_change_hands.txt), and a
+# location never keeps two. No demolition cost is charged.
+grants_match_owner = {
+	if = {
+		limit = {
+			OR = {
+				has_building = building_type:house_seat
+				has_building = building_type:temple_lands
+				has_building = building_type:nayaka_holding
+				has_building = building_type:subject_chief_seat
+				has_building = building_type:protected_temple
+			}
+		}
+		set_variable = { name = grant_changing_hands days = 5 }
+		# a location that ended up with one of each family keeps the owner's
+		if = {
+			limit = {
+				owner ?= { is_pillar_state = yes }
+				OR = {
+					has_building = building_type:house_seat
+					has_building = building_type:temple_lands
+					has_building = building_type:nayaka_holding
+				}
+			}
+			if = { limit = { has_building = building_type:protected_temple } destroy_building = "building(building_type:protected_temple|owner)" }
+			if = { limit = { has_building = building_type:subject_chief_seat } destroy_building = "building(building_type:subject_chief_seat|owner)" }
+		}
+		else_if = {
+			limit = {
+				owner ?= { NOT = { is_pillar_state = yes } }
+				OR = {
+					has_building = building_type:subject_chief_seat
+					has_building = building_type:protected_temple
+				}
+			}
+			if = { limit = { has_building = building_type:clan_war_band } destroy_building = "building(building_type:clan_war_band|owner)" }
+			if = { limit = { has_building = building_type:house_seat } destroy_building = "building(building_type:house_seat|owner)" }
+			if = { limit = { has_building = building_type:nayaka_holding } destroy_building = "building(building_type:nayaka_holding|owner)" }
+			if = { limit = { has_building = building_type:temple_lands } destroy_building = "building(building_type:temple_lands|owner)" }
+		}
+		# then the exchange proper
+		if = {
+			limit = {
+				owner ?= {
+					NOT = { is_pillar_state = yes }
+					religion.group = religion_group:muslim
+				}
+			}
+			if = { limit = { has_building = building_type:clan_war_band } destroy_building = "building(building_type:clan_war_band|owner)" }
+			if = {
+				limit = { has_building = building_type:house_seat }
+				grants_exchange = { FROM = house_seat TO = subject_chief_seat }
+			}
+			if = {
+				limit = { has_building = building_type:nayaka_holding }
+				grants_exchange = { FROM = nayaka_holding TO = subject_chief_seat }
+			}
+			if = {
+				limit = { has_building = building_type:temple_lands }
+				grants_exchange = { FROM = temple_lands TO = protected_temple }
+			}
+		}
+		else_if = {
+			limit = { owner ?= { is_pillar_state = yes } }
+			if = {
+				limit = {
+					has_building = building_type:nayaka_holding
+					owner ?= { NOR = { has_variable = pillar_muster has_variable = pillar_horsemen } }
+				}
+				grants_exchange = { FROM = nayaka_holding TO = house_seat }
+			}
+			if = {
+				limit = { has_building = building_type:subject_chief_seat }
+				grants_exchange = { FROM = subject_chief_seat TO = house_seat }
+			}
+			if = {
+				limit = { has_building = building_type:protected_temple }
+				grants_exchange = { FROM = protected_temple TO = temple_lands }
+			}
+		}
+	}
+}
+
+# Country scope: bring the country's system into line with what it now is.
+pillars_follow_the_state = {
+	if = {
+		limit = {
+			is_pillar_state = yes
+			NOT = { has_variable = pillar_lineage }
+		}
+		pillar_start = yes
+		every_owned_location = { grants_match_owner = yes }
+	}
+	else_if = {
+		limit = {
+			NOT = { is_pillar_state = yes }
+			has_variable = pillar_lineage
+		}
+		pillar_end = yes
+		every_owned_location = { grants_match_owner = yes }
+	}
+}
+
+# Location scope. The same house, the same temple, under a new master
+# (author, 2026-12-05: "Temple Lands and Protected Temples are the same
+# thing, and should seamlessly convert depending on who holds the land.
+# Same with the Hindu Lord Seat. Nāyaka converts to Hindu lord."). The
+# building of one family is replaced by its twin AT THE SAME LEVEL.
+# grants_exchange = { FROM = temple_lands TO = protected_temple }
+grants_exchange = {
+	set_local_variable = {
+		name = grant_level_kept
+		value = "location_building_level(building_type:$FROM$)"
+	}
+	destroy_building = "building(building_type:$FROM$|owner)"
+	grants_place = { BUILDING = $TO$ }
+	if = {
+		limit = { local_var:grant_level_kept >= 2 }
+		grants_place = { BUILDING = $TO$ }
+	}
+	if = {
+		limit = { local_var:grant_level_kept >= 3 }
+		grants_place = { BUILDING = $TO$ }
+	}
+}
+
+
+# Location scope: whatever grant stands here gives way to a Nāyaka's Holding
+# of the same level, and nobody is charged for it.
+holding_take_this_location = {
+	set_variable = { name = grant_changing_hands days = 5 }
+	# the owner is marked too: the buildings' demolition rule reads that mark
+	# (the location's alone left the seat or temple standing beside the holding)
+	owner ?= { set_variable = { name = grants_changing_hands_now days = 5 } }
+	if = {
+		limit = { has_building = building_type:clan_war_band }
+		destroy_building = "building(building_type:clan_war_band|owner)"
+	}
+	if = {
+		limit = { has_building = building_type:house_seat }
+		grants_exchange = { FROM = house_seat TO = nayaka_holding }
+	}
+	else_if = {
+		limit = { has_building = building_type:temple_lands }
+		grants_exchange = { FROM = temple_lands TO = nayaka_holding }
+	}
+	else = {
+		grants_place = { BUILDING = nayaka_holding }
+	}
+}
+
+# Country scope: one rural location becomes a Nāyaka's Holding. In the
+# capital's own area if there is one, else anywhere; never the capital.
+holding_seed_one = {
+	save_scope_as = seed_state
+	if = {
+		limit = {
+			any_owned_location = {
+				holding_seed_candidate = yes
+				area = scope:seed_state.capital.area
+			}
+		}
+		random_owned_location = {
+			limit = {
+				holding_seed_candidate = yes
+				area = scope:seed_state.capital.area
+			}
+			holding_take_this_location = yes
+		}
+	}
+	else = {
+		random_owned_location = {
+			limit = { holding_seed_candidate = yes }
+			holding_take_this_location = yes
+		}
+	}
+}
+
+# Country scope, a decree passed: up to three grants of one kind go to the
+# Nāyakas. No cost here; the decree carries it.
+holdings_from_three = {
+	random_owned_location = { limit = { has_building = building_type:$FROM$ is_capital = no NOT = { has_building = building_type:nayaka_holding } } holding_take_this_location = yes }
+	random_owned_location = { limit = { has_building = building_type:$FROM$ is_capital = no NOT = { has_building = building_type:nayaka_holding } } holding_take_this_location = yes }
+	random_owned_location = { limit = { has_building = building_type:$FROM$ is_capital = no NOT = { has_building = building_type:nayaka_holding } } holding_take_this_location = yes }
 }

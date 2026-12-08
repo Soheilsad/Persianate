@@ -1,0 +1,20 @@
+# Pressing the Hoysaḷa inheritance against a weak king (author, 2026-12-05):
+# conquest, subjugation and antagonism all at a quarter of the usual.
+hoysala_inheritance_wargoal = {
+	type = take_capital
+	war_name = "HOYSALA_INHERITANCE_WAR_NAME"
+
+	attacker = {
+		conquer_cost = 0.25
+		subjugate_cost = 0.25
+		# 2026-12-06 (author, from play): at full antagonism the war put every
+		# southern court in a coalition. The neighbours see an heir take up an
+		# inheritance, not a conquest: a quarter, as base's unification goals have.
+		antagonism = 0.25
+	}
+
+	defender = {
+	}
+
+	ticking_war_score = 0.5
+}

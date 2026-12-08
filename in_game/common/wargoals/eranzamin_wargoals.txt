@@ -29,3 +29,21 @@ eranzamin_succession_wargoal = {
 
 	ticking_war_score = 0.25
 }
+
+# Reclaim a realm that renounced the Ilkhan (cb_eranzamin_reclaim_seceded).
+# Subjugation at a quarter of the usual price (base take_capital: 0.5);
+# land at three times it.
+eranzamin_reclaim_wargoal = {
+	type = take_capital
+	war_name = "ERANZAMIN_RECLAIM_WAR_NAME"
+
+	attacker = {
+		conquer_cost = 1.5
+		subjugate_cost = 0.125
+	}
+
+	defender = {
+	}
+
+	ticking_war_score = 0.5
+}

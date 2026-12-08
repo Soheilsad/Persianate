@@ -1,0 +1,47 @@
+# Statecraft carried by the Nāyaka's Holdings, and the Hindu lords counted
+# for the maẓālim (author, 2026-12-05).
+# Each year a Nāyaka's Holding raises Statecraft in its location by what a
+# Local Dīwān gives (statecraft_local_diwan_yearly), as the iqṭāʿ and the
+# dīwān's offices carry it in a sultanate: the holding is assessed, mustered
+# and paid from, so it is on the register.
+# Re-declaring these pulses extends base's lists.
+yearly_country_pulse = {
+	on_actions = {
+		nayaka_statecraft_pulse
+	}
+}
+
+monthly_country_pulse = {
+	on_actions = {
+		lords_count_pulse
+	}
+}
+
+nayaka_statecraft_pulse = {
+	trigger = {
+		has_variable = pillar_muster
+		any_owned_location = { has_building = building_type:nayaka_holding }
+	}
+	effect = {
+		every_owned_location = {
+			limit = { has_building = building_type:nayaka_holding }
+			change_institution_progress = {
+				type = institution:diwan_statecraft
+				value = statecraft_local_diwan_yearly
+			}
+		}
+	}
+}
+
+lords_count_pulse = {
+	trigger = {
+		OR = {
+			has_variable = chief_seats_count
+			any_owned_location = { has_building = building_type:subject_chief_seat }
+		}
+	}
+	effect = {
+		lords_count_chief_seats = yes
+	}
+}
+

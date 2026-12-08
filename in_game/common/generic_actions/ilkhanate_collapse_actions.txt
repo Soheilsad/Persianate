@@ -664,6 +664,9 @@ custody_declare_fealty = {
 					every_international_organization_member = {
 						limit = {
 							NOT = { this = scope:actor }
+							# a steward must hold land (2026-12-05: a landless one
+							# became the Chobanids' overlord in the observer run)
+							num_locations > 0
 							OR = {
 								has_reform = government_reform:chinggisid_regency
 								has_variable = eranzamin_contender

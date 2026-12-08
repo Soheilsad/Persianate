@@ -28,71 +28,110 @@ house_seat = {
 
 	rural_settlement = yes
 	town = yes
-	city = no
-	megalopolis = no
+	city = yes			# allowed so that a location growing into a city does not drop it;
+	megalopolis = yes	# the seeding still places none in cities
 
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
+	# Taken back by demolishing the building, under the check and at the cost
+	# below (author, 2026-12-05). The exchange at a conquest is exempt
+	# (on_action/54_grants_change_hands.txt sets grant_changing_hands).
+	can_destroy = {
+		OR = {
+			has_variable = grant_changing_hands
+			# run 2 (2026-12-06): the exchange at conquest failed, 300 Hindu-family
+			# buildings left standing under Muslim owners. The marker on the location
+			# was evidently not what this rule reads, so the new owner is marked too.
+			owner ?= { has_variable = grants_changing_hands_now }
+			# The check: the cost is satisfaction, which cannot go below nothing,
+			# so the grant can only be taken back while the estate has that much
+			# to lose. Surveyed land (Statecraft present at 50 or more: the crown
+			# knows what is there and who holds it) pays two thirds.
+			AND = {
+				grant_land_is_surveyed = yes
+				owner ?= { estate_satisfaction:nobles_estate >= 0.2 }
+			}
+			AND = {
+				grant_land_is_surveyed = no
+				owner ?= { estate_satisfaction:nobles_estate >= 0.3 }
+			}
+		}
+	}
+
+	on_destroyed = {
+		# Nothing is charged when the building only changes hands at a conquest.
+		if = {
+			limit = {
+				location ?= { NOT = { has_variable = grant_changing_hands } }
+				NOT = { owner ?= { has_variable = grants_changing_hands_now } }
+			}
+			if = {
+				limit = { location ?= { grant_land_is_surveyed = yes } }
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.2 }
+						add_country_modifier = { modifier = grant_houses_alarmed years = 7 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_house_dispossessed_surveyed years = 10 } }
+			}
+			else = {
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.3 }
+						add_country_modifier = { modifier = grant_houses_alarmed years = 10 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_house_dispossessed years = 15 } }
+			}
+	
+		}
+	}
 
 	possible_production_methods = {
 		house_seat_maintenance
 	}
 	construction_demand = estate_construct_building
 
+	# New ones are still only built outside the cities (a standing one stays).
+	allow = {
+		NOR = {
+			location_rank = location_rank:city
+			location_rank = location_rank:megalopolis
+		}
+	}
 	country_potential = {
 		is_pillar_state = yes
 	}
 	location_potential = {
+		# 2026-12-05 (observer run): these stood in Tibet, Iran and China, and
+		# a temple's lands were built on top of a protected temple. Only in
+		# South Asia, and never beside any other grant.
+		sub_continent = sub_continent:south_asia
 		NOR = {
 			has_building = building_type:temple_lands
 			has_building = building_type:nayaka_holding
+			has_building = building_type:subject_chief_seat
+			has_building = building_type:protected_temple
 		}
 	}
 
 	modifier = {
 		local_levy_size_modifier = 0.3
 		local_garrison_size = 0.2
-		local_max_control = 0.05
+		local_max_control = -0.05	# the house stands between the crown and the land (author, 2026-12-06; was +5%)
 		local_nobles_estate_power = 0.5
 		local_nobles_desired_pop = 0.05
 		# 2026-12-05 (author): a garrison figure alone did not slow Delhi down.
-		# The seat is a hill fort: one fort level (in raw_modifier below, as
-		# base's small fort has it), a quarter more defensiveness per level (base's forts use 0.1 to
-		# 0.25) and attrition on a besieger in that country.
-		local_defensive = 0.25
+		# The seat is a hill fort. 2026-12-06 (author, from play): the fort level
+		# it carried cost 1.5 a month each, counted against the fort cap and
+		# bankrupted the Hindu states. Removed; the defensiveness is doubled
+		# instead (half more per level), with attrition on a besieger.
+		local_defensive = 0.5
 		local_hostile_attrition = 1
 		# the house holds its peasants
 		local_peasant_enfranchisment = -0.05
 		local_peasants_estate_power = -0.25
 	}
 
-	# Once per building, whatever its level (base's small fort has it here).
-	raw_modifier = {
-		fort_level = 1
-	}
 
-	# Resuming an old house's seat. Far heavier than revoking an iqṭāʿ: see the note inside.
-	# Not charged when the building is only being exchanged at a conquest
-	# (on_action/54_grants_change_hands.txt marks the location first).
-	on_destroyed = {
-		if = {
-			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
-			owner ?= {
-				# Author, 2026-12-05: this is not a contract cancelled, as an
-				# iqṭāʿ is. It is a house that may have ruled for three hundred
-				# years, and claims three thousand, put off its land. Every
-				# other house reads it as a threat to itself.
-				add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.3 }
-				add_legitimacy = -5
-				add_country_modifier = { modifier = grant_houses_alarmed years = 10 mode = add_and_extend }
-			}
-			location ?= {
-				add_location_modifier = { modifier = grant_house_dispossessed years = 30 }
-			}
-		}
-	}
 }
 
 temple_lands = {
@@ -112,7 +151,54 @@ temple_lands = {
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
+	# Taken back by demolishing the building, under the check and at the cost
+	# below (author, 2026-12-05). The exchange at a conquest is exempt
+	# (on_action/54_grants_change_hands.txt sets grant_changing_hands).
+	can_destroy = {
+		OR = {
+			has_variable = grant_changing_hands
+			# run 2 (2026-12-06): the exchange at conquest failed, 300 Hindu-family
+			# buildings left standing under Muslim owners. The marker on the location
+			# was evidently not what this rule reads, so the new owner is marked too.
+			owner ?= { has_variable = grants_changing_hands_now }
+			# The check: the cost is satisfaction, which cannot go below nothing,
+			# so the grant can only be taken back while the estate has that much
+			# to lose. Surveyed land (Statecraft present at 50 or more: the crown
+			# knows what is there and who holds it) pays two thirds.
+			AND = {
+				grant_land_is_surveyed = yes
+				owner ?= { estate_satisfaction:clergy_estate >= 0.1 }
+			}
+			AND = {
+				grant_land_is_surveyed = no
+				owner ?= { estate_satisfaction:clergy_estate >= 0.15 }
+			}
+		}
+	}
+
+	on_destroyed = {
+		# Nothing is charged when the building only changes hands at a conquest.
+		if = {
+			limit = {
+				location ?= { NOT = { has_variable = grant_changing_hands } }
+				NOT = { owner ?= { has_variable = grants_changing_hands_now } }
+			}
+			if = {
+				limit = { location ?= { grant_land_is_surveyed = yes } }
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.1 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_temple_resumed_surveyed years = 10 } }
+			}
+			else = {
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.15 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_temple_resumed years = 15 } }
+			}
+	
+		}
+	}
 
 	possible_production_methods = {
 		temple_lands_maintenance
@@ -123,9 +209,15 @@ temple_lands = {
 		is_pillar_state = yes
 	}
 	location_potential = {
+		# 2026-12-05 (observer run): these stood in Tibet, Iran and China, and
+		# a temple's lands were built on top of a protected temple. Only in
+		# South Asia, and never beside any other grant.
+		sub_continent = sub_continent:south_asia
 		NOR = {
 			has_building = building_type:house_seat
 			has_building = building_type:nayaka_holding
+			has_building = building_type:subject_chief_seat
+			has_building = building_type:protected_temple
 		}
 	}
 
@@ -147,21 +239,22 @@ temple_lands = {
 		local_levy_size_modifier = -0.15
 	}
 
-	# Taking back what was given to the god: the clergy, the ruler's standing, and fifteen bad years locally.
-	# Not charged when the building is only being exchanged at a conquest
-	# (on_action/54_grants_change_hands.txt marks the location first).
-	on_destroyed = {
+
+	# An endowment the crown made itself (not one placed by script at the
+	# start or at a conquest) counts towards The Temple's Peace.
+	on_built = {
 		if = {
-			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
+			limit = { location ?= { NOT = { has_variable = grant_being_placed } } }
 			owner ?= {
-				add_estate_satisfaction = { type = estate_type:clergy_estate value = -0.1 }
-				add_legitimacy = -5
-			}
-			location ?= {
-				add_location_modifier = { modifier = grant_temple_resumed years = 15 }
+				if = {
+					limit = { has_variable = temples_granted }
+					change_variable = { name = temples_granted add = 1 }
+				}
+				else = { set_variable = { name = temples_granted value = 1 } }
 			}
 		}
 	}
+
 }
 
 nayaka_holding = {
@@ -175,26 +268,90 @@ nayaka_holding = {
 
 	rural_settlement = yes
 	town = yes
-	city = no
-	megalopolis = no
+	city = yes			# allowed so that a location growing into a city does not drop it;
+	megalopolis = yes	# the seeding still places none in cities
 
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
+	# Taken back by demolishing the building, under the check and at the cost
+	# below (author, 2026-12-05). The exchange at a conquest is exempt
+	# (on_action/54_grants_change_hands.txt sets grant_changing_hands).
+	can_destroy = {
+		OR = {
+			has_variable = grant_changing_hands
+			# run 2 (2026-12-06): the exchange at conquest failed, 300 Hindu-family
+			# buildings left standing under Muslim owners. The marker on the location
+			# was evidently not what this rule reads, so the new owner is marked too.
+			owner ?= { has_variable = grants_changing_hands_now }
+			# The check: the cost is satisfaction, which cannot go below nothing,
+			# so the grant can only be taken back while the estate has that much
+			# to lose. Surveyed land (Statecraft present at 50 or more: the crown
+			# knows what is there and who holds it) pays two thirds.
+			AND = {
+				grant_land_is_surveyed = yes
+				owner ?= { estate_satisfaction:nayaka_estate >= 0.04 }
+			}
+			AND = {
+				grant_land_is_surveyed = no
+				owner ?= { estate_satisfaction:nayaka_estate >= 0.06 }
+			}
+		}
+	}
+
+	on_destroyed = {
+		# Nothing is charged when the building only changes hands at a conquest.
+		if = {
+			limit = {
+				location ?= { NOT = { has_variable = grant_changing_hands } }
+				NOT = { owner ?= { has_variable = grants_changing_hands_now } }
+			}
+			if = {
+				limit = { location ?= { grant_land_is_surveyed = yes } }
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.04 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_holding_resumed_surveyed years = 3 } }
+			}
+			else = {
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.06 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_holding_resumed years = 5 } }
+			}
+	
+		}
+	}
 
 	possible_production_methods = {
 		nayaka_holding_maintenance
 	}
 	construction_demand = estate_construct_building
 
+	# New ones are still only built outside the cities (a standing one stays).
+	allow = {
+		NOR = {
+			location_rank = location_rank:city
+			location_rank = location_rank:megalopolis
+		}
+	}
 	country_potential = {
-		has_variable = pillar_muster
+		# from Horsemen in Pay on (2026-12-06): the Muster requires holdings standing
+		OR = {
+			has_variable = pillar_muster
+			has_variable = pillar_horsemen
+		}
 	}
 	location_potential = {
+		# 2026-12-05 (observer run): these stood in Tibet, Iran and China, and
+		# a temple's lands were built on top of a protected temple. Only in
+		# South Asia, and never beside any other grant.
+		sub_continent = sub_continent:south_asia
 		NOR = {
 			has_building = building_type:house_seat
 			has_building = building_type:temple_lands
+			has_building = building_type:subject_chief_seat
+			has_building = building_type:protected_temple
 		}
 	}
 
@@ -202,10 +359,19 @@ nayaka_holding = {
 		local_levy_size_modifier = 0.2
 		local_soldiers_desired_pop = 0.05
 		local_max_control = -0.05
-		local_nobles_estate_power = -0.25
+		# Author, 2026-12-06: -100%, to make the AI want the building (in the
+		# observer run it never built one in 263 years). In fact it costs the
+		# old houses nothing further: once the holding stands, the nobles of
+		# the place sit in the Nāyaka estate (pop_types), so the old houses'
+		# power there is already nil.
+		local_nobles_estate_power = -1.0
 		# Soldiers pops weigh almost nothing in estate power beside nobles
 		# (0.0625 a pop against 25), so the holding has to carry the estate.
-		local_nayaka_estate_power = 50
+		# The estate's weight now comes from the nobles of the holding, who
+		# sit in it (pop_types); this is only the building's own share, on the
+		# scale the Rāja's Seat uses.
+		local_nayaka_estate_power = 1.0
+		local_nobles_desired_pop = 0.03
 	}
 
 	# The chief brings his own men: without them there is nobody to muster
@@ -221,80 +387,129 @@ nayaka_holding = {
 		}
 	}
 
-	# Resuming a holding was the crown's right in theory, so it is the cheapest of the three: the estate grumbles and the place is unsettled for five years.
-	# Not charged when the building is only being exchanged at a conquest
-	# (on_action/54_grants_change_hands.txt marks the location first).
-	on_destroyed = {
-		if = {
-			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
-			owner ?= {
-				add_estate_satisfaction = { type = estate_type:nayaka_estate value = -0.05 }
-			}
-			location ?= {
-				add_location_modifier = { modifier = grant_holding_resumed years = 5 }
-			}
-		}
-	}
 }
 
 subject_chief_seat = {
 	is_foreign = no
-	max_levels = 1
+	max_levels = 3	# the same institution as its Hindu-held twin, level for level (author, 2026-12-05)
 	pop_type = peasants
 	employment_size = 0.05
 	category = government_category
 	AI_ignore_available_worker_flag = yes
 
 	rural_settlement = yes
-	town = no
-	city = no
-	megalopolis = no
+	town = yes			# allowed so that growth does not drop it; the seeding
+	city = yes			# still places them in rural country only
+	megalopolis = yes
 
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
+	# Taken back by demolishing the building, under the check and at the cost
+	# below (author, 2026-12-05). The exchange at a conquest is exempt
+	# (on_action/54_grants_change_hands.txt sets grant_changing_hands).
+	can_destroy = {
+		OR = {
+			has_variable = grant_changing_hands
+			# run 2 (2026-12-06): the exchange at conquest failed, 300 Hindu-family
+			# buildings left standing under Muslim owners. The marker on the location
+			# was evidently not what this rule reads, so the new owner is marked too.
+			owner ?= { has_variable = grants_changing_hands_now }
+			has_variable = grant_by_judgment
+			# The check: the cost is satisfaction, which cannot go below nothing,
+			# so the grant can only be taken back while the estate has that much
+			# to lose. Surveyed land (Statecraft present at 50 or more: the crown
+			# knows what is there and who holds it) pays two thirds.
+			AND = {
+				grant_land_is_surveyed = yes
+				owner ?= { estate_satisfaction:nobles_estate >= 0.04 }
+			}
+			AND = {
+				grant_land_is_surveyed = no
+				owner ?= { estate_satisfaction:nobles_estate >= 0.06 }
+			}
+		}
+	}
+
+	on_destroyed = {
+		# Nothing is charged when the building only changes hands at a conquest.
+		if = {
+			limit = {
+				location ?= { NOT = { has_variable = grant_changing_hands } }
+				NOT = { owner ?= { has_variable = grants_changing_hands_now } }
+			}
+			# Removed by a judgment of the maẓālim (a grave case against the lords, the
+			# decree Reckoning with the Chiefs, or the amīrs' petition):
+			# a third of the cost and a short mark, because a judgment is not a seizure.
+			if = {
+				limit = { location ?= { has_variable = grant_by_judgment } }
+				owner ?= { add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.02 } }
+				location ?= { add_location_modifier = { modifier = grant_chief_put_down_by_judgment years = 5 } }
+			}
+			else_if = {
+				limit = { location ?= { grant_land_is_surveyed = yes } }
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.04 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_chief_put_down_surveyed years = 7 } }
+			}
+			else = {
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.06 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_chief_put_down years = 10 } }
+			}
+	
+		}
+	}
 
 	possible_production_methods = {
 		house_seat_maintenance
 	}
 	construction_demand = estate_construct_building
 
+	# New ones are still only built outside the cities (a standing one stays).
+	# Never built: a chief is left in his place and a temple is left
+	# standing. They come only from the start of the game and from Hindu
+	# land changing hands (scripted, which marks the location first). The
+	# observer run had the AI raise 1,286 protected temples, 346 of them
+	# outside South Asia and 440 where no Hindu lived.
+	allow = {
+		has_variable = grant_being_placed
+		# no test of the people here: the house or the temple is already there,
+		# and only changes hands. The seeding at the start has its own test.
+	}
 	country_potential = {
 		NOT = { is_pillar_state = yes }
 		religion.group = religion_group:muslim
-		capital ?= { sub_continent = sub_continent:south_asia }
+		# no test of where he is seated: a conqueror from outside India who
+		# takes Hindu country holds its chiefs and temples the same way
 	}
 	location_potential = {
-		NOT = { has_building = building_type:protected_temple }
+		# 2026-12-05 (observer run): these stood in Tibet, Iran and China, and
+		# a temple's lands were built on top of a protected temple. Only in
+		# South Asia, and never beside any other grant.
+		sub_continent = sub_continent:south_asia
+		NOR = {
+			has_building = building_type:house_seat
+			has_building = building_type:temple_lands
+			has_building = building_type:nayaka_holding
+			has_building = building_type:protected_temple
+		}
 	}
 
 	modifier = {
 		local_levy_size_modifier = 0.3
 		local_unrest = -0.1
 		local_max_control = -0.1
-		local_dhimmi_estate_power = 0.5
+		local_nobles_estate_power = 0.5
 	}
 
-	# Putting down a Hindu chief inside the sultanate.
-	# Not charged when the building is only being exchanged at a conquest
-	# (on_action/54_grants_change_hands.txt marks the location first).
-	on_destroyed = {
-		if = {
-			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
-			owner ?= {
-				add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.05 }
-			}
-			location ?= {
-				add_location_modifier = { modifier = grant_chief_put_down years = 10 }
-			}
-		}
-	}
 }
 
 protected_temple = {
 	is_foreign = no
-	max_levels = 1
+	max_levels = 3	# the same institution as its Hindu-held twin, level for level (author, 2026-12-05)
 	pop_type = peasants
 	employment_size = 0.05
 	category = religious_category
@@ -308,20 +523,91 @@ protected_temple = {
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
+	# Taken back by demolishing the building, under the check and at the cost
+	# below (author, 2026-12-05). The exchange at a conquest is exempt
+	# (on_action/54_grants_change_hands.txt sets grant_changing_hands).
+	can_destroy = {
+		OR = {
+			has_variable = grant_changing_hands
+			# run 2 (2026-12-06): the exchange at conquest failed, 300 Hindu-family
+			# buildings left standing under Muslim owners. The marker on the location
+			# was evidently not what this rule reads, so the new owner is marked too.
+			owner ?= { has_variable = grants_changing_hands_now }
+			has_variable = grant_by_judgment
+			# The check: the cost is satisfaction, which cannot go below nothing,
+			# so the grant can only be taken back while the estate has that much
+			# to lose. Surveyed land (Statecraft present at 50 or more: the crown
+			# knows what is there and who holds it) pays two thirds.
+			AND = {
+				grant_land_is_surveyed = yes
+				owner ?= { estate_satisfaction:dhimmi_estate >= 0.06 }
+			}
+			AND = {
+				grant_land_is_surveyed = no
+				owner ?= { estate_satisfaction:dhimmi_estate >= 0.09 }
+			}
+		}
+	}
+
+	on_destroyed = {
+		# Nothing is charged when the building only changes hands at a conquest.
+		if = {
+			limit = {
+				location ?= { NOT = { has_variable = grant_changing_hands } }
+				NOT = { owner ?= { has_variable = grants_changing_hands_now } }
+			}
+			# Removed by a judgment of the maẓālim. Nothing sets this for a temple at
+			# present (the protected communities are not seated in the court):
+			# a third of the cost and a short mark, because a judgment is not a seizure.
+			if = {
+				limit = { location ?= { has_variable = grant_by_judgment } }
+				owner ?= { add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.03 } }
+				location ?= { add_location_modifier = { modifier = grant_temple_pulled_down_by_judgment years = 5 } }
+			}
+			else_if = {
+				limit = { location ?= { grant_land_is_surveyed = yes } }
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.06 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_temple_pulled_down_surveyed years = 10 } }
+			}
+			else = {
+				owner ?= {
+						add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.09 }
+				}
+				location ?= { add_location_modifier = { modifier = grant_temple_pulled_down years = 15 } }
+			}
+	
+		}
+	}
 
 	possible_production_methods = {
 		temple_lands_maintenance
 	}
 	construction_demand = estate_construct_building
 
+	# Author, 2026-12-06: not an Indian building. Any sanctuary of a non-Muslim
+	# people left standing and assessed under a Muslim state that has a
+	# chancery to assess it: a temple, a church, a fire temple.
 	country_potential = {
-		NOT = { is_pillar_state = yes }
 		religion.group = religion_group:muslim
-		capital ?= { sub_continent = sub_continent:south_asia }
+		has_chancery_apparatus = yes
+	}
+	# It can be built, but only where most of the people are not Muslims (or
+	# when placed by the exchange at a conquest, which marks the location).
+	allow = {
+		OR = {
+			has_variable = grant_being_placed
+			NOT = { dominant_religion.group = religion_group:muslim }
+		}
 	}
 	location_potential = {
-		NOT = { has_building = building_type:subject_chief_seat }
+		NOR = {
+			has_building = building_type:house_seat
+			has_building = building_type:temple_lands
+			has_building = building_type:nayaka_holding
+			has_building = building_type:subject_chief_seat
+		}
 	}
 
 	raw_modifier = {
@@ -333,20 +619,6 @@ protected_temple = {
 		local_dhimmi_estate_power = 0.5
 	}
 
-	# Pulling down a temple that stood under protection. No gain is paid for it, so it cannot be farmed by rebuilding.
-	# Not charged when the building is only being exchanged at a conquest
-	# (on_action/54_grants_change_hands.txt marks the location first).
-	on_destroyed = {
-		if = {
-			limit = { location ?= { NOT = { has_variable = grant_changing_hands } } }
-			owner ?= {
-				add_estate_satisfaction = { type = estate_type:dhimmi_estate value = -0.1 }
-			}
-			location ?= {
-				add_location_modifier = { modifier = grant_temple_pulled_down years = 15 }
-			}
-		}
-	}
 }
 
 # The War Band of a Rajput house (author, 2026-12-05: soldiers with nothing
@@ -365,19 +637,24 @@ clan_war_band = {
 
 	rural_settlement = yes
 	town = yes
-	city = no
-	megalopolis = no
+	city = yes			# allowed so that a location growing into a city does not drop it;
+	megalopolis = yes	# the seeding still places none in cities
 
 	forbidden_for_estates = yes
 	build_time = estate_build_time
 	price = iqta_price
-	destroyable_building = yes
-
 	possible_production_methods = {
 		clan_war_band_maintenance
 	}
 	construction_demand = estate_construct_building
 
+	# New ones are still only built outside the cities (a standing one stays).
+	allow = {
+		NOR = {
+			location_rank = location_rank:city
+			location_rank = location_rank:megalopolis
+		}
+	}
 	country_potential = {
 		has_variable = pillar_rajput
 	}
@@ -389,4 +666,42 @@ clan_war_band = {
 		local_soldiers_desired_pop = 0.05
 		local_levy_size_modifier = 0.1
 	}
+}
+
+# The Wardens' Camp (author, 2026-12-06). Horsemen in Pay asks for three
+# standing cavalry regiments, 600 men, and Vijayanagara's manpower came in
+# at about 3 a month from its sergeantry: some 200 months. This is the camp
+# of the men the Sangamas led as wardens of the frontier, at Anegondi: the
+# same manpower again (base's sergeantry figure), so the regiments are a
+# decade's work. One, placed by script at the start, never built or removed.
+sangama_camp = {
+	is_foreign = no
+	is_special = yes
+	is_indestructible = yes
+	max_levels = 1
+	pop_type = soldiers
+	employment_size = manpower_employment
+	category = military_category
+	AI_ignore_available_worker_flag = yes
+
+	rural_settlement = yes
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	forbidden_for_estates = yes
+	build_time = medium_soldier_building
+
+	allow = {
+		has_variable = grant_being_placed
+	}
+
+	modifier = {
+		local_manpower = 0.015
+	}
+
+	possible_production_methods = {
+		sergeantry_maintenance
+	}
+	construction_demand = early_soldier_building_construction
 }

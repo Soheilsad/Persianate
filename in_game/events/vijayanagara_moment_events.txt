@@ -77,6 +77,8 @@ vij_moments.2 = {
 			years = 10
 		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = -0.1 }
+		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL }
+		c:HSL ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ } }
 	}
 	option = {
 		name = vij_moments.2.c
@@ -139,6 +141,8 @@ vij_moments.21 = {
 			}
 			trigger_event_non_silently = vij_moments.23
 		}
+		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ }
+		c:VIJ ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL } }
 	}
 }
 
@@ -176,6 +180,7 @@ vij_moments.23 = {
 		ai_chance = {
 			factor = 100
 		}
+		custom_tooltip = vij_moments_23_cb_tt
 	}
 }
 
@@ -291,7 +296,7 @@ vij_moments.5 = {
 	option = {
 		name = vij_moments.5.a
 		trigger = {
-			pillar_at_least = { PILLAR = service TIER = 1 }
+			vij_style_sultan_earned = yes
 			NOT = { has_variable = vij_title_a }
 		}
 		ai_chance = {
@@ -306,7 +311,7 @@ vij_moments.5 = {
 	option = {
 		name = vij_moments.5.b
 		trigger = {
-			pillar_at_least = { PILLAR = lineage TIER = 2 }
+			vij_style_seas_earned = yes
 			NOT = { has_variable = vij_title_b }
 		}
 		ai_chance = {
@@ -321,7 +326,7 @@ vij_moments.5 = {
 	option = {
 		name = vij_moments.5.c
 		trigger = {
-			pillar_at_least = { PILLAR = temple TIER = 2 }
+			vij_style_god_earned = yes
 			NOT = { has_variable = vij_title_c }
 		}
 		ai_chance = {
@@ -342,63 +347,6 @@ vij_moments.5 = {
 	}
 }
 
-# 6. THE HORSE ROAD. Ibn Baṭṭūṭa, on the coast in 1342, says the Muslim
-# ruler of Honāvar already answered to "Haryab" (Harihara). The kings
-# later paid for horses that died on the voyage to keep the shippers coming.
-vij_moments.6 = {
-	type = country_event
-	title = vij_moments.6.title
-	desc = vij_moments.6.desc
-	outcome = positive
-	illustration_tags = {
-		10 = exterior
-		10 = regular
-	}
-	option = {
-		name = vij_moments.6.a
-		trigger = {
-			any_owned_location = { is_coastal = yes }
-		}
-		ai_chance = {
-			factor = 60
-		}
-		custom_tooltip = vij_moments_6_step_tt
-		pillar_step_service_1_take = yes
-		change_gold_effect = { scale = -1 }
-		custom_tooltip = vij_moments_6_quarter_tt
-		hidden_effect = {
-			random_owned_location = {
-				limit = {
-					is_coastal = yes
-					OR = {
-						location_rank = location_rank:town
-						location_rank = location_rank:city
-					}
-				}
-				grants_place = { BUILDING = horse_traders_quarter }
-			}
-		}
-	}
-	option = {
-		name = vij_moments.6.b
-		trigger = {
-			country_exists = c:HNV
-			c:HNV = { is_subject = no }
-		}
-		ai_chance = {
-			factor = 60
-		}
-		c:HNV ?= { make_subject_of = { target = c:VIJ type = subject_type:samanta } }
-		custom_tooltip = vij_moments_6_step_tt
-		pillar_step_service_1_take = yes
-	}
-	option = {
-		name = vij_moments.6.c
-		ai_chance = {
-			factor = 20
-		}
-	}
-}
 
 # 8. THE GENERAL'S THRONE. In 1485 the commander Sāḷuva Narasiṃha took the
 # throne from the last Sangamas, and in 1505 the Tuḷuva commander's son
@@ -481,5 +429,63 @@ vij_moments.24 = {
 		add_prestige = prestige_severe_bonus
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.1 }
 		custom_tooltip = vij_moments_24_seats_tt
+	}
+}
+
+# A weak king on the Hoysaḷa throne (scripted_effects/34_pillar_effects.txt,
+# vij_hoysala_succession_check). Vijayanagara may press the inheritance by
+# war, cheaply, or let him be.
+vij_moments.25 = {
+	type = country_event
+	title = vij_moments.25.title
+	desc = vij_moments.25.desc
+	outcome = neutral
+	illustration_tags = {
+		10 = interior
+		10 = regular
+	}
+	trigger = {
+		country_exists = c:HSL
+	}
+	option = {
+		name = vij_moments.25.a
+		ai_chance = {
+			factor = 60
+		}
+		add_casus_belli = {
+			target = c:HSL
+			type = casus_belli:cb_hoysala_inheritance
+			years = 15
+		}
+		custom_tooltip = vij_moments_25_cb_tt
+		add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:HSL }
+		c:HSL ?= { add_opinion = { modifier = opinion_hoysala_claim_pressed target = c:VIJ } }
+	}
+	option = {
+		name = vij_moments.25.b
+		ai_chance = {
+			factor = 40
+		}
+		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.05 }
+	}
+}
+
+
+# The Hoysaḷa throne falls empty while we are at war with it
+# (scripted_effects/34_pillar_effects.txt, vij_hoysala_succession_check).
+vij_moments.26 = {
+	type = country_event
+	title = vij_moments.26.title
+	desc = vij_moments.26.desc
+	outcome = positive
+	illustration_tags = {
+		10 = exterior
+		10 = happy
+	}
+	option = {
+		name = vij_moments.26.a
+		add_prestige = prestige_severe_bonus
+		add_legitimacy = 10
+		custom_tooltip = vij_moments_26_whole_tt
 	}
 }

@@ -126,6 +126,9 @@ eranzamin = {
 	# power shares, khans in custody, key-city holders, header counts).
 	monthly_effect = {
 		eranzamin_rebuild_notables = yes
+		# The khan clock and the return of seceded vassals
+		# (scripted_effects/27_eranzamin_secession_effects.txt).
+		eranzamin_secession_monthly = yes
 	}
 
 	# Header readouts. Written by eranzamin_rebuild_notables — no
@@ -150,6 +153,13 @@ eranzamin = {
 			format = "ERANZAMIN_MONTHS_FORMAT"
 			min = 0
 			max = 24
+			start = 0
+			monthly_change_hidden = yes
+		}
+		eranzamin_khan_vacancy_months = {
+			format = "ERANZAMIN_VACANCY_FORMAT"
+			min = 0
+			max = 120
 			start = 0
 			monthly_change_hidden = yes
 		}

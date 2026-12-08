@@ -611,6 +611,7 @@ locations = {
 	adoni = { rank = town town_setup = indian_town }
 	penukonda = { rank = town town_setup = indian_town }
 	anegandi = { rank = town town_setup = indian_town }
+	vijayanagar = { rank = town town_setup = indian_town }	# was city (base): in 1337 a fort town by a shrine; the city is founded in play (decisions/53_vij_city.txt). Set here and not by script, so that it starts with a town's buildings and people, not a city's.
 	rachakonda = { rank = town town_setup = indian_town }
 	bankapura = { rank = town town_setup = indian_town }
 	gampola = { rank = town town_setup = indian_town }

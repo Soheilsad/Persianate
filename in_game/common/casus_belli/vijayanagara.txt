@@ -1,0 +1,11 @@
+# Granted by vij_moments.25 only: a weak king sits on the Hoysaḷa throne
+# and Vijayanagara presses its claim to stand in his place.
+cb_hoysala_inheritance = {
+	create_visible = {
+		always = no
+	}
+
+	speed = 20
+
+	war_goal_type = hoysala_inheritance_wargoal
+}

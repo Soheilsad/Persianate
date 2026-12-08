@@ -77,9 +77,18 @@ hindustan = {
 	# The end of Hindustan (author, 2026-12-02): the seat has lost Delhi
 	# and almost no one answers it any more. The name is then free for
 	# anyone to take (formable_countries/hindustan_override.txt).
+	# 2026-12-05 (observer run): the rule was "fewer than three members and
+	# the seat does not hold Delhi", and the organisation vanished about 1467
+	# when the city changed hands for a time and the two governors' ties were
+	# broken with it; nothing brought it back for 133 years. Now it ends only
+	# when the seat stands alone (no governor, no client king) AND has been
+	# without Delhi for five years: hindustan_seat_grace is renewed every
+	# month the seat holds the city (hindustan_monthly) and lasts five years.
+	# A re-founding is events/hindustan_events.txt, hindustan.31.
 	auto_disband_trigger = {
-		total_members < 3
+		total_members < 2
 		leader_country ?= { NOT = { owns = location:delhi } }
+		NOT = { has_variable = hindustan_seat_grace }
 	}
 
 	leader_modifier = {
