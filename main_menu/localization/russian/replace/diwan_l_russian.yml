@@ -1,0 +1,547 @@
+﻿l_russian:
+#  nobles_estate: "Nobility"
+#  diwan_estate: "Diwan"
+ diwan_estate: "Сословие Дивана" # en:5cb1bf41
+ diwan_estate_desc: "Сословие писцов и чиновников, ведающее налогами и записями государства." # en:a52ae010
+ amirs_estate: "Сословие эмиров" # en:97ecd3ae
+#  estate_amirs: "Amirs"
+ amirs_estate_desc: "Тюркская военная знать, чья власть держится на племенной верности и мече, а не на правах на землю." # en:33b5676c
+
+ # Modifiers (Diwan)
+ MODIFIER_TYPE_NAME_diwan_estate_target_satisfaction: "Равновесное удовлетворение Дивана" # en:7556decc
+ MODIFIER_TYPE_NAME_diwan_estate_target_satisfaction_desc: "Уровень, к которому стремится удовлетворение Дивана." # en:b6480ba6
+ MODIFIER_TYPE_NAME_global_diwan_estate_power: "Общая власть Дивана" # en:ac755265
+ MODIFIER_TYPE_NAME_global_diwan_estate_power_desc: "Увеличивает политическое влияние сословия Дивана." # en:95496540
+ MODIFIER_TYPE_NAME_diwan_estate_power: "Власть Дивана" # en:cc6871a3
+ MODIFIER_TYPE_NAME_diwan_estate_power_desc: "Местное влияние Дивана." # en:415cfa66
+ MODIFIER_TYPE_NAME_local_diwan_estate_power: "Местная власть Дивана" # en:8254c50f
+ MODIFIER_TYPE_NAME_local_diwan_estate_power_desc: "Сила присутствия Дивана в этой местности — его писцы, его реестры, его кади." # en:d481952f
+ MODIFIER_TYPE_NAME_diwan_estate_levy_size: "Размер ополчения Дивана" # en:85c10fdb
+ MODIFIER_TYPE_NAME_diwan_estate_levy_size_desc: "Вклад Дивана в армейское ополчение." # en:13f125d9
+ MODIFIER_TYPE_NAME_monthly_diwan_estate_rebel_growth: "Ежемесячный рост мятежников Дивана" # en:5b19d8de
+ MODIFIER_TYPE_NAME_monthly_diwan_estate_rebel_growth_desc: "Скорость, с которой недовольные члены сословия Дивана порождают мятежников." # en:882c00d3
+ MODIFIER_TYPE_NAME_diwan_estate_max_tax: "Максимальный налог с Дивана" # en:1a0a9fe3
+ MODIFIER_TYPE_NAME_diwan_estate_max_tax_desc: "Предел налогов, которые можно взимать с сословия Дивана. Управление вакфами, изъятия в пользу жалованья и льготы канцелярского сословия понемногу снижают это число — люди, ведущие реестры, умеют укрыть от них собственные имена." # en:9779017d
+ MODIFIER_TYPE_NAME_access_to_musadara: "Право государя на конфискацию" # en:30677ea6
+ MODIFIER_TYPE_DESC_access_to_musadara: "Любое право собственности зависит от воли государя." # en:ff68b7d8
+ MODIFIER_TYPE_NAME_levies_are_raised_flag: "Ополчение созвано" # en:459ca735
+ MODIFIER_TYPE_DESC_levies_are_raised_flag: "Показывает, созвано ли ополчение в этой местности." # en:b3138824
+ # Modifiers (Amirs)
+ MODIFIER_TYPE_NAME_amirs_estate_target_satisfaction: "Равновесное удовлетворение эмиров" # en:396e6459
+ MODIFIER_TYPE_NAME_amirs_estate_target_satisfaction_desc: "Уровень, к которому стремится удовлетворение эмиров." # en:57e51f19
+ MODIFIER_TYPE_NAME_global_amirs_estate_power: "Общая власть эмиров" # en:ba7cfc87
+ MODIFIER_TYPE_NAME_global_amirs_estate_power_desc: "Увеличивает политическое влияние сословия эмиров." # en:484406cd
+ MODIFIER_TYPE_NAME_amirs_estate_power: "Власть эмиров" # en:1e13d3a0
+ MODIFIER_TYPE_NAME_amirs_estate_power_desc: "Местное влияние эмиров." # en:0cddf2e5
+ MODIFIER_TYPE_NAME_local_amirs_estate_power: "Местная власть эмиров" # en:dd033dbb
+ MODIFIER_TYPE_NAME_local_amirs_estate_power_desc: "Сила присутствия эмиров в этой местности — их свиты, их владения на праве икта, их племенные приверженцы." # en:96435394
+ MODIFIER_TYPE_NAME_amirs_estate_levy_size: "Размер ополчения эмиров" # en:781d84d4
+ MODIFIER_TYPE_NAME_amirs_estate_levy_size_desc: "Вклад эмиров в армейское ополчение." # en:88ef309e
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_leading_military: "Эмирам дозволено командовать армиями" # en:d0158af5
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_leading_military_desc: "Могут ли члены сословия эмиров назначаться командующими полевыми армиями державы." # en:ee48a26c
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_leading_military: "Дивану дозволено командовать армиями" # en:65ac9f09
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_leading_military_desc: "Могут ли члены сословия Дивана назначаться командующими полевыми армиями державы." # en:0849e01c
+ MODIFIER_TYPE_NAME_monthly_amirs_estate_rebel_growth: "Ежемесячный рост мятежников эмиров" # en:488cd0ce
+ MODIFIER_TYPE_NAME_monthly_amirs_estate_rebel_growth_desc: "Скорость, с которой недовольные члены сословия эмиров порождают мятежников." # en:b7034db4
+ MODIFIER_TYPE_NAME_amirs_estate_max_tax: "Максимальный налог с эмиров" # en:a96feda2
+ MODIFIER_TYPE_NAME_amirs_estate_max_tax_desc: "Предел налогов, которые можно взимать с сословия эмиров. Освобождения по икта, пожалования союргала и давнее обычное право конной знати кормиться с земли, а не платить за неё, — всё это снижает это число." # en:4f1138ac
+
+ # Modifiers (Slider)
+ MODIFIER_TYPE_NAME_monthly_towards_turk: "Ежемесячный сдвиг к тюркской традиции" # en:2bdb67c8
+ MODIFIER_TYPE_NAME_monthly_towards_turk_desc: "Смещает равновесие сил в пользу военно-племенной знати." # en:c8976f2a
+ MODIFIER_TYPE_NAME_monthly_towards_tazik: "Ежемесячный сдвиг к таджикскому управлению" # en:b900a167
+ MODIFIER_TYPE_NAME_monthly_towards_tazik_desc: "Смещает равновесие сил в пользу гражданского чиновничества." # en:823d46b8
+
+ # Static Modifiers
+ STATIC_MODIFIER_NAME_recent_cadastre_modifier: "Недавний кадастр" # en:3bb335fb
+ STATIC_MODIFIER_NAME_expanded_secretariat_modifier: "Расширенная канцелярия" # en:a57a2660
+ STATIC_MODIFIER_NAME_amirs_loot_bonus: "Право на добычу" # en:e641bca0
+ STATIC_MODIFIER_NAME_border_fortification_modifier: "Укреплённые границы" # en:a3a090d2
+ STATIC_MODIFIER_NAME_amir_cavalry_buff: "Расширенный конный корпус" # en:b4454736
+ STATIC_MODIFIER_NAME_ilkhanate_warlord: "Военачальник Ильханата" # en:a9e26d74
+ STATIC_MODIFIER_NAME_safavid_order_integrated: "Орден Сефевидов в лоне державы" # en:d320c6b3
+ STATIC_MODIFIER_NAME_safaviyya_local_zeal: "Рвение кызылбашей" # en:895314ae
+ STATIC_MODIFIER_NAME_diwan_estate_tax_impact: "Налоговое бремя Дивана" # en:ee65082a
+ STATIC_MODIFIER_NAME_amirs_estate_tax_impact: "Налоговое бремя эмиров" # en:77a4955f
+ STATIC_MODIFIER_NAME_amir_purge_supply_hit: "Нарушенное снабжение" # en:7425299c
+ STATIC_MODIFIER_NAME_amir_purge_maintenance_hit: "Расходы на возмещение гарнизонам" # en:2d12dabd
+ STATIC_MODIFIER_NAME_amir_purge_trade_buff: "Охраняемые караваны" # en:219d6702
+ STATIC_MODIFIER_NAME_amir_purge_tolerance_buff: "Насаждённое правосудие" # en:8be9e199
+ STATIC_MODIFIER_NAME_amir_purge_raw_output: "Возвращённые крестьянские земли" # en:30acc7b1
+ STATIC_MODIFIER_NAME_justice_capital_small: "Малый запас справедливости" # en:97568fb8
+ STATIC_MODIFIER_NAME_justice_capital_moderate: "Умеренный запас справедливости" # en:94b3a961
+ STATIC_MODIFIER_NAME_justice_capital_big: "Большой запас справедливости" # en:d136788b
+ STATIC_MODIFIER_NAME_diwan_purge_disruption: "Чистка в управлении" # en:8ae9e7db
+ STATIC_MODIFIER_NAME_diwan_reform_tax_efficiency: "Преобразованный налоговый устав" # en:20ac5820
+ STATIC_MODIFIER_NAME_diwan_reform_admin_efficiency: "Очищенное чиновничество" # en:e4a3e5d8
+ STATIC_MODIFIER_NAME_diwan_reform_build_cost: "Проверенное строительство" # en:4ff86bb3
+ STATIC_MODIFIER_NAME_diwan_reform_state_maintenance: "Упразднённые синекуры" # en:59300f5d
+ STATIC_MODIFIER_NAME_diwan_purge_unrest_reduction: "Справедливая оценка" # en:842ba93d
+ STATIC_MODIFIER_NAME_diwan_local_goods_boost: "Вложенное крестьянское богатство" # en:da0e9c16
+ STATIC_MODIFIER_NAME_clergy_purge_trade_eff: "Надёжные договоры" # en:c05e6ab8
+ STATIC_MODIFIER_NAME_burgher_purge_trade_eff_hit: "Расстройство торговли" # en:aedcab28
+ STATIC_MODIFIER_NAME_burgher_purge_trade_eff_buff: "Восстановленное доверие рынка" # en:41e8ee59
+ STATIC_MODIFIER_NAME_burgher_purge_goods_buff: "Насаждённые мерила качества" # en:f42882f8
+ STATIC_MODIFIER_NAME_burgher_purge_trade_power_hit: "Борьба с контрабандой" # en:453b8b0e
+ STATIC_MODIFIER_NAME_burgher_purge_trade_power_buff: "Открытые рынки" # en:3dbe3d3d
+ STATIC_MODIFIER_NAME_peasant_purge_goods_hit: "Разорение деревень" # en:2bbc5be4
+ STATIC_MODIFIER_NAME_peasant_purge_unrest: "Налоговый бунт" # en:843ec8ec
+ STATIC_MODIFIER_NAME_peasant_banditry_suppressed: "Подавленный разбой" # en:e5c54526
+ STATIC_MODIFIER_NAME_decree_centralization_mod: "Централизованное правление" # en:6ab68582
+ STATIC_MODIFIER_NAME_decree_army_reform_mod: "Преобразованная армия" # en:a7bc79f8
+ STATIC_MODIFIER_NAME_decree_fiscal_mod: "Казённая дисциплина" # en:093fb0cd
+ STATIC_MODIFIER_NAME_decree_infra_mod: "Державные работы" # en:de29e883
+ STATIC_MODIFIER_NAME_decree_justice_mod: "Правосудие государя" # en:d0b5d6e1
+ 
+ # Auto Modifiers
+ AUTO_MODIFIER_NAME_amirs_power_from_tribes: "Племенная опора" # en:7d1e9fc0
+ AUTO_MODIFIER_NAME_diwan_power_from_sedentary: "Оседлая опора" # en:f0960c32
+ AUTO_MODIFIER_NAME_amirs_base_values: "Исходное положение эмиров" # en:d40f0499
+ AUTO_MODIFIER_NAME_diwan_persian_court_language: "Персидский — язык Дивана" # en:56ae667b
+ AUTO_MODIFIER_DESC_diwan_persian_court_language: "Персидский язык как язык двора укрепляет культурный престиж Дивана и сплочённость управления, но может отталкивать неперсидских подданных." # en:f0eb868d
+ AUTO_MODIFIER_NAME_amirs_war_auto_modifier: "Эмиры на войне" # en:46ef4ab3
+ AUTO_MODIFIER_DESC_amirs_war_auto_modifier: "Сословие эмиров живёт войной — добычей, славой, племенным престижем. Пока держава воюет, они довольнее" # en:fba3056a
+ AUTO_MODIFIER_NAME_ghazi_lord_has_yasa_law: "Гази под ясой" # en:cc890592
+ AUTO_MODIFIER_DESC_ghazi_lord_has_yasa_law: "Владетель-гази, принявший закон ясы, — противоречие, превращающее в насмешку его притязание быть поборником ислама и справедливости. Само слово «закон» содрогается от соседства с ясой, и законность гази страдает соответственно." # en:bd9be590
+ AUTO_MODIFIER_NAME_ghazi_lord_lax_hisba: "Гази открытого базара" # en:4ac3c22e
+ AUTO_MODIFIER_DESC_ghazi_lord_lax_hisba: "Владетель-гази, чьи собственные рыночные надзиратели отводят глаза. Он зовёт других дурными мусульманами и идёт на них войной, а на его базарах торгуют вином, гири легковесны, а мухтасибу платят, чтобы он не видел. Те, кто готов скакать за веру, это замечают, и приходит их всё меньше." # en:8236766c
+ # Privileges (Diwan)
+ diwan_land_registers: "Земельные реестры" # en:96605b07
+ diwan_land_registers_desc: "Подробные описи землевладения обеспечивают действенное налогообложение." # en:de538b2b
+ diwan_tax_farming: "Откуп налогов" # en:7dc65c43
+ diwan_tax_farming_desc: "Продажа права сбора налогов с торгов даёт немедленный доход, но усиливает местных управителей." # en:f5d1a180
+ diwan_merit_examinations: "Испытания по заслугам" # en:4f11d3d4
+ diwan_merit_examinations_desc: "Набор чиновников по знаниям, а не по рождению повышает их умелость." # en:12121ac3
+ diwan_provincial_auditors: "Областные ревизоры" # en:089b3403
+ diwan_provincial_auditors_desc: "Прямой надзор за областными наместниками снижает лихоимство." # en:d1710ab7
+ diwan_office_sinecures: "Должности-синекуры" # en:21a66399
+ diwan_office_sinecures_desc: "Пожизненные назначения обеспечивают верность, но мешают смещать неумелых." # en:1cd003c2
+ diwan_state_monopolies: "Казённые монополии" # en:8e0ff13b
+ diwan_state_monopolies_desc: "Власть государства над важнейшими промыслами обеспечивает доход, но душит частное предпринимательство." # en:747eb53e
+ diwan_persian_bureaucratic_tradition: "Персидская традиция управления" # en:ea965985
+ diwan_persian_bureaucratic_tradition_desc: "Древние традиции искусства управления обеспечивают высоко централизованное и устойчивое управление." # en:24432c41
+ diwan_waqf_administration: "Управление вакфами" # en:da983026
+ diwan_waqf_administration_desc: "Надзор государства за благочестивыми пожертвованиями не даёт доходам пропадать из-за лихоимства духовенства." # en:080da82d
+ # diwan_ghulam_administration loc moved to eranzamin_matters_l_english.yml
+ # (privilege now lives in 08_ghulam_privileges.txt as "Dīwān al-ʿArḍ")
+ diwan_royal_workshops: "Царские мастерские" # en:4014e031
+ diwan_royal_workshops_desc: "Казённые мануфактуры производят превосходные товары для двора и на вывоз в обход цехов." # en:c3cd502e
+ diwan_collective_responsibility: "Круговая порука" # en:7f1a3db1
+ diwan_collective_responsibility_desc: "Государство возлагает на всю деревню ответственность за налоговые нормы, минуя местных посредников. Это повышает доход и центральную власть, но отталкивает крестьянство и укоренившуюся знать." # en:c6517de4
+ boneh_system: "Система бунэ" # en:3c719184
+ boneh_system_desc: "Деревня действует как единая податная община, распределяя землю и налоговое бремя внутри себя. Это обеспечивает держателям икта надёжный доход, но ограничивает прямой контроль государства." # en:2be8d4f4
+ turk_vs_tazik: "Тюрк и таджик" # en:2d69439b
+ turk_vs_tazik_desc: "Извечная борьба людей пера (таджикского чиновничества) и людей меча (тюркской военной знати)." # en:407e7eb0
+ turk_vs_tazik_left: "Тюркская военная традиция" # en:a04e3009
+ turk_vs_tazik_right: "Таджикское управление" # en:1259914c
+ tazik_focus: "Господство таджиков" # en:95f22bb1
+ turk_focus: "Господство тюрков" # en:b02dd277
+ # Privileges (Amirs)
+ amirs_tuyul_grants: "Пожалования тиуля" # en:8132e7a5
+ amirs_tuyul_grants_desc: "Земельные пожалования, соединяющие право на доходы с управленческой властью, по сути создают военный лен." # en:0bda7800
+ amirs_tribal_hosts: "Племенные станы" # en:8e0dc2bb
+ amirs_tribal_hosts_desc: "Признание пастбищных прав военных племён обеспечивает постоянный приток конницы, но вредит оседлому земледелию." # en:59710064
+ amirs_hereditary_governorship: "Наследственное наместничество" # en:5f0c302e
+ amirs_hereditary_governorship_desc: "Право эмиров передавать наместничества сыновьям обеспечивает их верность, но подтачивает центральную власть." # en:276be695
+ amirs_right_of_plunder: "Право на добычу" # en:e641bca0
+ amirs_right_of_plunder_desc: "Войско кормится войной. Узаконенный раздел добычи держит племена довольными." # en:7c149765
+ amirs_fortify_borders: "Укрепить границы" # en:3988ae61
+ amirs_fortify_borders_desc: "Эмиры требуют средств на укрепление пограничных крепостей против набегов кочевников." # en:525b69a8
+ amirs_expand_cavalry: "Расширить конницу" # en:74f445b2
+ amirs_expand_cavalry_desc: "Племенные вожди призывают расширить конный корпус." # en:3b4a453d
+ amirs_hereditary_tuyul: "Наследственный тиуль" # en:a434238e
+ amirs_hereditary_tuyul_desc: "Пожалования понемногу превращаются в собственность — круговорот централизации и упадка." # en:dbafc32d
+ amirs_frontier_autonomy: "Пограничное наместничество" # en:d86eeb62
+ amirs_frontier_autonomy_desc: "Самостоятельное военное управление на границах — так сипахи держат рубеж." # en:8847d3a9
+ amirs_open_muster_rolls: "Открытые смотровые списки" # en:45e2d039
+ amirs_open_muster_rolls_desc: "Корпус принимает людей любой веры: военные люди покровительствуемых исповеданий вносятся в служилые списки как конница державы и держат отзываемые пожалования, как любой эмир, — а не как наследственные владетели вне системы. Круг набора расширяется далеко за пределы того, что могут одобрить улемы.\n\n#Y Механика:#! пока действует эта привилегия, #Y немусульманская знать#! считается эмирами, и их дома входят в сословие. Без неё немусульманские военные семьи державы остаются вне служилого сословия и время от времени будут просить корону о допуске." # en:e3b5aa1a
+ amirs_personal_retinues: "Право на свиту" # en:f8eb0088
+ amirs_personal_retinues_desc: "Личные военные дружины, верные эмиру, а не шаху." # en:1134a0ed
+ amirs_audit_exemption: "Освобождение от ревизии" # en:8ed45187
+ amirs_audit_exemption_desc: "Прямое противодействие надзору Дивана: доходы укрываются от центральной казны." # en:39627ff8
+ amirs_conquest_assignments: "Доходы с завоеваний" # en:55ed5b8e
+ amirs_conquest_assignments_desc: "Новые завоевания отдаются в управление непосредственно эмирам: это ускоряет интеграцию, но казна теряет доход." # en:8ec7370e
+ amirs_tribal_autonomy_rights: "Права племенной автономии" # en:4e06aa83
+ amirs_tribal_autonomy_rights_desc: "Гарантированная защита кочевого образа жизни, исключающая оседание и обращение." # en:b6b2fef5
+
+ # Agendas
+ pa_diwan_grant_privilege: "Даровать привилегию Дивану" # en:cef77796
+ pa_diwan_grant_privilege_desc: "Чиновничество требует официального признания своих прав." # en:5bed5cd1
+ pa_diwan_centralize: "Централизовать управление" # en:353d270c
+ pa_diwan_centralize_desc: "Диван требует укрепить власть над провинциями." # en:55607f36
+ pa_diwan_money: "Оплатить канцелярию" # en:c824aa47
+ pa_diwan_money_desc: "Писцы без жалованья и неспокойны." # en:4f896c8a
+ pa_diwan_contain_banking: "Обуздать банковское дело" # en:ff5d0d30
+ pa_diwan_contain_banking_desc: "Рост частных финансов угрожает податному суверенитету государства." # en:2f6dfa73
+ pa_diwan_free_subjects: "Потребовать свободных подданных" # en:b2a1599e
+ pa_diwan_free_subjects_desc: "Крепостное право без толку прячет рабочие руки от сборщика налогов." # en:aae220a8
+ pa_diwan_build_counting_house: "Построить счётную палату" # en:66a94cda
+ pa_diwan_build_counting_house_desc: "Нам нужны лучшие учреждения для учёта местных доходов." # en:f3e936c1
+ pa_diwan_build_chancery: "Построить канцелярию" # en:d5d96928
+ pa_diwan_build_chancery_desc: "Центральному управлению нужно собственное здание." # en:126b714d
+ pa_diwan_build_customs_house: "Построить таможню" # en:70db1fc1
+ pa_diwan_build_customs_house_desc: "Торговые потоки нужно отслеживать и облагать пошлинами." # en:4f27b784
+ pa_amirs_grant_privilege: "Даровать привилегию эмирам" # en:1b1cc316
+ pa_amirs_grant_privilege_desc: "Эмиры требуют официального признания своих прав." # en:f1684894
+ pa_amirs_decentralize: "Децентрализовать власть" # en:f16d0474
+ pa_amirs_decentralize_desc: "Эмиры противятся посягательствам центрального Дивана." # en:995d2a65
+ pa_amirs_loot: "Право на добычу" # en:e641bca0
+ pa_amirs_loot_desc: "Племена требуют права оставлять себе военную добычу." # en:c45a6806
+ 
+ # Mazalim Agendas (Amirs Cases)
+ pa_amirs_case_land_seizure: "Дело: захват крестьянских наделов" # en:3a712397
+ pa_amirs_case_land_seizure_desc: "Эмиры превращают податные хозяйства в личные икта." # en:363ff18f
+ pa_amirs_case_caravan_theft: "Дело: незаконные поборы с караванов" # en:d9d4de2e
+ pa_amirs_case_caravan_theft_desc: "Военные наместники требуют плату за охрану сверх пошлин." # en:079220ac
+ pa_amirs_case_enslavement: "Дело: обращение свободных подданных в рабство" # en:d9405938
+ pa_amirs_case_enslavement_desc: "Военачальники продают свободных мусульман в рабство." # en:6e0b776e
+ pa_amirs_case_price_fixing: "Дело: отказ платить рыночную цену" # en:3046f833
+ pa_amirs_case_price_fixing_desc: "Реквизиция товаров по ценам ниже рыночных." # en:e6beefe1
+ pa_amirs_case_urban_garrison: "Дело: племенные всадники в городах" # en:2750f8e1
+ pa_amirs_case_urban_garrison_desc: "Племенные гарнизоны притесняют городских купцов." # en:42d1d6de
+ 
+ # Mazalim Agendas (Diwan Cases)
+ pa_diwan_case_embezzlement: "Дело: растрата областных доходов" # en:a43c5041
+ pa_diwan_case_embezzlement_desc: "Сборщики налогов присваивают часть исчисленных доходов." # en:d3b31166
+ pa_diwan_case_sale_of_offices: "Дело: продажа должностей" # en:a7707f37
+ pa_diwan_case_sale_of_offices_desc: "Высшие чиновники продают назначения неумелым покупателям." # en:906bcf6e
+ pa_diwan_case_falsified_surveys: "Дело: подложные кадастровые описи" # en:35f8f79d
+ pa_diwan_case_falsified_surveys_desc: "Оценщики завышают доходность, чтобы обложить деревни сверх меры." # en:3cc0367f
+ pa_diwan_case_inflated_costs: "Дело: завышенные расходы на общественные работы" # en:284fbc9b
+ pa_diwan_case_inflated_costs_desc: "Чиновники присваивают средства, отпущенные на строительство." # en:8107abbe
+ pa_diwan_case_assessment_bribes: "Дело: взятки при оценке" # en:d7f8b483
+ pa_diwan_case_assessment_bribes_desc: "Чиновники снижают оценку за взятки." # en:9e8406e8
+ pa_diwan_case_fictional_positions: "Дело: учреждение мнимых должностей" # en:d5a5b70c
+ pa_diwan_case_fictional_positions_desc: "Выдумывание синекур для родственников." # en:d05f60a0
+
+ # Mazalim Agendas (Clergy Cases)
+ pa_clergy_case_illegal_waqf: "Дело: незаконное расширение вакфов" # en:af19124e
+ pa_clergy_case_illegal_waqf_desc: "Благочестивые учреждения объявляют доходные земли свободными от налогов." # en:9bd93808
+ pa_clergy_case_judicial_bribery: "Дело: судебное мздоимство" # en:88531cc1
+ pa_clergy_case_judicial_bribery_desc: "Кади берут плату за решения в пользу богатых." # en:2f175a34
+ pa_clergy_case_grain_hoarding: "Дело: утайка зерна в вакфах" # en:bc922d00
+ pa_clergy_case_grain_hoarding_desc: "Управители вакфов копят «благотворительное» зерно, чтобы взвинтить цены." # en:45759225
+ pa_clergy_case_false_heresy: "Дело: ложные обвинения в ереси" # en:c24d2619
+ pa_clergy_case_false_heresy_desc: "Соперников объявляют еретиками, чтобы отнять их имущество." # en:538c4394
+ pa_clergy_case_excessive_fees: "Дело: непомерные судебные сборы" # en:ddf66de8
+ pa_clergy_case_excessive_fees_desc: "Непомерная плата за заключение браков и договоров." # en:42e2e6b6
+ pa_clergy_case_criminal_sanctuary: "Дело: укрывательство преступников" # en:11025aaa
+ pa_clergy_case_criminal_sanctuary_desc: "Укрывательство неплательщиков налогов и беглецов." # en:d25a6be1
+
+ # Mazalim Agendas (Burgher Cases)
+ pa_burghers_case_price_gouging: "Дело: взвинчивание цен" # en:f7557230
+ pa_burghers_case_price_gouging_desc: "Скупка зерна во время нехватки." # en:b869d1cb
+ pa_burghers_case_adulteration: "Дело: порча товаров" # en:a3976496
+ pa_burghers_case_adulteration_desc: "Подмешивание песка в зерно и неблагородных металлов в монету." # en:0d5451ea
+ pa_burghers_case_usury: "Дело: ростовщичество" # en:b61e1989
+ pa_burghers_case_usury_desc: "Непомерные проценты и забирание детей за долги." # en:2b7d4e72
+ pa_burghers_case_customs: "Дело: уклонение от пошлин" # en:21f0a30e
+ pa_burghers_case_customs_desc: "Контрабанда и подкуп чиновников, чтобы не платить пошлин." # en:39f8a7a6
+ pa_burghers_case_monopoly: "Дело: монопольный сговор" # en:36073e72
+ pa_burghers_case_monopoly_desc: "Недопущение соперников к торговле." # en:a13e8452
+ pa_burghers_case_counterfeiting: "Дело: подделка государевых печатей" # en:86bd575e
+ pa_burghers_case_counterfeiting_desc: "Подделка грамот ради уклонения от налогов." # en:82907882
+
+ # Mazalim Agendas (Peasant Cases)
+ pa_peasants_case_tax_evasion: "Дело: уклонение деревень от налогов" # en:e6f9a3f5
+ pa_peasants_case_tax_evasion_desc: "Деревни утаивают урожай." # en:39dbd798
+ pa_peasants_case_irrigation_damage: "Дело: порча орошения" # en:418011d1
+ pa_peasants_case_irrigation_damage_desc: "Деревни выше по течению портят канаты." # en:4fdceaba
+ pa_peasants_case_squatting: "Дело: самозахват казённой земли" # en:11a71021
+ pa_peasants_case_squatting_desc: "Обработка земли без дозволения." # en:44e22cd8
+ pa_peasants_case_banditry: "Дело: разбой" # en:6623250f
+ pa_peasants_case_banditry_desc: "Крестьяне уходят в разбойники." # en:d3ebee98
+ 
+ # Mazalim Decrees (Issues)
+ decree_centralize_administration: "Указ: централизация управления" # en:2b28f356
+ decree_centralize_administration_desc: "Шах повелевает укрепить власть над всеми провинциями." # en:548c8609
+ decree_reform_army: "Указ: преобразование армии" # en:491ed936
+ decree_reform_army_desc: "Шах повелевает обновить войско." # en:c0659c09
+ decree_fiscal_overhaul: "Указ: преобразование казны" # en:bd862d15
+ decree_fiscal_overhaul_desc: "Шах повелевает провести строгую ревизию казны." # en:4944f919
+ decree_infrastructure_expansion: "Указ: расширение дорог и построек" # en:a41a0c36
+ decree_infrastructure_expansion_desc: "Шах повелевает строить дороги и караван-сараи." # en:9cfc7141
+ decree_royal_justice: "Указ: царское правосудие" # en:86cd1ba3
+ decree_royal_justice_desc: "Шах повелевает удовлетворить все жалобы." # en:468a7c22
+ decree_royal_progress: "Указ: царский объезд" # en:4f48df84
+ decree_royal_progress_desc: "Тень Бога переезжает с ордой из столицы в столицу — сасанидский эштегаль, монгольский кочующий двор, тимуридский объезд. Подданные видят его, прошения выслушиваются в пути, присутствие престола ощущают в провинциях." # en:4b21471c
+ decree_renew_the_khutba: "Указ: обновить хутбу" # en:e984d61a
+ decree_renew_the_khutba_desc: "Пятничная проповедь вновь читается во имя шаха с каждого минбара державы. Это исламский акт узаконения по преимуществу — улемы утверждаются на своём месте, а с ними и престол, во имя которого они проповедуют." # en:b6086921
+ decree_caravanserai_network: "Указ: сеть караван-сараев" # en:581b062d
+ decree_caravanserai_network_desc: "Вдоль великих дорог закладываются царские караван-сараи — от Хорасана до Фарса, от Тебриза до Герата, от Исфахана до Ормуза. Ильханидский ям и сефевидская чапархана в своём государственном облике: устройство для торговли, для паломничества и для надзора." # en:d008c53c
+ decree_sponsor_shahnameh: "Указ: покровительство «Шахнаме»" # en:87dbfe30
+ decree_sponsor_shahnameh_desc: "Поэтам назначается содержание, миниатюристам — заказы, придворным летописцам — пожалования. Великий список «Шахнаме» переписывают, расписывают и подносят; собираются диваны придворных поэтов. Шах становится покровителем высокой персо-исламской традиции, а слог канцелярии возводится в государственную политику." # en:953d0a98
+ decree_yarligh_of_pardon: "Указ: ярлык о помиловании" # en:66e9a91a
+ decree_yarligh_of_pardon_desc: "Престол объявляет обрядовое помилование — узников отпускают, штрафы прощают, приговоры смягчают. Монгольская канцелярская форма, обращённая на службу персо-исламскому милосердию государя: Тень Бога являет милость по обычаю справедливого царя." # en:378ad27c
+ decree_imperial_audit: "Указ: державная ревизия" # en:ccf91f5d
+ decree_imperial_audit_desc: "Мустауфи аль-мамалик отправляется в провинции проверять счета наместников. Это главное орудие Дивана: доходы возвращаются, реестры исправляются, а эмирам напоминают, кто ведёт записи державы." # en:9b42d563
+ purge_illegal_waqf: "Указ: вернуть незаконные вакфы" # en:a193b08a
+ purge_illegal_waqf_desc: "Кади поручено перебрать грамоты, и пожертвования, укрывающие богатство живых за именами мёртвых, упраздняются — пятая часть вакфов державы возвращается в податные руки. Мёртвая рука разжимается. Это возможно лишь пока корона сохраняет право мусадары и никакая грамота не сделала пожертвования неприкосновенными: как только неприкосновенность дарована, закрыт и этот путь." # en:42fa8388
+ audit_unaudited_iqta: "Указ: возобновить ревизию" # en:247977d5
+ audit_unaudited_iqta_desc: "Истифа выезжает к наделам, ускользнувшим от неё. Неревизованную икта создал не закон — эмир просто перестал представлять свои книги, и оценка больше не приходила. Теперь она приходит: часть утративших силу пожалований принудительно возвращается в реестр — отзываемыми и облагаемыми, как их изначально записала канцелярия. Тиуль этому неподвластен — то, что закрепилось за родом, не подчиняется никакому указу, только прямому приказу." # en:b69bbba6
+ STATIC_MODIFIER_NAME_decree_royal_progress_mod: "Царский объезд" # en:465ba5f0
+ STATIC_MODIFIER_NAME_decree_renew_khutba_mod: "Обновлённая хутба" # en:270342a2
+ STATIC_MODIFIER_NAME_decree_caravanserai_mod: "Сеть караван-сараев" # en:f0a1209f
+ STATIC_MODIFIER_NAME_decree_shahnameh_mod: "Покровительство «Шахнаме»" # en:4f622f67
+ STATIC_MODIFIER_NAME_decree_pardon_mod: "Ярлык о помиловании" # en:ae505d0a
+ STATIC_MODIFIER_NAME_decree_audit_mod: "Державная ревизия" # en:83b07630
+
+ # --- Crown decrees, batch 2 ---
+ decree_qanat_restoration: "Указ: восстановить кяризы" # en:2ead0367
+ decree_qanat_restoration_desc: "Отряды муканни спускаются в обрушенные галереи. Восстановить канат не под силу ни одной деревне — это всегда было делом государя. Вернувшаяся вода — это законность, ставшая влагой, и уже через сезон оценщики снова найдут в списках деревни, которые она поит." # en:4e8c0806
+ decree_royal_bimaristan: "Указ: царский бимаристан" # en:aa31bbb5
+ decree_royal_bimaristan_desc: "Больница, аптека и учебное заведение, учреждённые от собственного имени государя, — Раб-и Рашиди в царском масштабе. Милосердие, которое улемы обязаны благословить, наука, которой врачи обязаны служить, и имя, которое летописцы обязаны записать." # en:1492f1eb
+ decree_rahdari_patrols: "Указ: дорожная стража" # en:b2473469
+ decree_rahdari_patrols_desc: "На перевалах и караванных стоянках ставится дорожная стража — рахдары, получающие плату из казны и подотчётные короне. Царский мир, видимый у каждого верстового столба, — и каждый столб докладывает обратно." # en:98bf8d65
+ decree_grand_kitabkhana: "Указ: великая китабхана" # en:c45dade9
+ decree_grand_kitabkhana_desc: "Царская библиотека и мастерская-скрипторий: переписчики, миниатюристы, звездочёты и покупка всего, что учёные державы сочтут достойным. Знатоки трёх языков тянутся ко двору, который платит за чернила." # en:66260b22
+ decree_nowruz_of_the_realm: "Указ: Навруз всей державы" # en:0a9f1a8c
+ decree_nowruz_of_the_realm_desc: "Новый год празднуется с царским размахом — раздаются хилаты, прощаются штрафы, софре накрывается для знатных и простых. Древнейшее орудие узаконения в Эране, старше самой веры, и ни одному законоведу так и не удалось его отменить." # en:51275b5e
+
+ # --- Chancery memoranda (diwan-sponsored issues) ---
+ diwan_qanun_schedules: "Канун твёрдых оценок" # en:8d3b1f46
+ diwan_qanun_schedules_desc: "Канцелярия подаёт престолу записку: пусть налоговые росписи будут закреплены и вывешены в каждой деревне, чтобы сборщик не мог взять больше, чем написано на доске. Ясность для государства, защита для плательщика и ничего на усмотрение." # en:80767308
+ diwan_mint_reform: "Один дирхем на всю державу" # en:5d38b2b7
+ diwan_mint_reform_desc: "Канцелярия просит объединить монету: единый вес, единая проба, чеканка во имя шаха на каждом монетном дворе. Это условие всякой иной податной реформы, и купцы знают это лучше всех." # en:ed46b1c2
+ diwan_yam_reform: "Наведение порядка в яме" # en:224aa96a
+ diwan_yam_reform_desc: "Почтовые станы снабжаются по росписи, а не отбирают припасы у ближайших жителей; гонцы ездят по пайцзе, а не всякий, у кого есть дощечка и аппетит. Жилы державы очищены от паразитов." # en:029d37a0
+ diwan_ban_qonalgha: "Запрет коналги" # en:910f3181
+ diwan_ban_qonalgha_desc: "Канцелярия просит престол запретить то, что запретил Газан: ни эмир, ни посол, ни гонец не может ставить себя, своих людей и своих животных на постой к подданным. Деревни вдоль великих дорог снова наполнятся; эмиры будут кормить свои свиты сами — и затаят обиду." # en:0285544f
+ diwan_salaried_offices: "Должности на жалованье" # en:4da1b574
+ diwan_salaried_offices_desc: "Пусть куттабам платят из казны, в срок, чтобы им не приходилось платить себе из кассы. Дорого — но так закрывается дверь, через которую входит большая часть лихоимства." # en:e7d826a8
+
+ # --- Estate petitions (amirs / commons issues) ---
+ amirs_yaylaq_rights: "Признание яйлаков" # en:8907af3c
+ amirs_yaylaq_rights_desc: "Эмиры просят вписать в дафтар летние пастбища и перегонные пути между ними как свои по праву, а не по самоуправству. Стада жиреют, и ополчение выступает в поход — а деревни вдоль перегонных путей точно знают, чего это стоило." # en:22d47d88
+ clergy_hisba_campaign: "Укрепить мухтасиба" # en:7124c963
+ clergy_hisba_campaign_desc: "Улемы просят о поре рвения в рамках закона: обходы мухтасиба удвоены, штрафы взысканы, общественный порядок веры зрим на базаре. Благочестивые воодушевлены; виноторговцы переезжают." # en:5f170ef5
+ clergy_endow_madrasas: "Учредить новые медресе" # en:99b313a7
+ clergy_endow_madrasas_desc: "Кафедры для законоведов, стипендии для учащихся и имя государя над воротами. Казна платит; учёные помнят, кто заплатил." # en:061cac0a
+ burghers_build_wakalas: "Возвести вакалы" # en:c226472b
+ burghers_build_wakalas_desc: "Купеческие дома просят о вакалах и фондуках в великих конечных пунктах — постой, склады и посредничество под одной опечатанной крышей, где товары можно обложить налогом, потому что их можно сосчитать." # en:e37642b3
+ burghers_remit_tamgha: "Отменить тамгу" # en:9d443bd7
+ burghers_remit_tamgha_desc: "Базар просит отменить монгольский торговый сбор, который законоведы никогда не любили, а купцы никогда не переставали оспаривать. Отмена покупает преданность и торговлю; казна чувствует каждый её дирхем." # en:23a8cc05
+ peasants_taqavi_loans: "Ссуды такави" # en:e197ed7c
+ peasants_taqavi_loans_desc: "Семенное зерно и пахотные волы выдаются из казённых житниц в счёт урожая — собственное орудие Газана для заселения опустевших деревень. Деревня, что сеет в этом году, платит налоги в следующем." # en:8490f365
+ peasants_remit_arrears: "Списать недоимки" # en:9dce6691
+ peasants_remit_arrears_desc: "То, что засуха и солдатчина сделали невзыскаемым, прощается, а не выбивается, — древнейший жест справедливого царя по отношению к райятам, и это дешевле, чем гоняться за призраками по опустевшим деревням." # en:ebd7bfc0
+
+ # --- Mazalim cases, batch 2 (Diwan) ---
+ pa_diwan_case_double_registers: "Дело: двойные реестры" # en:6a7f3f09
+ pa_diwan_case_double_registers_desc: "Чиновники ведут один дафтар для короны и другой для себя." # en:a4487bf2
+ pa_diwan_case_extortionate_collection: "Дело: сбор сверх оценки" # en:c3223a29
+ pa_diwan_case_extortionate_collection_desc: "Сборщики берут больше записанной ставки и оставляют разницу себе." # en:d3925903
+ pa_diwan_case_army_pay_skimmed: "Дело: урезанное жалованье воинов" # en:47bac59a
+ pa_diwan_case_army_pay_skimmed_desc: "Платёжную ведомость арза урезают, прежде чем она дойдёт до всадников." # en:9d84c054
+ pa_diwan_case_forged_yarlighs: "Дело: подложные ярлыки" # en:8cca900c
+ pa_diwan_case_forged_yarlighs_desc: "Поддельные указы и печати ходят под самым носом канцелярии." # en:ac23ae28
+ pa_diwan_case_waqf_collusion: "Дело: запись в вакф за плату" # en:c534dd07
+ pa_diwan_case_waqf_collusion_desc: "Писцы записывают частное богатство как пожертвование, чтобы укрыть его от казны." # en:d385180b
+ pa_diwan_case_mirab_collusion: "Дело: сговор мираба" # en:109db698
+ pa_diwan_case_mirab_collusion_desc: "Деревня жалуется: смотритель воды продаёт очерёдность каната крупным землевладельцам, и очереди мелких хозяев пересыхают." # en:dd1ae67e
+
+ # --- Mazalim cases, batch 2 (Amirs) ---
+ pa_amirs_case_illegal_tolls: "Дело: незаконные дорожные сборы" # en:4e66014b
+ pa_amirs_case_illegal_tolls_desc: "Цепи поперёк караванных дорог и плата под остриём копья за проезд." # en:74f69e15
+ pa_amirs_case_qonalgha: "Дело: насильственный постой" # en:133c2e82
+ pa_amirs_case_qonalgha_desc: "Свиты стоят постоем в деревнях и объедают их дочиста." # en:f1b1ba99
+ pa_amirs_case_phantom_muster: "Дело: призрачные всадники" # en:ad4e5fe7
+ pa_amirs_case_phantom_muster_desc: "Мёртвые и выдуманные люди в смотровых списках получают настоящее жалованье." # en:72f0b678
+ pa_amirs_case_pasture_encroachment: "Дело: стада по посевам" # en:4955f2b4
+ pa_amirs_case_pasture_encroachment_desc: "Отары гонят по несжатым хлебам на пути к яйлаку." # en:f08f3298
+ pa_amirs_case_private_justice: "Дело: самосуд" # en:9ffc5562
+ pa_amirs_case_private_justice_desc: "Эмиры хватают, судят и заключают в темницу без грамоты кади." # en:a4a83fc9
+
+ # --- Mazalim cases, batch 2 (Clergy) ---
+ pa_clergy_case_orphan_inheritance: "Дело: доля сирот" # en:c9dc2de6
+ pa_clergy_case_orphan_inheritance_desc: "Кади переписывают наследства и проедают достояние сирот." # en:67797961
+ pa_clergy_case_false_sayyids: "Дело: подложные родословные" # en:c305a53f
+ pa_clergy_case_false_sayyids_desc: "Ложные сейидские родословные, присваивающие льготы дома Пророка." # en:62372f96
+ pa_clergy_case_sold_chairs: "Дело: проданные кафедры" # en:d7c5bd3c
+ pa_clergy_case_sold_chairs_desc: "Кафедры медресе продаются или завещаются неучам." # en:e3e64521
+ pa_clergy_case_false_witness: "Дело: свидетельство на продажу" # en:3ae81492
+ pa_clergy_case_false_witness_desc: "Нотариусы продают свидетельство, на котором держится всякий договор." # en:a1a69e16
+ pa_clergy_case_eaten_waqf: "Дело: проеденные пожертвования" # en:d4b5847e
+ pa_clergy_case_eaten_waqf_desc: "Управители проедают доходы вакфа, завещанные бедным и на лампады святынь." # en:63bca9bf
+
+ # --- Mazalim cases, batch 2 (Burghers) ---
+ pa_burghers_case_false_weights: "Дело: ложные меры и весы" # en:e3b6f7b2
+ pa_burghers_case_false_weights_desc: "Палец на весах — древнейшая добыча мухтасиба." # en:1229e4a8
+ pa_burghers_case_coin_culling: "Дело: отбор монеты" # en:b6b36540
+ pa_burghers_case_coin_culling_desc: "Полновесное серебро изымают из обращения, а обрезанное пускают дальше." # en:c87e9ac1
+ pa_burghers_case_wage_theft: "Дело: обманутые подмастерья" # en:d36f86dd
+ pa_burghers_case_wage_theft_desc: "Цеховые мастера удерживают плату своих подмастерьев." # en:1d38d7c9
+ pa_burghers_case_war_profiteering: "Дело: торговля с врагом" # en:2375fcd3
+ pa_burghers_case_war_profiteering_desc: "Зерно и железо продают через линию фронта, пока держава истекает кровью." # en:07db81fc
+ pa_burghers_case_illegal_taverns: "Дело: незаконные кабаки" # en:68718195
+ pa_burghers_case_illegal_taverns_desc: "Винные дома работают вопреки действующему запрету мухтасиба." # en:6f22a9a9
+
+ # --- Mazalim cases, batch 2 (Peasants) ---
+ pa_peasants_case_land_flight: "Дело: бегство с земли" # en:44f62f1b
+ pa_peasants_case_land_flight_desc: "Внесённые в реестр деревни покидаются ночью, чтобы уйти из списков." # en:41ae5b7e
+ pa_peasants_case_harboring_deserters: "Дело: укрывательство беглых" # en:bfc89768
+ pa_peasants_case_harboring_deserters_desc: "Деревни прячут беглецов из ополчения среди своих сыновей." # en:5edfee30
+ pa_peasants_case_kadkhuda_levy: "Дело: побор кадхуды" # en:59e10892
+ pa_peasants_case_kadkhuda_levy_desc: "Старосты собирают больше записанного в реестре и кладут разницу в карман." # en:fddff394
+ pa_peasants_case_false_petitions: "Дело: ложные прошения" # en:25677692
+ pa_peasants_case_false_petitions_desc: "Выдуманные жалобы заваливают сам мазалим." # en:0db37f02
+
+ # --- Static modifier names, parliament batch 2 ---
+ STATIC_MODIFIER_NAME_decree_qanat_mod: "Восстановленные кяризы" # en:85d35fc9
+ STATIC_MODIFIER_NAME_decree_bimaristan_mod: "Царский бимаристан" # en:b39023d2
+ STATIC_MODIFIER_NAME_decree_rahdari_mod: "Дорожная стража" # en:61cf32cd
+ STATIC_MODIFIER_NAME_decree_kitabkhana_mod: "Великая китабхана" # en:bd7723e3
+ STATIC_MODIFIER_NAME_decree_nowruz_mod: "Навруз всей державы" # en:b6d239ea
+ STATIC_MODIFIER_NAME_diwan_mint_reform_mod: "Единая монета" # en:14af8b2b
+ STATIC_MODIFIER_NAME_diwan_yam_reform_mod: "Упорядоченный ям" # en:d01200f8
+ STATIC_MODIFIER_NAME_diwan_qonalgha_ban_mod: "Коналга запрещена" # en:de506490
+ STATIC_MODIFIER_NAME_diwan_salaried_offices_mod: "Должности на жалованье" # en:4da1b574
+ STATIC_MODIFIER_NAME_amirs_yaylaq_mod: "Признанные яйлаки" # en:134c8b3c
+ STATIC_MODIFIER_NAME_clergy_hisba_campaign_mod: "Пора рвения" # en:b36bf2de
+ STATIC_MODIFIER_NAME_clergy_madrasa_endowment_mod: "Учреждённые медресе" # en:6297e5fb
+ STATIC_MODIFIER_NAME_burghers_wakala_mod: "Вакалы в конечных пунктах путей" # en:aec33e1e
+ STATIC_MODIFIER_NAME_burghers_tamgha_remission_mod: "Тамга отменена" # en:321ed75f
+ STATIC_MODIFIER_NAME_peasants_taqavi_mod: "Ссуды такави" # en:e197ed7c
+ STATIC_MODIFIER_NAME_peasants_arrears_remission_mod: "Недоимки списаны" # en:59299e4d
+
+
+ # Units
+ a_nomadic_skirmisher_cavalry: "Кочевые застрельщики" # en:a94d20c5
+ a_nomadic_skirmisher_cavalry_desc: "Конные лучники из степей, полагающиеся на скорость и дальность, чтобы изматывать врага." # en:b4180310
+ a_turkoman_light_cavalry: "Лёгкая конница туркменов" # en:9690a50e
+ a_turkoman_light_cavalry_desc: "Костяк туркменских союзов, сочетающий стрельбу из лука со способностью к лёгкому ближнему бою." # en:a7704837
+ a_qizilbash_cavalry: "Конница кызылбашей" # en:51bd5155
+ a_qizilbash_cavalry_desc: "Исступлённые воины ордена Сефевидов, известные своими красными шапками и яростными атаками." # en:05b9baa3
+ a_amir_cavalry: "Конница эмиров" # en:c8c15602
+ a_amir_cavalry_desc: "Свиты эмиров, делающие ставку на подвижность и натиск, а не на тяжёлую броню." # en:df9cbe00
+ a_reformed_amir_cavalry: "Преобразованная конница эмиров" # en:01d9f732
+ a_reformed_amir_cavalry_desc: "Обновлённая племенная конница с лучшим снаряжением при сохранении привычной тактики." # en:341ff3f2
+
+ # Map
+ qanat_farmland: "Пашни на канатах" # en:8843198c
+ qanat_farmland_desc: "Эти земли орошаются древними подземными канатами, что позволяет вести устойчивое земледелие в засушливых краях." # en:c71c6571
+ seasonal_irrigated: "Сезонное орошение" # en:7d918f0f
+ seasonal_irrigated_desc: "Оросительные системы, зависящие от сезонного стока воды и дающие умеренный урожай." # en:ebd350df
+ crumbling_qanat: "Разрушающиеся канаты" # en:3b242176
+ crumbling_qanat_desc: "Некогда плодородные земли на канатах, пришедшие в запустение и ныне едва кормящие натуральное хозяйство." # en:3df45a83
+ 
+ # Cultures
+ persianized_mongol_culture: "Персизированные монголы" # en:af387ee5
+
+ # Council
+ diwan_council: "Маджлис-и мазалим" # en:55110f3b
+ diwan_council_desc: "Маджлис-и мазалим — не собрание равных, а суд царского правосудия. Здесь Тень Бога вершит суд над своими слугами, выслушивая жалобы угнетённых и обуздывая произвол сильных. Именно являя абсолютную справедливость (адль), а не согласие, шах утверждает свою власть над людьми меча и людьми пера." # en:b6c46879
+ 
+ sarbadar_council: "Совет сербедаров" # en:4843c48c
+ sarbadar_council_desc: "Сербедары собираются, чтобы решить, куда пойдёт Восстание. Это совет народа, защищающий простой люд от произвола сильных. Их решения руководствуются началами справедливости и равенства, стремясь уравновесить нужды многих и притязания немногих." # en:42d54960
+ # Issues
+ commission_cadastre: "Заказать кадастр" # en:9a430036
+ commission_cadastre_desc: "Диван требует новой описи податных земель, чтобы обновить дафтар и сократить местное лихоимство." # en:98eed4c1
+ expand_the_secretariat: "Расширить канцелярию" # en:66314cc8
+ expand_the_secretariat_desc: "Найм новых писцов увеличит наши управленческие возможности, хотя знать опасается растущей досягаемости пера." # en:0cb29604
+ audit_iqta_holders: "Проверить держателей икта" # en:2abf0a83
+ audit_iqta_holders_desc: "Многие эмиры утаивают доходы. Решительная ревизия вернёт средства, но разгневает военную знать." # en:2d3dfa73
+ a_frontier_amir_cavalry: "Пограничная конница эмиров" # en:de818e98
+ a_frontier_amir_cavalry_desc: "Конные отряды, набранные в пограничных краях и искусные в пограничных стычках и быстром отпоре." # en:1c735695
+
+ # Amirs Events
+ amirs_estate_events.1.title: "Требования меча" # en:b87fa81c
+ amirs_estate_events.1.desc: "Эмиры всё громче говорят о своей роли в государстве. Они утверждают, что как защитникам державы лишь им одним следует доверять вести наши армии в бой." # en:82a49d0a
+ amirs_estate_events.1.a: "Доверить им командование." # en:3520e7c3
+ amirs_estate_events.1.b: "Престол сам выбирает своих полководцев." # en:5125ae57
+ amirs_estate_events.2.title: "Довольные эмиры" # en:1635aa41
+ amirs_estate_events.2.desc: "Племенные вожди довольны нынешним положением дел. Наши воинские обычаи в почёте, и эмиры чувствуют, что их место под солнцем надёжно." # en:15a7bdb4
+ amirs_estate_events.2.a: "Сильное войско — основа государства." # en:c5bb1f9a
+ amirs_estate_events.3.title: "Самоуправство эмира" # en:ed4fb5d0
+ amirs_estate_events.3.desc: "Один из наших пограничных эмиров начал присваивать себе в одной из провинций власть сверх пожалованной, утверждая своё право напрямую собирать подати и вершить суд." # en:2cdaea89
+ amirs_estate_events.3.a: "Пусть воин получит своё." # en:5c21f4e8
+ amirs_estate_events.3.b: "Центральную власть нужно сохранить." # en:30157173
+
+ # Diwan Events
+ diwan_estate_events.1.title: "Первенство пера" # en:59f0b2a8
+ diwan_estate_events.1.desc: "Писцы Дивана требуют большего влияния на государственные назначения. Они утверждают, что заслуги и владение реестрами должны быть единственным мерилом для высших должностей." # en:34f1cdc3
+ diwan_estate_events.1.a: "Порядок — кровь государства." # en:2c8c6fb2
+ diwan_estate_events.1.c: "Заслуги, говорят они. У их сыновей заслуги, у их двоюродных братьев заслуги. Найдите им всем места." # en:a9ded476
+ diwan_estate_events.1.b: "Нами не будут править писари." # en:ad95da49
+ diwan_estate_events.2.title: "Слаженное чиновничество" # en:707f66fd
+ diwan_estate_events.2.desc: "Диван работает с поразительной слаженностью. Наши записи ясны, наши писцы верны, и государственная машина гудит с точностью часов." # en:85cc3b48
+ diwan_estate_events.2.a: "Да здравствуют хранители дафтара." # en:35d80ad0
+ diwan_estate_events.3.title: "Местная ревизия" # en:f1f5170f
+ diwan_estate_events.3.desc: "Наши областные ревизоры обнаружили серьёзные расхождения в одном из округов. Они предлагают строгую переоценку земли и её урожаев, чтобы шах получал всё, что ему причитается." # en:e12de7b3
+ diwan_estate_events.3.a: "Пусть ревизия идёт." # en:3c112dbc
+ diwan_estate_events.3.b: "Не будем зря тревожить людей." # en:6c69f92a
+ 
+ # Buildings
+ adobe_maker: "Саманные дворы" # en:21d097dd
+ adobe_maker_desc: "Традиционные кирпичные мастерские, дающие необходимые строительные материалы там, где мало леса." # en:250a4859
+ desert_clay_pit: "Пустынный глиняный карьер" # en:d8a3a195
+ desert_clay_pit_desc: "Добыча глины из сухих вади и солончаков, где не нужны глубокие деревянные крепи." # en:3a1dace6
+ 
+ # Laws
+ amirs_recruitment: "Набор эмиров" # en:3560d4ff
+ amirs_recruitment_desc: "Опора на дружины профессиональных воинов из свит эмиров." # en:41c40c08
+ tribal_host_recruitment: "Племенной стан" # en:f539db14
+ tribal_host_recruitment_desc: "Созыв знамён великих племенных союзов." # en:3e14f6e5
+ rights_of_umara: "Права эмиров" # en:a812c10b
+ rights_of_umara_desc: "Закрепление привилегий военной знати." # en:926c74f9
+ curtail_umara_rights: "Обуздать эмиров" # en:4c11bdee
+ curtail_umara_rights_desc: "Ограничение власти военной знати ради исполнения воли шаха." # en:9f0bf7f2
+ diwan_administration: "Управление Дивана" # en:580784e3
+ diwan_administration_desc: "Государство, которым правит перо и для пера." # en:c445d3be
+ diwan_tax_farming_system: "Пожалования икта" # en:216b1c79
+ diwan_tax_farming_system_desc: "Продажа права сбора налогов с торгов." # en:5a564175
+ ghulam_core_army: "Корпус гулямов" # en:54a3021f
+ ghulam_core_army_desc: "Постоянное профессиональное войско из воинов-рабов." # en:eaf111c1
+ amirs_autonomy: "Самостоятельность эмиров" # en:6f29b0ba
+ amirs_autonomy_desc: "Предоставление военной знати широкой власти на местах." # en:83876c0f
+ 
+ flavor_ira.11.c: "Орден служит государству." # en:fb707ca3
+ 
+ # Cabinet Actions
+ encourage_pastoralism: "Поощрять скотоводство" # en:9bd818e9
+ encourage_pastoralism_desc: "Обращение пашен в пастбища для племён." # en:c8ba406c
+ encourage_pastoralism_select_area: "Выбрать область для скотоводства" # en:c6fdb7f4
+ assess_provincial_deftar: "Составить областной дафтар" # en:085a02f3
+ assess_provincial_deftar_desc: "Отправка писцов, чтобы внести землю в реестр и утвердить податную власть центра." # en:7e5feea6
+ assess_deftar_select_area: "Выбрать область для ревизии" # en:f6780f91
+ 
+ # Modifiers
+ AUTO_MODIFIER_NAME_diwan_base_values: "Исходное положение Дивана" # en:14245746
+ consolidate_the_diwan_tt: "Немедленно интегрирует провинцию, включая в наш дафтар земельные реестры времён Ильханата, местные правовые поправки и привилегии." # en:054832fc
+ grant_the_yurt_tt: "Дарует право выпаса кочевому стану, интегрируя провинцию ценой процветания деревни и города и ясности наших податных записей" # en:e85dd0b1
+ mixed_settlement_tt: "Признаёт права местных тюрков и оседлых жителей, давая им некоторое самоуправление. Интеграция без существенных выгод." # en:edce10fd
+
+ # --- The Waqf pathology: buildings and the deceptively-good charters ---
+ ayyan_waqf: "Вакф аянов" # en:7fd4265a
+ ayyan_waqf_desc: "Семейное пожертвование канцелярского сословия — торговые ряды базара и сады, посвящённые благочестивой цели, с собственным родом учредителя в качестве получающих жалованье управителей. Диван тихо богатеет; богатство укрыто от сборщика налогов и от конфискации, а то, что заперто в мёртвой руке, уже не может служить залогом казённого кредита." # en:80b435e1
+ grand_ayyan_waqf: "Великий вакф аянов" # en:b588b2a2
+ grand_ayyan_waqf_desc: "Когда пожертвования объявлены неприкосновенными, канцелярское сословие замораживает богатство в огромных размерах. То же укрытие, вдвое глубже: Диван богаче, казна тоньше, а рынок кредита лишён собственного капитала державы." # en:3dc2235f
+ urban_waqf: "Городской вакф" # en:7449b1e4
+ urban_waqf_desc: "Базар, караван-сарай, недвижимость купеческой династии, ставшие неотчуждаемым пожертвованием. Горожане процветают; городская податная база и заёмная сила державы тихо отступают за мёртвую руку." # en:874dfc02
+ grand_urban_waqf: "Великий городской вакф" # en:7dd04345
+ grand_urban_waqf_desc: "Целые кварталы великих городов переходят в неотчуждаемые пожертвования. Купеческие дома процветают, недоступные ни налогу, ни конфискации, — а торговое богатство, которое должно стоять за кредитом государства, заморожено вне досягаемости." # en:3da3257f
+ clerical_waqf: "Духовный вакф" # en:ba243c80
+ clerical_waqf_desc: "Земли медресе, святынь и деревень, пожертвованные под собственное управление улемов, — самые законные и самые неприкосновенные из пожертвований. Самостоятельное богатство духовенства разрастается за пределы досягаемости государства, укрытое и от налога, и от кредита." # en:f50376af
+ grand_clerical_waqf: "Великий духовный вакф" # en:1d18ed74
+ grand_clerical_waqf_desc: "Освящённые пожертвования множатся без предела. Улемы распоряжаются параллельным хозяйством, которое корона не может ни обложить налогом, ни взять под залог, — благочестивым, неприкосновенным и вечным бременем для казны." # en:d2fbd2bd
+
+ ayyan_waqf_charter: "Неприкосновенные пожертвования" # en:dbf2a7d3
+ ayyan_waqf_charter_desc: "Объявить благочестивые пожертвования канцелярии неприкосновенными. Диван благодарен и верен, улемы благословляют ваше благочестие, и ваша законность как справедливого и щедрого государя растёт — ценой лишь скромной уступки влияния. (Разрешает великий вакф аянов.)" # en:eb75b615
+ urban_waqf_charter: "Грамота о базарных авкафах" # en:65faa4f6
+ urban_waqf_charter_desc: "Даровать купеческим домам право жертвовать своё торговое богатство в неприкосновенную благотворительность. Горожане преданы, улемы одобряют, а ваше имя звучит как имя покровителя общего блага — ценой небольшой доли влияния. (Разрешает великий городской вакф.)" # en:1a870629
+ clerical_waqf_charter: "Святость пожертвований" # en:9262ea99
+ clerical_waqf_charter_desc: "Признать пожертвования улемов священными и неподвластными руке короны. Духовенство предано, и ваша законность как защитника веры растёт — ценой лишь небольшой уступки влияния. (Разрешает великий духовный вакф.)" # en:6fdc5bae
+
+ # --- The Vizierate: diwan cabinet-composition auto-modifiers ---
+ AUTO_MODIFIER_NAME_diwan_excluded_from_cabinet: "Канцелярия за дверью" # en:0c4d5a05
+ AUTO_MODIFIER_DESC_diwan_excluded_from_cabinet: "Ни один человек Дивана не заседает в совете. Управление держится на любителях и царских любимцах, реестры не ведутся, а канцелярское сословие возмущено тем, что его отстранили от собственного правительства." # en:a81dd1ed
+ AUTO_MODIFIER_NAME_diwan_not_at_cabinet_head: "Нет визиря пера" # en:269a38b6
+ AUTO_MODIFIER_DESC_diwan_not_at_cabinet_head: "Люди Дивана служат в совете, но визирство — главенство в правительстве — держит чужак. Канцелярское сословие ждёт, что во главе будет один из своих, как и подобает в благоустроенной державе." # en:e29af83f
+ AUTO_MODIFIER_NAME_diwan_at_cabinet_head: "Визирь пера" # en:c854b1eb
+ AUTO_MODIFIER_DESC_diwan_at_cabinet_head: "Человек Дивана держит визирство, главенство в совете, — надлежащий порядок персо-исламской державы. Канцелярия в почёте, и управление работает как часы." # en:9fb7a854
+ AUTO_MODIFIER_NAME_diwan_crowded_in_cabinet: "Тесное визирство" # en:5044c57a
+ AUTO_MODIFIER_DESC_diwan_crowded_in_cabinet: "Совет возглавляет визирь из Дивана, но рядом с ним сидит слишком много чужих. Одного сотоварища канцелярия стерпит; совет, набитый эмирами и царской роднёй, — нет." # en:0cdd6c95
+ CIVILWAR_FACTION_diwan_estate_NAME: "Претендент" # en:e60ad29b
+ STATIC_MODIFIER_NAME_diwan_waqf_damage: "Налоги, утраченные из-за льгот вакфа" # en:f67c53b3
+ STATIC_MODIFIER_DESC_diwan_waqf_damage: "Пожертвованная земля не платит налогов." # en:a4a1749c
+ waqf_tax_erosion: "Пожертвования вакфа освобождены от налогов, что уменьшает доход государства и его возможности оплачивать общественные работы и военные походы. Сословие-хранитель получает из пожертвования жалованье, свободное от налога, а богатство пожертвования заперто вне досягаемости государственного кредита. Мёртвая рука вакфа — вечное бремя для казны." # en:0e5073a4

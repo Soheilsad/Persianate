@@ -2,9 +2,6 @@
 
 > *The sultan pays, the amir serves, and the peasant is left to his plough.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The Amirs' private regiments and the **Summon the Amirs' Tümens** action use the 1.4 estate-army system and have not been tested in a full campaign. Unit damage values were rebalanced for 1.4.7 and may change again.
-
 ## What it represents
 
 The post-Ilkhanid state does not arm its taxpayers. The cultivator pays the land tax and the townsman pays the market dues, and in the political theory of the age that revenue is what keeps an army in the field to protect them: the Circle of Justice. The fighting is done by people whose calling it is. There are the *amīrs*, mounted and armoured, who hold *iqṭāʿ* assignments in place of a salary and answer the muster with their retinues. There are the tribes, Türkmen and Mongol on the plains and Kurd, Lur and Baluch in the mountains, who are summoned, never conscripted. Later there are the *ghulāms*, purchased and salaried, loyal to the household that owns them. The mod builds the levy around those three and takes the mass peasant army away.

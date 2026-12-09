@@ -64,14 +64,20 @@ governorate_conquest_check = {
 			limit = {
 				scope:winner = {
 					NOT = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
-					NOT = { has_variable = governorate_remit_pending }
 				}
 			}
-			scope:winner = {
-				set_variable = { name = governorate_remit_pending days = 60 }
-				# The governor chooses: send the keys or keep the land
-				# (governorate.5; author, 2026-12-02).
-				trigger_event_non_silently = { id = governorate.5 days = 30 }
+			# The place itself is marked as a conquest (2026-12-08). The event acts on
+			# marked places only: it used to work out afresh which of his locations
+			# lay outside his charge, and handed the court the whole governorate.
+			set_variable = { name = governorate_conquest_pending days = 180 }
+			if = {
+				limit = { scope:winner = { NOT = { has_variable = governorate_remit_pending } } }
+				scope:winner = {
+					set_variable = { name = governorate_remit_pending days = 60 }
+					# The governor chooses: send the keys or keep the land
+					# (governorate.5; author, 2026-12-02).
+					trigger_event_non_silently = { id = governorate.5 days = 30 }
+				}
 			}
 		}
 	}

@@ -163,7 +163,7 @@ While the Dīwān holds at least 25% of estate power, three events can come up o
 
 | Event | Choices |
 |-|-|
-| **The Supremacy of the Pen** | Grant **Merit Examinations** and gain 15% Dīwān satisfaction, or refuse and lose 20% |
+| **The Supremacy of the Pen** | Grant **Merit Examinations** (or, if you have not embraced Meritocracy, **Office Sinecures**) and gain 15% Dīwān satisfaction, or refuse and lose 20%. They do not ask for what they already have |
 | **A Harmonious Bureaucracy** | +10% Dīwān satisfaction |
 | **Local Audit** | In a location the Dīwān dominates: let the audit run for +10% control there, or avoid friction for −5% Dīwān satisfaction |
 

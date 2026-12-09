@@ -1,0 +1,58 @@
+﻿l_braz_por:
+ # =====================================================================
+ # The cadet takes the tümen — an amir house of Ulus Chaghatay changes
+ # chiefs under an invader, or from inside.
+ # Events:  in_game/events/amirs_cadet_events.txt
+ # Effects: in_game/common/scripted_effects/17_amirs_cadet_effects.txt
+ # Voice: option text is the speaker's own; descriptions and tooltips
+ # are neutral.
+ # =====================================================================
+
+ # --- .1 The invader is upon the house (to the house) ---
+ amirs_cadet.1.title: "O Chefe Olha para a Estrada" # en:a665b51e
+ amirs_cadet.1.desc: "A hoste de [SCOPE.sCountry('ulus_cadet_invader').GetName] está em nossas pastagens e não conseguimos fazê-la recuar. Nosso chefe já mandou mudar os rebanhos duas vezes, e dizem que perguntou quais desfiladeiros rumo ao Khorasan ainda estão abertos.\n\nO tümen é da casa, não de um homem só. Um do nosso próprio sangue, [ulus_cadet.GetName], deixou claro que não vai partir: se o chefe se for, é ele quem irá ao acampamento do invasor, beijará o chão e pedirá para ser confirmado sobre o nosso povo e o nosso vale. Um invasor que quer a tribo quieta lhe dará o yarligh." # en:1d87a1af
+ amirs_cadet.1.desc_bid_khan: "Cavalgamos contra o khan, e o khan continua sobre o feltro. Os emires que disseram que viriam não vieram, e a hoste de [SCOPE.sCountry('ulus_cadet_invader').GetName] está agora entre nós e as nossas próprias pastagens. O nome do nosso chefe é o que será lido em voz alta quando o khan perguntar quem começou tudo isso.\n\nO tümen é da casa, não de um homem só. Um do nosso próprio sangue, [ulus_cadet.GetName], não fez contra o khan nenhum juramento que alguém possa provar. Se o chefe partir esta noite, é ele quem irá pela manhã ao acampamento do khan, beijará o chão e pedirá para ser confirmado sobre o nosso povo e o nosso vale. Um khan que acaba de vencer quer a tribo quieta mais do que a quer castigada." # en:a5519eeb
+ amirs_cadet.1.desc_bid_regent: "Reivindicamos o khan e não conseguimos tomá-lo. Ele continua em poder de [SCOPE.sCountry('ulus_cadet_invader').GetName], os cavaleiros do inimigo estão em nossas pastagens, e o nosso chefe é o homem que disse diante dos emires que o khan estava injustamente retido.\n\nO tümen é da casa, não de um homem só. Um do nosso próprio sangue, [ulus_cadet.GetName], deu a entender que a reivindicação foi do chefe, e não da casa. Se o chefe partir, é ele quem irá ao acampamento onde o khan é mantido, beijará o chão e pedirá para ser confirmado sobre o nosso povo e o nosso vale. Quem detém o khan prefere um tümen que lhe deva favores a um tümen que precise caçar." # en:fcfb4361
+ amirs_cadet.1.a: "Que o chefe salve a própria pele. Um do nosso sangue ficará com o tümen." # en:c7b91119
+ amirs_cadet.1.b: "Chefe que abandona o seu povo fica sem povo. Resistimos." # en:4f5b5cf6
+ amirs_cadet_flee_tt: "O chefe deixa o reino com vida. #Y [ulus_cadet.GetName]#! se torna governante e ganha renome entre os emires. O antigo chefe poderá voltar para reclamar o seu tümen dentro de três anos." # en:c2ada909
+ amirs_cadet_tributary_tt: "Tornamo-nos #Y tributários#! de [SCOPE.sCountry('ulus_cadet_invader').GetName], se for possível encerrar a guerra entre nós. Continuamos membros do ulus." # en:629c8998
+ amirs_cadet_sworn_tt: "O novo chefe fica ligado por juramento, durante cinco anos, a quem detém o khan. Nenhum vínculo de súdito é criado." # en:8f528900
+ amirs_cadet_sworn_khan_tt: "O novo chefe fica ligado por juramento ao khan durante cinco anos. Nenhum vínculo de súdito é criado." # en:12dd4c37
+
+ # --- .2 A kinsman has come to our camp (to the invader) ---
+ amirs_cadet.2.title: "Um Tümen Vem ao Nosso Acampamento" # en:1ade213e
+ amirs_cadet.2.desc: "O chefe de [SCOPE.sCountry('ulus_cadet_house').GetName] fugiu diante de nós. Em seu lugar, um parente da mesma casa, [ulus_cadet.GetName], veio ao nosso acampamento, submeteu-se e pediu para manter o tümen e as suas pastagens por nossa mão. Demos-lhe o yarligh. Não nos custa nada, e não será preciso combater a tribo vale por vale." # en:e23925db
+ amirs_cadet.2.a: "Ele é o nosso homem lá, enquanto se lembrar disso." # en:96c3ea09
+
+ # --- .3 A tümen confirmed by another (to the leader of the ulus) ---
+ amirs_cadet.3.title: "Outra Mão Confirma um Tümen" # en:1f86da9a
+ amirs_cadet.3.desc: "A casa de [SCOPE.sCountry('ulus_cadet_house').GetName] tem um novo chefe. O antigo fugiu diante de [SCOPE.sCountry('ulus_cadet_invader').GetName], e [ulus_cadet.GetName], da mesma casa, foi ao acampamento do invasor e lá foi confirmado. O yarligh que ele detém não é nosso." # en:0c13ea31
+ amirs_cadet.3.a: "Um tümen do ulus, recebido da mão de um estranho." # en:89cfc48e
+
+ # --- .10 The old chief comes back (to the house) ---
+ amirs_cadet.10.title: "O Velho Chefe à Beira das Pastagens" # en:3114aec8
+ amirs_cadet.10.desc: "[ulus_fled_chief.GetName] voltou. Traz homens consigo, menos do que os que levou, e mandou dizer que o perigo passou e que o tümen é dele, como sempre foi.\n\nHá anciãos que lhe dão razão: ele é o mais velho da casa e nunca foi deposto, apenas esteve ausente. Há outros que lembram quem estava aqui quando o invasor chegou e quem estava na estrada para o Khorasan." # en:a6285775
+ amirs_cadet.10.a: "O tümen é dele. Eu o guardei para ele, e todos me viram guardá-lo." # en:aa63ba1a
+ amirs_cadet.10.b: "Ele o largou no chão. Eu o apanhei." # en:ea9849f6
+ amirs_cadet_yield_tt: "#Y [ulus_fled_chief.GetName]#! volta a ser governante. #Y [ulus_cadet.GetName]#! conserva o renome que conquistou e ganha ainda mais." # en:ad1a2313
+
+ # --- .11 The old chief is dead (to the house) ---
+ amirs_cadet.11.title: "Notícias da Estrada" # en:4b7d4fc4
+ amirs_cadet.11.desc: "[ulus_fled_chief.GetName] está morto. Foi morto na estrada, no Khorasan, com os poucos homens que ainda lhe eram fiéis; os relatos divergem sobre se foram salteadores ou alguém que sabia de quem era aquela cabeça.\n\nNinguém vivo tem hoje mais direito de liderar o tümen do que o homem que já o lidera." # en:928360a4
+ amirs_cadet.11.a: "Deus tenha misericórdia dele. O assunto está encerrado." # en:874276cb
+
+ # --- .20 A kinsman who is the better soldier (to the house) ---
+ amirs_cadet.20.title: "Murmúrios no Tümen" # en:ef5fb8c2
+ amirs_cadet.20.desc: "Com os emires engalfinhados uns com os outros, um tümen quer um chefe que vença. O nosso começou a dizer, junto às fogueiras e ainda não no conselho, que [ulus_cadet.GetName] é o melhor soldado da nossa casa e que o chefe sabe disso.\n\nEle não pediu nada. Mesmo assim, os chefes de centena já começaram a cavalgar até as suas tendas." # en:01e7d4c2
+ amirs_cadet.20.a: "Um tümen segue quem melhor o comanda. Que siga." # en:11ac5640
+ amirs_cadet.20.b: "Prendam-no antes que os comandantes escolham por nós." # en:889109b0
+ amirs_cadet.20.c: "Era conversa, e a conversa morreu." # en:d2d501e7
+ amirs_cadet_coup_tt: "#Y [ulus_cadet.GetName]#! se torna governante e ganha renome entre os emires. O antigo chefe deixa o reino com vida e poderá voltar dentro de três anos." # en:dad765a0
+ amirs_cadet_seized_tt: "#Y [ulus_cadet.GetName]#! é executado." # en:100b178b
+ amirs_cadet_first_coup_tt: "Nenhum tümen trocou de chefe dessa maneira nesta regência. O primeiro homem a fazê-lo ganha fama com isso: recebe #G 5#! de renome a mais entre os emires, e a nossa casa, #G 10#! de prestígio." # en:a6819e3d
+ amirs_cadet_contagion_tt: "Durante seis anos, os parentes nas outras casas do ulus terão muito mais probabilidade de tentar o mesmo." # en:8a83e866
+
+ # --- opinion modifiers (common/biases/03_amirs_cadet_bias.txt) ---
+ opinion_ulus_confirmed_our_house: "Confirmou o nosso chefe" # en:9efa89bd
+ opinion_ulus_cadet_submitted: "O chefe deles mantém o tümen por nossa mão" # en:edf767fc

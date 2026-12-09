@@ -1,0 +1,45 @@
+﻿l_russian:
+
+ dates: "Плоды засушливых земель" # en:254c06ae
+ dates_desc: "Финики, фисташки, миндаль и грецкие орехи — плоды пальмовых рощ и ореховых садов засушливого края. В отличие от свежих фруктов, они хранятся месяцами и выдерживают дальнюю дорогу, поэтому ими кормились караваны и оазисные города, а Басра отправляла свои финики до самой Индии и Китая." # en:c0f751cb
+ palm_grove: "Пальмовая роща" # en:25cfe840
+ palm_grove_desc: "Пояс финиковых пальм, которые возделывают окрестные деревни. Он требует множества рук и даёт немного на каждую, но кормит засушливый край, где больше ничего не вырастить." # en:8f7a55e9
+ palm_grove_maintenance: "Пальмовые рощи" # en:3989e793
+ MODIFIER_TYPE_NAME_ban_exports_of_dates: "Запрет на экспорт: $dates$" # en:8c4fd1f6
+ MODIFIER_TYPE_DESC_ban_exports_of_dates: "Блокирует [export|e] товара [ShowGoodsName('dates')]. Охват: все [markets|e], которыми владеет [country|e]." # en:e17dde75
+ MODIFIER_TYPE_NAME_ban_imports_of_dates: "Запрет на импорт: $dates$" # en:c5ce22c2
+ MODIFIER_TYPE_DESC_ban_imports_of_dates: "Блокирует [import|e] товара [ShowGoodsName('dates')]. Охват: все [markets|e], которыми владеет [country|e]." # en:5ce84719
+ MODIFIER_TYPE_NAME_local_dates_output_modifier: "Местный объём выпуска: $dates$" # en:e63f9555
+ MODIFIER_TYPE_DESC_local_dates_output_modifier: "Влияет на [output|e] товара [ShowGoodsName('dates')]. Охват: этот [location|e]." # en:5c9880d2
+ MODIFIER_TYPE_NAME_global_dates_output_modifier: "Объём выпуска: $dates$" # en:2a55f861
+ MODIFIER_TYPE_DESC_global_dates_output_modifier: "Влияет на [output|e] товара [ShowGoodsName('dates')]. Охват: вся [country|e]." # en:badf18b5
+ MODIFIER_TYPE_NAME_global_dates_pop_demand: "Национальный спрос: [ShowGoodsNameWithNoTooltip('dates')]" # en:aa98c3de
+ MODIFIER_TYPE_DESC_global_dates_pop_demand: "Влияет на [pop_needs|e] в товаре [ShowGoodsName('dates')] (категория: [raw_material|e])." # en:02e5aaa9
+ MODIFIER_TYPE_NAME_can_extract_dates: "Можно выращивать плоды засушливых земель" # en:d600a321
+ MODIFIER_TYPE_DESC_can_extract_dates: "Позволяет получать [ShowGoodsName('dates')]: здесь, где находится этот [location|e], становится возможна [rgo|e]." # en:83fcc103
+ MODIFIER_TYPE_NAME_dates_impacts_inflation: "Влияние плодов засушливых земель на инфляцию" # en:aee8c70d
+ MODIFIER_TYPE_DESC_dates_impacts_inflation: "Определяет, как производство товара [ShowGoodsName('dates')] сказывается на показателе [inflation|e], который имеет [country|e]." # en:e2908985
+ MODIFIER_TYPE_NAME_dates_used_for_minting: "Плоды засушливых земель идут на чеканку" # en:11bc6cce
+ MODIFIER_TYPE_DESC_dates_used_for_minting: "Определяет, использует ли [country|e] товар [ShowGoodsName('dates')] для чеканки монеты." # en:2d7e98aa
+ MODIFIER_TYPE_NAME_local_dates_establishment_speed: "Местная скорость обустройства: $dates$" # en:8c1b7866
+ MODIFIER_TYPE_DESC_local_dates_establishment_speed: "Как быстро новые [buildings|e], производящие товар [ShowGoodsName('dates')], выходят на полную мощность. Охват: этот [location|e]." # en:d1b776b4
+ MODIFIER_TYPE_NAME_global_dates_establishment_speed: "Скорость обустройства: $dates$" # en:06899c9d
+ MODIFIER_TYPE_DESC_global_dates_establishment_speed: "Как быстро новые [buildings|e], производящие товар [ShowGoodsName('dates')], выходят на полную мощность. Охват: вся [country|e]." # en:7865e5e9
+ dryland_orchard: "Ореховые сады" # en:dd5d190f
+ dryland_orchard_desc: "Фисташки, миндаль и грецкие орехи, выращенные на сухих склонах и вдоль оросительных каналов. Орехи хранятся год, и их везут на любой рынок." # en:d18d3e98
+ dryland_orchard_maintenance: "Ореховые сады" # en:dd5d190f
+ mulberry_grove: "Тутовая роща" # en:6c46d336
+ mulberry_grove_desc: "Тутовые деревья, которые растят ради листьев: ими кормят шелковичных червей, которых каждую весну разводят в деревенских хозяйствах." # en:affb6820
+ mulberry_grove_maintenance: "Тутовые рощи" # en:903defb3
+ dye_fields: "Красильные поля" # en:4df2229a
+ dye_fields_desc: "Корни марены, выкопанные из полей, и багряный червец, собранный у корней болотной травы, дают те красные краски, за которые платят красильщики и ковровщики." # en:849bd890
+ dye_fields_maintenance: "Красильные поля" # en:4df2229a
+ rose_gardens: "Розовые сады" # en:3f164e18
+ rose_gardens_desc: "Поля дамасской розы с перегонными кубами рядом. Розовая вода шла в пищу, лекарства и благовония от Египта до Китая." # en:23e0759a
+ rose_gardens_maintenance: "Розовые сады и перегонные кубы" # en:518c6ce0
+ saffron: "Шафран и розовая вода" # en:790baca4
+ dates_winery_maintenance: "Финиковые винодельни" # en:28b9759e
+ dates_liquor_guild_maintenance: "Финиковые винокурни" # en:ad6f1c00
+ fruit_garden: "Сады и виноградники" # en:510cdd5b
+ fruit_garden_desc: "Обнесённые стенами сады вокруг города — виноград, дыни, яблоки, груши и гранаты, — орошаемые из его каналов. Их плоды едят свежими здесь же, в округе." # en:dea21aa0
+ fruit_garden_maintenance: "Сады и виноградники" # en:510cdd5b

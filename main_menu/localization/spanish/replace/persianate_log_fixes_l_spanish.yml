@@ -1,0 +1,255 @@
+﻿l_spanish:
+ STATIC_MODIFIER_NAME_turk_progress_cabinet_efficiency: "$CABINET_INFLUENCING$" # en:50db5f47
+ STATIC_MODIFIER_NAME_tazik_progress_cabinet_efficiency: "$CABINET_INFLUENCING$" # en:50db5f47
+
+ # =========================================================================
+ # Log-fix loc batch — silences the TODO / MISSING keys from the game log.
+ #
+ # The engine reads a modifier's description from MODIFIER_TYPE_DESC_<x>. The
+ # mod's earlier MODIFIER_TYPE_NAME_<x>_desc keys are dead (the engine never
+ # reads them), which is why every estate-modifier description fell back to
+ # "TODO". The DESC keys below are the correct ones, with text harvested from
+ # what the mod already wrote.
+ # =========================================================================
+
+ # --- Estate modifier descriptions (Diwan) ---
+ MODIFIER_TYPE_DESC_diwan_estate_target_satisfaction: "El punto de equilibrio hacia el que tiende la satisfacción del Diván." # en:b6480ba6
+ MODIFIER_TYPE_DESC_global_diwan_estate_power: "Aumenta la influencia política del estamento del Diván." # en:95496540
+ MODIFIER_TYPE_DESC_diwan_estate_power: "Influencia local del Diván." # en:415cfa66
+ MODIFIER_TYPE_DESC_local_diwan_estate_power: "Fuerza de la presencia del Diván en esta ubicación: sus escribas, sus registros, sus cadíes." # en:d481952f
+ MODIFIER_TYPE_DESC_diwan_estate_levy_size: "Contribución del Diván a las levas del ejército." # en:13f125d9
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_in_cabinet: "Indica si los miembros del estamento del Diván pueden ocupar un puesto en el gabinete." # en:dc13e67a
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_leading_military: "Indica si los miembros del estamento del Diván pueden ser nombrados para mandar los ejércitos de campaña del reino." # en:0849e01c
+ MODIFIER_TYPE_DESC_monthly_diwan_estate_rebel_growth: "Ritmo al que los miembros descontentos del estamento del Diván generan rebeldes." # en:882c00d3
+ MODIFIER_TYPE_DESC_diwan_estate_max_tax: "El límite de los impuestos que pueden cobrarse al estamento del Diván. La administración de los waqf, las exenciones salariales y los privilegios de la clase de la cancillería van mermando esta cifra." # en:523c40f1
+
+ # --- Estate modifier descriptions (Amirs) ---
+ MODIFIER_TYPE_DESC_amirs_estate_target_satisfaction: "El punto de equilibrio hacia el que tiende la satisfacción de los emires." # en:57e51f19
+ MODIFIER_TYPE_DESC_global_amirs_estate_power: "Aumenta la influencia política del estamento de los emires." # en:484406cd
+ MODIFIER_TYPE_DESC_amirs_estate_power: "Influencia local de los emires." # en:0cddf2e5
+ MODIFIER_TYPE_DESC_local_amirs_estate_power: "Fuerza de la presencia de los emires en esta ubicación: sus séquitos, sus iqtāʿ, sus seguidores tribales." # en:96435394
+ MODIFIER_TYPE_DESC_amirs_estate_levy_size: "Contribución de los emires a las levas del ejército." # en:88ef309e
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_in_cabinet: "Indica si los miembros del estamento de los emires pueden ocupar un puesto en el gabinete." # en:2169a047
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_leading_military: "Indica si los miembros del estamento de los emires pueden ser nombrados para mandar los ejércitos de campaña del reino." # en:ee48a26c
+ MODIFIER_TYPE_DESC_monthly_amirs_estate_rebel_growth: "Ritmo al que los miembros descontentos del estamento de los emires generan rebeldes." # en:b7034db4
+ MODIFIER_TYPE_DESC_amirs_estate_max_tax: "El límite de los impuestos que pueden cobrarse al estamento de los emires. Las exenciones del iqtāʿ, las concesiones de soyurghal y el derecho consuetudinario de la aristocracia de caballería a vivir sobre el terreno empujan esta cifra a la baja." # en:a0d76154
+
+ # --- Axis slider modifier descriptions ---
+ MODIFIER_TYPE_DESC_monthly_towards_turk: "Desplaza el equilibrio de poder hacia la aristocracia militar y tribal." # en:c8976f2a
+ MODIFIER_TYPE_DESC_monthly_towards_tazik: "Desplaza el equilibrio de poder hacia la burocracia civil." # en:823d46b8
+
+ # --- Modifiers missing both NAME and DESC ---
+ MODIFIER_TYPE_NAME_can_build_ghulam_barracks: "Cuarteles de ghulams permitidos" # en:f99cdc17
+ MODIFIER_TYPE_DESC_can_build_ghulam_barracks: "Indica si el reino puede levantar cuarteles de ghulams: la base institucional de un cuerpo permanente de soldados esclavos." # en:6b6e7790
+ MODIFIER_TYPE_NAME_amirs_estate_can_participate_in_parliament: "Emires con escaño en el mazālim" # en:fd44f4c2
+ MODIFIER_TYPE_DESC_amirs_estate_can_participate_in_parliament: "Indica si el estamento de los emires tiene escaño en la asamblea y puede presentar sus agendas ante el trono." # en:4575a607
+ MODIFIER_TYPE_NAME_amirs_estate_agenda_impact: "Impacto de las agendas de los emires" # en:43d52c06
+ MODIFIER_TYPE_DESC_amirs_estate_agenda_impact: "El peso que tienen las agendas del estamento de los emires cuando se defienden en la asamblea." # en:81ad2de9
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_to_build_rgo: "Los emires pueden construir explotaciones de recursos" # en:5c977619
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_to_build_rgo: "Indica si el estamento de los emires puede levantar edificios de extracción en sus posesiones." # en:2a23a17e
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_to_build_roads: "Los emires pueden construir carreteras" # en:8af502a8
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_to_build_roads: "Indica si el estamento de los emires puede trazar carreteras en sus posesiones." # en:61ad54ea
+ MODIFIER_TYPE_NAME_diwan_estate_can_participate_in_parliament: "Diván con escaño en el mazālim" # en:b3c5a263
+ MODIFIER_TYPE_DESC_diwan_estate_can_participate_in_parliament: "Indica si el estamento del Diván tiene escaño en la asamblea y puede presentar sus agendas ante el trono." # en:77dd8f4a
+ MODIFIER_TYPE_NAME_diwan_estate_agenda_impact: "Impacto de las agendas del Diván" # en:6dcb9405
+ MODIFIER_TYPE_DESC_diwan_estate_agenda_impact: "El peso que tienen las agendas del estamento del Diván cuando se defienden en la asamblea." # en:0ddca767
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_to_build_rgo: "El Diván puede construir explotaciones de recursos" # en:417e8a54
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_to_build_rgo: "Indica si el estamento del Diván puede levantar edificios de extracción en sus posesiones." # en:51d73460
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_to_build_roads: "El Diván puede construir carreteras" # en:dc9440dc
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_to_build_roads: "Indica si el estamento del Diván puede trazar carreteras en sus posesiones." # en:e86eae38
+
+ # --- Estate stat labels ---
+ diwan_estate_satisfaction: "Satisfacción del Diván" # en:031064c2
+ diwan_estate_power: "Poder del Diván" # en:cc6871a3
+ amirs_estate_satisfaction: "Satisfacción de los emires" # en:cdc8c4da
+ amirs_estate_power: "Poder de los emires" # en:1e13d3a0
+
+ # --- Misc ---
+ opinion_rival_regent: "Rival por la regencia" # en:e8841baf
+
+ # --- Cabinet matters ---
+ matter_purchase_ghulams: "Comprar ghulams" # en:499a825b
+ matter_sponsor_qanat: "Costear un qanat" # en:a435837b
+ matter_declare_inju: "Declarar tierra inju" # en:f2d35eaf
+ matter_institutionalize_caravans: "Institucionalizar las caravanas" # en:676635d3
+ matter_endow_khanqah: "Dotar un khānaqāh" # en:2529fd15
+ matter_dhikr_festivals: "Patrocinar festivales de dhikr" # en:fb0331a7
+ matter_endow_madrasa: "Dotar una madrasa" # en:955cabbe
+ matter_shahnama_recension: "Encargar una recensión del Shahnameh" # en:eeecf0a6
+ matter_yurt_charters: "Conceder cartas de yurt" # en:9597eb0e
+
+ # --- Prices ---
+ iqta_price: "Concesión de iqtāʿ" # en:e64a143b
+ ilkhanate_integration_price: "Integración ilkánida" # en:19759e7c
+ ilkhanate_rally_price: "Llamamiento ilkánida" # en:677b617f
+ ilkhanate_bureaucracy_price: "Burocracia ilkánida" # en:f5a5cde7
+
+ # --- Laws ---
+ persian_nobles_rights_laws: "Derechos de la nobleza persa" # en:62f61f12
+ persian_nobles_rights_laws_desc: "El cuerpo legal que regula los privilegios y las obligaciones de la aristocracia terrateniente y militar." # en:3659aa10
+ persian_bureaucracy_law: "Burocracia persa" # en:83eabea6
+ persian_bureaucracy_law_desc: "El fundamento legal del Estado de cancillería: los registros, la auditoría y el escriba asalariado." # en:9b6e7e8b
+
+ # --- Goods demands ---
+ ghulam_purchase_demand: "Compras de ghulams" # en:6cb0b69d
+ iqta_grant_maintenance: "Mantenimiento de las concesiones de iqtāʿ" # en:11b62fb7
+ adobe_production: "Producción de adobe" # en:d2511be5
+ qanat_maintenance: "Mantenimiento de los qanats" # en:d71cc243
+ desert_clay_pit_maintenance: "Mantenimiento del barrero" # en:404a30e0
+
+ # --- Ilkhanate governorate subject type ---
+ # NOTE: the internal key stays `ulus_governorate` (it is referenced across
+ # the custody chain), but nothing player-facing should read "Ulus" — that
+ # word now belongs to the princely share in subject_types/ulus.txt. A
+ # governorate that swore fealty to a steward is a contract, not a share.
+ LEAD_ulus_governorate: "Soberano de las gobernaciones" # en:2af12813
+ AM_ulus_governorate: "Gobernación del Ilkanato" # en:78cb28e9
+
+ # --- Erānzamīn international organization ---
+ eranzamin: "Ērānzamīn" # en:6b8cf2b6
+ eranzamin_desc: "La herencia disputada del reino ilkánida: una federación sin jerarquías de las potencias que persiguen un único trono persianizado sobre las tierras de Ērān. Sin líder, sin pretendiente fijo, solo aspirantes. Ser miembro facilita la conquista dentro de la región disputada, pero el riesgo de revuelta en un reino sin soberano asentado es alto." # en:3d0197d8
+ diplomatic_status_eranzamin_name: "Aspirante a Ērānzamīn" # en:d50088e0
+ diplomatic_status_eranzamin_tooltip: "Esta potencia defiende su derecho al trono de Ērānzamīn: la sucesión posterior al Ilkanato sobre las tierras de Ērān." # en:7cdf99b6
+ eranzamin_list_who_tt: "Las potencias que se disputan el trono de Ērānzamīn:" # en:114a8dcd
+
+ # --- Erānzamīn flavor event log entries ---
+ eranzamin_flavor.1.entry: "Hafez de Shiraz reúne un círculo de admiradores en torno a sus gazales." # en:4fb7c6fe
+ eranzamin_flavor.2.entry: "Mustawfī presenta la Nuzhat ul-Qulūb: un registro de todo el reino." # en:b0b42df4
+ eranzamin_flavor.3.entry: "Dilshad Khatun, viuda de Abu Said, llega a nuestra corte." # en:67fb2840
+ eranzamin_flavor.11.entry: "Las confederaciones turcomanas trasladan sus pastos a través de la Yazira." # en:71e01152
+ eranzamin_flavor.12.entry: "Un beg de Anatolia se ofrece a cabalgar bajo nuestro estandarte." # en:cab277dd
+
+ # Log-driven fixes (0.4 cleanup pass)
+ khanqah_building_demand: "Construcción de khānaqāhs" # en:e623ca15
+ a_dervish_corps: "Cuerpo de derviches" # en:015b6fa0
+ a_zagros_skirmishers: "Escaramuzadores del Zagros" # en:78515ff2
+ a_zagros_skirmishers_desc: "La leva montañesa de las tribus iranias. Jabalina y arco, las alturas y un terreno que mata a la caballería. Los hazaraspíes dominaron el Luristán durante dos siglos con hombres como estos." # en:739948ca
+ a_tofang_levies: "Levas de tofang" # en:f23baf48
+ a_tofang_levies_desc: "Los mismos montañeses, ahora con armas de fuego. Los tofangchíes lures, kurdos y bajtiaríes se convirtieron en la mejor infantería de mosquete de Ērān, y todo ejército que pudo contratarlos lo hizo." # en:b4324561
+ levy_iranic_tribal_foot: "Leva tribal del Zagros" # en:beadcdd8
+ levy_iranic_tribal_tofang: "Leva tribal de tofang" # en:e02ced16
+ levy_iranic_tribal_retinue: "Séquito del mîr" # en:9920dc4a
+ a_dervish_corps_desc: "Los hermanos juramentados en armas: artesanos y aldeanos de la red de khānaqāhs que son el ejército, porque no hay otro. Comen poco, marchan lejos y creen que la propia época lucha a su lado." # en:9986614c
+ persian_caravanserai_advance: "Red de caravasares" # en:f0a1209f
+ persian_caravanserai_advance_desc: "Postas costeadas por fundaciones pías, a un día de marcha unas de otras en las grandes rutas, con agua, forraje y un alcaide armado. La paz del reino, hecha ladrillo a ladrillo." # en:c9450495
+ matter_of_tork_breakaway_country: "Begs Turcomanos" # en:11ded61a
+ matter_of_tork_breakaway_country_adjective: "de los Begs Turcomanos" # en:87c59f47
+ matter_of_tazik_breakaway_country: "Notables Tazik" # en:72df26b2
+ matter_of_tazik_breakaway_country_adjective: "de los Notables Tazik" # en:59574962
+ diwan_of_hafiz_desc: "Los gazales de la mayor voz lírica de la época, reunidos por fin en un único poemario. Todas las cortes letradas, de Rum a Bengala, lo copiarán antes de una generación." # en:c91ff66c
+ safavid_qizilbash_rally_tt: "Los Qizilbash acuden a nuestro estandarte." # en:c2af9b14
+ STATIC_MODIFIER_NAME_borjigin_puppet_sequestered: "Khan recluido" # en:f90caf05
+ STATIC_MODIFIER_DESC_borjigin_puppet_sequestered: "Un khan entronizado y retenido. La cancillería de su patrón responde a su correspondencia, y ningún embajador llega hasta él sin escolta." # en:08c53e7c
+
+ # The diwan's ultimatum (diwan_vizierate.1)
+ diwan_vizierate.1.title: "Los registros se cierran" # en:fd930216
+ diwan_vizierate.1.desc: "El mustawfī no trajo los registros al consejo este mes. Trajo una petición, sellada por todos los escribas de la cancillería, y la leyó de pie.\n\nEl consejo, dijo, está lleno de hombres que no saben leer una cifra siyāq: príncipes, primos, un cuñado. Al Diván se le pide que ejecute lo que no se le pidió aconsejar, y que encuentre el dinero para decisiones tomadas por hombres que nunca han visto un padrón fiscal. Lo ha hecho, dice la petición, por última vez.\n\nLas condiciones son sencillas. La pluma ocupará la mesa —la mayoría de los asientos, como en todo reino bien gobernado— o la pluma se detendrá. Los registros quedan cerrados hasta que el sultán responda. Fuera de la sala, los príncipes se ríen. Dentro, el dinero no se mueve." # en:af005ab7
+ diwan_vizierate.1.a: "Los parientes del sultán se sientan donde el sultán quiere. Abrid los registros o perderéis las manos." # en:f37cdc74
+ diwan_vizierate.1.b: "Despejad la mesa. Sentad a la pluma." # en:23fb6cc4
+ diwan_vizierate_pen_takes_table_tt: "Los miembros del gabinete ajenos al Diván son #bold destituidos#! hasta que el Diván tenga una #bold mayoría estricta#! de los puestos. Los kuttāb del estamento del Diván ocupan cada puesto vacante —la cancillería forma nuevos hombres de la pluma si no le sobra ninguno— y un hombre del Diván pasa a ser #bold jefe del gabinete#! si nadie lo preside." # en:04bdb7b2
+ STATIC_MODIFIER_NAME_diwan_spurned_by_the_throne: "El Diván, desairado" # en:06dfb30e
+ STATIC_MODIFIER_DESC_diwan_spurned_by_the_throne: "A la cancillería se le dijo, a la cara, que los primos del sultán valen más que sus registros. Durante una década, los registros se llevarán exactamente tan bien como eso merece." # en:7c271492
+
+ # The amirs demand iqta (iqta.1)
+ iqta.1.title: "Los emires piden tierras" # en:2c793eb5
+ iqta.1.desc: "Llegaron juntos a la audiencia, y por eso se sabe que estaba ensayado: el emir ul-umarā y una docena de capitanes tras él, con las botas aún polvorientas, de pie donde suelen arrodillarse los peticionarios.\n\nEl discurso fue breve. A los jinetes no se les mantiene con promesas. Se les compra, se les da montura, armadura, instrucción y comida, cada año, con los ingresos de alguien, y los ingresos del tesoro llegan tarde cuando llegan. Asignad en cambio a un emir los impuestos de una parcela —un iqtāʿ, registrado y sellado, recaudado en su nombre— y él pagará por el sultán: la cosecha se convierte en caballos de remonta, en cotas de malla y en la paga de los servidores, y cuando suenan los tambores se presenta con lanceros ya pagados. La aldea le debe sus impuestos, nada más. El sultán no le debe nada en absoluto.\n\nEl mustawfī, consultado después, no fingió que le gustara. Cada parcela concedida es una parcela cuyos impuestos el Diván no volverá a ver, y los registros adelgazarán donde engorden los jinetes. Pero fue honesto sobre la alternativa: las lanzas cuestan plata, el tesoro tiene poca, y las parcelas que piden los emires son precisamente aquellas a las que apenas llega la autoridad de la cancillería. Mejor un emir que acude a la llamada que un valle que no responde ante nadie." # en:13f66f85
+ iqta.1.a: "Registrad tres concesiones. Que los jinetes se asienten, y que respondan a los tambores." # en:832fd414
+ iqta.1.b: "Los registros quedan intactos. Los emires cabalgarán por una paga, o cabalgarán para otro." # en:bac7a128
+ iqta_grant_three_tt: "Concede a los emires el #bold privilegio del iqtāʿ#! si no lo tienen y luego registra #bold tres concesiones de iqtāʿ#! en parcelas rurales que aún no tengan ninguna y cuyo control local sea inferior al 60%. Cada concesión asigna los impuestos de la parcela a un emir, que mantiene con ellos caballería pesada: se asientan más nobles y la leva crece, a costa de los impuestos rurales de la parcela, que el Diván no vuelve a ver." # en:cad37738
+ iqta_refuse_tt: "Ninguna concesión. Los emires toman la negativa como el insulto que es; el Diván señala, con aprobación, que los registros siguen intactos." # en:00e94f24
+ registered_pasture: "Pastos registrados" # en:4845c107
+ registered_pasture_desc: "Las rutas de pastoreo inscritas en los registros fiscales: rebaños contados, rutas con licencia, el pasto convertido en arriendo de la corona. De un pastizal contado salen menos caballos, y las tribus saben muy bien para qué sirve un registro. Se requiere uno por cada ubicación rural con más de 20.000 miembros de tribus para completar el tercer paso del programa de Disolución." # en:1333aeed
+ hosts_cantonment: "Acantonamiento de las huestes" # en:36610e5e
+ hosts_cantonment_desc: "Las huestes registradas, adiestradas como soldadesca propia del Estado: campos de instrucción, nóminas y oficiales que responden ante el Diván. Lo que la leva tribal daba antes gratis, esto lo da a cambio de dinero, y se mantiene cuando los jefes se enfurruñan." # en:b9522ecf
+ a_divani_cavalry: "Caballería del Diván" # en:fa24d716
+ a_divani_cavalry_desc: "La caballería del registro: las mismas huestes, adiestradas y asalariadas en lugar de reclutadas por leva. Disciplinadas allí donde la leva solo era valiente." # en:04ed1bae
+ STATIC_MODIFIER_NAME_matter_hosts_of_the_state: "Huestes del Estado" # en:e9a3ef15
+ STATIC_MODIFIER_DESC_matter_hosts_of_the_state: "El pacto tribal ha terminado. La caballería gratuita del viejo orden se ha ido con él, y en su lugar la corona adiestra, paga y cuenta la suya propia: los acantonamientos y la caballería del Diván están disponibles." # en:7a37fc42
+
+ # Engine-derived estate / special-status modifier types (text follows the base nobles_estate / emperor wording).
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_noble_marriage: "Emires aptos para el matrimonio" # en:d5239ea0
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_noble_marriage: "Permite que los [characters|e] del [estate|e] [ShowEstateTypeName('amirs_estate')] contraigan matrimonio con nuestro [ruler|e] o [heir|e]." # en:d632e546
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_cabinet: "Emires excluidos del gabinete" # en:f5584ac1
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_cabinet: "Prohíbe a los [characters|e] del [estate|e] [ShowEstateTypeName('amirs_estate')] trabajar en el [cabinet|e]." # en:36b43b68
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_leading_military: "Emires apartados del mando" # en:ecb6865a
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_leading_military: "Prohíbe que los [characters|e] del [estate|e] [ShowEstateTypeName('amirs_estate')] se conviertan en [generals|e] y [admirals|e]." # en:f0242ebd
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_parliament: "Sin emires en el mazālim" # en:b7386fd4
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_parliament: "Impide al estamento [ShowEstateTypeName('amirs_estate')] participar en el [parliament|e]." # en:b85b3ffd
+ MODIFIER_TYPE_NAME_amirs_estate_cannot_marry: "Los emires no pueden casarse" # en:4147f025
+ MODIFIER_TYPE_DESC_amirs_estate_cannot_marry: "Nos indica que los miembros de este estamento no pueden contraer matrimonio." # en:2d86f31e
+ MODIFIER_TYPE_NAME_amirs_estate_min_tax: "Impuestos mínimos de los emires" # en:64b1b480
+ MODIFIER_TYPE_DESC_amirs_estate_min_tax: "Afecta a los [minimum_tax|e] que se pueden recaudar del estamento [ShowEstateTypeName('amirs_estate')]." # en:841f3534
+ MODIFIER_TYPE_NAME_amirs_estate_power_from_cabinet: "Poder de los emires por puesto en el gabinete" # en:3a3a15a9
+ MODIFIER_TYPE_DESC_amirs_estate_power_from_cabinet: "Afecta al [estate_power|e] del estamento [ShowEstateTypeName('amirs_estate')] si se asigna al [cabinet|e] a uno de sus [characters|e]." # en:bf27f549
+ MODIFIER_TYPE_NAME_amirs_estate_satisfaction_decay: "Pérdida de satisfacción de los emires" # en:7aab6d55
+ MODIFIER_TYPE_DESC_amirs_estate_satisfaction_decay: "Afecta a la rapidez con la que la [estate_satisfaction|e] disminuye hasta el [estate_satisfaction_equilibrium|e] para el estamento [ShowEstateTypeName('amirs_estate')] de este [country|e]." # en:8d412774
+ MODIFIER_TYPE_NAME_base_amirs_estate_power_modifier: "Poder base de los emires" # en:f1ec1010
+ MODIFIER_TYPE_DESC_base_amirs_estate_power_modifier: "Modifica el [political_power|e] base de las [pops|e] del estamento [ShowEstateTypeName('amirs_estate')] en todo el [country|e]." # en:f1d10cd4
+ MODIFIER_TYPE_NAME_base_diwan_estate_power_modifier: "Poder base del Diván" # en:2a23b6d5
+ MODIFIER_TYPE_DESC_base_diwan_estate_power_modifier: "Modifica el [political_power|e] base de las [pops|e] del estamento [ShowEstateTypeName('diwan_estate')] en todo el [country|e]." # en:728d432f
+ MODIFIER_TYPE_NAME_base_shaykhi_dervishes_estate_power_modifier: "Poder base Shaykhī" # en:d7142f47
+ MODIFIER_TYPE_DESC_base_shaykhi_dervishes_estate_power_modifier: "Modifica el [political_power|e] base de las [pops|e] del estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] en todo el [country|e]." # en:00fa3797
+ MODIFIER_TYPE_NAME_base_sufyani_notables_estate_power_modifier: "Poder base Sufyānī" # en:5f0ac02c
+ MODIFIER_TYPE_DESC_base_sufyani_notables_estate_power_modifier: "Modifica el [political_power|e] base de las [pops|e] del estamento [ShowEstateTypeName('sufyani_notables_estate')] en todo el [country|e]." # en:4c7c37e8
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_noble_marriage: "Diván apto para el matrimonio" # en:1660dac6
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_noble_marriage: "Permite que los [characters|e] del [estate|e] [ShowEstateTypeName('diwan_estate')] contraigan matrimonio con nuestro [ruler|e] o [heir|e]." # en:cd97fed9
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_private_army: "Ejército privado del Diván permitido" # en:8a8cdefb
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_private_army: "Al estamento [ShowEstateTypeName('diwan_estate')] se le permite reclutar y mantener ejércitos privados a su propia costa." # en:d2943d29
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_cabinet: "Diván excluido del gabinete" # en:22245cf2
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_cabinet: "Prohíbe a los [characters|e] del [estate|e] [ShowEstateTypeName('diwan_estate')] trabajar en el [cabinet|e]." # en:ac502b57
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_leading_military: "Diván apartado del mando" # en:ae5eb8ce
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_leading_military: "Prohíbe que los [characters|e] del [estate|e] [ShowEstateTypeName('diwan_estate')] se conviertan en [generals|e] y [admirals|e]." # en:152a4084
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_parliament: "Sin Diván en el mazālim" # en:5fad6745
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_parliament: "Impide al estamento [ShowEstateTypeName('diwan_estate')] participar en el [parliament|e]." # en:dbb00ee1
+ MODIFIER_TYPE_NAME_diwan_estate_cannot_marry: "El Diván no puede casarse" # en:e01fd1d3
+ MODIFIER_TYPE_DESC_diwan_estate_cannot_marry: "Nos indica que los miembros de este estamento no pueden contraer matrimonio." # en:2d86f31e
+ MODIFIER_TYPE_NAME_diwan_estate_min_tax: "Impuestos mínimos del Diván" # en:d35cd215
+ MODIFIER_TYPE_DESC_diwan_estate_min_tax: "Afecta a los [minimum_tax|e] que se pueden recaudar del estamento [ShowEstateTypeName('diwan_estate')]." # en:1d472a1b
+ MODIFIER_TYPE_NAME_diwan_estate_power_from_cabinet: "Poder del Diván por puesto en el gabinete" # en:4264f986
+ MODIFIER_TYPE_DESC_diwan_estate_power_from_cabinet: "Afecta al [estate_power|e] del estamento [ShowEstateTypeName('diwan_estate')] si se asigna al [cabinet|e] a uno de sus [characters|e]." # en:14e99041
+ MODIFIER_TYPE_NAME_diwan_estate_satisfaction_decay: "Pérdida de satisfacción del Diván" # en:1d8987b2
+ MODIFIER_TYPE_DESC_diwan_estate_satisfaction_decay: "Afecta a la rapidez con la que la [estate_satisfaction|e] disminuye hasta el [estate_satisfaction_equilibrium|e] para el estamento [ShowEstateTypeName('diwan_estate')] de este [country|e]." # en:2b9c7bac
+ MODIFIER_TYPE_NAME_local_amirs_estate_unrest: "Riesgo de revuelta de los emires" # en:e8d87d0c
+ MODIFIER_TYPE_DESC_local_amirs_estate_unrest: "Afecta al [unrest|e] del estamento [ShowEstateTypeName('amirs_estate')] en una [location|e]." # en:0ec39773
+ MODIFIER_TYPE_NAME_local_diwan_estate_unrest: "Riesgo de revuelta del Diván" # en:f4e5a44b
+ MODIFIER_TYPE_DESC_local_diwan_estate_unrest: "Afecta al [unrest|e] del estamento [ShowEstateTypeName('diwan_estate')] en una [location|e]." # en:0b98fbfd
+ MODIFIER_TYPE_NAME_local_shaykhi_dervishes_estate_unrest: "Riesgo de revuelta Shaykhī" # en:206d1503
+ MODIFIER_TYPE_DESC_local_shaykhi_dervishes_estate_unrest: "Afecta al [unrest|e] del estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] en una [location|e]." # en:a3fc3a6a
+ MODIFIER_TYPE_NAME_local_sufyani_notables_estate_unrest: "Riesgo de revuelta Sufyānī" # en:a581780d
+ MODIFIER_TYPE_DESC_local_sufyani_notables_estate_unrest: "Afecta al [unrest|e] del estamento [ShowEstateTypeName('sufyani_notables_estate')] en una [location|e]." # en:7095f6bd
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_noble_marriage: "Shaykhī aptos para el matrimonio" # en:0b5aeb01
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_noble_marriage: "Permite que los [characters|e] del [estate|e] [ShowEstateTypeName('shaykhi_dervishes_estate')] contraigan matrimonio con nuestro [ruler|e] o [heir|e]." # en:d54b7afc
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_private_army: "Ejército privado Shaykhī permitido" # en:2426e82b
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_private_army: "Al estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] se le permite reclutar y mantener ejércitos privados a su propia costa." # en:fa740f1a
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_cabinet: "Shaykhī excluidos del gabinete" # en:8bd77dff
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_cabinet: "Prohíbe a los [characters|e] del [estate|e] [ShowEstateTypeName('shaykhi_dervishes_estate')] trabajar en el [cabinet|e]." # en:7a77ab3b
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_leading_military: "Shaykhī apartados del mando" # en:5b4d44b8
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_leading_military: "Prohíbe que los [characters|e] del [estate|e] [ShowEstateTypeName('shaykhi_dervishes_estate')] se conviertan en [generals|e] y [admirals|e]." # en:2dae6438
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_parliament: "Sin Shaykhī en el consejo" # en:f5dca37f
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_parliament: "Impide al estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] participar en el [parliament|e]." # en:37454dba
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_cannot_marry: "Los Shaykhī no pueden casarse" # en:99438b74
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_cannot_marry: "Nos indica que los miembros de este estamento no pueden contraer matrimonio." # en:2d86f31e
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_min_tax: "Impuestos mínimos Shaykhī" # en:4fc63ee5
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_min_tax: "Afecta a los [minimum_tax|e] que se pueden recaudar del estamento [ShowEstateTypeName('shaykhi_dervishes_estate')]." # en:3535c8df
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_power_from_cabinet: "Poder Shaykhī por puesto en el gabinete" # en:7a27c572
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_power_from_cabinet: "Afecta al [estate_power|e] del estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] si se asigna al [cabinet|e] a uno de sus [characters|e]." # en:e4547e82
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_satisfaction_decay: "Pérdida de satisfacción Shaykhī" # en:c2ffdeb9
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_satisfaction_decay: "Afecta a la rapidez con la que la [estate_satisfaction|e] disminuye hasta el [estate_satisfaction_equilibrium|e] para el estamento [ShowEstateTypeName('shaykhi_dervishes_estate')] de este [country|e]." # en:657697f2
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_noble_marriage: "Sufyānī aptos para el matrimonio" # en:3ebb40af
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_noble_marriage: "Permite que los [characters|e] del [estate|e] [ShowEstateTypeName('sufyani_notables_estate')] contraigan matrimonio con nuestro [ruler|e] o [heir|e]." # en:81128d64
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_private_army: "Ejército privado Sufyānī permitido" # en:8ac08594
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_private_army: "Al estamento [ShowEstateTypeName('sufyani_notables_estate')] se le permite reclutar y mantener ejércitos privados a su propia costa." # en:f986d78b
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_cabinet: "Sufyānī excluidos del gabinete" # en:d3b7520b
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_cabinet: "Prohíbe a los [characters|e] del [estate|e] [ShowEstateTypeName('sufyani_notables_estate')] trabajar en el [cabinet|e]." # en:558e6f1f
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_leading_military: "Sufyānī apartados del mando" # en:da7effe2
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_leading_military: "Prohíbe que los [characters|e] del [estate|e] [ShowEstateTypeName('sufyani_notables_estate')] se conviertan en [generals|e] y [admirals|e]." # en:f8b5f931
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_parliament: "Sin Sufyānī en el consejo" # en:56d4b9cf
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_parliament: "Impide al estamento [ShowEstateTypeName('sufyani_notables_estate')] participar en el [parliament|e]." # en:a9e51ffa
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_cannot_marry: "Los Sufyānī no pueden casarse" # en:051e1578
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_cannot_marry: "Nos indica que los miembros de este estamento no pueden contraer matrimonio." # en:2d86f31e
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_min_tax: "Impuestos mínimos Sufyānī" # en:67d1be7f
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_min_tax: "Afecta a los [minimum_tax|e] que se pueden recaudar del estamento [ShowEstateTypeName('sufyani_notables_estate')]." # en:5ab76e01
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_power_from_cabinet: "Poder Sufyānī por puesto en el gabinete" # en:bc70b2cc
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_power_from_cabinet: "Afecta al [estate_power|e] del estamento [ShowEstateTypeName('sufyani_notables_estate')] si se asigna al [cabinet|e] a uno de sus [characters|e]." # en:57994710
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_satisfaction_decay: "Pérdida de satisfacción Sufyānī" # en:35ece163
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_satisfaction_decay: "Afecta a la rapidez con la que la [estate_satisfaction|e] disminuye hasta el [estate_satisfaction_equilibrium|e] para el estamento [ShowEstateTypeName('sufyani_notables_estate')] de este [country|e]." # en:c2582900

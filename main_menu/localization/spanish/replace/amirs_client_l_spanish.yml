@@ -1,0 +1,22 @@
+﻿l_spanish:
+ # Client kings of the ulus; the ground of a broken tümen
+ ulus_client: "Rey cliente del ulus" # en:9ef16369
+ ulus_client_plural: "Reyes clientes del ulus" # en:b6cdf5e2
+ ulus_client_desc: "Una casa sedentaria que mantiene su propia corte y su propia ley bajo el ulus. Envía el qubchur y puede comprometerse con uno de los emires, prestándole todo su peso como lo haría un tümen. No es un emir: no tiene esperanza alguna de hacerse con el khan, no se cuenta entre los emires y ni se alza ni sale de incursión." # en:d3700f87
+ client_of_the_ulus: "Cliente del ulus" # en:6fb4f66a
+ client_of_the_ulus_desc: "Aquí el sermón del viernes se lee en nombre del khan, y la pregunta que toda otra corte persianizada debe responder ya está respondida para esta. La casa gobierna sus valles como lo hacía antes de que llegaran los mongoles, y paga por ese privilegio." # en:0195e50b
+ opinion_ulus_raised_by_him: "Nos elevó a nuestro puesto" # en:c2937532
+ amirs_client.1.title: "La tierra de un tümen roto" # en:a02ec45a
+ amirs_client.1.desc: "La horda que pastaba en torno a [SCOPE.sLocation('ulus_broken_seat_loc').GetName] ya no tiene ejército. Sus jinetes han muerto o se han dispersado por otros campamentos, y lo que queda es la gente que siempre estuvo por debajo de ellos: cultivadores, gentes de ciudad y los pastores que no cabalgaban. Nadie los dirige. Según la costumbre del ulus, un pasto vacante se vuelve a repartir, y quien está en condiciones de repartirlo somos nosotros." # en:79a84d8f
+ amirs_client.1.a: "Los pastos son nuestros." # en:d1f0eaaf
+ amirs_client.1.b: "Alzad a un jefe de nuestra elección al frente de un nuevo tümen." # en:e8bd4923
+ amirs_client.1.c: "Poned sobre ella a una casa sedentaria, bajo el ulus." # en:bff40410
+ amirs_client_take_tt: "Todos los lugares que tenía la casa rota, y que nadie más haya tomado, pasan a ser nuestros como tierra #Y conquistada#!: sin apenas control hasta que se integren." # en:e83d7fe8
+ amirs_client_tumen_tt: "La tierra vuelve a ser una horda y un #Y Emir del ulus#!, con un pequeño séquito para empezar. Su jefe es nuestro #Y súbdito#! y nos tiene en buena estima (#G +50#! de opinión); todo el peso de su tümen cuenta como nuestro en el ulus. Es un emir como cualquier otro y, con el tiempo, puede que quiera lo que quieren los emires." # en:84502513
+ amirs_client_king_tt: "La tierra pasa a ser un #Y Rey cliente del ulus#!: una corte persianizada que paga el qubchur, es nuestro #Y súbdito#! (#G +50#! de opinión) con todo su peso contado como nuestro en el ulus, y nunca podrá disputar el khan." # en:fdc6ec2a
+ amirs_regency.135.title: "El cargo se consolida" # en:73e0f369
+ amirs_regency.135.desc: "Los emires acudieron a la asamblea de la temporada como el año pasado, ocuparon sus puestos en el orden que fijamos y se volvieron a casa. Nadie preguntó con qué derecho custodiamos al khan. Algo que se hace durante el tiempo suficiente sin que nadie lo discuta deja de ser una usurpación y se convierte en un cargo, y un cargo es algo que se le puede dar a un hijo." # en:548cb9e0
+ amirs_regency.135.a: "Que se vayan acostumbrando." # en:4a287cc9
+ amirs_regency_office_tt: "La etapa ha avanzado con nuestra posición entre los emires completa (la brecha de legitimidad #Y colmada#!). #Y El cargo del beglerbeg#! gana un escalón, hasta un máximo de tres. Cada escalón: #G +5%#! de poder de la corona, #G +0.03#! de unidad de la horda y de prestigio mensuales (lo que vale una etapa de la tensión de la regencia), y #G +10%#! a la posición de nuestro heredero frente al mejor rival.\n#italic El cargo va con el khan: un estado que lo pierde lo pierde todo.#!" # en:9a1f140b
+ STATIC_MODIFIER_NAME_beglerbeg_office_hardened: "El cargo del beglerbeg" # en:9af8f5af
+ STATIC_MODIFIER_DESC_beglerbeg_office_hardened: "La custodia del khan ha durado lo bastante, sin que nadie la discuta, como para tratarse como un cargo." # en:744f2cf6

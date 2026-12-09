@@ -1,0 +1,111 @@
+﻿l_spanish:
+ vij_moments.1.title: "Cinco hermanos" # en:3fb7f2fb
+ vij_moments.1.desc: "Harihara domina la tierra de fortalezas junto al Tungabhadra. Kampa está en el este, hacia Nellore; Marappa, en las colinas occidentales; Muddappa, en el sureste; y Bukka permanece al lado del primogénito. Cada uno tiene hombres que le obedecen a él antes que a nadie. En los campamentos ya llaman señores por derecho propio a los hermanos menores, y el mayor aún no ha dicho si le molesta." # en:51f49850
+ vij_moments.1.a: "Esta casa tiene una sola cabeza, y los demás la sirven." # en:25897466
+ vij_moments.1.b: "Lo que tomamos juntos, juntos lo conservamos. Cada hermano se queda con lo suyo." # en:a1fc117a
+ vij_moments_1_shares_tt: "Tres de nuestras ubicaciones sin concesión reciben cada una una Sede del Rajá, en manos de un hermano" # en:5aa7301b
+ vij_moments.2.title: "La herencia de los Hoysala" # en:b9165900
+ vij_moments.2.desc: "El viejo rey de los Hoysala ha muerto, y el reino que sostuvo durante cincuenta años no tiene a nadie de su peso que lo sostenga. Sus señores buscan un protector, y miran al norte, hacia nosotros. Podemos acogerlos tal como están, cada casa en su sede bajo un nuevo señor supremo. O podemos llegar con un ejército y poner a nuestros hombres donde los suyos llevan trescientos años asentados." # en:50e195a6
+ vij_moments.2.a: "Enviad recado a sus señores. Cada casa conservará su lugar." # en:df34f0af
+ vij_moments.2.b: "Nada debemos a esas casas. Esta tierra es nuestra y la tomaremos." # en:dc527a3b
+ vij_moments.2.c: "No es asunto nuestro." # en:dd72309d
+ vij_moments_2_offer_tt: "Se pide a [target_country.GetName] que se convierta en nuestro cliente. Si se niega, obtendremos un casus belli para someterlo" # en:cc4d360b
+ vij_moments.21.title: "Una oferta del norte" # en:3b551466
+ vij_moments.21.desc: "Los hermanos que dominan la tierra del Tungabhadra nos ofrecen su protección. Cada casa conservará su sede, dicen, y el reino su nombre, bajo su amparo. El sultán de Madurai está en nuestra frontera sur y no tenemos rey capaz de hacerle frente." # en:a7ca6562
+ vij_moments.21.a: "Mejor ser su cliente que la presa de Madurai." # en:b8fd5b60
+ vij_moments.21.b: "Los Hoysala no se inclinan ante ningún advenedizo." # en:ed424343
+ vij_moments.22.title: "Los señores de los Hoysala se pasan a nuestro lado" # en:f8be8e25
+ vij_moments.22.desc: "Los señores de la tierra de los Hoysala nos han tomado como su señor supremo. Cada casa conserva su sede. Ahora somos los herederos de un antiguo reino, y sus casas esperan ser gobernadas como lo fueron siempre." # en:a8253cbb
+ vij_moments.22.a: "Su reino es nuestro, entero." # en:b3ed5127
+ vij_moments.23.title: "Los Hoysala se niegan" # en:4f71f12a
+ vij_moments.23.desc: "La corte de los Hoysala escuchó a nuestros enviados y los despachó con las manos vacías. Su rey, les dijeron, no necesita guardián, y menos aún una familia que hace diez años guardaba un fuerte fronterizo para otros." # en:8f521f29
+ vij_moments.23.a: "Entonces se hará por las malas." # en:7b0b6dcd
+ vij_moments_23_cb_tt: "Durante diez años podremos declarar la guerra para convertir a [GetCountry('HSL').GetName] en nuestro súbdito" # en:2b1c4d79
+ vij_moments.3.title: "La reunión de Sringeri" # en:8e88eac6
+ vij_moments.3.desc: "El monasterio de Sringeri se alza en las colinas occidentales, más antiguo que cualquiera de los reinos que hoy gobiernan. Sus maestros tienen el oído de todas las casas del país. Los hermanos podrían ir allí juntos, con sus hijos y sus comandantes, y hacer una concesión en nombre de todos. Una casa que hace eso tiene un gurú, y un reino con un gurú tiene algo que ninguna fortaleza le da. También tiene a alguien ante quien responder." # en:24a36f94
+ vij_moments.3.a: "Iremos juntos, y daremos a manos llenas." # en:33388638
+ vij_moments.3.b: "La espada ganó esta tierra. Que los maestros la bendigan desde donde están." # en:a6b93f16
+ vij_moments_3_step_tt: "Damos el primer paso del Templo, «Un dios para el reino», sin su condición habitual" # en:6472760a
+ vij_moments.4.title: "Una ciudad junto al río" # en:26e79eef
+ vij_moments.4.desc: "El pueblo fortificado junto al Tungabhadra se está llenando. Hay un viejo santuario entre los peñascos, un anillo de colinas que ningún ejército puede cruzar en formación y un camino que baja hasta los puertos occidentales. Aquí se construirá una capital, y lo que se construya primero dirá para qué sirve." # en:482b6bcd
+ vij_moments.4.a: "Construidla alrededor del santuario. Es la ciudad del dios, y nosotros somos sus guardianes." # en:e0e53b9a
+ vij_moments.4.b: "Amurallad las colinas. Ningún ejército pisará jamás lo que encierran." # en:e20ff13b
+ vij_moments.4.c: "Trazad primero los bazares, donde entra el camino de los caballos." # en:16c82511
+ vij_moments.5.title: "¿Cómo se llamará el rey?" # en:048e613c
+ vij_moments.5.desc: "Las inscripciones aún dan al cabeza de la casa el tratamiento de gran señor de una provincia. Es un título de servidor, y todo el que lo lee recuerda a quién servía antaño quien lo llevaba. Los grabadores esperan uno nuevo. Lo que se talle en la piedra este año se leerá en voz alta en cada templo y se copiará en cada concesión." # en:09b71c08
+ vij_moments.5.a: "Hinduraya-suratrana: un sultán entre los reyes hindúes." # en:d9b78fcc
+ vij_moments.5.b: "Rey de reyes, señor de los mares de oriente y de occidente, como los antiguos emperadores." # en:fbe4d0f5
+ vij_moments.5.c: "El rey firma con el nombre del dios, y con ningún otro." # en:7b5e74ed
+ vij_moments.5.d: "El viejo tratamiento servirá un tiempo más." # en:37cdf927
+ vij_moments.8.title: "El trono del general" # en:5017d177
+ vij_moments.8.desc: "Las tropas del alarde son la fuerza del reino, y los hombres que las mandan lo saben. El más grande de los comandantes ha dado a entender que la casa que ocupa el trono ya no puede proteger el país, y que él sí. Los nāyakas lo respaldan. Las viejas casas no, pero no son ellas las que tienen la caballería." # en:9ea06cb5
+ vij_moments.8.a: "El reino necesita un rey que sepa combatir. Que sea suyo." # en:ef178b1b
+ vij_moments.8.b: "Es un servidor de esta casa, y se le recordará." # en:fbfedc2f
+ vij_moments_8_new_house_tt: "El comandante se convierte en nuestro gobernante y funda una nueva casa reinante" # en:a181f5d5
+ STATIC_MODIFIER_NAME_vij_city_of_the_god: "La ciudad del dios" # en:50a66f03
+ STATIC_MODIFIER_DESC_vij_city_of_the_god: "La capital se construyó alrededor de su santuario." # en:edf6f311
+ STATIC_MODIFIER_NAME_vij_city_fortress: "Las colinas amuralladas" # en:8b1e3d15
+ STATIC_MODIFIER_DESC_vij_city_fortress: "La capital se construyó como fortaleza." # en:bdb2489e
+ STATIC_MODIFIER_NAME_vij_city_market: "Los bazares del camino de los caballos" # en:acd2ae96
+ STATIC_MODIFIER_DESC_vij_city_market: "La capital se construyó como mercado." # en:95c1b6a1
+ name_kampa: "Kampa" # en:27073055
+ name_virupaksha_pw: "Virupaksha" # en:b68b8e92
+ name_marappa: "Marappa" # en:ca303278
+ name_muddappa: "Muddappa" # en:9718d817
+ flavor_vij.22.title: "Jinetes del norte" # en:b4cb45e5
+ flavor_vij.22.desc: "Los ejércitos de los sultanes vencen en campo abierto gracias a su caballería: jinetes turcos y decaníes y arqueros a caballo, adiestrados desde niños y pagados en dinero o en tierras. Hombres así servirán a cualquier rey que pague. Podríamos tomarlos a nuestro servicio con asignaciones propias y hacerles un sitio en la corte donde puedan inclinarse sin ofender a su fe. Los sacerdotes que se sientan seguros en su lugar se encogerán de hombros. Los que no, dirán que es el principio del fin." # en:22a1d023
+ flavor_vij.22.a: "Poned el Corán ante el trono, y que se inclinen ante él." # en:3abfe9f8
+ flavor_vij.22.b: "Esta corte guarda sus propias costumbres." # en:f46b6153
+ flavor_vij.28.desc: "Las guerras de las últimas generaciones no perdonaron al gran templo de [ShowLocationName('srirangam')]. Fue saqueado, sus imágenes se ocultaron y sus ritos cesaron. Ahora que la isla está en nuestras manos, el templo puede recuperar lo que fue." # en:9f6a7bc2
+ flavor_vij.29.title: "Los muchos dioses del reino" # en:dd7f885c
+ flavor_vij.29.entry: "Los muchos dioses del reino" # en:dd7f885c
+ flavor_vij.29.desc: "El reino alberga ahora más santuarios, sectas y maestros de los que ninguna corte puede contar: los grandes templos de las llanuras, los monasterios de las colinas, las diosas de las aldeas y comunidades que siguen otras fes por completo. Todos esperan de la corona protección y concesiones. La cuestión es hasta dónde debe llegar el patronazgo de la corona." # en:f91e274e
+ flavor_vij.29.a: "Todo santuario y toda secta de nuestra fe tendrán la protección del rey." # en:6b0ddc8a
+ flavor_vij.29.b: "Que cada comunidad del reino conserve sus propias prácticas." # en:c204aac5
+ flavor_vij.1000.title: "Una reclamación sobre [target_country.GetNameWithNoTooltip]" # en:e5068f55
+ flavor_vij.1000.entry: "Una reclamación sobre un vecino del sur" # en:0f80a610
+ flavor_vij.1000.desc: "Los sacerdotes del gran templo de la tierra de [target_country.GetName] nos han enviado recado. Su soberano deja el templo en pie y cobra de él sus tributos, como hacen los soberanos. Ellos preferirían que esos tributos, y su protección, vinieran de nosotros, y las casas de los alrededores de la ciudad dicen lo mismo en voz más baja. [target_country.GetName] no puede defender esa tierra frente a nosotros, y su corte lo sabe." # en:ce856a03
+ flavor_vij.1000.historical_info: "En la década de 1370, Kumara Kampana, hijo de Bukka, conquistó el sultanato de Madurai y puso el país tamil, con sus grandes ciudades-templo, bajo el dominio de Vijayanagara. La campaña fue una guerra entre dos cortes del sur por una tierra rica, y los poetas del reino celebraron más tarde la restauración del culto en Srirangam y Madurai." # en:f5b3d220
+ flavor_vij.1000.a: "Enviad la exigencia, y que el ejército esté listo para respaldarla." # en:72c02449
+ flavor_vij.1000.b: "Aún no tenemos nada contra ellos." # en:92dd1d89
+ flavor_vij.1001.desc: "[ROOT_country.GetLongName] exige que nos convirtamos en su cliente, y amenaza con marchar contra nosotros si nos negamos. Su reclamación se apoya en las ciudades-templo que poseemos, cuyos sacerdotes, según dice, han acudido a su amparo." # en:6d918bd1
+ flavor_vij.1002.entry: "El vecino se niega" # en:95d2ab41
+ flavor_vij.1003.entry: "El vecino cede" # en:701a8159
+ flavor_vij.1200.title: "Una corte rival en el norte" # en:893b1cdc
+ flavor_vij.1200.entry: "Una corte rival en el norte" # en:893b1cdc
+ flavor_vij.1200.desc: "La corte de [GetCountry('DLH').GetName] ya no tiene mano en [ShowRegionName('deccan_region')], y nuevos poderes se han alzado donde se sentaban sus gobernadores. El más cercano es [target_country.GetName]. Entre su tierra y la nuestra se extiende la tierra entre los dos ríos, la más rica del sur, que ambas cortes reclaman y ninguna puede dejar a la otra. Se luchará por ella durante generaciones." # en:e6749f90
+ flavor_vij.1200.a: "Entonces seamos nosotros los que estén preparados." # en:5ba948f9
+ flavor_vij.1200.b: "Aún no estamos preparados..." # en:678c8657
+ flavor_vij.1201.desc: "[target_country2.GetName] ha reclamado la tierra entre los ríos y se arma para tomarla. Su corte pretende ser nuestra rival mientras exista." # en:56700075
+ vij_moments_8_civil_war_tt: "El comandante alza su estandarte como pretendiente y estalla de inmediato una guerra civil." # en:89c0782c
+ vij_general_rebels_name: "El partido del comandante" # en:789c13e3
+ vij_moments_21_inherit_tt: "Sin un heredero de la casa que los retenga, los señores de la tierra de los Hoysala se pasan a Vijayanagara, y el reino es anexionado con sus casas en su sitio." # en:8f3ac469
+ vij_moments.24.title: "La herencia" # en:4910941c
+ vij_moments.24.desc: "El linaje de los Hoysala se ha extinguido, y los señores que lo servían se han presentado con sus fuertes y sus hombres. Piden lo que pedían a sus antiguos reyes: que cada casa conserve lo que tiene. Del Tungabhadra al Kaveri, el país vuelve a tener un solo señor." # en:996a5bb4
+ vij_moments.24.a: "Que cada casa conserve su sede." # en:5934c536
+ vij_moments_24_seats_tt: "Las tierras de los Hoysala son nuestras, y cada Sede del Rajá en ellas sigue como estaba." # en:43078468
+ vij_moments.25.title: "Una mano débil en el trono de los Hoysala" # en:32d18dec
+ vij_moments.25.desc: "Un nuevo rey se sienta donde los Hoysala llevan trescientos años sentándose, y sus propios señores no lo tienen en mucha estima. Han llegado cartas al norte de casas que defendieron sus fuertes contra Delhi y contra Madurai. Quieren un señor capaz de hacer lo mismo, y no creen tenerlo." # en:27775ee7
+ vij_moments.25.a: "Entonces que lo tengan." # en:19562fea
+ vij_moments.25.b: "Es su rey. Nosotros no derrocamos a una casa." # en:7461de1e
+ vij_moments_25_cb_tt: "Durante quince años podremos ir a la guerra por la herencia de los Hoysala. Tomar sus tierras o convertirlos en nuestros súbditos cuesta una cuarta parte del precio habitual." # en:08ad7bc5
+ cb_hoysala_inheritance: "La herencia de los Hoysala" # en:b9165900
+ cb_hoysala_inheritance_desc: "Un rey débil ocupa el trono de los Hoysala y sus señores nos miran a nosotros. Hacemos valer nuestro derecho a ocupar su lugar." # en:b176a54d
+ war_goal_hoysala_inheritance_wargoal: "Ocupar el lugar del rey de los Hoysala." # en:72eeb12b
+ war_goal_hoysala_inheritance_wargoal_desc: "Tomar su capital. La conquista y el sometimiento cuestan una cuarta parte del precio habitual." # en:c41caf3a
+ HOYSALA_INHERITANCE_WAR_NAME: "Guerra de $FIRSTNAME$ por la herencia de los Hoysala" # en:2b315399
+ vij_moments.26.title: "El trono de los Hoysala queda vacío" # en:6e7f7590
+ vij_moments.26.desc: "La noticia llegó al campamento de noche y por la mañana ya lo había recorrido entero: el rey de los Hoysala ha muerto, y nadie queda tras él. A mediodía el primero de sus señores había llegado a caballo a pedir condiciones. No pidieron mucho. Una casa que ha perdido a su rey en plena guerra solo quiere saber una cosa, si conserva su sede, y los hombres que pueden responder a eso ya están dentro del país con un ejército." # en:a8257f0f
+ vij_moments.26.a: "Conservan sus sedes. El país es nuestro." # en:639be396
+ vij_moments_26_whole_tt: "La guerra termina. El reino de los Hoysala es anexionado y sus tierras pasan a nosotros integradas, con cada Sede del Rajá tal como estaba" # en:2a9bd0e5
+ vij_found_the_city.title: "Una ciudad junto al río" # en:26e79eef
+ vij_found_the_city.desc: "La corte reside en Anegondi, en la orilla norte, en el viejo fuerte de otro. Al otro lado del río hay un santuario entre los peñascos, un anillo de colinas que ningún ejército puede cruzar en formación y espacio para una ciudad. Costaría los ingresos de un año y todos los canteros del país." # en:fa3c25a7
+ vij_found_the_city.a: "Empezad las murallas." # en:99650514
+ vij_city_pillar_tt: "Dos de entre Linaje, Templo y Servicio están en su segundo paso, o uno está en el tercero" # en:de521011
+ vij_city_gold_tt: "Tenemos en el tesoro los ingresos de un año, que es lo que cuesta la obra" # en:be0dfdac
+ vij_need_city_tt: "Se ha fundado la ciudad junto al río" # en:d1c0a158
+ vij_need_sultan_beaten_tt: "Hemos arrebatado tierras a un sultán" # en:647c18f3
+ opinion_hoysala_claim_pressed: "Se reclama la herencia de los Hoysala" # en:6d490e74
+ sangama_camp: "El campamento de los guardianes" # en:d2732786
+ sangama_camp_desc: "Los hermanos llegaron a este río como guardianes de una frontera, con los hombres que habían mandado bajo otros reyes. El campamento de esos hombres sigue en pie junto al fuerte, y la casa recluta allí antes que en ningún otro lugar." # en:b81828e6
+ vij_hoysala_break_ties_tt: "Cualquier alianza o garantía entre nosotros y [GetCountry('HSL').GetName] termina de inmediato, sin que siga ninguna tregua" # en:ca871929

@@ -1,0 +1,547 @@
+﻿l_braz_por:
+#  nobles_estate: "Nobility"
+#  diwan_estate: "Diwan"
+ diwan_estate: "O Estamento do Divã" # en:5cb1bf41
+ diwan_estate_desc: "A classe dos escribas e burocratas, que administra os impostos e os registros do Estado." # en:a52ae010
+ amirs_estate: "O Estamento dos Emires" # en:97ecd3ae
+#  estate_amirs: "Amirs"
+ amirs_estate_desc: "A aristocracia militar turca, que detém o poder pela lealdade tribal e pela espada, e não por títulos de terra." # en:33b5676c
+
+ # Modifiers (Diwan)
+ MODIFIER_TYPE_NAME_diwan_estate_target_satisfaction: "Equilíbrio de Satisfação do Divã" # en:7556decc
+ MODIFIER_TYPE_NAME_diwan_estate_target_satisfaction_desc: "O ponto de equilíbrio para o qual tende a satisfação do Divã." # en:b6480ba6
+ MODIFIER_TYPE_NAME_global_diwan_estate_power: "Poder Global do Divã" # en:ac755265
+ MODIFIER_TYPE_NAME_global_diwan_estate_power_desc: "Aumenta a influência política do estamento do Divã." # en:95496540
+ MODIFIER_TYPE_NAME_diwan_estate_power: "Poder do Divã" # en:cc6871a3
+ MODIFIER_TYPE_NAME_diwan_estate_power_desc: "Influência local do Divã." # en:415cfa66
+ MODIFIER_TYPE_NAME_local_diwan_estate_power: "Poder Local do Divã" # en:8254c50f
+ MODIFIER_TYPE_NAME_local_diwan_estate_power_desc: "Força da presença do Divã nesta localidade — seus escribas, seus registros, seus cádis." # en:d481952f
+ MODIFIER_TYPE_NAME_diwan_estate_levy_size: "Tamanho do Grupo de Conscritos do Divã" # en:85c10fdb
+ MODIFIER_TYPE_NAME_diwan_estate_levy_size_desc: "Contribuição do Divã para os conscritos do exército." # en:13f125d9
+ MODIFIER_TYPE_NAME_monthly_diwan_estate_rebel_growth: "Crescimento Mensal dos Rebeldes do Divã" # en:5b19d8de
+ MODIFIER_TYPE_NAME_monthly_diwan_estate_rebel_growth_desc: "O ritmo com que os membros descontentes do estamento do Divã geram rebeldes." # en:882c00d3
+ MODIFIER_TYPE_NAME_diwan_estate_max_tax: "Imposto Máximo para o Divã" # en:1a0a9fe3
+ MODIFIER_TYPE_NAME_diwan_estate_max_tax_desc: "O teto dos impostos que podem ser cobrados do estamento do Divã. A administração dos waqf, as isenções sobre salários e os privilégios da classe da chancelaria corroem esse número — os homens que guardam os registros sabem muito bem como proteger deles os próprios nomes." # en:9779017d
+ MODIFIER_TYPE_NAME_access_to_musadara: "O Direito do Monarca de Confiscar" # en:30677ea6
+ MODIFIER_TYPE_DESC_access_to_musadara: "Todo direito de propriedade depende da vontade do monarca." # en:ff68b7d8
+ MODIFIER_TYPE_NAME_levies_are_raised_flag: "Conscritos Convocados" # en:459ca735
+ MODIFIER_TYPE_DESC_levies_are_raised_flag: "Indica se os conscritos desta localidade foram convocados." # en:b3138824
+ # Modifiers (Amirs)
+ MODIFIER_TYPE_NAME_amirs_estate_target_satisfaction: "Equilíbrio de Satisfação dos Emires" # en:396e6459
+ MODIFIER_TYPE_NAME_amirs_estate_target_satisfaction_desc: "O ponto de equilíbrio para o qual tende a satisfação dos Emires." # en:57e51f19
+ MODIFIER_TYPE_NAME_global_amirs_estate_power: "Poder Global dos Emires" # en:ba7cfc87
+ MODIFIER_TYPE_NAME_global_amirs_estate_power_desc: "Aumenta a influência política do estamento dos Emires." # en:484406cd
+ MODIFIER_TYPE_NAME_amirs_estate_power: "Poder dos Emires" # en:1e13d3a0
+ MODIFIER_TYPE_NAME_amirs_estate_power_desc: "Influência local dos Emires." # en:0cddf2e5
+ MODIFIER_TYPE_NAME_local_amirs_estate_power: "Poder Local dos Emires" # en:dd033dbb
+ MODIFIER_TYPE_NAME_local_amirs_estate_power_desc: "Força da presença dos Emires nesta localidade — seus séquitos, suas iqtas, seus seguidores tribais." # en:96435394
+ MODIFIER_TYPE_NAME_amirs_estate_levy_size: "Tamanho do Grupo de Conscritos dos Emires" # en:781d84d4
+ MODIFIER_TYPE_NAME_amirs_estate_levy_size_desc: "Contribuição dos Emires para os conscritos do exército." # en:88ef309e
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_leading_military: "Emires Podem Comandar Exércitos" # en:d0158af5
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_leading_military_desc: "Indica se membros do estamento dos Emires podem ser nomeados para comandar os exércitos de campanha do reino." # en:ee48a26c
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_leading_military: "Divã Pode Comandar Exércitos" # en:65ac9f09
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_leading_military_desc: "Indica se membros do estamento do Divã podem ser nomeados para comandar os exércitos de campanha do reino." # en:0849e01c
+ MODIFIER_TYPE_NAME_monthly_amirs_estate_rebel_growth: "Crescimento Mensal dos Rebeldes dos Emires" # en:488cd0ce
+ MODIFIER_TYPE_NAME_monthly_amirs_estate_rebel_growth_desc: "O ritmo com que os membros descontentes do estamento dos Emires geram rebeldes." # en:b7034db4
+ MODIFIER_TYPE_NAME_amirs_estate_max_tax: "Imposto Máximo para os Emires" # en:a96feda2
+ MODIFIER_TYPE_NAME_amirs_estate_max_tax_desc: "O teto dos impostos que podem ser cobrados do estamento dos Emires. As isenções das iqtas, as concessões de soyurghal e o velho direito costumeiro da aristocracia montada de viver da terra em vez de pagar por ela empurram esse número para baixo." # en:4f1138ac
+
+ # Modifiers (Slider)
+ MODIFIER_TYPE_NAME_monthly_towards_turk: "Deriva Mensal rumo à Tradição Turca" # en:2bdb67c8
+ MODIFIER_TYPE_NAME_monthly_towards_turk_desc: "Desloca o equilíbrio de poder em direção à aristocracia militar e tribal." # en:c8976f2a
+ MODIFIER_TYPE_NAME_monthly_towards_tazik: "Deriva Mensal rumo à Administração Tazik" # en:b900a167
+ MODIFIER_TYPE_NAME_monthly_towards_tazik_desc: "Desloca o equilíbrio de poder em direção à burocracia civil." # en:823d46b8
+
+ # Static Modifiers
+ STATIC_MODIFIER_NAME_recent_cadastre_modifier: "Cadastro Recente" # en:3bb335fb
+ STATIC_MODIFIER_NAME_expanded_secretariat_modifier: "Secretaria Ampliada" # en:a57a2660
+ STATIC_MODIFIER_NAME_amirs_loot_bonus: "Direito de Saque" # en:e641bca0
+ STATIC_MODIFIER_NAME_border_fortification_modifier: "Fronteiras Fortificadas" # en:a3a090d2
+ STATIC_MODIFIER_NAME_amir_cavalry_buff: "Corpo de Cavalaria Ampliado" # en:b4454736
+ STATIC_MODIFIER_NAME_ilkhanate_warlord: "Senhor da Guerra do Ilcanato" # en:a9e26d74
+ STATIC_MODIFIER_NAME_safavid_order_integrated: "Ordem Safávida Integrada" # en:d320c6b3
+ STATIC_MODIFIER_NAME_safaviyya_local_zeal: "Zelo Qizilbash" # en:895314ae
+ STATIC_MODIFIER_NAME_diwan_estate_tax_impact: "Impacto da Tributação do Divã" # en:ee65082a
+ STATIC_MODIFIER_NAME_amirs_estate_tax_impact: "Impacto da Tributação dos Emires" # en:77a4955f
+ STATIC_MODIFIER_NAME_amir_purge_supply_hit: "Linhas de Suprimento Interrompidas" # en:7425299c
+ STATIC_MODIFIER_NAME_amir_purge_maintenance_hit: "Custos de Compensação das Guarnições" # en:2d12dabd
+ STATIC_MODIFIER_NAME_amir_purge_trade_buff: "Caravanas Protegidas" # en:219d6702
+ STATIC_MODIFIER_NAME_amir_purge_tolerance_buff: "Justiça Imposta" # en:8be9e199
+ STATIC_MODIFIER_NAME_amir_purge_raw_output: "Terras Camponesas Restituídas" # en:30acc7b1
+ STATIC_MODIFIER_NAME_justice_capital_small: "Uma Pequena Reserva de Justiça" # en:97568fb8
+ STATIC_MODIFIER_NAME_justice_capital_moderate: "Uma Reserva Moderada de Justiça" # en:94b3a961
+ STATIC_MODIFIER_NAME_justice_capital_big: "Uma Grande Reserva de Justiça" # en:d136788b
+ STATIC_MODIFIER_NAME_diwan_purge_disruption: "Expurgo Administrativo" # en:8ae9e7db
+ STATIC_MODIFIER_NAME_diwan_reform_tax_efficiency: "Código Tributário Reformado" # en:20ac5820
+ STATIC_MODIFIER_NAME_diwan_reform_admin_efficiency: "Burocracia Expurgada" # en:e4a3e5d8
+ STATIC_MODIFIER_NAME_diwan_reform_build_cost: "Obras Auditadas" # en:4ff86bb3
+ STATIC_MODIFIER_NAME_diwan_reform_state_maintenance: "Sinecuras Abolidas" # en:59300f5d
+ STATIC_MODIFIER_NAME_diwan_purge_unrest_reduction: "Avaliação Justa" # en:842ba93d
+ STATIC_MODIFIER_NAME_diwan_local_goods_boost: "Riqueza Camponesa Reinvestida" # en:da0e9c16
+ STATIC_MODIFIER_NAME_clergy_purge_trade_eff: "Contratos Confiáveis" # en:c05e6ab8
+ STATIC_MODIFIER_NAME_burgher_purge_trade_eff_hit: "Mercado Perturbado" # en:aedcab28
+ STATIC_MODIFIER_NAME_burgher_purge_trade_eff_buff: "Confiança Restaurada no Mercado" # en:41e8ee59
+ STATIC_MODIFIER_NAME_burgher_purge_goods_buff: "Padrões de Qualidade Impostos" # en:f42882f8
+ STATIC_MODIFIER_NAME_burgher_purge_trade_power_hit: "Repressão ao Contrabando" # en:453b8b0e
+ STATIC_MODIFIER_NAME_burgher_purge_trade_power_buff: "Mercados Abertos" # en:3dbe3d3d
+ STATIC_MODIFIER_NAME_peasant_purge_goods_hit: "Aldeias Perturbadas" # en:2bbc5be4
+ STATIC_MODIFIER_NAME_peasant_purge_unrest: "Revolta Fiscal" # en:843ec8ec
+ STATIC_MODIFIER_NAME_peasant_banditry_suppressed: "Banditismo Reprimido" # en:e5c54526
+ STATIC_MODIFIER_NAME_decree_centralization_mod: "Governo Centralizado" # en:6ab68582
+ STATIC_MODIFIER_NAME_decree_army_reform_mod: "Exército Reformado" # en:a7bc79f8
+ STATIC_MODIFIER_NAME_decree_fiscal_mod: "Disciplina Fiscal" # en:093fb0cd
+ STATIC_MODIFIER_NAME_decree_infra_mod: "Obras Imperiais" # en:de29e883
+ STATIC_MODIFIER_NAME_decree_justice_mod: "A Justiça do Soberano" # en:d0b5d6e1
+ 
+ # Auto Modifiers
+ AUTO_MODIFIER_NAME_amirs_power_from_tribes: "Base de Poder Tribal" # en:7d1e9fc0
+ AUTO_MODIFIER_NAME_diwan_power_from_sedentary: "Base de Poder Sedentária" # en:f0960c32
+ AUTO_MODIFIER_NAME_amirs_base_values: "Posição de Base dos Emires" # en:d40f0499
+ AUTO_MODIFIER_NAME_diwan_persian_court_language: "O Persa, a Língua do Divã" # en:56ae667b
+ AUTO_MODIFIER_DESC_diwan_persian_court_language: "O uso do persa como língua da corte pelo Divã reforça seu prestígio cultural e sua coesão administrativa, mas pode afastar os súditos que não falam persa." # en:f0eb868d
+ AUTO_MODIFIER_NAME_amirs_war_auto_modifier: "Emires em Guerra" # en:46ef4ab3
+ AUTO_MODIFIER_DESC_amirs_war_auto_modifier: "O estamento dos Emires prospera na guerra — o saque, a glória, o prestígio tribal. Ficam mais satisfeitos quando o reino está em guerra" # en:fba3056a
+ AUTO_MODIFIER_NAME_ghazi_lord_has_yasa_law: "Um Gazi sob a Yasa" # en:cc890592
+ AUTO_MODIFIER_DESC_ghazi_lord_has_yasa_law: "Um senhor gazi que adotou o código da Yasa, uma contradição que transforma em zombaria sua pretensão de ser campeão do Islã e da justiça. A própria palavra lei se encolhe diante da associação com a Yasa, e a legitimidade do gazi sofre na mesma medida." # en:bd9be590
+ AUTO_MODIFIER_NAME_ghazi_lord_lax_hisba: "Um Gazi do Bazar Aberto" # en:4ac3c22e
+ AUTO_MODIFIER_DESC_ghazi_lord_lax_hisba: "Um senhor gazi cujos próprios inspetores de mercado fazem vista grossa. Ele chama outros homens de maus muçulmanos e lhes faz guerra por isso, enquanto em seus bazares o vinho é vendido, os pesos são falsos e o muhtasib é pago para não ver. Os homens que cavalgariam pela fé percebem, e cada vez menos deles atendem ao chamado." # en:8236766c
+ # Privileges (Diwan)
+ diwan_land_registers: "Registros de Terras" # en:96605b07
+ diwan_land_registers_desc: "Levantamentos detalhados da propriedade da terra garantem uma tributação eficiente." # en:de538b2b
+ diwan_tax_farming: "Arrendamento de Impostos" # en:7dc65c43
+ diwan_tax_farming_desc: "Leiloar o direito de cobrar impostos garante receita imediata, mas fortalece os administradores locais." # en:f5d1a180
+ diwan_merit_examinations: "Exames de Mérito" # en:4f11d3d4
+ diwan_merit_examinations_desc: "Recrutar funcionários pelo saber e não pelo nascimento melhora a competência." # en:12121ac3
+ diwan_provincial_auditors: "Auditores Provinciais" # en:089b3403
+ diwan_provincial_auditors_desc: "A fiscalização direta dos governadores de província reduz a corrupção." # en:d1710ab7
+ diwan_office_sinecures: "Sinecuras" # en:21a66399
+ diwan_office_sinecures_desc: "Conceder cargos vitalícios garante lealdade, mas dificulta a remoção dos incompetentes." # en:1cd003c2
+ diwan_state_monopolies: "Monopólios de Estado" # en:8e0ff13b
+ diwan_state_monopolies_desc: "O controle estatal sobre indústrias-chave assegura receita, mas sufoca a iniciativa privada." # en:747eb53e
+ diwan_persian_bureaucratic_tradition: "Tradição Burocrática Persa" # en:ea965985
+ diwan_persian_bureaucratic_tradition_desc: "As antigas tradições da arte de governar garantem uma administração altamente centralizada e estável." # en:24432c41
+ diwan_waqf_administration: "Administração dos Waqf" # en:da983026
+ diwan_waqf_administration_desc: "A supervisão estatal das doações pias garante que a receita não se perca na corrupção clerical." # en:080da82d
+ # diwan_ghulam_administration loc moved to eranzamin_matters_l_english.yml
+ # (privilege now lives in 08_ghulam_privileges.txt as "Dīwān al-ʿArḍ")
+ diwan_royal_workshops: "Oficinas Reais" # en:4014e031
+ diwan_royal_workshops_desc: "Manufaturas estatais produzem bens de alta qualidade para a corte e para a exportação, passando por cima das guildas." # en:c3cd502e
+ diwan_collective_responsibility: "Responsabilidade Coletiva" # en:7f1a3db1
+ diwan_collective_responsibility_desc: "O Estado responsabiliza a aldeia inteira pelas cotas de impostos, passando por cima dos intermediários locais. Aumenta a receita e a autoridade central, mas afasta o campesinato e a nobreza estabelecida." # en:c6517de4
+ boneh_system: "Sistema de Boneh" # en:3c719184
+ boneh_system_desc: "A aldeia age como unidade fiscal coletiva, repartindo internamente a terra e o peso dos impostos. Isso garante receita confiável aos detentores de iqta, mas limita o controle direto do Estado." # en:2be8d4f4
+ turk_vs_tazik: "Turco e Tazik" # en:2d69439b
+ turk_vs_tazik_desc: "A eterna luta entre os Homens da Pena (a burocracia tazik) e os Homens da Espada (a aristocracia militar turca)." # en:407e7eb0
+ turk_vs_tazik_left: "Tradição Militar Turca" # en:a04e3009
+ turk_vs_tazik_right: "Administração Tazik" # en:1259914c
+ tazik_focus: "Predomínio Tazik" # en:95f22bb1
+ turk_focus: "Predomínio Turco" # en:b02dd277
+ # Privileges (Amirs)
+ amirs_tuyul_grants: "Concessões de Tuyul" # en:8132e7a5
+ amirs_tuyul_grants_desc: "Concessões de terra que reúnem direitos fiscais e jurisdição administrativa, criando na prática um feudo militar." # en:0bda7800
+ amirs_tribal_hosts: "Hostes Tribais" # en:8e0dc2bb
+ amirs_tribal_hosts_desc: "Reconhecer os direitos de pastagem das tribos militares garante um suprimento constante de cavalaria, mas prejudica a agricultura sedentária." # en:59710064
+ amirs_hereditary_governorship: "Governo Hereditário" # en:5f0c302e
+ amirs_hereditary_governorship_desc: "Permitir que os Emires transmitam seus governos aos filhos garante lealdade, mas corrói a autoridade central." # en:276be695
+ amirs_right_of_plunder: "Direito de Saque" # en:e641bca0
+ amirs_right_of_plunder_desc: "O exército se alimenta da guerra. Formalizar a partilha do saque mantém as tribos contentes." # en:7c149765
+ amirs_fortify_borders: "Fortificar as Fronteiras" # en:3988ae61
+ amirs_fortify_borders_desc: "Os Emires exigem recursos para reforçar as fortalezas da fronteira contra as incursões nômades." # en:525b69a8
+ amirs_expand_cavalry: "Ampliar a Cavalaria" # en:74f445b2
+ amirs_expand_cavalry_desc: "Os chefes tribais pedem a ampliação do corpo de cavalaria." # en:3b4a453d
+ amirs_hereditary_tuyul: "Tuyul Hereditário" # en:a434238e
+ amirs_hereditary_tuyul_desc: "As concessões resvalam para a propriedade — o ciclo de centralização e decadência." # en:dbafc32d
+ amirs_frontier_autonomy: "Governo de Fronteira" # en:d86eeb62
+ amirs_frontier_autonomy_desc: "Administração militar autônoma nas fronteiras, como os sipahis que guardam a linha." # en:8847d3a9
+ amirs_open_muster_rolls: "As Listas de Revista Abertas" # en:45e2d039
+ amirs_open_muster_rolls_desc: "O corpo aceita qualquer credo: militares das fés protegidas entram nas listas de serviço como cavalaria do reino, com concessões revogáveis como qualquer emir — e não como senhores hereditários fora do sistema. O recrutamento se alarga muito além do que os ulemás podem aprovar.\n\n#Y Mecânica:#! enquanto este privilégio vigorar, as #Y populações nobres não muçulmanas#! se qualificam como emires e suas casas entram no estamento. Sem ele, as famílias militares não muçulmanas do reino ficam fora da classe de serviço e, de tempos em tempos, pedirão à coroa para ser admitidas." # en:e3b5aa1a
+ amirs_personal_retinues: "Direito a Séquito" # en:f8eb0088
+ amirs_personal_retinues_desc: "Casas militares pessoais leais ao emir, não ao Shah." # en:1134a0ed
+ amirs_audit_exemption: "Isenção de Auditoria" # en:8ed45187
+ amirs_audit_exemption_desc: "Resistência direta à fiscalização do Divã, ocultando receita dos cofres centrais." # en:39627ff8
+ amirs_conquest_assignments: "Receita da Conquista" # en:55ed5b8e
+ amirs_conquest_assignments_desc: "As novas conquistas são entregues diretamente aos Emires para administrar, acelerando a integração, mas perdendo receita." # en:8ec7370e
+ amirs_tribal_autonomy_rights: "Direitos de Autonomia Tribal" # en:4e06aa83
+ amirs_tribal_autonomy_rights_desc: "Proteção garantida ao modo de vida nômade, impedindo a sedentarização ou a conversão." # en:b6b2fef5
+
+ # Agendas
+ pa_diwan_grant_privilege: "Conceder Privilégio ao Divã" # en:cef77796
+ pa_diwan_grant_privilege_desc: "A burocracia exige o reconhecimento formal de seus direitos." # en:5bed5cd1
+ pa_diwan_centralize: "Centralizar a Administração" # en:353d270c
+ pa_diwan_centralize_desc: "O Divã exige que apertemos o controle sobre as províncias." # en:55607f36
+ pa_diwan_money: "Financiar a Secretaria" # en:c824aa47
+ pa_diwan_money_desc: "Os escribas estão sem pagamento e inquietos." # en:4f896c8a
+ pa_diwan_contain_banking: "Conter os Bancos" # en:ff5d0d30
+ pa_diwan_contain_banking_desc: "A ascensão das finanças privadas ameaça a soberania fiscal do Estado." # en:2f6dfa73
+ pa_diwan_free_subjects: "Exigir Súditos Livres" # en:b2a1599e
+ pa_diwan_free_subjects_desc: "A servidão prende o trabalho longe do coletor de impostos, e isso é ineficiente." # en:aae220a8
+ pa_diwan_build_counting_house: "Construir uma Casa de Contas" # en:66a94cda
+ pa_diwan_build_counting_house_desc: "Precisamos de instalações melhores para acompanhar a receita local." # en:f3e936c1
+ pa_diwan_build_chancery: "Construir a Chancelaria" # en:d5d96928
+ pa_diwan_build_chancery_desc: "A administração central precisa de uma sede própria." # en:126b714d
+ pa_diwan_build_customs_house: "Construir uma Alfândega" # en:70db1fc1
+ pa_diwan_build_customs_house_desc: "Os fluxos de comércio devem ser vigiados e tributados." # en:4f27b784
+ pa_amirs_grant_privilege: "Conceder Privilégio aos Emires" # en:1b1cc316
+ pa_amirs_grant_privilege_desc: "Os Emires exigem o reconhecimento formal de seus direitos." # en:f1684894
+ pa_amirs_decentralize: "Descentralizar a Autoridade" # en:f16d0474
+ pa_amirs_decentralize_desc: "Os Emires resistem às investidas do Divã central." # en:995d2a65
+ pa_amirs_loot: "Direito de Saque" # en:e641bca0
+ pa_amirs_loot_desc: "As tribos exigem o direito de ficar com os despojos de guerra." # en:c45a6806
+ 
+ # Mazalim Agendas (Amirs Cases)
+ pa_amirs_case_land_seizure: "Caso: Tomada de Terras Camponesas" # en:3a712397
+ pa_amirs_case_land_seizure_desc: "Emires estão convertendo lavouras que pagam impostos em iqtas pessoais." # en:363ff18f
+ pa_amirs_case_caravan_theft: "Caso: Extorsões Ilegais sobre Caravanas" # en:d9d4de2e
+ pa_amirs_case_caravan_theft_desc: "Governadores militares exigindo taxas de proteção além das tarifas." # en:079220ac
+ pa_amirs_case_enslavement: "Caso: Escravização de Súditos Livres" # en:d9405938
+ pa_amirs_case_enslavement_desc: "Comandantes vendendo muçulmanos livres como escravos." # en:6e0b776e
+ pa_amirs_case_price_fixing: "Caso: Recusa de Pagar o Preço de Mercado" # en:3046f833
+ pa_amirs_case_price_fixing_desc: "Requisição de mercadorias abaixo do preço de mercado." # en:e6beefe1
+ pa_amirs_case_urban_garrison: "Caso: Cavaleiros Tribais nas Cidades" # en:2750f8e1
+ pa_amirs_case_urban_garrison_desc: "Guarnições tribais assediando os mercadores urbanos." # en:42d1d6de
+ 
+ # Mazalim Agendas (Diwan Cases)
+ pa_diwan_case_embezzlement: "Caso: Desvio de Receitas Provinciais" # en:a43c5041
+ pa_diwan_case_embezzlement_desc: "Coletores de impostos retendo parte das receitas lançadas." # en:d3b31166
+ pa_diwan_case_sale_of_offices: "Caso: Venda de Cargos" # en:a7707f37
+ pa_diwan_case_sale_of_offices_desc: "Altos funcionários vendendo nomeações a pretendentes incompetentes." # en:906bcf6e
+ pa_diwan_case_falsified_surveys: "Caso: Levantamentos Cadastrais Falsificados" # en:35f8f79d
+ pa_diwan_case_falsified_surveys_desc: "Avaliadores inflando a capacidade produtiva para sobretaxar as aldeias." # en:3cc0367f
+ pa_diwan_case_inflated_costs: "Caso: Custos Inflados de Obras Públicas" # en:284fbc9b
+ pa_diwan_case_inflated_costs_desc: "Funcionários desviando dos orçamentos de infraestrutura." # en:8107abbe
+ pa_diwan_case_assessment_bribes: "Caso: Propinas na Avaliação" # en:d7f8b483
+ pa_diwan_case_assessment_bribes_desc: "Funcionários reduzindo as avaliações em troca de propina." # en:9e8406e8
+ pa_diwan_case_fictional_positions: "Caso: Criação de Cargos Fictícios" # en:d5a5b70c
+ pa_diwan_case_fictional_positions_desc: "Inventando sinecuras para parentes." # en:d05f60a0
+
+ # Mazalim Agendas (Clergy Cases)
+ pa_clergy_case_illegal_waqf: "Caso: Expansão Ilegal de Waqf" # en:af19124e
+ pa_clergy_case_illegal_waqf_desc: "Fundações religiosas reivindicando terras produtivas como isentas de impostos." # en:9bd93808
+ pa_clergy_case_judicial_bribery: "Caso: Suborno Judicial" # en:88531cc1
+ pa_clergy_case_judicial_bribery_desc: "Cádis aceitando pagamento para julgar a favor dos ricos." # en:2f175a34
+ pa_clergy_case_grain_hoarding: "Caso: Grãos Retidos nas Fundações" # en:bc922d00
+ pa_clergy_case_grain_hoarding_desc: "Administradores de waqf estocando grãos de “caridade” para inflar os preços." # en:45759225
+ pa_clergy_case_false_heresy: "Caso: Falsas Acusações de Heresia" # en:c24d2619
+ pa_clergy_case_false_heresy_desc: "Declarando rivais hereges para confiscar seus bens." # en:538c4394
+ pa_clergy_case_excessive_fees: "Caso: Custas Judiciais Abusivas" # en:ddf66de8
+ pa_clergy_case_excessive_fees_desc: "Cobrando valores exorbitantes por casamentos e contratos." # en:42e2e6b6
+ pa_clergy_case_criminal_sanctuary: "Caso: Asilo para Criminosos" # en:11025aaa
+ pa_clergy_case_criminal_sanctuary_desc: "Abrigando sonegadores e fugitivos." # en:d25a6be1
+
+ # Mazalim Agendas (Burgher Cases)
+ pa_burghers_case_price_gouging: "Caso: Preços Abusivos" # en:f7557230
+ pa_burghers_case_price_gouging_desc: "Açambarcando grãos em tempos de escassez." # en:b869d1cb
+ pa_burghers_case_adulteration: "Caso: Adulteração de Mercadorias" # en:a3976496
+ pa_burghers_case_adulteration_desc: "Misturando areia aos grãos e metais vis às moedas." # en:0d5451ea
+ pa_burghers_case_usury: "Caso: Empréstimos Usurários" # en:b61e1989
+ pa_burghers_case_usury_desc: "Cobrando juros excessivos e tomando crianças como penhora." # en:2b7d4e72
+ pa_burghers_case_customs: "Caso: Evasão Alfandegária" # en:21f0a30e
+ pa_burghers_case_customs_desc: "Contrabando e suborno de funcionários para escapar das tarifas." # en:39f8a7a6
+ pa_burghers_case_monopoly: "Caso: Práticas Monopolistas" # en:36073e72
+ pa_burghers_case_monopoly_desc: "Impedindo concorrentes de comerciar." # en:a13e8452
+ pa_burghers_case_counterfeiting: "Caso: Falsificação de Selos Reais" # en:86bd575e
+ pa_burghers_case_counterfeiting_desc: "Forjando documentos para escapar dos impostos." # en:82907882
+
+ # Mazalim Agendas (Peasant Cases)
+ pa_peasants_case_tax_evasion: "Caso: Sonegação nas Aldeias" # en:e6f9a3f5
+ pa_peasants_case_tax_evasion_desc: "Aldeias escondendo as colheitas." # en:39dbd798
+ pa_peasants_case_irrigation_damage: "Caso: Danos à Irrigação" # en:418011d1
+ pa_peasants_case_irrigation_damage_desc: "Aldeias a montante danificando os qanats." # en:4fdceaba
+ pa_peasants_case_squatting: "Caso: Ocupação de Terras do Estado" # en:11a71021
+ pa_peasants_case_squatting_desc: "Cultivando terras sem autorização." # en:44e22cd8
+ pa_peasants_case_banditry: "Caso: Banditismo" # en:6623250f
+ pa_peasants_case_banditry_desc: "Camponeses que se voltam para o banditismo." # en:d3ebee98
+ 
+ # Mazalim Decrees (Issues)
+ decree_centralize_administration: "Decreto: Centralização da Administração" # en:2b28f356
+ decree_centralize_administration_desc: "O Shah ordena que se aperte o controle sobre todas as províncias." # en:548c8609
+ decree_reform_army: "Decreto: Reforma do Exército" # en:491ed936
+ decree_reform_army_desc: "O Shah ordena a modernização das forças armadas." # en:c0659c09
+ decree_fiscal_overhaul: "Decreto: Reforma Fiscal" # en:bd862d15
+ decree_fiscal_overhaul_desc: "O Shah ordena uma auditoria rigorosa do tesouro." # en:4944f919
+ decree_infrastructure_expansion: "Decreto: Expansão da Infraestrutura" # en:a41a0c36
+ decree_infrastructure_expansion_desc: "O Shah ordena a construção de estradas e caravançarás." # en:9cfc7141
+ decree_royal_justice: "Decreto: Justiça Real" # en:86cd1ba3
+ decree_royal_justice_desc: "O Shah ordena a reparação de todas as queixas." # en:468a7c22
+ decree_royal_progress: "Decreto: Itinerância Real" # en:4f48df84
+ decree_royal_progress_desc: "A Sombra de Deus se desloca entre suas capitais com o ordu — o eshteghāl sassânida, a corte móvel mongol, o itinerário timúrida. Os súditos o veem; as petições são ouvidas na estrada; a presença do trono se faz sentir nas províncias." # en:4b21471c
+ decree_renew_the_khutba: "Decreto: Renovar a Khutba" # en:e984d61a
+ decree_renew_the_khutba_desc: "O sermão de sexta-feira é renovado em nome do Shah em cada mimbar do reino. É o ato islâmico de legitimação por excelência — os ulemás são confirmados em seu lugar, e o trono em cujo nome pregam também." # en:b6086921
+ decree_caravanserai_network: "Decreto: Rede de Caravançarás" # en:581b062d
+ decree_caravanserai_network_desc: "Caravançarás reais são encomendados ao longo das grandes estradas — de Khorasan a Fars, de Tabriz a Herate, de Isfahan a Ormuz. O yam ilcânida e o chāpārkhāna safávida em sua forma estatal: infraestrutura do comércio, da peregrinação e da vigilância." # en:d008c53c
+ decree_sponsor_shahnameh: "Decreto: Patrocínio do Shahnameh" # en:87dbfe30
+ decree_sponsor_shahnameh_desc: "Poetas recebem estipêndios, iluminadores são contratados, cronistas da corte são dotados. Um grande Shahnameh é copiado, pintado e apresentado; reúnem-se as coletâneas dos poetas da corte. O Shah se torna patrono da alta tradição persianizada, e o idioma da chancelaria é elevado a política de Estado." # en:953d0a98
+ decree_yarligh_of_pardon: "Decreto: O Yarligh do Perdão" # en:66e9a91a
+ decree_yarligh_of_pardon_desc: "O trono concede o perdão ritual — prisioneiros libertados, multas remitidas, penas comutadas. Uma fórmula da chancelaria mongol posta a serviço da clemência soberana persianizada: a Sombra de Deus distribuindo clemência à maneira do rei justo." # en:378ad27c
+ decree_imperial_audit: "Decreto: Auditoria Imperial" # en:ccf91f5d
+ decree_imperial_audit_desc: "O mustawfī ul-Mamālik é enviado às províncias para auditar os livros dos governadores. É o instrumento característico do Divã: a receita é recuperada, os registros são corrigidos e os emires são lembrados de quem guarda os registros do reino." # en:9b42d563
+ purge_illegal_waqf: "Decreto: Recuperar os Waqf Ilegais" # en:a193b08a
+ purge_illegal_waqf_desc: "Os cádis são postos a vasculhar as escrituras, e as doações pias que abrigam a riqueza dos vivos sob o nome dos mortos são dissolvidas — um quinto dos waqf do reino volta para mãos tributáveis. A mão morta afrouxa. Só é possível enquanto a coroa conservar o direito de musādara e nenhuma carta tiver tornado as doações invioláveis: uma vez concedida a inviolabilidade, até isso fica vedado." # en:42fa8388
+ audit_unaudited_iqta: "Decreto: Reabrir a Auditoria" # en:247977d5
+ audit_unaudited_iqta_desc: "O istīfā cavalga até as parcelas que lhe escaparam. Nenhuma lei criou a iqta sem auditoria — o emir simplesmente parou de apresentar seus livros, e a avaliação nunca mais voltou. Agora ela volta: parte das concessões caducadas é forçada de volta ao registro, revogável e tributada como a chancelaria a escreveu de início. O tuyul está fora do alcance disto — o que se cristalizou numa linhagem não responde a decreto algum, só à ordem direta." # en:b69bbba6
+ STATIC_MODIFIER_NAME_decree_royal_progress_mod: "Itinerância Real" # en:465ba5f0
+ STATIC_MODIFIER_NAME_decree_renew_khutba_mod: "Khutba Renovada" # en:270342a2
+ STATIC_MODIFIER_NAME_decree_caravanserai_mod: "Rede de Caravançarás" # en:f0a1209f
+ STATIC_MODIFIER_NAME_decree_shahnameh_mod: "Patrocínio do Shahnameh" # en:4f622f67
+ STATIC_MODIFIER_NAME_decree_pardon_mod: "O Yarligh do Perdão" # en:ae505d0a
+ STATIC_MODIFIER_NAME_decree_audit_mod: "Auditoria Imperial" # en:83b07630
+
+ # --- Crown decrees, batch 2 ---
+ decree_qanat_restoration: "Decreto: Restaurar os Kārēz" # en:2ead0367
+ decree_qanat_restoration_desc: "O corpo de muqannīs é enviado às galerias desmoronadas. Reabrir um qanat está além dos meios de qualquer aldeia isolada e sempre foi obra do soberano — a água que retorna é legitimidade em estado líquido, e em uma estação os avaliadores encontrarão de volta nos registros as aldeias que ela alimenta." # en:4e8c0806
+ decree_royal_bimaristan: "Decreto: O Bīmāristān Real" # en:aa31bbb5
+ decree_royal_bimaristan_desc: "Um hospital, uma farmácia e uma fundação de ensino dotados em nome do próprio soberano — o Rabʿ-i Rashīdī em versão real. Caridade que os ulemás têm de abençoar, saber que os médicos têm de servir e um nome que os cronistas têm de registrar." # en:1492f1eb
+ decree_rahdari_patrols: "Decreto: Patrulhas de Rāhdārī" # en:b2473469
+ decree_rahdari_patrols_desc: "Guardas de estrada postados nos desfiladeiros e nas paradas das caravanas, pagos pelo tesouro e subordinados à coroa. A paz do rei tornada visível em cada marco — e cada marco prestando contas." # en:98bf8d65
+ decree_grand_kitabkhana: "Decreto: O Grande Kitābkhāna" # en:c45dade9
+ decree_grand_kitabkhana_desc: "Uma biblioteca real e um ateliê de escribas: copistas, iluminadores, astrônomos e a compra de tudo o que os eruditos do reino julgarem digno de possuir. Os sábios de três línguas acabam atraídos pela corte que paga a tinta." # en:66260b22
+ decree_nowruz_of_the_realm: "Decreto: O Nowruz do Reino" # en:0a9f1a8c
+ decree_nowruz_of_the_realm_desc: "O ano-novo celebrado em escala real — o manto de honra distribuído a mancheias, multas remitidas, a sofre estendida para grandes e pequenos. A mais antiga técnica de legitimidade de Ērān, mais velha que a própria fé, e nenhum jurista jamais conseguiu aboli-la." # en:51275b5e
+
+ # --- Chancery memoranda (diwan-sponsored issues) ---
+ diwan_qanun_schedules: "O Qānūn das Avaliações Fixas" # en:8d3b1f46
+ diwan_qanun_schedules_desc: "A chancelaria apresenta um memorando ao trono: que as tabelas de impostos sejam fixadas e afixadas em cada aldeia, para que o coletor não possa tomar mais do que diz a tábua. Legibilidade para o Estado, proteção para o contribuinte e nada deixado à discrição." # en:80767308
+ diwan_mint_reform: "Um Só Dirham para o Reino" # en:5d38b2b7
+ diwan_mint_reform_desc: "A chancelaria pede a unificação da moeda: peso padrão, título padrão, cunhada em nome do Shah em todas as casas da moeda. É a condição de qualquer outra reforma fiscal, e os mercadores sabem disso melhor que ninguém." # en:ed46b1c2
+ diwan_yam_reform: "Pondo o Yam em Ordem" # en:224aa96a
+ diwan_yam_reform_desc: "As estações de posta abastecidas segundo uma tabela, e não tomadas de quem mora mais perto; cavaleiros licenciados por paiza, e não qualquer um com uma tabuleta e apetite. As artérias do reino limpas de parasitas." # en:029d37a0
+ diwan_ban_qonalgha: "Proibição da Qonalgha" # en:910f3181
+ diwan_ban_qonalgha_desc: "A chancelaria pede ao trono que proíba o que Ghazan proibiu: nenhum emir, enviado ou cavaleiro poderá se aboletar, nem a seus homens ou animais, à custa dos súditos. As aldeias ao longo das grandes estradas voltarão a se encher; os emires alimentarão os próprios séquitos, e se ressentirão disso." # en:0285544f
+ diwan_salaried_offices: "Cargos Assalariados" # en:4da1b574
+ diwan_salaried_offices_desc: "Que os kuttāb sejam pagos pelo tesouro, em dia, para que não precisem se pagar com o dinheiro do caixa. Caro — e é o fechamento da porta por onde entra a maior parte da corrupção." # en:e7d826a8
+
+ # --- Estate petitions (amirs / commons issues) ---
+ amirs_yaylaq_rights: "Reconhecimento do Yaylaq" # en:8907af3c
+ amirs_yaylaq_rights_desc: "Os emires pedem que as pastagens de verão e os corredores de migração entre elas sejam inscritos no daftar como seus por direito, e não por invasão. Os rebanhos engordam e os conscritos cavalgam — e as aldeias ao longo dos corredores sabem exatamente quanto isso custou." # en:22d47d88
+ clergy_hisba_campaign: "Fortalecer o Muhtasib" # en:7124c963
+ clergy_hisba_campaign_desc: "Os ulemás pedem uma estação de zelo dentro da lei: as rondas do muhtasib dobradas, as multas cobradas, a ordem pública da fé tornada visível no bazar. Os devotos se mobilizam; os vendedores de vinho se mudam." # en:5f170ef5
+ clergy_endow_madrasas: "Dotar Novas Madraças" # en:99b313a7
+ clergy_endow_madrasas_desc: "Cátedras para os juristas, estipêndios para os estudantes e o nome do soberano sobre o portão. O tesouro paga; os sábios lembram quem pagou." # en:061cac0a
+ burghers_build_wakalas: "Erguer as Wakālas" # en:c226472b
+ burghers_build_wakalas_desc: "As casas mercantis pedem wakālas e funduqs nos grandes términos — hospedagem, armazenagem e corretagem sob um só teto lacrado, onde as mercadorias podem ser tributadas porque podem ser contadas." # en:e37642b3
+ burghers_remit_tamgha: "Remitir a Tamgha" # en:9d443bd7
+ burghers_remit_tamgha_desc: "O bazar pede o fim do imposto comercial mongol de que os juristas nunca gostaram e contra o qual os mercadores nunca deixaram de protestar. A remissão compra devoção e freguesia; o tesouro sente cada dirham." # en:23a8cc05
+ peasants_taqavi_loans: "Adiantamentos de Taqāwī" # en:e197ed7c
+ peasants_taqavi_loans_desc: "Sementes e bois de arado adiantados dos celeiros do Estado contra a colheita — o próprio instrumento de Ghazan para repovoar aldeias esvaziadas. A aldeia que planta este ano paga impostos no ano que vem." # en:8490f365
+ peasants_remit_arrears: "Perdoar os Atrasados" # en:9dce6691
+ peasants_remit_arrears_desc: "O que a seca e a soldadesca tornaram incobrável é perdoado em vez de perseguido — o mais antigo gesto do rei justo para com a raʿiyyat, e mais barato que caçar fantasmas por aldeias esvaziadas." # en:ebd7bfc0
+
+ # --- Mazalim cases, batch 2 (Diwan) ---
+ pa_diwan_case_double_registers: "Caso: Os Registros Duplos" # en:6a7f3f09
+ pa_diwan_case_double_registers_desc: "Funcionários mantendo um daftar para a coroa e outro para si mesmos." # en:a4487bf2
+ pa_diwan_case_extortionate_collection: "Caso: Cobrança Acima da Avaliação" # en:c3223a29
+ pa_diwan_case_extortionate_collection_desc: "Coletores cobrando acima da taxa registrada e embolsando a diferença." # en:d3925903
+ pa_diwan_case_army_pay_skimmed: "Caso: O Soldo Desviado" # en:47bac59a
+ pa_diwan_case_army_pay_skimmed_desc: "A folha de pagamento do ʿarz raspada antes de chegar aos cavaleiros." # en:9d84c054
+ pa_diwan_case_forged_yarlighs: "Caso: Yarlighs Forjados" # en:8cca900c
+ pa_diwan_case_forged_yarlighs_desc: "Decretos e selos falsificados circulando debaixo do nariz da chancelaria." # en:ac23ae28
+ pa_diwan_case_waqf_collusion: "Caso: Registro de Waqf Mediante Pagamento" # en:c534dd07
+ pa_diwan_case_waqf_collusion_desc: "Escribas registrando riqueza privada como doação pia para protegê-la do fisco." # en:d385180b
+ pa_diwan_case_mirab_collusion: "Caso: O Conluio do Mīrāb" # en:109db698
+ pa_diwan_case_mirab_collusion_desc: "A aldeia faz uma petição: o mestre das águas vende o rodízio do qanat aos grandes proprietários, e os turnos dos pequenos lavradores secam." # en:dd1ae67e
+
+ # --- Mazalim cases, batch 2 (Amirs) ---
+ pa_amirs_case_illegal_tolls: "Caso: Pedágios Ilegais" # en:4e66014b
+ pa_amirs_case_illegal_tolls_desc: "Correntes atravessadas nas estradas das caravanas e um preço de lança para passar." # en:74f69e15
+ pa_amirs_case_qonalgha: "Caso: Aboletamento Forçado" # en:133c2e82
+ pa_amirs_case_qonalgha_desc: "Séquitos aboletados nas aldeias, comendo-as até o osso." # en:f1b1ba99
+ pa_amirs_case_phantom_muster: "Caso: Cavaleiros Fantasmas" # en:ad4e5fe7
+ pa_amirs_case_phantom_muster_desc: "Homens mortos e inventados nas listas de revista, recebendo soldo de verdade." # en:72f0b678
+ pa_amirs_case_pasture_encroachment: "Caso: Rebanhos sobre a Colheita" # en:4955f2b4
+ pa_amirs_case_pasture_encroachment_desc: "Rebanhos tocados por cima das plantações a caminho do yaylaq." # en:f08f3298
+ pa_amirs_case_private_justice: "Caso: Justiça Privada" # en:9ffc5562
+ pa_amirs_case_private_justice_desc: "Emires prendendo, julgando e encarcerando sem mandado de cádi." # en:a4a83fc9
+
+ # --- Mazalim cases, batch 2 (Clergy) ---
+ pa_clergy_case_orphan_inheritance: "Caso: O Quinhão dos Órfãos" # en:c9dc2de6
+ pa_clergy_case_orphan_inheritance_desc: "Cádis reescrevendo espólios e consumindo a herança dos órfãos." # en:67797961
+ pa_clergy_case_false_sayyids: "Caso: Genealogias Forjadas" # en:c305a53f
+ pa_clergy_case_false_sayyids_desc: "Falsas genealogias de sayyid reivindicando as isenções da casa do Profeta." # en:62372f96
+ pa_clergy_case_sold_chairs: "Caso: As Cátedras Vendidas" # en:d7c5bd3c
+ pa_clergy_case_sold_chairs_desc: "Cátedras de madraça vendidas ou legadas a quem não tem qualificação." # en:e3e64521
+ pa_clergy_case_false_witness: "Caso: Testemunho à Venda" # en:3ae81492
+ pa_clergy_case_false_witness_desc: "Notários vendendo o testemunho sobre o qual repousa todo contrato." # en:a1a69e16
+ pa_clergy_case_eaten_waqf: "Caso: As Doações Devoradas" # en:d4b5847e
+ pa_clergy_case_eaten_waqf_desc: "Administradores consumindo a renda dos waqf destinada aos pobres e às lâmpadas dos santuários." # en:63bca9bf
+
+ # --- Mazalim cases, batch 2 (Burghers) ---
+ pa_burghers_case_false_weights: "Caso: Pesos e Medidas Falsos" # en:e3b6f7b2
+ pa_burghers_case_false_weights_desc: "O dedo na balança — a presa mais antiga do muhtasib." # en:1229e4a8
+ pa_burghers_case_coin_culling: "Caso: A Escolha das Moedas" # en:b6b36540
+ pa_burghers_case_coin_culling_desc: "Tirando de circulação a prata de peso cheio e repassando o resto cerceado." # en:c87e9ac1
+ pa_burghers_case_wage_theft: "Caso: Os Oficiais Lesados" # en:d36f86dd
+ pa_burghers_case_wage_theft_desc: "Mestres de guilda retendo o salário de seus oficiais." # en:1d38d7c9
+ pa_burghers_case_war_profiteering: "Caso: Comércio com o Inimigo" # en:2375fcd3
+ pa_burghers_case_war_profiteering_desc: "Grãos e ferro vendidos para o outro lado das linhas enquanto o reino sangra." # en:07db81fc
+ pa_burghers_case_illegal_taverns: "Caso: As Tavernas Ilegais" # en:68718195
+ pa_burghers_case_illegal_taverns_desc: "Casas de vinho funcionando contra a ordem vigente do muhtasib." # en:6f22a9a9
+
+ # --- Mazalim cases, batch 2 (Peasants) ---
+ pa_peasants_case_land_flight: "Caso: Fuga da Terra" # en:44f62f1b
+ pa_peasants_case_land_flight_desc: "Aldeias registradas abandonadas durante a noite para escapar dos registros." # en:41ae5b7e
+ pa_peasants_case_harboring_deserters: "Caso: Acobertamento de Desertores" # en:bfc89768
+ pa_peasants_case_harboring_deserters_desc: "Aldeias escondendo entre seus filhos os fugitivos dos conscritos." # en:5edfee30
+ pa_peasants_case_kadkhuda_levy: "Caso: A Cobrança do Kadkhudā" # en:59e10892
+ pa_peasants_case_kadkhuda_levy_desc: "Chefes de aldeia cobrando acima do registro e embolsando a diferença." # en:fddff394
+ pa_peasants_case_false_petitions: "Caso: Petições Falsas" # en:25677692
+ pa_peasants_case_false_petitions_desc: "Queixas fabricadas inundando o próprio mazālim." # en:0db37f02
+
+ # --- Static modifier names, parliament batch 2 ---
+ STATIC_MODIFIER_NAME_decree_qanat_mod: "Kārēz Restaurados" # en:85d35fc9
+ STATIC_MODIFIER_NAME_decree_bimaristan_mod: "Bīmāristān Real" # en:b39023d2
+ STATIC_MODIFIER_NAME_decree_rahdari_mod: "Patrulhas de Rāhdārī" # en:61cf32cd
+ STATIC_MODIFIER_NAME_decree_kitabkhana_mod: "Grande Kitābkhāna" # en:bd7723e3
+ STATIC_MODIFIER_NAME_decree_nowruz_mod: "Nowruz do Reino" # en:b6d239ea
+ STATIC_MODIFIER_NAME_diwan_mint_reform_mod: "Moeda Unificada" # en:14af8b2b
+ STATIC_MODIFIER_NAME_diwan_yam_reform_mod: "Yam em Ordem" # en:d01200f8
+ STATIC_MODIFIER_NAME_diwan_qonalgha_ban_mod: "Qonalgha Proibida" # en:de506490
+ STATIC_MODIFIER_NAME_diwan_salaried_offices_mod: "Cargos Assalariados" # en:4da1b574
+ STATIC_MODIFIER_NAME_amirs_yaylaq_mod: "Yaylaq Reconhecido" # en:134c8b3c
+ STATIC_MODIFIER_NAME_clergy_hisba_campaign_mod: "Estação de Zelo" # en:b36bf2de
+ STATIC_MODIFIER_NAME_clergy_madrasa_endowment_mod: "Madraças Dotadas" # en:6297e5fb
+ STATIC_MODIFIER_NAME_burghers_wakala_mod: "Wakālas dos Términos" # en:aec33e1e
+ STATIC_MODIFIER_NAME_burghers_tamgha_remission_mod: "Tamgha Remitida" # en:321ed75f
+ STATIC_MODIFIER_NAME_peasants_taqavi_mod: "Adiantamentos de Taqāwī" # en:e197ed7c
+ STATIC_MODIFIER_NAME_peasants_arrears_remission_mod: "Atrasados Perdoados" # en:59299e4d
+
+
+ # Units
+ a_nomadic_skirmisher_cavalry: "Escaramuçadores Nômades" # en:a94d20c5
+ a_nomadic_skirmisher_cavalry_desc: "Arqueiros montados das estepes, que contam com a velocidade e o alcance para fustigar o inimigo." # en:b4180310
+ a_turkoman_light_cavalry: "Cavalaria Ligeira Turcomana" # en:9690a50e
+ a_turkoman_light_cavalry_desc: "A espinha dorsal das confederações turcomanas, equilibrando o tiro com arco com uma capacidade leve de combate corpo a corpo." # en:a7704837
+ a_qizilbash_cavalry: "Cavalaria Qizilbash" # en:51bd5155
+ a_qizilbash_cavalry_desc: "Guerreiros fervorosos da ordem safávida, conhecidos por seus característicos gorros vermelhos e por suas cargas agressivas." # en:05b9baa3
+ a_amir_cavalry: "Cavalaria dos Emires" # en:c8c15602
+ a_amir_cavalry_desc: "Os séquitos dos emires, que privilegiam a mobilidade e o choque em vez da armadura pesada." # en:df9cbe00
+ a_reformed_amir_cavalry: "Cavalaria Reformada dos Emires" # en:01d9f732
+ a_reformed_amir_cavalry_desc: "Cavalaria tribal modernizada, com equipamento melhor, mas mantendo as táticas tradicionais." # en:341ff3f2
+
+ # Map
+ qanat_farmland: "Lavouras de Qanat" # en:8843198c
+ qanat_farmland_desc: "Estas terras são irrigadas por antigos sistemas subterrâneos de qanat, o que permite uma agricultura estável em regiões áridas." # en:c71c6571
+ seasonal_irrigated: "Irrigação Sazonal" # en:7d918f0f
+ seasonal_irrigated_desc: "Sistemas de irrigação que dependem do fluxo sazonal da água e sustentam uma produção agrícola moderada." # en:ebd350df
+ crumbling_qanat: "Qanats em Ruínas" # en:3b242176
+ crumbling_qanat_desc: "Terras outrora férteis, irrigadas por qanats, que caíram em abandono e hoje mal sustentam uma agricultura de subsistência." # en:3df45a83
+ 
+ # Cultures
+ persianized_mongol_culture: "Mongol Persianizado" # en:af387ee5
+
+ # Council
+ diwan_council: "Majlis-i Mazālim" # en:55110f3b
+ diwan_council_desc: "O Majlis-i Mazālim não é um parlamento de pares, mas um tribunal de justiça real. Aqui, a Sombra de Deus se senta para julgar seus servidores, ouvindo as queixas dos oprimidos e refreando a tirania dos poderosos. É pelo exercício da Justiça Absoluta (ʿAdl) — e não pelo consenso — que o Shah afirma sua autoridade sobre os Homens da Espada e os Homens da Pena." # en:b6c46879
+ 
+ sarbadar_council: "Conselho Sarbadar" # en:4843c48c
+ sarbadar_council_desc: "Os sarbadares se reúnem para decidir o rumo da Revolução. São um conselho do povo, que representa os interesses da gente comum contra a tirania dos poderosos. Suas decisões se guiam por princípios de justiça e equidade, buscando equilibrar as necessidades de muitos e as ambições de poucos." # en:42d54960
+ # Issues
+ commission_cadastre: "Encomendar um Cadastro" # en:9a430036
+ commission_cadastre_desc: "O Divã exige um novo levantamento das terras tributáveis para atualizar o daftar e reduzir a corrupção local." # en:98eed4c1
+ expand_the_secretariat: "Ampliar a Secretaria" # en:66314cc8
+ expand_the_secretariat_desc: "Contratar mais escribas aumentará nossa capacidade administrativa, embora os nobres temam o alcance crescente da pena." # en:0cb29604
+ audit_iqta_holders: "Auditar os Detentores de Iqta" # en:2abf0a83
+ audit_iqta_holders_desc: "Muitos emires estão retendo receita. Uma auditoria enérgica recuperará fundos, mas enfurecerá a aristocracia militar." # en:2d3dfa73
+ a_frontier_amir_cavalry: "Cavalaria dos Emires da Fronteira" # en:de818e98
+ a_frontier_amir_cavalry_desc: "Unidades de cavalaria recrutadas nas regiões de fronteira, hábeis em escaramuças e em respostas rápidas." # en:1c735695
+
+ # Amirs Events
+ amirs_estate_events.1.title: "As Exigências da Espada" # en:b87fa81c
+ amirs_estate_events.1.desc: "Os emires se fazem ouvir cada vez mais sobre seu papel no Estado. Argumentam que, como defensores do reino, só a eles se deveria confiar o comando de nossos exércitos em batalha." # en:82a49d0a
+ amirs_estate_events.1.a: "Confiem-lhes o comando." # en:3520e7c3
+ amirs_estate_events.1.b: "O trono escolhe os próprios generais." # en:5125ae57
+ amirs_estate_events.2.title: "Emires Satisfeitos" # en:1635aa41
+ amirs_estate_events.2.desc: "Os líderes tribais estão contentes com o estado das coisas. Nossas tradições militares são respeitadas, e os emires sentem que seu lugar ao sol está garantido." # en:15a7bdb4
+ amirs_estate_events.2.a: "Um exército forte é o alicerce do Estado." # en:c5bb1f9a
+ amirs_estate_events.3.title: "Usurpação de um Emir" # en:ed4fb5d0
+ amirs_estate_events.3.desc: "Um de nossos emires de fronteira começou a exercer, numa província local, uma autoridade que vai além de seu mandato, afirmando o direito de cobrar tributos e administrar a justiça diretamente." # en:2cdaea89
+ amirs_estate_events.3.a: "Que o guerreiro local receba o que lhe é devido." # en:5c21f4e8
+ amirs_estate_events.3.b: "A autoridade central deve ser mantida." # en:30157173
+
+ # Diwan Events
+ diwan_estate_events.1.title: "A Supremacia da Pena" # en:59f0b2a8
+ diwan_estate_events.1.desc: "Os escribas do Divã exigem mais influência sobre as nomeações do Estado. Argumentam que o mérito e o domínio dos registros deveriam ser os únicos critérios para os altos cargos." # en:34f1cdc3
+ diwan_estate_events.1.a: "A eficiência é o sangue do Estado." # en:2c8c6fb2
+ diwan_estate_events.1.c: "Mérito, eles chamam. Os filhos deles têm, os primos deles têm. Arranjem cargos para todos." # en:a9ded476
+ diwan_estate_events.1.b: "Não seremos governados por escrivães." # en:ad95da49
+ diwan_estate_events.2.title: "Uma Burocracia Harmoniosa" # en:707f66fd
+ diwan_estate_events.2.desc: "O Divã funciona com notável eficiência. Nossos registros estão em ordem, nossos escribas são leais e a máquina do Estado zumbe com precisão." # en:85cc3b48
+ diwan_estate_events.2.a: "Vida longa aos mestres do daftar." # en:35d80ad0
+ diwan_estate_events.3.title: "Auditoria Local" # en:f1f5170f
+ diwan_estate_events.3.desc: "Nossos auditores provinciais identificaram discrepâncias significativas numa jurisdição local. Propõem uma reavaliação rigorosa da terra e de seus rendimentos, para que o Shah receba tudo o que lhe é devido." # en:e12de7b3
+ diwan_estate_events.3.a: "Que a auditoria prossiga." # en:3c112dbc
+ diwan_estate_events.3.b: "Evitem atritos desnecessários." # en:6c69f92a
+ 
+ # Buildings
+ adobe_maker: "Olarias de Adobe" # en:21d097dd
+ adobe_maker_desc: "Instalações tradicionais de fabrico de tijolos que fornecem material de construção essencial em regiões onde a madeira é escassa." # en:250a4859
+ desert_clay_pit: "Barreiro do Deserto" # en:d8a3a195
+ desert_clay_pit_desc: "Extração de argila dos uádis secos e das planícies salgadas, dispensando escoramentos profundos de madeira." # en:3a1dace6
+ 
+ # Laws
+ amirs_recruitment: "Recrutamento dos Emires" # en:3560d4ff
+ amirs_recruitment_desc: "Contando com os séquitos profissionais dos emires." # en:41c40c08
+ tribal_host_recruitment: "Hoste Tribal" # en:f539db14
+ tribal_host_recruitment_desc: "Convocando os estandartes das grandes confederações tribais." # en:3e14f6e5
+ rights_of_umara: "Direitos dos Umarā" # en:a812c10b
+ rights_of_umara_desc: "Codificando os privilégios da aristocracia militar." # en:926c74f9
+ curtail_umara_rights: "Cercear os Umarā" # en:4c11bdee
+ curtail_umara_rights_desc: "Refreando o poder da aristocracia militar para impor a vontade do Shah." # en:9f0bf7f2
+ diwan_administration: "Administração do Divã" # en:580784e3
+ diwan_administration_desc: "Um Estado governado pela pena, para a pena." # en:c445d3be
+ diwan_tax_farming_system: "Concessões de Iqta" # en:216b1c79
+ diwan_tax_farming_system_desc: "Leiloando o direito de cobrar impostos." # en:5a564175
+ ghulam_core_army: "Corpo de Ghulams" # en:54a3021f
+ ghulam_core_army_desc: "Um exército permanente profissional de soldados escravos." # en:eaf111c1
+ amirs_autonomy: "Autonomia dos Emires" # en:6f29b0ba
+ amirs_autonomy_desc: "Concedendo amplos poderes locais à aristocracia militar." # en:83876c0f
+ 
+ flavor_ira.11.c: "A Ordem serve ao Estado." # en:fb707ca3
+ 
+ # Cabinet Actions
+ encourage_pastoralism: "Incentivar o Pastoreio" # en:9bd818e9
+ encourage_pastoralism_desc: "Convertendo terras agrícolas em pastagens para as tribos." # en:c8ba406c
+ encourage_pastoralism_select_area: "Escolher Área para o Pastoreio" # en:c6fdb7f4
+ assess_provincial_deftar: "Avaliar o Daftar Provincial" # en:085a02f3
+ assess_provincial_deftar_desc: "Enviando escribas para registrar a terra e afirmar o controle fiscal central." # en:7e5feea6
+ assess_deftar_select_area: "Escolher Área para Auditar" # en:f6780f91
+ 
+ # Modifiers
+ AUTO_MODIFIER_NAME_diwan_base_values: "Posição de Base do Divã" # en:14245746
+ consolidate_the_diwan_tt: "Integra a província imediatamente, incorporando ao nosso daftar os registros de terras da era do Ilcanato e as emendas e privilégios jurídicos locais." # en:054832fc
+ grant_the_yurt_tt: "Concede o direito de pastagem a uma hoste tribal, integrando a província à custa da prosperidade rural e urbana e de nossa legibilidade fiscal" # en:e85dd0b1
+ mixed_settlement_tt: "Reconhece os direitos dos turcos e dos sedentários locais, concedendo-lhes certo grau de autogoverno. Integração sem grandes benefícios." # en:edce10fd
+
+ # --- The Waqf pathology: buildings and the deceptively-good charters ---
+ ayyan_waqf: "Waqf dos Aʿyān" # en:7fd4265a
+ ayyan_waqf_desc: "Uma doação pia familiar da classe da chancelaria — fileiras de lojas do bazar e pomares consagrados a um fim piedoso, com a própria linhagem do fundador nomeada como administradora assalariada. O Divã enriquece em silêncio; a riqueza fica protegida do coletor de impostos e do confisco, e o que se tranca na mão morta já não pode lastrear o crédito do tesouro." # en:80b435e1
+ grand_ayyan_waqf: "Grande Waqf dos Aʿyān" # en:b588b2a2
+ grand_ayyan_waqf_desc: "Com as doações pias declaradas invioláveis, a classe da chancelaria congela riqueza em grande escala. O mesmo abrigo, duas vezes mais fundo: um Divã mais rico, um fisco mais magro e um mercado de crédito privado do capital do próprio reino." # en:3dc2235f
+ urban_waqf: "Waqf Urbano" # en:7449b1e4
+ urban_waqf_desc: "O bazar, o caravançará, os imóveis da dinastia mercantil tornados inalienáveis como doação pia. Os burgueses prosperam; a base tributária urbana e a capacidade de endividamento do reino recuam em silêncio para trás da mão morta." # en:874dfc02
+ grand_urban_waqf: "Grande Waqf Urbano" # en:7dd04345
+ grand_urban_waqf_desc: "Bairros inteiros das grandes cidades passam a doação pia inalienável. As casas mercantis florescem, intributáveis e inconfiscáveis — e a riqueza comercial que deveria sustentar o crédito do Estado fica congelada fora de alcance." # en:3da3257f
+ clerical_waqf: "Waqf Clerical" # en:ba243c80
+ clerical_waqf_desc: "Madraças, santuários e terras de aldeia doados sob a administração dos próprios ulemás — a mais legítima e mais intocável das doações pias. A riqueza autônoma do establishment religioso incha além do alcance do Estado, protegida tanto do imposto quanto do crédito." # en:f50376af
+ grand_clerical_waqf: "Grande Waqf Clerical" # en:1d18ed74
+ grand_clerical_waqf_desc: "As doações pias santificadas se multiplicam sem limite. Os ulemás comandam uma economia paralela que a coroa não pode tributar nem dar em garantia — piedosa, intocável e um peso permanente sobre o fisco." # en:d2fbd2bd
+
+ ayyan_waqf_charter: "Doações Pias Invioláveis" # en:dbf2a7d3
+ ayyan_waqf_charter_desc: "Declarar invioláveis as doações pias da chancelaria. O Divã fica grato e leal, os ulemás abençoam sua piedade e sua legitimidade como soberano justo e generoso cresce — em troca de uma modesta concessão de influência. (Permite o Grande Waqf dos Aʿyān.)" # en:eb75b615
+ urban_waqf_charter: "Carta dos Awqāf do Bazar" # en:65faa4f6
+ urban_waqf_charter_desc: "Conceder às casas mercantis o direito de doar sua riqueza comercial como caridade inviolável. Os burgueses ficam devotados, os ulemás aprovam e seu nome é lido como o de um patrono do bem público — a um pequeno custo em influência. (Permite o Grande Waqf Urbano.)" # en:1a870629
+ clerical_waqf_charter: "Santidade das Doações Pias" # en:9262ea99
+ clerical_waqf_charter_desc: "Reconhecer as doações pias dos ulemás como sacrossantas e fora do alcance da coroa. O clero fica devotado e sua legitimidade como Defensor da Fé cresce, em troca de apenas uma pequena concessão de influência. (Permite o Grande Waqf Clerical.)" # en:6fdc5bae
+
+ # --- The Vizierate: diwan cabinet-composition auto-modifiers ---
+ AUTO_MODIFIER_NAME_diwan_excluded_from_cabinet: "A Chancelaria Excluída" # en:0c4d5a05
+ AUTO_MODIFIER_DESC_diwan_excluded_from_cabinet: "Nenhum homem do Divã tem assento no conselho de ministros. A administração está nas mãos de amadores e favoritos reais, os registros ficam sem escrituração e a classe da chancelaria está indignada por ser excluída de seu próprio governo." # en:a81dd1ed
+ AUTO_MODIFIER_NAME_diwan_not_at_cabinet_head: "Nenhum Vizir da Pena" # en:269a38b6
+ AUTO_MODIFIER_DESC_diwan_not_at_cabinet_head: "Homens do Divã servem no conselho de ministros, mas o vizirato — a chefia do governo — está nas mãos de um estranho. A classe da chancelaria espera um dos seus à frente, como convém a um reino bem ordenado." # en:e29af83f
+ AUTO_MODIFIER_NAME_diwan_at_cabinet_head: "Um Vizir da Pena" # en:c854b1eb
+ AUTO_MODIFIER_DESC_diwan_at_cabinet_head: "Um homem do Divã ocupa o vizirato, a chefia do conselho de ministros — a ordem própria de um reino persianizado. A chancelaria se sente honrada e a administração funciona como um relógio." # en:9fb7a854
+ AUTO_MODIFIER_NAME_diwan_crowded_in_cabinet: "Vizirato Cercado" # en:5044c57a
+ AUTO_MODIFIER_DESC_diwan_crowded_in_cabinet: "Um vizir do Divã chefia o conselho de ministros, mas há estranhos demais sentados ao seu lado. Um colega a chancelaria tolera; um conselho abarrotado de emires e parentes reais, não." # en:0cdd6c95
+ CIVILWAR_FACTION_diwan_estate_NAME: "Pretendente" # en:e60ad29b
+ STATIC_MODIFIER_NAME_diwan_waqf_damage: "Impostos Perdidos com as Isenções de Waqf" # en:f67c53b3
+ STATIC_MODIFIER_DESC_diwan_waqf_damage: "Terras doadas como waqf não pagam impostos." # en:a4a1749c
+ waqf_tax_erosion: "As doações pias de waqf são isentas de impostos, o que reduz a receita do Estado e limita sua capacidade de financiar obras públicas e campanhas militares. O estamento que as administra recebe da doação um salário isento de impostos, e a riqueza da doação fica trancada longe do crédito do Estado. A mão morta do waqf é um peso permanente sobre o fisco." # en:0e5073a4

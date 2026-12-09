@@ -1,0 +1,141 @@
+﻿l_spanish:
+ eranzamin_succession: "La sucesión de Ērānzamīn" # en:ec6ef099
+ eranzamin_succession_desc: "El trono ilkánida está vacío. Por todo Ērānzamīn, el reino de Ērān tal como lo llamaba la propia cancillería de los khanes, emires, visires y pretendientes de las grandes casas avanzan rivales para reunir lo que fue de Hulagu. Los viejos tendones de la administración aún atan las provincias y permiten a una mano rápida recogerlas; esos mismos tendones se rompen con estrépito cuando se tira de ellos en mala dirección." # en:e618d64b
+ STATIC_MODIFIER_NAME_eranzamin_contender_modifier: "Aspirante al trono" # en:63d5db6d
+ STATIC_MODIFIER_DESC_eranzamin_contender_modifier: "Esta nación aspira al trono de Ērānzamīn. Como aspirante dentro de lo que en derecho es una sola nación, no puede esperar tratados ni victorias parciales.\n\nLa espada decide la sucesión. Mientras dure la guerra, toda ubicación de Ērānzamīn que tus ejércitos tomen por asedio queda anexionada en el acto, siempre que su dueño esté en guerra contigo y aún gobierne solo por la espada.\n\nUn reino que ha probado su derecho conserva sus fronteras. Las tierras de un estado con la reforma #Y Monarquía iraní#!, #Y Dar al-Yihad#!, #Y El régimen gurkani#!, #Y El murshid coronado#!, #Y Sultanato de Rum#! o #Y Imperio timúrida#! deben tomarse en la mesa de paz, como en cualquier otro lugar del mundo.\n\nLa misma norma te protege a ti. Supera tu propio desastre de legitimidad y tus conquistas serán tuyas en derecho, y solo podrán arrebatártelas por el camino lento." # en:228ee8c8
+ STATIC_MODIFIER_NAME_eranzamin_succession_region_modifier: "Caos posilkánida" # en:85de439c
+ STATIC_MODIFIER_DESC_eranzamin_succession_region_modifier: "El hundimiento de la autoridad central ha dejado las provincias vulnerables, pero militarizadas. Años de demolición forzosa de fortificaciones a manos de los mongoles han hecho imposible la defensa." # en:ca95fbbf
+ consolidate_diwan: "Consolidar el Diván" # en:b1e5f9fe
+ consolidate_diwan_desc: "Extiende la burocracia a esta provincia. Los recaudadores, los cadíes y los registros llegan hasta el último rincón. El estamento del Diván prospera; los Emires refunfuñan por tierras que nunca recibirán." # en:41000677
+ consolidate_diwan_axis_tt: "El reino se inclina hacia lo tazik (equilibrio por encima de 15)" # en:67a24421
+ consolidate_diwan_central_diwan_tt: "Diván ul-Mamālik construido en la capital" # en:1bcc11c9
+ consolidate_diwan_select_province: "Elige una provincia que consolidar" # en:1e82aeec
+ consolidate_diwan_no_provinces: "No hay ninguna provincia [conquered|e] de Ērānzamīn disponible para consolidar. La provincia necesita además un Diván local en una de sus ubicaciones." # en:5248a7be
+ restore_diwan_tt: "Restaurar la burocracia persa permite a las naciones hasta ahora turcas restaurar el Diván, lo que desbloquea el Diván de los Reinos." # en:4528bed5
+ grant_the_yurt: "Conceder el yurt" # en:1e02e3a8
+ grant_the_yurt_desc: "Asienta la provincia como iqtāʿ de tus emires: costumbre mongola, mano ligera. Los Emires reciben tierras que conservarán; la recaudación se resiente, pero llegan las levas." # en:37144426
+ grant_the_yurt_axis_tt: "El reino se inclina hacia lo turco (equilibrio por debajo de −15)" # en:8ac6e8f6
+ grant_the_yurt_select_province: "Elige una provincia que conceder" # en:b2adb2b0
+ grant_the_yurt_no_provinces: "No queda ninguna provincia [conquered|e] de Ērānzamīn que conceder." # en:2b286fa5
+
+ mixed_settlement: "Asentamiento mixto" # en:583e6691
+ mixed_settlement_desc: "El compromiso ilkánida: los emires mongoles guarnecen la tierra, los secretarios persas llevan las cuentas y nadie queda del todo satisfecho. Ganancias menores, sin empujar a ninguna facción." # en:f8e0c3ca
+ mixed_settlement_select_province: "Elige una provincia que asentar" # en:e1429ae6
+ mixed_settlement_no_provinces: "No queda ninguna provincia [conquered|e] de Ērānzamīn que asentar." # en:3413cc13
+
+ STATIC_MODIFIER_NAME_consolidate_diwan_mod: "Diván consolidado" # en:419c1810
+ STATIC_MODIFIER_DESC_consolidate_diwan_mod: "La burocracia ha llegado hasta el fondo: los impuestos fluyen, los tribunales funcionan y la disidencia calla." # en:239d2598
+ STATIC_MODIFIER_NAME_grant_the_yurt_mod: "Concedida como yurt" # en:2776ae66
+ STATIC_MODIFIER_DESC_grant_the_yurt_mod: "Un emir posee esta tierra como iqtāʿ: de ella salen jinetes, pero el Diván apenas ve nada." # en:cc3fc0cb
+ STATIC_MODIFIER_NAME_mixed_settlement_mod: "Asentamiento mixto" # en:583e6691
+ STATIC_MODIFIER_DESC_mixed_settlement_mod: "El compromiso ilkánida: ni del todo integrada ni del todo autónoma." # en:59318a32
+ STATIC_MODIFIER_NAME_turkic_tribal_settlement_mod: "Asentamiento tribal turcomano" # en:8fa8f4db
+ STATIC_MODIFIER_DESC_turkic_tribal_settlement_mod: "Tribus turcomanas y sus emires han plantado aquí sus tiendas hace poco. La capa de los emires vive a caballo, no en el Diván: la alfabetización de la nobleza queda limitada mientras el asentamiento siga siendo tribal." # en:c9d7fd76
+ STATIC_MODIFIER_NAME_diwan_extension_mod: "Extensión del Diván" # en:050a6068
+ STATIC_MODIFIER_DESC_diwan_extension_mod: "La cancillería ha penetrado más hondo en el reino: nuevos registros compilados, nuevos cadíes nombrados, nuevas cadenas de postas tendidas. Los impuestos fluyen con más eficacia y la autoridad de la capital llega más lejos en las provincias." # en:6051d287
+ war_goal_eranzamin_succession_wargoal: "Derrotar a los seguidores del pretendiente enemigo y reclamar el trono de Ērānzamīn." # en:7d41ad9c
+ war_goal_eranzamin_succession_wargoal_desc: "Una guerra para destruir a un rival en el campo de batalla y conquistar sus tierras, con tratado o sin él." # en:b96e37d4
+ cb_eranzamin_succession: "Sucesión de Ērānzamīn" # en:d1e00b27
+ cb_eranzamin_succession_desc: "Aspiramos al trono de Ērānzamīn, y también nuestro enemigo. Solo un pretendiente puede ocupar el asiento de Hulagu: la legitimidad de los khanes no se reparte." # en:10c029c6
+ cb_ghozva: "Ghazā" # en:74c50b33
+ cb_ghozva_desc: "Una guerra santa declarada por un gazi contra los enemigos de la fe." # en:b9eee068
+ cb_unite_iran: "Unir Ērān" # en:1a1be10c
+ cb_unite_iran_desc: "Restablecer la autoridad del Rey de Reyes sobre todo Ērān, como exige la rectitud." # en:14367fc5
+ ERANZAMIN_SUCCESSION_WAR_NAME: "$NUM$$ORDER$ guerra de sucesión $FIRSTNAME$ contra $SECONDNAME$" # en:02f8c583
+ rally_turkic_tribes: "Convocar a las tribus túrquicas" # en:36861440
+ rally_turkic_tribes_desc: "Envía a los bitikchis por el ulus y llama al alarde a los linajes turcomanos. Los tribeños y su capa de emires llegan a la ubicación rural elegida, en número acorde al rango del reino. El Diván, la burguesía y el campesinado se resienten de la avalancha; la estepa no acudirá a la llamada de una corte que se ha vuelto tazik." # en:18615fd6
+ rally_turkic_tribes_axis_tt: "El reino no se ha inclinado hacia lo tazik (equilibrio por debajo de 0)" # en:ce50b0bd
+ restore_persian_bureaucracy_rank_tt: "El reino tiene al menos rango de Emirato o de Wilāyat" # en:cad4f888
+ restore_persian_bureaucracy_already_tazik_tt: "No es ya un reino tazik (eje turco–tazik por debajo de 50) de rango de reino o superior: un reino así ya tiene derecho a instalar el Diván ul-Mamālik" # en:e3da9ab9
+ restore_persian_bureaucracy: "Restaurar la burocracia persa" # en:fa5bc71c
+ restore_persian_bureaucracy_desc: "Llama de nuevo a la corte a la clase secretarial iraní: los Yuvaini, los Rashid, los Mustawfī de Qazvín. El mustawfī ul-Mamālik reanuda sus auditorías; la lengua de la cancillería se convierte en política de estado. Concede para siempre el derecho a instalar el Diván ul-Mamālik en la capital: el requisito del edificio central consulta este acto, aunque el reino vuelva a derivar más tarde hacia el polo turco. Añade un modificador acumulable de Extensión del Diván durante 25 años, empuja con firmeza al reino hacia lo tazik y complace a la clase de la cancillería; los emires se resienten del regreso de la cancillería." # en:b36d4b6e
+ press_eranzamin_claim: "Hacer valer el derecho a Ērānzamīn" # en:6a6b92a8
+ press_eranzamin_claim_desc: "Envía heraldos a todas las cortes que reconocen el asiento de Hulagu. Declara que la pretensión de nuestro rival carece de sanción, y que defenderemos el asunto a punta de espada. Concede un casus belli de sucesión contra el aspirante elegido, sin necesidad de una red de espionaje." # en:fe3416e4
+ press_eranzamin_claim_select_country: "Elige un aspirante contra el que reclamar" # en:72b7d244
+ press_eranzamin_claim_no_countries: "No hay aspirantes vecinos disponibles: no tenemos ningún aspirante vecino que no esté ya en guerra, en tregua o aliado con nosotros." # en:57f152fa
+ eranzamin_contender_tt: "Esta nación aspira al trono de Ērānzamīn." # en:c8c930af
+ ilkhanate_flavor.1.title: "El asiento de Hulagu está vacío" # en:a5d233b6
+ ilkhanate_flavor.1.desc: "Abu Said ha muerto, y con él ha muerto el linaje de Hulagu. Ērānzamīn, el reino de Ērān tal como lo llamaba la propia cancillería de los khanes, no tiene ilkan. Los emires del ulus reclaman un príncipe de la estepa; los mustawfīs siguen escribiendo, porque los registros no se detienen; los cadíes de las ciudades solo preguntan qué nombre ha de leerse en la jutba del viernes. Tabriz, Soltaniyya, Bagdad, Isfahán: cada gran sede cuenta a sus rivales.\n\nSomos aspirantes. Antes de que salga a cabalgar el primer alarde, hay que zanjar la cuestión: ¿en nombre de quién gobernamos? Cada respuesta es una puerta que cierra las demás.\n\nLa primera es la fácil: gobernar como lo hicieron nuestros predecesores. Buscar un gengiskánida de cualquier rama, un príncipe a medio crecer, una princesa viuda, un niño de pecho, y sentarlo en el trono mientras nosotros sujetamos las riendas. Los emires lo prefieren, la cancillería redactará en su nombre, y el mundo aún honra un sello Borjigin, sea quien sea quien lo aprieta contra la cera.\n\nLa segunda es el camino del califa. Buscar la investidura del abasí que conserva su título en El Cairo bajo protección mameluca, y gobernar como Sultán de los Gazis, espada de la fe. Los ulemas lo bendecirán, y el almotacén recorrerá el bazar con nueva autoridad. Pero habrá quien pregunte dónde ha de librarse esa guerra santa. No hay un solo infiel a un mes de camino de nuestras puertas. La ghazā que proclamemos se librará contra musulmanes a los que antes habremos declarado malos musulmanes: saqueadores de islam sospechoso, cismáticos, borrachos en el trono. Una guerra santa que tiene que inventarse a sus infieles, sancionada por un califa que es a su vez huésped en casa ajena.\n\nLa tercera es la más empinada, y la más nuestra. Reclamar el farr: la fortuna regia de Ērān, el favor de Dios hecho visible en un rey justo, la realeza que los propios ulemas ensalzan en cada espejo de príncipes. El sultán como sombra de Dios sobre la tierra, heredero de Anushirván, cuya justicia recordaba incluso la época del Profeta. El Diván se alegrará, porque es la doctrina de sus propios libros; los bazares lo seguirán. Pero los emires no se inclinarán ante una corona que nada debe a la estepa, y los juristas preguntarán en voz baja con qué derecho se proclama un hombre sombra de Dios cuando nadie vivo puede investirlo.\n\nY hay un cuarto camino, que no es reclamación alguna: ser gobernador y no rey. Guardar nuestro rincón, administrar lo nuestro, leer en voz alta el nombre que nos mande el más fuerte y esperar a ver quién gana. Así conservan los injuidas Fars; así conservan los kártidas Herat. No gana nada y no arriesga nada; y cuando se asiente el polvo, podremos arrodillarnos ante quien quede en pie y conservar a la vez la cabeza y los registros." # en:bcf79db5
+ ilkhanate_flavor.1.a: "Buscadnos un Borjigin al que entronizar." # en:c42a933a
+ ilkhanate_flavor.1.b: "Gobernamos como la espada del califa en la frontera." # en:94419e91
+ ilkhanate_flavor.1.c: "El farr de Ērān no desciende por semilla mongola." # en:9b8f286e
+ ilkhanate_flavor.1.d: "La abuelita querida nos servirá de maravilla como títere. Eso sí, no le digáis que lo he dicho." # en:2c5e136a
+ ilkhanate_flavor.1.e: "El muchacho leerá lo que la cancillería le ponga delante. Como hacen los muchachos." # en:2e9a02a7
+ ilkhanate_flavor.1.f: "Somos gobernadores, no reyes. Que los demás se estrellen contra el trono." # en:4e533e60
+ ilkhanate_flavor.1.g: "Que coronen a la bestia mongola que les plazca. Ya ahorcamos al arrendador de impuestos del último mongol coronado e inútil; nuestras cabezas están empeñadas a la horca, y nuestra moneda solo lleva el nombre del Imán Oculto. Ningún mongol merece de nosotros otra cosa que la misma soga que aceptamos como precio de nuestra derrota." # en:f1a8c1f9
+ ilkhanate_flavor.1.i: "Soy el khan por derecho de sangre. ¿Cómo se atreven a interponerse?" # en:4f6ec6f6
+ ilkhanate_flavor.3.title: "El trono del oportunista" # en:6c74de11
+ ilkhanate_flavor.3.desc: "Hace diez años, la casa de Chupan estaba acabada. El viejo emir fue estrangulado en Herat por orden de Abu Said; su hijo Temürtash huyó a Egipto y fue ejecutado en El Cairo; los hombres de la familia fueron dispersados o comprados. Ahora Hasan-i Kūchak, hijo de Temürtash, se sienta en Tabriz.\n\nNo lo heredó. Lo tomó en la confusión que siguió a la muerte de Abu Said, llamando de nuevo al estandarte a los viejos seguidores de su abuelo. Los cronistas cuentan incluso que encontró a un esclavo que se parecía a Temürtash y lo hizo pasar por su padre, vuelto vivo de Egipto.\n\nLos tümenes que cabalgaban por Chupan cabalgan por nosotros. El resto del ulus no ha olvidado cómo llegamos aquí. Las viejas casas y las tribus que nada debían a Chupan acuden despacio a nuestro alarde, si es que acuden. Hasta que nuestro gobierno se vuelva costumbre, luchamos con los hombres que nos eligieron." # en:4db6a08b
+ ilkhanate_flavor.3.a: "Llegarán tarde, pues. Llegarán cuando ganemos." # en:bc14df42
+ ilkhanate_flavor.3.a_tt: "La penalización se desvanece a lo largo de veinte años, a medida que nuestro gobierno se vuelve costumbre." # en:97e9dc4b
+ ilkhanate_flavor.2.title: "El khan ha muerto" # en:6ef34b45
+ ilkhanate_flavor.2.desc: "Nuestro Borjigin ha muerto. Los redactores de la cancillería dejan las plumas; el heraldo aguarda en la antecámara el nombre que ha de leerse en la jutba de mañana. La elección es solo nuestra: ningún príncipe gengiskánida está listo para ser aclamado sin nuestra mano sobre su hombro.\n\nPodemos poner fin a la ficción. Quitarnos la máscara de regente, gobernar en nuestro propio nombre y afrontar lo que venga: los emires, indignados por el pacto roto; la cancillería, sin saber bajo qué estrella redactar; el reino, desnudo de toda doctrina hasta que nos decidamos por una. O podemos continuar lo que empezamos. El khan muerto deja un hijo. Se talla de nuevo el sello, se lee el nuevo nombre y se pide al mundo que finja, una vez más, que un niño manda en lo que ya tenemos nosotros. Cada vuelta de esta rueda muele más fino que la anterior." # en:b501d574
+ ilkhanate_flavor.2.a: "Basta. Fuera la máscara." # en:7fedd1c4
+ ilkhanate_flavor.2.b: "Entronizad a su hijo. O a su hermano. Me da igual. La ficción debe durar otra generación." # en:1785d7f4
+
+ STATIC_MODIFIER_NAME_charade_continues_mod: "La farsa continúa" # en:b5915830
+ STATIC_MODIFIER_DESC_charade_continues_mod: "Otro niño Borjigin ha sido alzado al trono, y otra generación del reino finge no ver qué mano mueve el sello. La cancillería se resiente de los salarios; los emires ven proclamar khanes a criaturas de pecho; la ficción se deshilacha un poco más cada vez que se remienda. La legitimidad del linaje de los khanes no es infinita." # en:48a075b9
+
+ # Borjigin puppet — the courtier-khan spawned by option A.
+ name_sulayman_khan: "Sulaymān Khan" # en:fa1b004b
+ borjigin_dynasty: "Borjigin" # en:f40796fc
+ ilkhanate_flavor.10.title: "Fath-nāma: la proclamación de la victoria" # en:947de8b2
+ ilkhanate_flavor.10.desc_persian: "En el nombre de Dios, el Clemente, el Misericordioso.\n\nUna nueva primavera ha amanecido sobre las tierras de Ērān, y he aquí que en este año tan auspicioso el Humāy de la prosperidad y la fortuna ha vuelto a posar su sombra sobre el trono de los kayánidas. En verdad, Su Majestad Imperial (shahanshah, Rey de Reyes, Sombra de Dios sobre la tierra, el justo sultán-i gazi cuya justicia revive la memoria de Anushirván el Justo) ha reunido en una sola mano las provincias dispersas de Ērānzamīn.\n\nLos usurpadores que se adueñaron de la autoridad sin derecho están sometidos; los rebeldes que sembraban la corrupción sobre la tierra han sido abatidos. Ahora los hombres de la pluma retoman los registros: las ciudades arruinadas volverán a florecer, se limpiarán los qanats y se pondrán en marcha las caravanas, para que la raʿiyyat, el pueblo llano de Ērān, conozca la paz y la abundancia. Léase la jutba y acúñese la sikka en nombre del shahanshah, y sépalo el mundo: Ērān vuelve a estar entero." # en:7fe9e2dd
+ ilkhanate_flavor.10.desc_mongol: "En el nombre de Dios, el Clemente, el Misericordioso.\n\nPor el favor del Cielo Eterno y la fuerza de la espada, el ulus vuelve a estar reunido. Su Majestad (khan de khanes, sultán-i gazi, señor de la tienda y del trono por igual) ha aplastado a los pretendientes que osaron alzar estandartes rivales, y ha atado de nuevo a los emires pendencieros bajo un único yarligh.\n\nPero reina desde Tabriz como reinaron antes que él los ilkanes: el Diván lleva sus registros, los dabires redactan sus decretos y la cancillería proclama en la alta lengua persa que el Humāy de la fortuna ha vuelto a posarse sobre estas tierras. Las ciudades serán restauradas y el pueblo estará a salvo, aunque son el arco y el caballo veloz, y no solo el cálamo, lo que mantiene unido a Ērān. Léase la jutba en nombre del khan, desde Jorasán hasta las puertas del Cáucaso." # en:3d9e8aef
+ ilkhanate_flavor.10.a: "Ērān vuelve a estar entero." # en:d7b548f6
+ ilkhanate_flavor.10.b: "¡Larga vida al shahanshah!" # en:02cd2488
+ ilkhanate_flavor.99.title: "El sueño muere" # en:fe5f5f1b
+ ilkhanate_flavor.99.desc: "Décadas de guerra han dejado el reino roto. Ninguna potencia ha logrado reclamar el legado del Ilkanato. El sueño de la unidad ha muerto, sustituido por un mosaico de tiranuelos y señores de la guerra locales." # en:2b0f4f6d
+ ilkhanate_flavor.99.a: "Cae una edad oscura." # en:6412a428
+ STATIC_MODIFIER_NAME_great_khans_mandate: "Mandato del Gran Khan" # en:8cb9ceb8
+ STATIC_MODIFIER_DESC_great_khans_mandate: "El soberano ostenta la autoridad militar suprema de la tradición mongola." # en:8fc7865f
+ STATIC_MODIFIER_NAME_restoration_of_eran: "Restauración de Ērān" # en:a5a5eae8
+ STATIC_MODIFIER_DESC_restoration_of_eran: "El antiguo imperio persa ha renacido, asentado sobre una burocracia eficaz y una alta cultura." # en:5bc7b6f6
+ STATIC_MODIFIER_NAME_shattered_administration_mod: "Administración destrozada" # en:e0f67bdb
+ STATIC_MODIFIER_DESC_shattered_administration_mod: "Los vínculos administrativos que antes unían esta región se han desmoronado por completo." # en:7ede4c01
+ STATIC_MODIFIER_NAME_cloistered_khan: "Khan títere" # en:9bfc10ae
+ STATIC_MODIFIER_DESC_cloistered_khan: "Un khan mantenido para uso de hombres más fuertes." # en:bddb816b
+ STATIC_MODIFIER_NAME_consolidation_opportunistic_acquisition: "Tierras recién tomadas" # en:4a92d482
+ STATIC_MODIFIER_DESC_consolidation_opportunistic_acquisition: "Adquirimos estas tierras en un momento de debilidad de nuestros enemigos. Nuestro gobierno aquí aún no lo respetan del todo quienes, dentro de la élite militar, no apoyaron al difunto emir Chupan." # en:71eee66a
+ AUTO_MODIFIER_NAME_unsettled_legitimacy_crisis: "Legitimidad sin asentar" # en:ad0b3b47
+ AUTO_MODIFIER_NAME_ghazi_lord_at_war: "Guerra por la fe" # en:b6303810
+ AUTO_MODIFIER_NAME_ghazi_lord_at_war_yasa: "Guerra contra musulmanes bajo la yasa" # en:23b67527
+ AUTO_MODIFIER_NAME_ghazi_lord_at_war_lax: "Guerra contra musulmanes tibios" # en:20de276c
+ opinion_betrayed_genghis: "Agravió a la sangre de Gengis Kan" # en:eafd8300
+ the_refuge_of_religion.tt: "Bonificaciones de levas, soldadesca y legitimidad mientras se está en guerra con un infiel o un hereje." # en:2de8b66d
+ opinion_own_khutbah: "Hizo leer la jutba en su propio nombre" # en:fec796cf
+
+ # --- United Iran victory (ilkhanate_flavor.10) ---
+ STATIC_MODIFIER_NAME_united_iran: "Ērān unido" # en:c5745042
+ STATIC_MODIFIER_DESC_united_iran: "El interregno ha terminado y el reino de Ērān vuelve a ser uno. Un imperio reunificado puede albergar a muchos pueblos y descansa sobre un asiento legítimo y asentado, pero la gran corte imperial cuesta cara de mantener." # en:e52645dd
+ STATIC_MODIFIER_NAME_eranzamin_recovery: "La recuperación" # en:dd21a791
+ STATIC_MODIFIER_DESC_eranzamin_recovery: "El medio siglo de reconstrucción que sigue a las guerras de sucesión. Se limpian los qanats, las caravanas vuelven a circular y los registros se llenan: la prosperidad, los alimentos y el desarrollo crecen con fuerza." # en:a9e86d63
+
+ # --- Victory cabinet action: Integrate into the Dīwān (Tāzīk) ---
+ integrate_into_diwan: "Integrar en el Diván" # en:ab907509
+ integrate_into_diwan_desc: "La cancillería del shahanshah completa la conquista sobre el papel. Donde ya existe una oficina provincial del Diván, el catastro y el cadí llegan hasta el último rincón e integran la provincia mucho más deprisa que a su ritmo natural." # en:6d167d6e
+ integrate_into_diwan_active: "Integrando en el Diván" # en:301f6a07
+ integrate_into_diwan_action: "Integrar [target.GetName] en el Diván" # en:3ab67f97
+ integrate_into_diwan_action_progress: "Integración" # en:899e5920
+ integrate_into_diwan_action_progress_wordier: "Integrando [target.GetName]" # en:a3fb8740
+ integrate_into_diwan_action_progress_tooltip: "La cancillería se extiende a [target.GetName]." # en:3f023213
+ integrate_into_diwan_select_province: "Elige una provincia que integrar" # en:3726bf39
+ integrate_into_diwan_no_provinces: "@trigger_no! Ninguna [province|e] de Ērānshahr con un Diván local espera aún la integración." # en:ac507174
+
+ # --- Victory cabinet action: Invite Turkic Settlers (Türk) ---
+ invite_turkic_settlers: "Invitar a colonos túrquicos" # en:066abdcd
+ invite_turkic_settlers_desc: "El kanato restaurado completa la conquista cambiando a quienes viven en la tierra. Una oleada de colonos turcomanos llega desde los territorios de origen túrquicos, y a partir de entonces la provincia se integra mucho más deprisa." # en:765bafab
+ invite_turkic_settlers_active: "Colonizando la provincia" # en:3003fe7f
+ invite_turkic_settlers_action: "Invitar colonos a [target.GetName]" # en:04304a44
+ invite_turkic_settlers_action_progress: "Colonización" # en:45eaad8b
+ invite_turkic_settlers_action_progress_wordier: "Colonizando [target.GetName]" # en:65aa4ce1
+ invite_turkic_settlers_action_progress_tooltip: "Colonos de nuestro pueblo echan raíces en [target.GetName]." # en:e658b0e1
+ invite_turkic_settlers_select_province: "Elige una provincia que colonizar" # en:e1429ae6
+ invite_turkic_settlers_no_provinces: "Ninguna provincia de Ērānshahr tiene un asidero de nuestro pueblo a la espera de colonización." # en:2589fe1e
+ io_opinion_eranzamin: "Entidad dentro del Ērān destrozado" # en:ab4a36af
+ iot_f_legitimacy_tt: "Debes ganar la situación de Ērānzamīn como turco para formar Ērān u Turán." # en:91fff683
+ eranzamin_victor_conditions_tt: "Un aspirante ha cumplido todas las condiciones." # en:9c3e118c
+ IOT_NAME: "Ērān u Turán" # en:04a27179
+ IOT_f: "Ērān u Turán" # en:04a27179
+ eranzamin_contender_auto_conquest_tooltip: "La espada decide la sucesión. Mientras dure la guerra por Ērānzamīn, toda ubicación de Ērānzamīn que tus ejércitos tomen por asedio queda anexionada en el acto, siempre que su dueño esté en guerra contigo y aún gobierne solo por la espada.\n\nUn reino que ha probado su derecho conserva sus fronteras. Las tierras de un estado con la reforma #Y Monarquía iraní#!, #Y Dar al-Yihad#!, #Y El régimen gurkani#!, #Y El murshid coronado#!, #Y Sultanato de Rum#! o #Y Imperio timúrida#! deben tomarse en la mesa de paz, como en cualquier otro lugar del mundo.\n\nLa misma norma te protege a ti. Supera tu propio desastre de legitimidad y tus conquistas serán tuyas en derecho, y solo podrán arrebatártelas por el camino lento." # en:8239c03a
+ eranzamin_dream_dies_tt: "Ningún aspirante hizo valer su derecho. La sucesión ha terminado y la organización de Ērānzamīn queda disuelta. Cada provincia del antiguo reino arrastra una administración rota durante cincuenta años. Una corte persianizada que aún no ha decidido en nombre de quién gobierna sigue pagando por ello." # en:d84dcedf

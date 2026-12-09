@@ -1,0 +1,20 @@
+﻿l_braz_por:
+
+ # --- The succession law itself ---
+ horde_toru_succession: "A Törü do Ulus" # en:e1e47976
+ horde_toru_succession_desc: "É um tipo de [heir_selection|e] em que nenhum homem herda e nenhum homem é excluído. Filhos, irmãos, sobrinhos e primos da linhagem entram todos na conta — e, à sua maneira, também os grandes begs que governam os distritos, que jamais podem ser erguidos sobre o feltro, mas aprenderam que não precisam ser. O que decide não é a ordem de nascimento, e sim o juízo do kurultai: a ascendência que um homem pode reivindicar, os tümens e distritos que já comanda, se o velho khan pronunciou seu nome antes de morrer e, acima de tudo, se a hoste acredita que ele é capaz de conduzir uma campanha.\n\nComo a conta é pública, a classificação também é. Um khan pode ler a posição de cada homem que possa sucedê-lo, ver um irmão subir à medida que suas pastagens se alargam, ou um emir subir à medida que as sedes se multiplicam, e saber muito antes do próprio funeral quanto isso vai custar ao reino." # en:04099c7b
+
+ # --- Tag and eligibility rule shown in the UI ---
+ horde_toru_acclamation: "Aclamado pelo Kurultai" # en:3bdf67af
+ horde_toru_power_rule: "• Descender de $borjigin_dynasty$ pesa muito, mas não é obrigatório — um homem que detém o bastante do reino pode ser erguido sem isso" # en:59d85de2
+
+ # --- Scoring terms ---
+ HORDE_TORU_OF_THE_LINE: "Da linhagem de $borjigin_dynasty$" # en:6a3ccb5d
+ HORDE_TORU_SON_OF_THE_KHAN: "Filho do falecido khan" # en:3e6bb3c8
+ HORDE_TORU_GRANDSON_OF_THE_KHAN: "Neto do falecido khan" # en:1309ea5f
+ HORDE_TORU_NAMED_BY_THE_KHAN: "Nomeado pelo falecido khan antes de morrer" # en:9816cdb9
+ HORDE_TORU_HOLDS_A_SHARE: "Detém um quinhão do patrimônio, e os tümens que cavalgam com ele" # en:8dabd2b7
+ HORDE_TORU_THE_DISTRICT: "Governa um distrito em nome do khan — uma guarda, um séquito e um nome que as cidades conhecem" # en:a952b927
+ HORDE_TORU_THE_POWER_OF_THE_ESTATE: "O peso que seu estamento tem no reino" # en:10b77a73
+ HORDE_TORU_THE_SWORD: "Renome em campo — a hoste segue um homem capaz de conduzir uma campanha" # en:f499be24
+ HORDE_TORU_SENIORITY: "Antiguidade de idade" # en:65603e20

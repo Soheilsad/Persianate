@@ -1,0 +1,14 @@
+﻿l_braz_por:
+ eranzamin_renounce_allegiance.title: "Renunciar ao Ilkhan" # en:130d0b53
+ eranzamin_renounce_allegiance.desc: "Devíamos ao ilkhan tributo e tropas. Há dez anos não existe um único ilkhan a quem devê-los: apenas emires, cada um com um príncipe do sangue sob sua guarda e cada um se dizendo o reino. Podemos parar de fingir. Mas quem detiver um khan, ou tiver provado o seu farr, chamará isso de rebelião e virá fazer de nós vassalos outra vez." # en:dc3fdf97
+ eranzamin_renounce_allegiance.a: "Não pagamos tributo a um trono vazio." # en:5e6768e4
+ eranzamin_renounce_vacancy_tt: "Ērānzamīn não tem um único khan incontestado há dez anos (indicado no cabeçalho da organização)" # en:11ea8271
+ eranzamin_renounce_allegiance_effect_tt: "Deixamos a organização de Ērānzamīn, e os nossos vassalos que fazem parte dela saem conosco. Todo membro que detenha um khan sob custódia ou tenha comprovado o Farr-i Īzadī ganha um casus belli para nos tornar seu vassalo, a um quarto da pontuação de guerra habitual. Se nos tornarmos vassalos de um membro, voltamos a fazer parte dela." # en:201a21a6
+ cb_eranzamin_reclaim_seceded: "Reaver o Vassalo do Ilkhan" # en:e47aef77
+ cb_eranzamin_reclaim_seceded_desc: "Renunciaram à sua fidelidade enquanto o trono estava vazio. Nós detemos o khan, ou o farr, e é a nós que essa fidelidade é devida." # en:8488f479
+ war_goal_eranzamin_reclaim_wargoal: "Trazê-los de volta à fidelidade." # en:a31ab677
+ war_goal_eranzamin_reclaim_wargoal_desc: "Torná-los vassalos outra vez; como vassalos de um membro, voltam a fazer parte de Ērānzamīn. A subjugação custa um quarto da pontuação de guerra habitual; terras custam três vezes mais." # en:8d2c7021
+ ERANZAMIN_RECLAIM_WAR_NAME: "Guerra de Fidelidade $FIRSTNAME$ contra $SECONDNAME$" # en:d1b3e791
+ eranzamin_khan_vacancy_months: "Sem um Único Khan" # en:6a7fed1c
+ eranzamin_khan_vacancy_months_desc: "Meses desde que Ērānzamīn teve pela última vez exatamente um khan incontestado: um único membro independente que detenha um khan sob custódia ou seja príncipe do sangue. Aos 120 (dez anos), os seus membros não muçulmanos podem renunciar à sua fidelidade." # en:0b6a2300
+ ERANZAMIN_VACANCY_FORMAT: "$VAL|0$/120" # en:eb64e028

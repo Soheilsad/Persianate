@@ -1,0 +1,43 @@
+﻿l_braz_por:
+ diwan_statecraft: "Arte de Governar" # en:f74104c2
+ diwan_statecraft_desc: "A ordem do Divã: o levantamento medido, o registro escrito e o secretário assalariado. Sua linhagem vai do cadastro da terra de Cosroes Anushirvan, passando pelos Divãs de Bagdá, até Nizam al-Mulk, cujo Livro da Arte de Governar tomava Cosroes como modelo de rei, e chega à chancelaria dos ilkhans.\n\nA Arte de Governar não se espalha sozinha. Só chega a um lugar quando um Estado ali constrói seus ofícios ou levanta o cadastro de suas terras, e a conquista conserva o que já está registrado." # en:50a36145
+ STATIC_MODIFIER_NAME_diwan_statecraft_birth: "Berço da $diwan_statecraft$" # en:7cd22725
+ STATIC_MODIFIER_DESC_diwan_statecraft_birth: "Isfahan, sede do vizirato de Nizam al-Mulk, guarda as escolas de secretários mais antigas." # en:da24ca6a
+ statecraft_iqta_needs_survey_tt: "A $diwan_statecraft$ está presente aqui em pelo menos 50% (um iqta só é concedido em terra cadastrada)" # en:9d75fb56
+ statecraft_diwan_needs_presence_tt: "A $diwan_statecraft$ está presente aqui em pelo menos 50% (uma [province|e] é cadastrada antes de se construir o seu ofício)" # en:2c00409f
+
+ diwan_statecraft_advance: "Arte de Governar" # en:f74104c2
+ diwan_statecraft_advance_desc: "Governamos pelo registro: o que é medido pode ser tributado, e o que está escrito pode ser cobrado." # en:4688d1af
+ statecraft_root_survey_boost_tt: "Os levantamentos cadastrais avançam 25% mais rápido" # en:9a5e0ca9
+ siyaq_accounting: "Contabilidade Siyāq" # en:8e8fd997
+ siyaq_accounting_desc: "Os numerais e livros-razão próprios dos secretários tornam mais difícil para qualquer estamento esconder o que deve." # en:44f44bfb
+ revenue_survey: "O Levantamento da Renda" # en:82adaeaa
+ revenue_survey_desc: "Avaliação medida, campo a campo e cultura a cultura. Nossos agrimensores trabalham mais rápido, e as terras recém-tomadas entram no registro mais cedo." # en:30c2e795
+ statecraft_revenue_survey_boost_tt: "Os levantamentos cadastrais ficam ainda 20% mais rápidos" # en:ac313a0c
+ statecraft_barid: "O Barīd" # en:873c5d2f
+ statecraft_barid_desc: "Revezamentos de cavaleiros levam as ordens e trazem os relatórios, de modo que o alcance da capital vai mais longe." # en:edd280b3
+ chancery_hand: "A Letra da Chancelaria" # en:c64859d6
+ chancery_hand_desc: "Nomeações por carta patente escrita, no estilo formal da chancelaria, tornam mais barato preencher um cargo." # en:4bf23d5f
+ office_of_the_vizier: "O Ofício do Vizir" # en:ac020857
+ office_of_the_vizier_desc: "Um vizir com uma secretaria permanente pode dirigir mais um departamento de Estado." # en:195c029f
+
+ cadastral_survey: "Levantamento Cadastral" # en:6e1ede9f
+ cadastral_survey_desc: "Concentra nosso gabinete em medir e registrar as terras da [province|e] selecionada. Enquanto durar, a província ganha presença de $diwan_statecraft$, aldeias incluídas, e suas terras conquistadas são integradas. Um administrador mais hábil faz o levantamento mais rápido.\n\nA nobreza local se ressente de ter suas posses medidas: a cada mês, seus [pops|e] na província perdem satisfação, os nobres rurais o dobro dos que vivem em vilas. Um ministro de alta habilidade administrativa desperta mais ressentimento; um de alta habilidade diplomática o suaviza.\n\nQuando uma província está totalmente cadastrada e integrada, torna-se um [core|e] do nosso reino, seja qual for o seu povo: o reino é aquilo que o registro contém." # en:f013eb25
+ cadastral_survey_action: "Cadastrar [SCOPE.sProvince('target').GetNameWithNoTooltip]" # en:288e742c
+ cadastral_survey_select_province: "Selecione a [province|e] a cadastrar" # en:2c1b81b4
+ cadastral_survey_active: "Cadastrando [SCOPE.sProvince('target').GetNameWithHighlightOnly]" # en:333952af
+ cadastral_survey_action_progress: "Os agrimensores estão medindo [SCOPE.sProvince('target').GetNameWithNoTooltip] e lançando-a no registro. A cada mês, a [ShowInstitutionName('diwan_statecraft')] sobe em cada uma de nossas localidades ali, e o levantamento termina quando todas chegarem a 100. Abra uma localidade para ver quanto já avançou." # en:ba40f8d2
+ cadastral_survey_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]" # en:66fe83ec
+ cadastral_survey_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]" # en:9c82578d
+ cadastral_survey_action_progress_tooltip: "[SCOPE.sProvince('target').GetInstitutionDetails]" # en:04fbd6fd
+ cadastral_survey_no_provinces: "$no_valid_provinces$" # en:817e1bda
+
+ MODIFIER_TYPE_NAME_local_cadastral_survey: "Arte de Governar Registrada por Mês" # en:78078818
+ MODIFIER_TYPE_DESC_local_cadastral_survey: "O levantamento cadastral acrescenta esta quantidade de presença de $diwan_statecraft$ ao [location|e] a cada mês (de 100). Os avanços da Arte de Governar a aumentam ainda mais." # en:675ab5fc
+ MODIFIER_TYPE_NAME_local_survey_noble_resentment: "Satisfação dos Nobres por Mês (Levantamento)" # en:94040199
+ MODIFIER_TYPE_DESC_local_survey_noble_resentment: "A cada mês, os [pops|e] nobres deste [location|e] perdem esta quantidade de satisfação enquanto suas posses são medidas. Os nobres de vilas e cidades perdem a metade; um ministro de alta habilidade diplomática suaviza a perda." # en:3f678dae
+ MODIFIER_TYPE_NAME_statecraft_surveys_running: "Levantamentos Cadastrais em Andamento" # en:9a860e1a
+ MODIFIER_TYPE_DESC_statecraft_surveys_running: "Quantos levantamentos cadastrais nosso gabinete está conduzindo." # en:228f8f69
+
+ nobles_estate_hindu_lords: "Senhores Hindus" # en:97030877
+ nobles_estate_hereditary_lords: "Senhores Hereditários" # en:4edb07d3

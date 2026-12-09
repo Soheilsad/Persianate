@@ -1,0 +1,30 @@
+﻿l_braz_por:
+
+ # ============================================================
+ # THE IMAMATE'S ROAD TO A SULTANATE (zaydi_chancery_events.txt,
+ # zaydi_chancery_actions.txt, 07_zaydi_reforms.txt)
+ # ============================================================
+
+ # --- stage one: the event ---
+ zaydi_chancery.1.t: "O Divã das Terras Baixas" # en:fe000363
+ zaydi_chancery.1.d: "A cidade caiu, e seus registros com ela: os róis de impostos dos uádis, os levantamentos do rawk, o Divã do exército com suas listas de detentores de iqta, e os escribas que os mantinham, que não deixaram suas mesas. Perguntam, educadamente, a quem servem agora.\n\nO imamato nunca teve homens assim. Os agentes do imã recolhem o zakat, seus cádis julgam, as hijras ensinam; as tribos lutam e não pagam impostos. Manter esses escribas é governar as terras baixas como os sultões as governavam, e as casas de sayyids do norte já sabem o que isso significa." # en:f22c9d47
+ zaydi_chancery.1.a: "Que os escribas sirvam ao imã. Assumimos o Divã." # en:e0895db3
+ zaydi_chancery_transform_now_tt: "O imamato já possui o princípio da Casa do Imã: #bold o Imamato Zaidita se torna agora um Sultanato Persianizado#!, sob a Chancelaria Rasúlida e a Casa do Imã." # en:1162740c
+ zaydi_chancery_holds_diwan_tt: "O imã #bold detém o Divã#!. Quando o imamato adotar o princípio da Casa do Imã, ele poderá #bold Proclamar a Casa do Imã#!." # en:72cd763d
+ zaydi_chancery.1.b: "O imã governa pelo Livro e pela espada. Dispersem-nos e tomem o que houver no tesouro." # en:51834718
+
+ # --- the reforms ---
+ sultanized_imamate: "A Casa do Imã" # en:ccad8a93
+ sultanized_imamate_desc: "O imamato tornou-se hereditário e o Estado, um sultanato com um imã à frente. Os juramentados ainda atendem ao seu chamado e lhe pagam o zakat; seu exército ainda é Hashid e Bakil; mas os juristas têm o seu agravo e vão lembrá-lo por uma geração. O Estado qasimida depois de al-Mutawakkil Ismail." # en:080504cc
+
+ # --- stage two: the action ---
+ proclaim_imams_house: "Proclamar a Casa do Imã" # en:a191bba9
+ proclaim_imams_house_desc: "Tornar o imamato hereditário e o Estado um sultanato. Exige um Divã capturado, um herdeiro e um imamato que já tenha adotado o princípio da Casa do Imã." # en:ee13f9b1
+ proclaim_imams_house_dynastic_tenet_tt: "Nosso imamato possui o princípio #bold A Casa do Imã#!" # en:1502b908
+ proclaim_imams_house_effect_tt: "O Imamato Zaidita se torna um #bold Sultanato Persianizado#! sob a #bold Chancelaria Rasúlida#! e #bold A Casa do Imã#!, a sucessão passa ao filho favorito, e os juristas carregam #bold o agravo do imamato sultanizado#! por 25 anos." # en:10b8b33a
+ THE_IMAM_IS_OLD: "O imã está velho e tem um filho" # en:8bba0c0f
+ proclaim_imams_house_price: "A Casa do Imã" # en:ccad8a93
+
+ # --- the modifier ---
+ STATIC_MODIFIER_NAME_sultanized_imamate_grievance: "O Agravo dos Juristas" # en:a967ed66
+ STATIC_MODIFIER_DESC_sultanized_imamate_grievance: "O imamato foi transformado em propriedade. Os eruditos que elegeram imãs durante quatro séculos não o esqueceram." # en:dab33901

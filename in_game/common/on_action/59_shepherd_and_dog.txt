@@ -1,0 +1,39 @@
+# The Shepherd and the Dog (events/flavor/mazalim_events.txt, mazalim_events.1
+# to .4): the Siyāsatnāma's story of Bahrām Gūr and the vizier who emptied the
+# realm. Author, 2026-12-08: "has NEVER fired, in my memory".
+#
+# Why: its only road was the flavour lottery (03_persianate_flavor_pulse.txt),
+# at weight 2 of about 250, so under 1% of the times that pulse ran, and only
+# then was its own trigger tested (a strong dīwān, a vizier who is not the
+# ruler, and the treasury or the muster in trouble). A story that depends on
+# the realm being in a particular state should be looked for when the realm is
+# in that state, not drawn from a hat.
+#
+# Now: every year, a state with the maẓālim court that has never had the
+# story has one chance in fifty of it beginning (author, 2026-12-09: one in
+# ten was far too much, and once per campaign for each country; the event
+# sets shepherd_and_dog_seen for good). The event's own trigger
+# still decides whether the conditions are met (an event fired by script does
+# not start when its trigger fails), and the 20-year mark it sets keeps it
+# from repeating. The lottery entry stays as it was.
+# Re-declaring yearly_country_pulse extends it.
+
+yearly_country_pulse = {
+	on_actions = {
+		shepherd_and_dog_pulse
+	}
+}
+
+shepherd_and_dog_pulse = {
+	trigger = {
+		parliament_type = parliament_type:diwan_council
+		NOT = { has_variable = rast_ravshan_conspiracy }
+		NOT = { has_variable = shepherd_and_dog_seen }
+	}
+	effect = {
+		random = {
+			chance = 2
+			trigger_event_non_silently = mazalim_events.1
+		}
+	}
+}

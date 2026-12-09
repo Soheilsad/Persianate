@@ -50,7 +50,6 @@ The mod is under active development on Europa Universalis V **1.4.7**. This page
 
 - **Muṣādara Right** cannot be revoked once granted, which leaves the Mulk Protection Charter and Soyurghal Grants out of reach. Muṣādara always falls on a Dīwān minister, whatever its tooltip says.
 - **A closed main department comes back.** Closing it costs 50 stability, and within a year it is refounded for nothing, at entrenchment 10. That makes closing it a way to wipe out its rot.
-- The estate events **The Supremacy of the Pen** and **Demands of the Sword** offer Merit Examinations and Amīr al-Umarāʾ without checking for Meritocracy or the Muster.
 - Burghers hold no seat in the Majlis-e Mazalim, so their cases and petitions may never come up.
 - Parliament event rewards still pay in the 1.3 currencies rather than political influence.
 

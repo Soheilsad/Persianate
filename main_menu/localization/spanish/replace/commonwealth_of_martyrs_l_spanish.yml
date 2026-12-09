@@ -1,0 +1,292 @@
+﻿l_spanish:
+ # Government Type
+ commonwealth_of_martyrs: "Mancomunidad de los Mártires" # en:eb9e44bf
+ commonwealth_of_martyrs_desc: "Un régimen nacido de la revuelta de Bashtin de 1337, cuando los hombres de Jorasán juraron el voto sar-ba-dar —«la cabeza en la horca»— y se alzaron contra los emires mongoles. El nombre del Imán Oculto se acuña en la moneda; el trono se guarda en custodia hasta Su regreso. El gobierno es diárquico: los [Concept('sufyani_notables_estate', 'notables Sufyānī')|E] dominan las ciudades y la cancillería, mientras que los [Concept('shaykhi_dervishes_estate', 'derviches Shaykhī')|E] dominan el ejército y el mimbar. La sucesión alterna entre las dos facciones —elección diárquica— y cada transición amenaza con la guerra civil. El paradigma de Kerbala, el del martirio redentor, no es aquí una metáfora: es el principio que hace funcionar el Estado." # en:751d167d
+
+ # Setup Template
+ commonwealth_of_martyrs_starter: "Mancomunidad de los Mártires (acuerdo de Bashtin)" # en:7ce639a9
+ commonwealth_of_martyrs_starter_desc: "La configuración fundacional de todo régimen de linaje sarbadar: redistribución antiaristocrática de la tierra, jurisprudencia duodecimana yafarí, un cuerpo militante de derviches y la Proclamación de Bashtin como reforma fundacional. La usan los sarbadares al comienzo de la partida y, cuando se cumplen los desencadenantes de la Vía 3, los regímenes mahdistas posteriores del tipo de los Mushaʿshaʿ." # en:807ceec1
+
+ # Estates
+ sufyani_notables_estate: "Notables Sufyānī" # en:d801b0c2
+ sufyani_notables_estate_desc: "El ala conservadora y aristocrático-urbana del régimen sarbadar, llamada así por la facción Sufyānī que encabezaban los malikes. Sayyids, notables cívicos y cabezas de las familias mercantes: ocupan la cancillería, dirigen los tribunales del cadí y administran las fundaciones pías del waqf. Quieren orden, recaudación fiscal y unos ulemas duodecimanos sobrios, no el entusiasmo derviche. Desprecian a los [Concept('shaykhi_dervishes_estate', 'Shaykhī')|E] y lamentan cada moneda que se gasta en el cuerpo de derviches." # en:2167cf28
+ shaykhi_dervishes_estate: "Derviches Shaykhī" # en:271999a4
+ shaykhi_dervishes_estate_desc: "La orden religiosa armada que late en el corazón del régimen sarbadar, heredera de la red de khānaqāhs de Shaykh Khalīfa y Shaykh Hasan Yuri. En su apogeo histórico, el cuerpo llegó a contar con unos cinco mil derviches armados; son a la vez el principal ejército del Estado y su reserva de legitimidad mahdista. Viven en conventos, poseen los bienes en común y proclaman el regreso inminente del Imán Oculto. Desprecian a los [Concept('sufyani_notables_estate', 'Sufyānī')|E] por estrangular la misión mahdista con su amor al orden." # en:9e8e9caf
+
+ # Sufyānī Privileges
+ sufyani_civic_assembly: "Asamblea cívica Sufyānī" # en:0a336894
+ sufyani_civic_assembly_desc: "Escaños formales para los notables en el consejo de Estado. Canaliza su energía política hacia la deliberación, en lugar de la violencia callejera y las peleas de facciones en los bazares." # en:d407417c
+ sufyani_waqf_administration: "Administración Sufyānī de los waqf" # en:d4edafc2
+ sufyani_waqf_administration_desc: "Los notables controlan las fundaciones pías: mezquitas, madrasas, cocinas de caridad, caravasares. Una base fiscal autónoma que socava el control de los derviches sobre la infraestructura piadosa." # en:0ed55fa2
+ sufyani_judicial_office: "Magistratura Sufyānī" # en:ce2c87d8
+ sufyani_judicial_office_desc: "Control de los notables laicos sobre el nombramiento de los cadíes, en lugar de los tribunales revolucionarios dirigidos por derviches que, históricamente, juzgaron (y a menudo ejecutaron) a emires despojados de sus bienes. Tribunales formales, sentencias escritas, jurisprudencia previsible." # en:ba498002
+ sufyani_urban_militia_rights: "Milicia urbana Sufyānī" # en:254c784c
+ sufyani_urban_militia_rights_desc: "Milicias burguesas al mando de los notables —la tradición de los ahdāth y los ʿayyārūn de las ciudades islámicas medievales—, movilizadas como contrapeso al cuerpo de derviches. Fuertes tras las murallas; débiles en campo abierto." # en:d3bf6844
+ sufyani_tax_collection_rights: "Derechos Sufyānī de arrendamiento de impuestos" # en:3737370f
+ sufyani_tax_collection_rights_desc: "Los notables urbanos arriendan los impuestos de sus propios barrios. La recaudación se dispara, pero la corona pierde el control directo de los ingresos, y revocar más adelante el privilegio resulta muy caro." # en:310fffe9
+ sufyani_sayyid_pensions: "Pensiones Sufyānī para los sayyids" # en:ef29ded9
+ sufyani_sayyid_pensions_desc: "Estipendios formales para los descendientes del Profeta, canalizados a través de las familias notables. Los sayyids legitiman a la élite laica como guardiana de la piedad duodecimana frente a la heterodoxia derviche." # en:bf35ee4e
+
+ # Shaykhī Privileges
+ shaykhi_dervish_corps: "Cuerpo de derviches Shaykhī" # en:673a4854
+ shaykhi_dervish_corps_desc: "Reconocimiento formal de la hermandad armada de derviches como ejército permanente del régimen. Históricamente, la red de Shaykh Hasan Yuri llegó a poner en pie unos cinco mil combatientes: los derviches son el ejército, y luchan convencidos de que morir en batalla apresura el regreso del Imán Oculto." # en:8b521e12
+ shaykhi_khanaqah_network: "Red de khānaqāhs Shaykhī" # en:395f3db0
+ shaykhi_khanaqah_network_desc: "Los conventos derviches se convierten en una administración paralela: reclutan, adoctrinan y juzgan las disputas locales. El fervor religioso se dispara y la burocracia formal se descompone. Cada khānaqāh es un núcleo de autoridad propio." # en:fa0b74f6
+ shaykhi_mahdist_proclamation: "Proclamación mahdista Shaykhī" # en:76a76f0a
+ shaykhi_mahdist_proclamation_desc: "Los derviches proclaman inminente el regreso del Imán Oculto: quizá mañana, quizá el año que viene, pero pronto. Los soldados luchan con una intensidad aterradora; el régimen se inclina hacia la guerra existencial y se aleja del gobierno estable." # en:d90eb682
+ shaykhi_anti_aristocratic_purges: "Purgas antiaristocráticas Shaykhī" # en:8138edfc
+ shaykhi_anti_aristocratic_purges_desc: "Expropiación formalizada de las propiedades de los emires y de los notables mongoles. La práctica histórica sarbadar incluía la confiscación, el destierro y, no pocas veces, la ejecución. La clase militar tribal queda aplastada dentro del país, y con ella se hunden las relaciones con todo lo mongol o turco del exterior." # en:cfa1db32
+ shaykhi_dergah_endowments: "Fundaciones pías Shaykhī de los dargāh" # en:fc0a2a87
+ shaykhi_dergah_endowments_desc: "Las fundaciones pías financian directamente los conventos derviches, en paralelo y en competencia con la administración [Concept('sufyani_notables_estate', 'Sufyānī')|E] de los waqf. Dos infraestructuras religiosas, dos bases fiscales rivales, un solo régimen." # en:6f3d6fc6
+ shaykhi_jihad_authority: "Autoridad Shaykhī para la yihad" # en:15f97ce0
+ shaykhi_jihad_authority_desc: "El shaykh derviche reclama autoridad propia para proclamar la yihad sin consultar a los dirigentes laicos. Iniciar una guerra se convierte en un acto religioso; el paradigma de Kerbala se convierte en política exterior." # en:1b5b942a
+
+ # Government Reforms — the Sarbedār jurisprudential arc
+ bashtin_proclamation_reform: "Proclamación de Bashtin" # en:d6859733
+ bashtin_proclamation_reform_desc: "El momento fundacional, 1337: Abd al-Razzaq Bashtini y sus hombres abaten al recaudador mongol y alzan el estandarte sar-ba-dar en la aldea de Bashtin, en Bayhaq. La proclamación asienta el régimen sobre cimientos duodecimanos tradicionistas: mahdismo comunal a la espera del regreso del Imán Oculto, redistribución antiaristocrática de la tierra y participación diárquica de notables laicos y derviches armados por igual. Ni aristocracia permanente, ni realeza asentada, ni más pretensión de legitimidad que la del Duodécimo Imán ausente. La moneda se acuña solo en Su nombre." # en:50d72a97
+ niyaba_amma_charter_reform: "La carta de la Niyāba ʿĀmma" # en:b4b12cef
+ niyaba_amma_charter_reform_desc: "El libro de cuentas se hace ley. Con la cancillería de Nishapur en manos de los notables, el consejo instituye un Diván en nombre del Imán ausente: la vicaría general dotada de un cuerpo administrativo. Registros, tasaciones y nombramientos se expiden ahora bajo el sello de un soberano oculto; los escribas sirven a una custodia, no a un rey. Es la cancillería más extraña del mundo persianizado y, en una generación, la más ordenada." # en:0d1db7ad
+ sarbadar_movement: "El movimiento sarbadar" # en:9afa98ef
+ sarbadar_movement_desc: "El voto es anterior al Estado. La red juramentada —conventos, capítulos, hermanos— existe dondequiera que unos hombres hayan preferido la horca a la sumisión, y toda mancomunidad nacida de un alzamiento le pertenece por nacimiento. Hoy la sostiene una sola ciudad. Eso es un comienzo, no un tamaño." # en:92f7aa89
+ THE_VOW_BINDS_US: "El voto nos obliga" # en:617e6c5d
+ usuli_consolidation_reform: "Consolidación Uṣūlī" # en:2f250307
+ usuli_consolidation_reform_desc: "El paso del comunalismo tradicionista Akhbārī a la jurisprudencia racionalista Uṣūlī: el jurista cualificado (muytahid) obtiene el derecho al ijtihād, el razonamiento jurídico independiente. Tribunales formales, sentencias codificadas, una institución letrada. Los derviches se revuelven: su autoridad carismática queda ahora acotada por los libros de los juristas. Históricamente, esta transición no llegó a tiempo: los sarbadares cayeron en 1381 y la victoria Uṣūlī esperó otros cuatro siglos. Aquí, llega." # en:e363e641
+ marjaiyya_reform: "Marjaʿiyya" # en:49174843
+ marjaiyya_reform_desc: "La institucionalización del marjaʿ al-taqlīd —la «fuente de emulación»— como autoridad vinculante para los fieles. Los dictámenes de un único jurista cualificado exigen ahora obediencia universal; la piedad personal se delega en su docto juicio. Los notables laicos empequeñecen ante una autoridad jurídica que todo lo eclipsa. El carisma de los derviches, antaño la fuerza que animaba al régimen, se vuelve ornamental." # en:67bcf7f5
+ wilayat_e_faqih_reform: "Wilāyat-i Faqīh" # en:2e305dbb
+ wilayat_e_faqih_reform_desc: "La tutela del jurista sobre la comunidad, mientras dure la ausencia del Imán Oculto, se declara total: política además de espiritual. El jurista cualificado es el vicario activo del Imán (nāʾib khāss) en el gobierno, no solo en la interpretación de la ley. Un desenlace que históricamente solo se formuló en el siglo XX, proyectado aquí como la consumación natural del arco sarbadar-Uṣūlī. El estamento del clero se convierte en el régimen. Los derviches quedan domesticados. El paradigma de Kerbala, el del martirio redentor, se sublima en autoridad jurídica, y la soldadesca que antes movilizaba se agota con él." # en:93a82d02
+
+ # Opinion modifier descriptions
+ SUFYANI_HATES_SHAYKHI_POWER: "Los notables Sufyānī odian el ascendiente derviche" # en:f3cbd701
+ SHAYKHI_HATES_SUFYANI_POWER: "Los derviches Shaykhī odian el ascendiente Sufyānī" # en:dfbeb6b7
+ SHAYKHI_OPINION_TWELVER_RULER: "Gobernante duodecimano: guardián del nombre del Imán" # en:07212667
+
+ # Sufyānī parliament issues
+ sufyani_codify_qadi_courts: "Codificar los tribunales del cadí" # en:16044a8c
+ sufyani_codify_qadi_courts_desc: "Los notables presionan por un código procesal escrito: audiencias formalizadas, sentencias registradas, jurisprudencia previsible. El orden antes que el entusiasmo." # en:33c6f8e9
+ sufyani_curb_dervish_excesses: "Frenar los excesos derviches" # en:7f0f3cd9
+ sufyani_curb_dervish_excesses_desc: "Sermones públicos que llaman a la moderación; medidas discretas contra los khānaqāhs más incendiarios. El ala Sufyānī pone freno a su socio en la diarquía." # en:270640f3
+ sufyani_negotiate_amir_reconciliation: "Negociar el acuerdo con los emires" # en:488ac1ae
+ sufyani_negotiate_amir_reconciliation_desc: "Diplomacia discreta con los emires mongoles y turcos que sobreviven en la frontera: reconocimiento de su preeminencia territorial a cambio de no agresión. El paradigma de Kerbala queda brevemente a un lado; los Shaykhī están furiosos." # en:d34ebe26
+ sufyani_endow_great_madrasa: "Dotar una gran madrasa" # en:3aac84f7
+ sufyani_endow_great_madrasa_desc: "Una gran fundación pía para una mezquita-escuela: jurisprudencia duodecimana formal, gramática árabe, las ciencias del hadiz. Saber racional, autoridad escrita, el aparato de unos ulemas que con el tiempo podrán defender el ijtihād Uṣūlī." # en:65aae9eb
+ sufyani_subsidize_bazaar_caravan: "Subvencionar las caravanas del bazar" # en:b403b14d
+ sufyani_subsidize_bazaar_caravan_desc: "Alivio fiscal y escolta armada para las grandes caravanas que cruzan Jorasán. Los bazaríes prosperan; el régimen se acostumbra a unos ingresos que no se arrancan a punta de espada." # en:4894881c
+
+ # Shaykhī parliament issues
+ shaykhi_proclaim_jihad: "Proclamar la yihad" # en:b740fad2
+ shaykhi_proclaim_jihad_desc: "El shaykh derviche sube al mimbar y proclama la senda de la espada. Iniciar una guerra no requiere pretexto diplomático cuando los enemigos del Imán Oculto están por todas partes." # en:da8236f0
+ shaykhi_purge_remaining_amirs: "Purgar a los emires supervivientes" # en:79a35b4c
+ shaykhi_purge_remaining_amirs_desc: "Confiscación de las propiedades tribales y aristocráticas que quedan; destierro o ejecución de sus titulares. La práctica histórica sarbadar llevada al límite, y todos los vecinos mongoles y turcos toman nota." # en:048a023f
+ shaykhi_mobilize_dervish_corps: "Movilizar el cuerpo de derviches" # en:8140bf6f
+ shaykhi_mobilize_dervish_corps_desc: "Los conventos de todo el régimen envían al campo de batalla a sus hombres en edad de combatir. Cinco mil derviches armados es la cifra histórica; una movilización sostenida puede igualarla." # en:625291cb
+ shaykhi_proclaim_imminent_mahdi: "Proclamar inminente el regreso del Imán" # en:37b2633e
+ shaykhi_proclaim_imminent_mahdi_desc: "El shaykh declara que las señales son inequívocas: el Imán vuelve, quizá antes de que acabe el año. El fervor devocional se dispara; el orden cívico se desintegra; los Sufyānī se enfurecen ante la impiedad de ponerle fecha." # en:2817df26
+ shaykhi_excommunicate_compromisers: "Excomulgar a los contemporizadores" # en:d6e97285
+ shaykhi_excommunicate_compromisers_desc: "Notables Sufyānī señalados con nombre y apellido son declarados públicamente enemigos de la causa del Imán y despojados de su posición religiosa. Un golpe directo contra el socio de la diarquía y una prueba inequívoca de qué facción domina el mimbar." # en:dce3c832
+
+ # Country modifier names (granted by parliament debates)
+ STATIC_MODIFIER_NAME_sufyani_codified_courts_mod: "Tribunales del cadí codificados" # en:da661660
+ STATIC_MODIFIER_NAME_sufyani_curbed_dervishes_mod: "Excesos derviches frenados" # en:0c279471
+ STATIC_MODIFIER_NAME_sufyani_amir_settlement_mod: "Acuerdo con los emires" # en:76c0b701
+ STATIC_MODIFIER_NAME_sufyani_endowed_madrasa_mod: "Madrasa dotada" # en:83583743
+ STATIC_MODIFIER_NAME_sufyani_bazaar_subsidy_mod: "Subvención a las caravanas del bazar" # en:0bdc1ce2
+ STATIC_MODIFIER_NAME_shaykhi_jihad_proclaimed_mod: "Yihad proclamada" # en:a108c576
+ STATIC_MODIFIER_NAME_shaykhi_amir_purge_mod: "Purga de emires" # en:dc092532
+ STATIC_MODIFIER_NAME_shaykhi_dervish_mobilization_mod: "Cuerpo de derviches movilizado" # en:181161b3
+ STATIC_MODIFIER_NAME_shaykhi_mahdi_imminent_mod: "Regreso del Imán proclamado inminente" # en:096044c3
+
+ # Estate stat labels
+ sufyani_notables_estate_satisfaction: "Satisfacción Sufyānī" # en:ca4d0422
+ sufyani_notables_estate_power: "Poder Sufyānī" # en:28c5dffc
+ shaykhi_dervishes_estate_satisfaction: "Satisfacción Shaykhī" # en:2ac82f65
+ shaykhi_dervishes_estate_power: "Poder Shaykhī" # en:d275088c
+
+ # Static modifier names (estate taxation)
+ STATIC_MODIFIER_NAME_sufyani_notables_estate_tax_impact: "Impuestos para el estamento Sufyānī" # en:41caad89
+ STATIC_MODIFIER_NAME_shaykhi_dervishes_estate_tax_impact: "Impuestos para el estamento Shaykhī" # en:6db58619
+
+ # Modifier type names — Sufyānī Notables
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_target_satisfaction: "Equilibrio de satisfacción estamental Sufyānī" # en:449d4c33
+ MODIFIER_TYPE_NAME_global_sufyani_notables_estate_power: "Poder Sufyānī global" # en:17ef4694
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_power: "Poder Sufyānī" # en:28c5dffc
+ MODIFIER_TYPE_NAME_local_sufyani_notables_estate_power: "Poder Sufyānī local" # en:e08ef91a
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_levy_size: "Contribución Sufyānī a la leva" # en:2ff45a7d
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_can_participate_in_parliament: "Sufyānī con escaño en el consejo" # en:ab384632
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_agenda_impact: "Impacto de las agendas Sufyānī" # en:2157b61c
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_in_cabinet: "Sufyānī permitidos en el gabinete" # en:b137440d
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_leading_military: "Mando militar Sufyānī" # en:f84383c5
+ MODIFIER_TYPE_NAME_monthly_sufyani_notables_estate_rebel_growth: "Crecimiento mensual de rebeldes Sufyānī" # en:35d2baa0
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_max_tax: "Impuestos máximos Sufyānī" # en:63e2d6e2
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_to_build_rgo: "Los Sufyānī pueden construir explotaciones de recursos" # en:fb601e8b
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_to_build_roads: "Los Sufyānī pueden construir carreteras" # en:a886bb94
+
+ # Modifier type descriptions — Sufyānī Notables
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_target_satisfaction: "El punto de equilibrio hacia el que tiende la satisfacción Sufyānī." # en:9f6fe798
+ MODIFIER_TYPE_DESC_global_sufyani_notables_estate_power: "Aumenta la influencia política de los notables Sufyānī." # en:2136172e
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_power: "Influencia local de los notables Sufyānī." # en:dd8a4a42
+ MODIFIER_TYPE_DESC_local_sufyani_notables_estate_power: "Fuerza de la presencia Sufyānī en esta ubicación: sus familias cívicas, sus tribunales del cadí, sus propiedades en waqf." # en:5353ba06
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_levy_size: "Contribución de los notables Sufyānī a las levas del ejército: las milicias urbanas de la tradición de los ahdāth." # en:57962ea7
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_can_participate_in_parliament: "Indica si los notables Sufyānī tienen escaño en el consejo de Estado y pueden presentar en él sus agendas." # en:af7991a4
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_agenda_impact: "El peso que tienen las agendas de los notables Sufyānī cuando se defienden en el consejo." # en:f37c1816
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_in_cabinet: "Indica si los notables Sufyānī pueden ocupar un puesto en el gabinete." # en:db5da304
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_leading_military: "Indica si los notables Sufyānī pueden ser nombrados para mandar los ejércitos de campaña de la mancomunidad." # en:9adcb450
+ MODIFIER_TYPE_DESC_monthly_sufyani_notables_estate_rebel_growth: "Ritmo al que los notables Sufyānī descontentos generan rebeldes." # en:fd21313b
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_max_tax: "El límite de los impuestos que pueden cobrarse a los notables Sufyānī. La administración de los waqf y las exenciones del arrendamiento de impuestos van mermando esta cifra." # en:e5e7e609
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_to_build_rgo: "Indica si los notables Sufyānī pueden levantar edificios de extracción en sus posesiones." # en:c889067f
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_to_build_roads: "Indica si los notables Sufyānī pueden trazar carreteras en sus posesiones." # en:01c50c30
+
+ # Modifier type names — Shaykhī Dervishes
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_target_satisfaction: "Equilibrio de satisfacción estamental Shaykhī" # en:007f983b
+ MODIFIER_TYPE_NAME_global_shaykhi_dervishes_estate_power: "Poder Shaykhī global" # en:a7c823c6
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_power: "Poder Shaykhī" # en:d275088c
+ MODIFIER_TYPE_NAME_local_shaykhi_dervishes_estate_power: "Poder Shaykhī local" # en:676ded4c
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_levy_size: "Contribución Shaykhī a la leva" # en:d80dfec3
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_can_participate_in_parliament: "Shaykhī con escaño en el consejo" # en:3c43bd3c
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_agenda_impact: "Impacto de las agendas Shaykhī" # en:447a89ed
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_in_cabinet: "Shaykhī permitidos en el gabinete" # en:4f6b7d31
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_leading_military: "Mando militar Shaykhī" # en:32d452c0
+ MODIFIER_TYPE_NAME_monthly_shaykhi_dervishes_estate_rebel_growth: "Crecimiento mensual de rebeldes Shaykhī" # en:5d34f135
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_max_tax: "Impuestos máximos Shaykhī" # en:2ba44af8
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_to_build_rgo: "Los Shaykhī pueden construir explotaciones de recursos" # en:50bc2102
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_to_build_roads: "Los Shaykhī pueden construir carreteras" # en:4762cf99
+
+ # Modifier type descriptions — Shaykhī Dervishes
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_target_satisfaction: "El punto de equilibrio hacia el que tiende la satisfacción Shaykhī." # en:5c0fa9b7
+ MODIFIER_TYPE_DESC_global_shaykhi_dervishes_estate_power: "Aumenta la influencia política de los derviches Shaykhī." # en:9a75cedf
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_power: "Influencia local de los derviches Shaykhī." # en:2bef1d07
+ MODIFIER_TYPE_DESC_local_shaykhi_dervishes_estate_power: "Fuerza de la presencia Shaykhī en esta ubicación: sus khānaqāhs, sus predicadores, sus hermanos armados." # en:95f17cb7
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_levy_size: "Contribución de los derviches Shaykhī a las levas del ejército: la hermandad armada es el núcleo combatiente de la mancomunidad." # en:d89bdad9
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_can_participate_in_parliament: "Indica si los derviches Shaykhī tienen escaño en el consejo de Estado y pueden presentar en él sus agendas." # en:f012bfc7
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_agenda_impact: "El peso que tienen las agendas de los derviches Shaykhī cuando se defienden en el consejo." # en:7a26bc33
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_in_cabinet: "Indica si los derviches Shaykhī pueden ocupar un puesto en el gabinete." # en:6f770d98
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_leading_military: "Indica si los shaykhs Shaykhī pueden ser nombrados para mandar los ejércitos de campaña de la mancomunidad." # en:4a61f562
+ MODIFIER_TYPE_DESC_monthly_shaykhi_dervishes_estate_rebel_growth: "Ritmo al que los derviches Shaykhī descontentos generan rebeldes." # en:7c19f6af
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_max_tax: "El límite de los impuestos que pueden cobrarse a los derviches Shaykhī. Los conventos poseen sus bienes en común y poco de ellos está al alcance del tasador." # en:518316eb
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_to_build_rgo: "Indica si los derviches Shaykhī pueden levantar edificios de extracción en sus posesiones." # en:9a3a15f4
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_to_build_roads: "Indica si los derviches Shaykhī pueden trazar carreteras en sus posesiones." # en:38bca61a
+ 
+
+ MODIFIER_TYPE_NAME_a_dervish_corps_build_cost_modifier: "Coste de reclutamiento del cuerpo de derviches" # en:222db5bb
+ MODIFIER_TYPE_DESC_a_dervish_corps_build_cost_modifier: "El coste de reclutar el cuerpo de derviches: la hermandad armada es el ejército permanente de la mancomunidad." # en:eb8b2dbf
+ MODIFIER_TYPE_NAME_a_dervish_corps_maintenance_cost_modifier: "Coste de mantenimiento del cuerpo de derviches" # en:bdac2546
+ MODIFIER_TYPE_DESC_a_dervish_corps_maintenance_cost_modifier: "El coste continuo de mantener el cuerpo de derviches: la hermandad armada es el ejército permanente de la mancomunidad." # en:8f0915b4
+ MODIFIER_TYPE_NAME_a_dervish_corps_reinforce_cost_modifier: "Coste de refuerzo del cuerpo de derviches" # en:97c9049e
+ MODIFIER_TYPE_DESC_a_dervish_corps_reinforce_cost_modifier: "El coste de reforzar el cuerpo de derviches: la hermandad armada es el ejército permanente de la mancomunidad." # en:936b9443
+ # Auto modifiers (estate base values)
+ AUTO_MODIFIER_NAME_sufyani_base_values: "Posición base Sufyānī" # en:a6a1f70c
+ AUTO_MODIFIER_DESC_sufyani_base_values: "El acomodo básico entre la mancomunidad y sus familias notables: el suelo por debajo del cual su satisfacción no desciende de forma natural." # en:04eb126a
+ AUTO_MODIFIER_NAME_shaykhi_base_values: "Posición base Shaykhī" # en:506d6ab2
+ AUTO_MODIFIER_DESC_shaykhi_base_values: "El acomodo básico entre la mancomunidad y la orden derviche: el suelo por debajo del cual su satisfacción no desciende de forma natural." # en:ca50ed2a
+
+ # Buildings
+ dervish_khanaqah: "Khānaqāh derviche" # en:4381b6ca
+ dervish_khanaqah_desc: "El convento de la hermandad armada: sala de reclutamiento, armería y casa de adoctrinamiento de la orden Shaykhī, en la tradición de la red de Shaykh Hasan Yuri. Aquí pasan alarde los soldados asalariados de la mancomunidad, allí donde los ingresos de las confiscaciones se encuentran con el voto del martirio." # en:175cc5f6
+ dervish_khanaqah_maintenance: "Mantenimiento del khānaqāh" # en:a40fefe4
+
+ # Units
+ a_dervish_corps: "Cuerpo de derviches" # en:015b6fa0
+
+ # Heir selection
+ martyrs_dyarchic_election: "Elección diárquica" # en:885a61bd
+ martyrs_dyarchic_election_desc: "La sucesión de la Mancomunidad: el consejo elige entre las dos alas, los [Concept('sufyani_notables_estate', 'notables Sufyānī')|E] y los [Concept('shaykhi_dervishes_estate', 'derviches Shaykhī')|E]. La guerra encumbra al shaykh derviche; la paz favorece al malik; cada transición pone a prueba la diarquía. Doce gobernantes en cuarenta y cinco años, dice el registro histórico, y pocos murieron en su cama." # en:aab53233
+ HEIR_SELECTION_SHAYKHI_SWORD: "Los conventos sopesan la espada" # en:c6897a7a
+ HEIR_SELECTION_SUFYANI_LEDGER: "Los notables sopesan el libro de cuentas" # en:2d3fb4dd
+ HEIR_SELECTION_SHAYKHI_WAR: "La guerra pide un shaykh" # en:74b2970a
+ HEIR_SELECTION_SUFYANI_PEACE: "La paz pide un malik" # en:fa1707e0
+
+ # Intro event (martyrs.1)
+ martyrs.1.title: "Cabezas prometidas a la horca" # en:3ab3c019
+ martyrs.1.desc: "En la aldea de Bashtin, en Bayhaq, el recaudador mongol exigió lo suyo una vez de más, y los hombres de la aldea lo mataron allí mismo. «Antes veremos nuestras cabezas en la horca —sar be-dar— que someternos». El voto se hizo nombre, y el nombre se hizo Estado.\n\nLa mancomunidad que nació de aquella muerte no se parece a nada en Ērānzamīn. No hay rey: la moneda se acuña en nombre del Imán Oculto, cuyo trono se guarda en custodia hasta Su regreso. El gobierno se reparte —y se disputa— entre dos alas: los notables Sufyānī, que dominan las ciudades, los tribunales y los libros de cuentas, y los derviches Shaykhī de la red de khānaqāhs de Hasan Yuri, artesanos y aldeanos juramentados que son el ejército y predican la venida inminente del Imán. Las propiedades expropiadas a los emires mongoles pagan una soldadesca asalariada que ningún Estado de tres distritos tendría derecho a poner en pie.\n\nEn torno a Sabzevar, los lobos ya acechan: el ordu de Togha Temür en Gurgán se proclama heredero del Ilkanato; los Jauni Qurbān dominan Tus y Nishapur; el malik kártida se sienta en Herat. Todos ellos han ahorcado a hombres por mucho menos de lo que somos nosotros.\n\nLos hermanos pasan alarde en Sabzevar. La horca es paciente." # en:ba9819e0
+ martyrs.1.a: "Los tesoros de los emires pagarán a los hombres que los ahorcaron. Reunid a los hermanos." # en:1c663516
+
+ # Conquest events (martyrs.2 Mashhad, martyrs.3 Nishapur)
+ martyrs.2.title: "El Umbral del octavo imán" # en:075d2edf
+ martyrs.2.desc: "Mashhad es nuestra. La cúpula dorada sobre la tumba de Alí al-Rida —el octavo imán, envenenado por un califa, el único de los Doce que duerme en tierra iraní— se alza ahora dentro de los muros de la mancomunidad.\n\nNinguna conquista podría significar más para nosotros. Acuñamos nuestra moneda en nombre de su descendiente, el Imán Oculto cuyo trono guardamos en custodia; ahora guardamos también el Umbral de su antepasado. Los peregrinos cruzarán nuestras puertas, los votos se jurarán en nuestro santuario y cada dinar de ofrenda piadosa pasará por manos que nosotros designemos.\n\nY ahí empieza la disputa. Los notables ven un waqf que administrar: la mayor fundación pía de Jorasán, a la que solo le faltan cuentas honradas. Los hermanos ven la prueba de la misión: la casa del propio Imán, en manos de quienes aguardan a su hijo. Y algunos en el consejo susurran un tercer parecer: escribir al gran jurista de Yabal Amil, en la lejana Siria, y pedirle un libro de leyes digno del Umbral, pues un Estado que custodia la tumba del Imán debe juzgar según la jurisprudencia del Imán, rectamente derivada." # en:7f1602ea
+ martyrs.2.a: "El Umbral necesita libros de cuentas, no éxtasis. Lo administrarán los notables." # en:189d473b
+ martyrs.2.b: "Los hermanos guardaron el voto; guardarán la tumba." # en:2dff1b51
+ martyrs.2.c: "Escribid a Muhammad ibn Makki. Pedidle la ley." # en:eaaf3c0a
+ martyrs.3.title: "La vieja metrópoli" # en:a4358eca
+ martyrs.3.desc: "Nishapur ha abierto sus puertas. Los mongoles la arrasaron y la propia tierra la ha derribado más de una vez, pero la vieja metrópoli de Jorasán sigue siendo un nombre entre los nombres: la ciudad de Nizam al-Mulk y de Attar, de madrasas, de tribunales del cadí y de barrios que recuerdan haber sido el centro del mundo.\n\nEs, ante todo, una ciudad de notables. Sus grandes familias supervivientes conservaron sus libros de cuentas bajo los mongoles, conservaron sus tribunales bajo los Jauni Qurbān y los conservarán bajo quien sea. El ala Sufyānī ya habla de Nishapur como la sede administrativa natural de la mancomunidad.\n\nLos hermanos lo recuerdan de otra manera: esas mismas familias alojaron a los arrendadores de impuestos del ordu y leyeron la jutba por cada khan que la pidió. En Nishapur hay hombres con mucho de lo que responder, y con propiedades que bien valen la respuesta." # en:32e2541f
+ martyrs.3.a: "Sentad a los notables. La vieja capital nos enseñará a administrar." # en:e87b2390
+ martyrs.3.b: "Convocad el tribunal. Los colaboradores de Nishapur tienen una deuda con la horca." # en:f4546cf2
+
+ # Conquest static modifiers
+ STATIC_MODIFIER_NAME_martyrs_custodian_of_threshold: "Custodio del Umbral" # en:eac644c3
+ STATIC_MODIFIER_DESC_martyrs_custodian_of_threshold: "El santuario del octavo imán en Mashhad se halla dentro de la mancomunidad: los peregrinos, los votos y la prueba permanente de la misión." # en:873b8867
+ STATIC_MODIFIER_NAME_martyrs_nishapur_chancery: "La cancillería de Nishapur" # en:e457f983
+ STATIC_MODIFIER_DESC_martyrs_nishapur_chancery: "La vieja metrópoli administra: sus familias supervivientes llevan los libros de cuentas de la mancomunidad con los hábitos de una capital imperial." # en:e2783ca7
+
+ # Maẓālim cases against the Sufyānī notables (parliament agendas)
+ pa_sufyani_case_grain_hoarding: "Caso: acaparamiento del grano" # en:8f231e0b
+ pa_sufyani_case_grain_hoarding_desc: "Casas notables compraron barata la cosecha y cerraron los graneros hasta que el precio del pan se triplicó." # en:80377d80
+ pa_sufyani_case_sheltered_amir_estates: "Caso: propiedades de emires encubiertas" # en:14f184cf
+ pa_sufyani_case_sheltered_amir_estates_desc: "Tierras mongolas confiscadas que se recompran discretamente a través de intermediarios, mientras los antiguos clientes del viejo régimen quedan a salvo de los tribunales." # en:6a3b3ee5
+ pa_sufyani_case_bought_verdicts: "Caso: sentencias compradas en los tribunales del cadí" # en:dee8c8d2
+ pa_sufyani_case_bought_verdicts_desc: "Las familias notables ocupan la judicatura, y la judicatura no olvida a sus patronos." # en:3b4722e3
+ pa_sufyani_case_waqf_embezzlement: "Caso: malversación de las fundaciones pías" # en:820c2514
+ pa_sufyani_case_waqf_embezzlement_desc: "Waqfs administrados por familias que pagan estipendios a los parientes de los fundadores mientras las mezquitas y las madrasas se quedan sin reparar." # en:ae7828ee
+ pa_sufyani_case_secret_correspondence: "Caso: correspondencia secreta con el enemigo" # en:bd12cc26
+ pa_sufyani_case_secret_correspondence_desc: "Cartas con sellos de notables halladas en las alforjas de jinetes que se dirigían al campamento enemigo." # en:ca6c3608
+
+ # Maẓālim cases against the Shaykhī dervishes (parliament agendas)
+ pa_shaykhi_case_bazaar_extortion: "Caso: extorsión en el bazar" # en:8c2c6e37
+ pa_shaykhi_case_bazaar_extortion_desc: "Limosnas para la guerra del Imán, recaudadas puesto a puesto con la mano en el cuchillo." # en:666d32e2
+ pa_shaykhi_case_street_takfir: "Caso: muertes sin juicio" # en:71c1f809
+ pa_shaykhi_case_street_takfir_desc: "Hombres denunciados como hipócritas y ahorcados por bandas de derviches antes de que ningún cadí oyera sus nombres." # en:0cbe4eb8
+ pa_shaykhi_case_commandeered_harvest: "Caso: la cosecha requisada" # en:2dfb4423
+ pa_shaykhi_case_commandeered_harvest_desc: "Aldeanos sacados de los campos para hacer instrucción de yihad en los conventos mientras el grano se pudría en pie." # en:f3d29251
+ pa_shaykhi_case_spoils_of_the_imam: "Caso: botín tomado en nombre del Imán" # en:585d74e6
+ pa_shaykhi_case_spoils_of_the_imam_desc: "Tiendas y casas de presuntos enemigos de la causa confiscadas como botín de guerra dentro de los propios muros de la mancomunidad." # en:3a298562
+ pa_shaykhi_case_shrine_desecration: "Caso: los santuarios profanados" # en:6a679859
+ pa_shaykhi_case_shrine_desecration_desc: "Tumbas de shaykhs rivales abiertas a golpes y estudiosos de la ley acosados en la calle como hombres de media fe." # en:41f5630e
+
+ # Revolutionary Zeal (the opening clock)
+ STATIC_MODIFIER_NAME_revolutionary_zeal: "Celo del voto" # en:dafa3796
+ STATIC_MODIFIER_DESC_revolutionary_zeal: "La generación que juró el voto en Bashtin es joven, está armada y no duda. Todos contribuyen a la causa; las puertas no necesitan cerrojos. No puede durar para siempre: una generación es lo que tenéis." # en:2b43912c
+ AUTO_MODIFIER_NAME_zeal_defensive_surge: "El voto asediado" # en:11a1b3e2
+ AUTO_MODIFIER_DESC_zeal_defensive_surge: "Por fin han venido a ahorcarnos. Todo hombre que juró el voto recuerda contra qué lo juró: la mancomunidad acorralada lucha como en 1337." # en:57b4285c
+
+ # Devotion engine privileges — Shaykhī
+ shaykhi_saddled_horse_vigil: "La vigilia del caballo ensillado" # en:31d7149a
+ shaykhi_saddled_horse_vigil_desc: "Cada amanecer se saca por la puerta un caballo blanco ensillado y embridado, para que, cuando el Imán aparezca, no tenga que esperar ni una sola hora a Su montura. La ciudad vive al borde del fin de los tiempos." # en:a46cc550
+ shaykhi_martyrs_rolls: "Las listas de los mártires" # en:dd0fe4f3
+ shaykhi_martyrs_rolls_desc: "Los conventos llevan el registro de los caídos, que se lee en voz alta en las vigilias. Cada batalla contra el ordu añade nombres, y los nombres alimentan la causa. Una batalla perdida llena más páginas que una ganada." # en:7984678f
+ shaykhi_common_table: "La mesa común" # en:a2196bd5
+ shaykhi_common_table_desc: "El malik come lo que comen los hermanos, en la misma mesa y vestido de la misma lana. No hay asiento de honor en la mesa de los siervos del Imán, y a los notables se les atraganta cada pan compartido." # en:44cd70c9
+
+ # Entrenchment privileges — Sufyānī
+ sufyani_chancery_of_the_vow: "Cancillería del voto" # en:9993179c
+ sufyani_chancery_of_the_vow_desc: "Nishapur nos ha enseñado a administrar. El libro de cuentas sirve ahora a la custodia: una cancillería de la mancomunidad que lleva las cuentas en nombre de un soberano ausente." # en:141895e0
+ sufyani_fixed_tax_register: "El registro fiscal fijo" # en:e4059179
+ sufyani_fixed_tax_register_desc: "La tasación es fija, está escrita y se lee en voz alta en el bazar. Ningún arrendador de impuestos puede exigir un dinar más. Esta es la justicia que las aldeas recordarán de Sabzevar." # en:ab44245a
+ sufyani_collaborator_scribes: "Las plumas de los colaboradores" # en:d53e9018
+ sufyani_collaborator_scribes_desc: "Las familias que llevaban las cuentas del ordu llevan ahora las nuestras. La cancillería bulle con una pericia prestada, y los hermanos se preguntan, en voz baja, por qué se luchó exactamente." # en:06713f4e
+
+ # Mission of the Liberated (building)
+ mission_of_the_liberated: "Misión de los liberados" # en:1fa56140
+ mission_of_the_liberated_desc: "La daʿwa a cielo abierto: un convento, una cocina de caridad y un predicador para los barrios que el voto ha liberado. Los de abajo van primero: el jornalero oye la causa del Imán antes que el notable." # en:d0f54214
+
+ # Charter of the Liberated (cabinet action)
+ charter_of_the_liberated: "Carta de los liberados" # en:120d2797
+ charter_of_the_liberated_desc: "Una provincia que reza con nosotros no es una conquista, sino un regreso a casa. El consejo expide su carta y la tierra se integra en la mancomunidad a un ritmo que ningún sultanato podría igualar." # en:afc537c1
+ charter_of_the_liberated_select_province: "Otorgar carta a una provincia liberada" # en:a40116ce
+ charter_of_the_liberated_no_provinces: "Ninguna provincia propia es a la vez de mayoría chií y todavía no integrada." # en:5092bc3b
+
+ # ʿĀshūrāʾ (martyrs.10)
+ martyrs.10.title: "El diez de muharram" # en:6615126e
+ martyrs.10.desc: "Los tambores empiezan antes del alba. Hoy la mancomunidad llora a su primer mártir y patrón —Husayn en Kerbala, sediento entre sus muertos— y, al llorarlo, se explica a sí misma: esto es lo que el poder le hace a la casa del Imán, y por esto el trono sigue vacío, en custodia.\n\nLa cuestión, como cada año, es de quién es el día. Los hermanos tomarían las calles: la procesión, las cadenas, los nombres de los caídos leídos de las listas hasta que el duelo se vuelve voto. Los notables patrocinarían un majlis decoroso: las elegías cantadas a cubierto, el bazar cerrado con dignidad, la pasión honrada sin el fuego." # en:17d1299a
+ martyrs.10.a: "Las calles. Leed las listas hasta que el duelo se vuelva voto." # en:4246bb8a
+ martyrs.10.b: "El majlis. El duelo, con el cuello bien abotonado." # en:d0db481c
+
+ # Maẓālim verdict modifiers (parliament agendas)
+ STATIC_MODIFIER_NAME_sufyani_verdict_granaries_opened: "Graneros abiertos" # en:11b72550
+ STATIC_MODIFIER_NAME_sufyani_verdict_confiscated_iqta: "Confiscaciones completadas" # en:6d5307d7
+ STATIC_MODIFIER_NAME_sufyani_verdict_clean_bench: "Una judicatura limpia" # en:b463b9d4
+ STATIC_MODIFIER_NAME_sufyani_verdict_waqf_audit: "Fundaciones pías auditadas" # en:70a797b4
+ STATIC_MODIFIER_NAME_sufyani_verdict_treason_purge: "Juicios por traición" # en:fc880400
+ STATIC_MODIFIER_NAME_shaykhi_verdict_bazaar_peace: "La paz del bazar" # en:30cf8141
+ STATIC_MODIFIER_NAME_shaykhi_verdict_due_process: "La jurisdicción del cadí restaurada" # en:4e58ac22
+ STATIC_MODIFIER_NAME_shaykhi_verdict_fields_restored: "De vuelta a los campos" # en:e0eea41e
+ STATIC_MODIFIER_NAME_shaykhi_verdict_property_assured: "Propiedad garantizada" # en:9031dae8
+ STATIC_MODIFIER_NAME_shaykhi_verdict_ulama_reconciled: "Los ulemas reconciliados" # en:84c82b00

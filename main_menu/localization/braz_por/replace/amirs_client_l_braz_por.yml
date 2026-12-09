@@ -1,0 +1,22 @@
+﻿l_braz_por:
+ # Client kings of the ulus; the ground of a broken tümen
+ ulus_client: "Rei Cliente do Ulus" # en:9ef16369
+ ulus_client_plural: "Reis Clientes do Ulus" # en:b6cdf5e2
+ ulus_client_desc: "Uma casa sedentária que mantém sua própria corte e sua própria lei sob o ulus. Envia o qubchur e pode empenhar-se a um dos emires, emprestando-lhe todo o seu peso como faria um tümen. Não é um emir: não tem esperança de chegar ao khan, não é contada entre os emires, e nem se levanta nem faz incursões." # en:d3700f87
+ client_of_the_ulus: "Cliente do Ulus" # en:6fb4f66a
+ client_of_the_ulus_desc: "O sermão de sexta-feira aqui é lido em nome do khan, e a pergunta a que toda outra corte persianizada precisa responder já está respondida para esta. A casa governa seus vales como governava antes da chegada dos mongóis e paga pelo privilégio." # en:0195e50b
+ opinion_ulus_raised_by_him: "Elevou-nos à nossa posição" # en:c2937532
+ amirs_client.1.title: "O Chão de um Tümen Desfeito" # en:a02ec45a
+ amirs_client.1.desc: "A horda que pastava ao redor de [SCOPE.sLocation('ulus_broken_seat_loc').GetName] não tem mais exército. Seus cavaleiros estão mortos ou dispersos por outros acampamentos, e o que resta é a gente que sempre esteve abaixo deles: lavradores, citadinos e os pastores que não cavalgavam. Ninguém os lidera. Pelo costume do ulus, uma pastagem vaga é concedida de novo, e quem está em posição de concedê-la somos nós." # en:79a84d8f
+ amirs_client.1.a: "As pastagens são nossas." # en:d1f0eaaf
+ amirs_client.1.b: "Ergam um chefe de nossa escolha sobre um novo tümen." # en:e8bd4923
+ amirs_client.1.c: "Ponham uma casa sedentária sobre ele, sob o ulus." # en:bff40410
+ amirs_client_take_tt: "Todo lugar que a casa desfeita detinha, e que ninguém mais tomou, passa a ser nosso como terra #Y conquistada#!: praticamente sem controle até ser integrado." # en:e83d7fe8
+ amirs_client_tumen_tt: "O chão volta a ser uma horda e um #Y Emir do Ulus#!, de início com um pequeno séquito. Seu chefe é nosso #Y súdito#! e nos tem em boa conta (#G +50#! de opinião); todo o peso de seu tümen conta como nosso no ulus. Ele é um emir como qualquer outro e, com o tempo, pode querer o que os emires querem." # en:84502513
+ amirs_client_king_tt: "O chão se torna um #Y Rei Cliente do Ulus#!: uma corte persianizada que paga o qubchur, é nossa #Y súdita#! (#G +50#! de opinião) com todo o seu peso contado como nosso no ulus, e nunca poderá disputar o khan." # en:fdc6ec2a
+ amirs_regency.135.title: "O Ofício se Consolida" # en:73e0f369
+ amirs_regency.135.desc: "Os emires vieram à assembleia da estação como vieram no ano passado, tomaram seus lugares na ordem que fixamos e voltaram para casa. Ninguém perguntou com que direito guardamos o khan. Uma coisa feita por tempo suficiente sem contestação deixa de ser um sequestro e se torna um ofício, e um ofício é algo que se pode dar a um filho." # en:548cb9e0
+ amirs_regency.135.a: "Que se acostumem." # en:4a287cc9
+ amirs_regency_office_tt: "A etapa avançou com nossa posição entre os emires intacta (a lacuna de legitimidade #Y preenchida#!). #Y O Ofício do Beglerbeg#! ganha um degrau, até três. Cada degrau: #G +5%#! de poder da coroa, #G +0.03#! de união da horda e de prestígio por mês (o equivalente ao desgaste de uma etapa da regência) e #G +10%#! na posição de nosso herdeiro contra o melhor rival.\n#italic O ofício acompanha o khan: um Estado que o perde perde tudo isso.#!" # en:9a1f140b
+ STATIC_MODIFIER_NAME_beglerbeg_office_hardened: "O Ofício do Beglerbeg" # en:9af8f5af
+ STATIC_MODIFIER_DESC_beglerbeg_office_hardened: "A guarda do khan durou tempo suficiente, sem contestação, para ser tratada como um ofício." # en:744f2cf6

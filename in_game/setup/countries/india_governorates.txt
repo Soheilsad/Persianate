@@ -41,3 +41,11 @@ IFR = { # Indus governorate
 	culture_definition = dehlavi
 	religion_definition = sunni
 }
+
+NGX = { # Nagaur governorate
+	color = rgb { 190 120 70 }
+	color2 = rgb { 70 120 190 }
+
+	culture_definition = dehlavi
+	religion_definition = sunni
+}

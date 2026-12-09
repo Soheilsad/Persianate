@@ -1,0 +1,83 @@
+﻿l_russian:
+ # The paid dīwān: one base department per chancery reform
+ # (in_game/common/bureaucracies/01_persianate_diwan_departments.txt).
+ # Names researched 2026-11-27 (docs/design/diwan_departments_plan.md §9); provisional until the author approves.
+ persianate_diwan_bureaucracy: "Великий Диван" # en:5575e9b2
+ persianate_diwan_bureaucracy_desc: "Канцелярия и казна ильханов, унаследованные преемниками, поделившими их державу: Великий Диван под началом сахиб-дивана, его счетоводы, ведущие реестры письмом сияк, его обложение, установленное при Газане. Получая жалованье сполна, он измеряет и облагает землю и держит города и деревни в реестре. Лишённый жалованья или одряхлевший и обленившийся, он начинает платить себе сам: потолок налогов падает, деревни выпадают из реестра, смотровые списки приходят в запустение, а чиновники богатеют." # en:b0b20fb0
+ MODIFIER_TYPE_NAME_persianate_diwan_bureaucracy_impact_modifier: "$persianate_diwan_bureaucracy$: влияние" # en:9cf1b9c7
+ MODIFIER_TYPE_DESC_persianate_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('persianate_diwan_bureaucracy')]» влияет на [country|e]." # en:69a2a7b9
+ mamluk_diwan_bureaucracy: "Диван ан-назар" # en:338a4452
+ mamluk_diwan_bureaucracy_desc: "Крупнейшее из финансовых ведомств султаната, поставленное над всеми прочими с тех пор, как упразднили визират; во главе его стоит назир. С ним вместе работают гонцы барида, чьи эстафеты несут приказы в провинции и донесения обратно. Получая жалованье сполна, он держит Египет и Сирию по рауку и не даёт бариду остановиться. Лишённый жалованья или одряхлевший и обленившийся, он платит себе сам: потолок налогов падает, деревни выпадают из реестра, смотровые списки приходят в запустение, а приказы доходят до провинций с опозданием." # en:953219d8
+ MODIFIER_TYPE_NAME_mamluk_diwan_bureaucracy_impact_modifier: "$mamluk_diwan_bureaucracy$: влияние" # en:e3605d2a
+ MODIFIER_TYPE_DESC_mamluk_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('mamluk_diwan_bureaucracy')]» влияет на [country|e]." # en:f833df36
+ indian_diwan_bureaucracy: "Диван-и визарат" # en:27ef343f
+ indian_diwan_bureaucracy_desc: "Податное ведомство визиря в Дели, с главным счетоводом и главным ревизором: оно измеряет Доаб и устанавливает требование к земле. Получая жалованье сполна, оно держит в реестре города и обложенную округу. Лишённое жалованья или одряхлевшее и обленившееся, оно платит себе само: потолок налогов падает, деревни выпадают из реестра, смотровые списки приходят в запустение, а чиновники богатеют." # en:4e98b156
+ MODIFIER_TYPE_NAME_indian_diwan_bureaucracy_impact_modifier: "$indian_diwan_bureaucracy$: влияние" # en:169a4593
+ MODIFIER_TYPE_DESC_indian_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('indian_diwan_bureaucracy')]» влияет на [country|e]." # en:2a5c8a3c
+ yemeni_diwan_bureaucracy: "Благословенный Диван" # en:949a1d63
+ yemeni_diwan_bureaucracy_desc: "Ад-Диван ас-Саид — так именовало себя управление Расулидов: смотритель финансов, придворные счетоводы и надзиратели ведомств. Получая жалованье сполна, он держит в реестре города низменности и гавани. Лишённый жалованья или одряхлевший и обленившийся, он платит себе сам: потолок налогов падает, деревни выпадают из реестра, смотровые списки приходят в запустение, а чиновники богатеют." # en:e39963e9
+ MODIFIER_TYPE_NAME_yemeni_diwan_bureaucracy_impact_modifier: "$yemeni_diwan_bureaucracy$: влияние" # en:cadaf55b
+ MODIFIER_TYPE_DESC_yemeni_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('yemeni_diwan_bureaucracy')]» влияет на [country|e]." # en:effc5182
+ timurid_diwan_bureaucracy: "Диван-и ала" # en:6626f1a7
+ timurid_diwan_bureaucracy_desc: "Высший Диван тимуридской державы, где персидские визири ведали доходами, а эмиры заседали, отстаивая своё жалованье. Получая жалованье сполна, он держит в реестре завоёванные города и их округа. Лишённый жалованья или одряхлевший и обленившийся, он платит себе сам: потолок налогов падает, деревни выпадают из реестра, смотровые списки приходят в запустение, а чиновники богатеют." # en:6aaebeb3
+ MODIFIER_TYPE_NAME_timurid_diwan_bureaucracy_impact_modifier: "$timurid_diwan_bureaucracy$: влияние" # en:307460bc
+ MODIFIER_TYPE_DESC_timurid_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('timurid_diwan_bureaucracy')]» влияет на [country|e]." # en:66983f44
+ niyaba_diwan_bureaucracy: "Диван" # en:4927afef
+ niyaba_diwan_bureaucracy_desc: "Казна и реестры содружества, которые ведутся по хартии Нияба. Получая жалованье сполна, Диван подчиняет землю воле содружества. Лишённый жалованья или одряхлевший и обленившийся, он платит себе сам: воля содружества слабеет, а чиновники богатеют." # en:1262409c
+ MODIFIER_TYPE_NAME_niyaba_diwan_bureaucracy_impact_modifier: "$niyaba_diwan_bureaucracy$: влияние" # en:865c9abf
+ MODIFIER_TYPE_DESC_niyaba_diwan_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('niyaba_diwan_bureaucracy')]» влияет на [country|e]." # en:b69bfa24
+ # Rot levers and the scale breakdown lines (design §3)
+ MODIFIER_TYPE_NAME_diwan_rot_pressure: "Разложение Дивана" # en:8568b894
+ MODIFIER_TYPE_DESC_diwan_rot_pressure: "Должность захватывают её держатели: должности продаются или становятся наследственными, доходы отдаются на откуп, счета не проверяются. Усиливает разложение ведомства Дивана, которое по мере укоренения уменьшает его бонус и добавляет к его штрафам." # en:0fb007c5
+ MODIFIER_TYPE_NAME_diwan_rot_resistance: "Сопротивление разложению Дивана" # en:4a26e7b8
+ MODIFIER_TYPE_DESC_diwan_rot_resistance: "То, что держит должность в честности: ревизии, испытания, описи и правосудие государя. Ослабляет разложение ведомства Дивана." # en:a4141065
+ diwan_dept_rot_bonus_desc: "Разложение: укоренившееся ведомство служит само себе" # en:e28df523
+ diwan_dept_rot_penalty_desc: "Разложение: укоренившееся ведомство служит само себе" # en:e28df523
+ diwan_dept_engine_neutral_desc: "Собственные показатели ведомства: обычное масштабирование от укоренённости отменено" # en:aa8db9cf
+ # The specialist offices (02_persianate_specialist_offices.txt). English names until the tradition names are researched.
+ diwan_istifa_bureaucracy: "Счётное ведомство" # en:ca49a55a
+ diwan_istifa_bureaucracy_desc: "Диван-и истифа, ведомство главного счетовода: реестры земли, ведущиеся письмом сияк, твёрдые оклады обложения, недоимки. Пока оно честно, оно находит скрытое и держит деревни в пределах их оклада. Захваченное, оно ведёт двойные реестры: чиновники собирают сверх оклада, а производящие сословия платят дважды." # en:11afa455
+ MODIFIER_TYPE_NAME_diwan_istifa_bureaucracy_impact_modifier: "$diwan_istifa_bureaucracy$: влияние" # en:c53c9872
+ MODIFIER_TYPE_DESC_diwan_istifa_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_istifa_bureaucracy')]» влияет на [country|e]." # en:5f0aa6d0
+ diwan_ishraf_bureaucracy: "Надзор" # en:f49a0c35
+ diwan_ishraf_bureaucracy_desc: "Ишраф: главный надзиратель и его осведомители — глаза двора, обращённые на его же наместников, военачальников и сборщиков податей. Пока ведомство честно, слуги державы ведут себя пристойно, потому что за ними следят, а жалобы доходят до трона раньше, чем перерастают в мятежи. Захваченное, оно превращает осведомителей в вымогателей, и каждое сословие боится доноса.\n\nПока это ведомство открыто, из реестра выпадает вдвое меньше земельных пожалований." # en:4b75889d
+ MODIFIER_TYPE_NAME_diwan_ishraf_bureaucracy_impact_modifier: "$diwan_ishraf_bureaucracy$: влияние" # en:702c7292
+ MODIFIER_TYPE_DESC_diwan_ishraf_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_ishraf_bureaucracy')]» влияет на [country|e]." # en:87266077
+ diwan_arz_bureaucracy: "Смотр" # en:c4bd1700
+ diwan_arz_bureaucracy_desc: "Диван-и арз, смотр войска: смотровые списки, осмотр коней и оружия, реестр того, кто какое пожалование держит. Пока ведомство в порядке, всадники эмиров являются на конях, при оружии и обученными. В запустении списки наполняются призрачными всадниками, а то ополчение, что всё-таки приходит, никто не осматривает." # en:97a01907
+ MODIFIER_TYPE_NAME_diwan_arz_bureaucracy_impact_modifier: "$diwan_arz_bureaucracy$: влияние" # en:49209026
+ MODIFIER_TYPE_DESC_diwan_arz_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_arz_bureaucracy')]» влияет на [country|e]." # en:6f0ae56a
+ diwan_insha_bureaucracy: "Канцелярия" # en:7f709667
+ diwan_insha_bureaucracy_desc: "Диван-и инша: секретари, составляющие письма, грамоты и указы государя, и хранитель его печати. Пока ведомство в порядке, держава говорит с соседями и подданными одним властным голосом. В запустении от имени государя подделывают грамоты, письма теряются, а подданные узнают, что отвечать не обязательно." # en:0562df73
+ MODIFIER_TYPE_NAME_diwan_insha_bureaucracy_impact_modifier: "$diwan_insha_bureaucracy$: влияние" # en:f5db156a
+ MODIFIER_TYPE_DESC_diwan_insha_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_insha_bureaucracy')]» влияет на [country|e]." # en:c7c268b9
+ diwan_sadarat_bureaucracy: "Ведомство пожертвований" # en:07cb8f87
+ diwan_sadarat_bureaucracy_desc: "Садарат: ведомство, надзирающее за благочестивыми пожертвованиями и духовным сословием, за их попечителями, содержанием и доходами. Пока ведомство в порядке, вакфы остаются в рамках закона, а их богатство — в пределах досягаемости. В запустении улемы прибирают вакфы к рукам и становятся самостоятельной силой.\n\nПока это ведомство открыто, благочестивые пожертвования наносят нашим доходам на четверть меньше ущерба." # en:f537244d
+ MODIFIER_TYPE_NAME_diwan_sadarat_bureaucracy_impact_modifier: "$diwan_sadarat_bureaucracy$: влияние" # en:9b7dfcfe
+ MODIFIER_TYPE_DESC_diwan_sadarat_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_sadarat_bureaucracy')]» влияет на [country|e]." # en:9d84def6
+ diwan_khass_bureaucracy: "Государевы владения" # en:56c2da0b
+ diwan_khass_bureaucracy_desc: "Диван-и хасс: собственные земли государя, его доходы и царские мастерские, из которых оплачиваются его двор и его собственные войска. Пока ведомство в порядке, корона может платить людям, не преданным ни одному эмиру. В запустении его агенты выжимают крестьян и базар за счёт короны." # en:2b8700d6
+ MODIFIER_TYPE_NAME_diwan_khass_bureaucracy_impact_modifier: "$diwan_khass_bureaucracy$: влияние" # en:b1929aa4
+ MODIFIER_TYPE_DESC_diwan_khass_bureaucracy_impact_modifier: "Насколько сильно [bureaucracy|e] «[ShowBureaucracyTypeName('diwan_khass_bureaucracy')]» влияет на [country|e]." # en:0e521ade
+ diwan_dept_rank_desc: "Ранг державы: провинциальный Диван (герцогство или графство) меньше, имперский — больше" # en:28366465
+ # The dials on the dīwān, as the privileges show them (2026-12-08)
+ MODIFIER_TYPE_NAME_diwan_department_size: "Размер Дивана" # en:553b45b6
+ MODIFIER_TYPE_DESC_diwan_department_size: "Сколько делает наше главное ведомство. Больший Диван даёт больше, пока ему платят и он честен, и вредит сильнее, когда это уже не так." # en:8f9d740b
+ MODIFIER_TYPE_NAME_diwan_department_salary: "Жалованье Дивана" # en:3a85ca9b
+ MODIFIER_TYPE_DESC_diwan_department_salary: "Во что нам ежемесячно обходится наше главное ведомство." # en:a33b6a94
+ diwan_dept_size_desc: "Размер Дивана, каким его сделали наши привилегии" # en:51a30f2f
+ diwan_sinecures_cabinet_tt: "Пока наше главное ведомство получает жалованье и остаётся честным, оно также даёт #G +10%#! к эффективности кабинета" # en:78811eed
+ diwan_needs_entrenched_department_tt: "Укоренённость нашего главного ведомства не ниже 70" # en:7df6743a
+ diwan_needs_paid_department_tt: "Наше главное ведомство получает не менее 80% своего жалованья" # en:3f8be778
+ MODIFIER_TYPE_NAME_diwan_istifa_salary_modifier: "$diwan_istifa_bureaucracy$: жалованье" # en:7ddee2ba
+ MODIFIER_TYPE_DESC_diwan_istifa_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_istifa_bureaucracy')]»." # en:cd6ad3de
+ MODIFIER_TYPE_NAME_diwan_ishraf_salary_modifier: "$diwan_ishraf_bureaucracy$: жалованье" # en:126b69a4
+ MODIFIER_TYPE_DESC_diwan_ishraf_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_ishraf_bureaucracy')]»." # en:192d4574
+ MODIFIER_TYPE_NAME_diwan_arz_salary_modifier: "$diwan_arz_bureaucracy$: жалованье" # en:6b22aa3a
+ MODIFIER_TYPE_DESC_diwan_arz_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_arz_bureaucracy')]»." # en:03b9e137
+ MODIFIER_TYPE_NAME_diwan_insha_salary_modifier: "$diwan_insha_bureaucracy$: жалованье" # en:eb122674
+ MODIFIER_TYPE_DESC_diwan_insha_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_insha_bureaucracy')]»." # en:ffbd555a
+ MODIFIER_TYPE_NAME_diwan_sadarat_salary_modifier: "$diwan_sadarat_bureaucracy$: жалованье" # en:0c9518c6
+ MODIFIER_TYPE_DESC_diwan_sadarat_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_sadarat_bureaucracy')]»." # en:df68ceed
+ MODIFIER_TYPE_NAME_diwan_khass_salary_modifier: "$diwan_khass_bureaucracy$: жалованье" # en:47f1dd65
+ MODIFIER_TYPE_DESC_diwan_khass_salary_modifier: "Во что нам ежемесячно обходится «[ShowBureaucracyTypeName('diwan_khass_bureaucracy')]»." # en:c300adfb

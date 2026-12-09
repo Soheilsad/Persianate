@@ -2,9 +2,6 @@
 
 > *What is the Türk's place now?*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The Matter was rebuilt after the June wiki: paths now stack, the disaster closes only when you press **The Answer Is Given**, and the frontier march is earned through the **Great Raid**. The Great Raid migration, Release the March and the closing proclamation have not been verified end to end in a full campaign.
-
 The post-Ilkhanid armies were Turco-Mongol tribal hosts, and their idea of rank ran through nearness to the house of Chinggis. A ruler who consolidates Iran without that blood — whether he rests his crown on the *farr*, on the *ghazā*, or on a shaykh's blessing — has settled his own legitimacy and, in doing so, has made the hosts' whole ordering of the world irrelevant. They do not vanish. They stand in the realm, armed, holding the pastures and most of the cavalry. Every dynasty from the Seljuks to the Safavids had to say what became of them: absorbed into the Persian-speaking service gentry, planted on a frontier, bound to the throne as disciples, driven out, or broken.
 
 The **Matter of Tork** is that question as a disaster. It does not audit a claim, as the [Farr Under Examination](farr-proof-of-fortune.md) and the [Burden of the Sword](ghazi-burden-of-sword.md) do. It applies a light standing friction and waits for an answer, and it is the only door to the mechanics that settle the Türk question.

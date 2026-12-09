@@ -1,0 +1,257 @@
+﻿l_spanish:
+ # =====================================================================
+ # The Amirs' Regency — succession in Ulus Chaghatay, the regency and
+ # its disaster.
+ # Events:  in_game/events/amirs_regency_events.txt
+ # Effects: in_game/common/scripted_effects/15_amirs_regency_effects.txt
+ # Panel:   in_game/gui/panels/organization/ulus_chaghatay.gui
+ # Voice: option text is the speaker's own; descriptions and tooltips
+ # are neutral.
+ # =====================================================================
+
+ # --- .1 The amirs raise a khan (to the new regent) ---
+ amirs_regency.1.title: "Los emires alzan a un khan" # en:801ea4f4
+ amirs_regency.1.desc: "El khan ha muerto y los emires no han esperado a que Almaliq nombrara a otro. Los tümens se reunieron en nuestro ordu, sacaron a un príncipe del linaje de Gengis Kan, lo alzaron sobre el fieltro blanco y lo aclamaron khan, y cuando terminó la aclamación lo llevaron de vuelta a su tienda y los emires vinieron a la nuestra.\n\nCada yarligh saldrá bajo su sello. Cada uno se escribirá aquí. El ulus responde ahora al khan que tenemos, y a través de él nos responde a nosotros." # en:82230847
+ amirs_regency.1.a: "Él tiene el nombre de khan. Nosotros tenemos al khan." # en:c2e78e62
+ amirs_regency_onset_tt: "Nuestro reino encabeza [GetInternationalOrganization('ulus_chaghatay').GetName] como custodio de su khan. Adoptamos la #Y Regencia del beglerbeg#!. La regencia solo dura mientras conservemos un khan y sigamos dando resultados: vigila la brecha de legitimidad y la posición de nuestro heredero en el panel de la organización." # en:d46ce3be
+
+ # --- .2 A child khan ---
+ amirs_regency.2.title: "Un niño sobre el fieltro" # en:e5525d68
+ amirs_regency.2.desc: "El nuevo khan es un niño. Los begs aún no son lo bastante fuertes para apartarlo en favor de un khan hecho a su medida, así que el reino se gobernará en su nombre hasta que crezca, como permite la yasa.\n\nPero el reinado de un niño es la estación de los begs. Los cargos se cubren sin él, los pastos se conceden sin él, y para cuando pueda cabalgar a la guerra, los hombres que gobernaron por él se habrán acostumbrado." # en:f27db465
+ amirs_regency.2.a: "Entonces que crezca deprisa." # en:d69ed38c
+ amirs_regency_bar_reduced_tt: "Hasta que se siente un khan adulto, los begs necesitan #Y un tercio menos#! de peso para alzar a un khan propio en la próxima sucesión." # en:21cec863
+
+ # --- .10 The old seat answers ---
+ amirs_regency.10.title: "Un khan que no hemos hecho nosotros" # en:351b8636
+ amirs_regency.10.desc: "Han llegado noticias del oeste. Los emires han alzado sobre el fieltro a un príncipe del linaje en uno de sus propios campamentos y lo han proclamado khan de todo el ulus. El beg que lo custodia escribe, con toda cortesía, que los tümens de la Transoxiana se reúnen ya en nombre de ese khan, y que se invita a nuestra corte a reconocerlo.\n\nPodemos aceptarlo: conservar nuestros pastos y nuestro título y sentarnos en el ulus como una casa más entre las otras, bajo un khan que es prisionero de otro hombre. O podemos negarnos, llevarnos a los tümens orientales, que están más cerca de nosotros que de él, y conservar nuestro propio khan y nuestra pretensión sobre todo el ulus." # en:62eb9e63
+ amirs_regency.10.a: "Un khan es un khan. No romperemos el ulus por la tienda en la que duerme." # en:a049557b
+ amirs_regency.10.b: "El cautivo de un beg no es khan nuestro. El este cabalga con nosotros, y algún día el oeste responderá por esto." # en:411e52c2
+ amirs_regency_acquiesce_tt: "Seguimos en [GetInternationalOrganization('ulus_chaghatay').GetName] como #Y emir del ulus#! bajo el khan de los emires. Las dinastías tributarias más cercanas al regente que a nosotros pasan a él." # en:bf40e4d4
+ amirs_regency_defy_tt: "Abandonamos [GetInternationalOrganization('ulus_chaghatay').GetName]. Todo miembro cuya sede esté más cerca de nuestra capital que de la del regente nos sigue como vasallo. Nos convertimos en el #Y kanato oriental#!, con una pretensión permanente de restaurar el ulus." # en:0034db57
+
+ # --- .12 A player amir nearer Almaliq ---
+ amirs_regency.12.title: "Dos khanes" # en:daa56ff4
+ amirs_regency.12.desc: "El khan de Almaliq ha rechazado al khan que alzaron los emires del oeste y ha salido del ulus con su pretensión intacta. Nuestros pastos están más cerca de su corte que de la del regente. Sus enviados están en nuestro campamento, y también los del regente." # en:60f90112
+ amirs_regency.12.a: "Sabemos cuál de ellos es un khan y cuál un rehén. Cabalgamos hacia el este." # en:665b6796
+ amirs_regency.12.b: "Almaliq está lejos y los tümens del beg están cerca. Nos quedamos." # en:cc71e2f9
+ amirs_regency_follow_east_tt: "Abandonamos [GetInternationalOrganization('ulus_chaghatay').GetName] y nos convertimos en vasallos del khan oriental." # en:3c156694
+
+ # --- .30 The puppet khan is dead ---
+ amirs_regency.30.title: "El khan ha muerto" # en:6ef34b45
+ amirs_regency.30.desc: "Ha muerto el khan en cuyo nombre gobernamos. Su sello está bajo nuestra custodia, su casa come a nuestra costa, y nada de eso vale nada sin un hombre vivo del linaje a quien aplicarlo.\n\nLos emires observan lo que hacemos ahora. Cada vez que se entierra a un khan y se saca a otro, son menos los que fingen no ver quién elige." # en:1b83553f
+ amirs_regency.30.a: "Buscad a otro de la sangre. Siempre hay otro." # en:0e82360f
+ amirs_regency.30.b: "El hijo de mi hija lleva la sangre de Gengis Kan. Alzadlo sobre el fieltro." # en:269a9ce5
+ amirs_regency.30.c: "Los tümens me siguen a mí, no a un niño en una tienda. No habrá khan." # en:277f79d6
+ amirs_regency_enthrone_tt: "Un príncipe vivo del linaje queda bajo nuestra custodia y es proclamado khan. Cada funeral adelgaza la ficción: la regencia se acerca a su siguiente etapa." # en:a35ef51f
+ amirs_regency_enthrone_inlaw_tt: "Un niño de nuestra propia línea política es proclamado khan. Nuestro soberano figura como #Y güregen#!, yerno del linaje, lo que exige la última etapa de la regencia." # en:a7827160
+ amirs_regency_no_khan_tt: "Gobernamos sin khan. La brecha de legitimidad se #R reduce a la mitad de inmediato#! y se vacía #R el doble de rápido#!; la regencia avanza bruscamente hacia su siguiente etapa. Solo sobrevive a esto un regente cuyas victorias ya hablen por él." # en:59808930
+
+ # --- .41 / .42 / .43 The regent's death ---
+ amirs_regency.41.title: "El khan se queda" # en:ef15cb63
+ amirs_regency.41.desc: "El viejo beg ha muerto y los emires acudieron al funeral con sus hombres detrás. Miraron a su heredero, se miraron entre ellos, miraron la tienda del khan y, al final, besaron el estribo del heredero. No es el hombre que fue su padre. Se le acerca bastante, y ninguno estaba seguro de poder vencerlo." # en:76cb555a
+ amirs_regency.41.a: "Mi padre tuvo al khan. Yo también." # en:7ae03a88
+ amirs_regency.42.title: "El khan viene a nosotros" # en:e038fd03
+ amirs_regency.42.desc: "La casa que custodiaba al khan no ha sabido retenerlo. Los emires midieron a su nuevo jefe y lo encontraron escaso, y la casa del khan ha sido escoltada hasta nuestro ordu con su sello, sus esposas y sus guardias. Desde hoy los yarlighs se escriben aquí, y el ulus nos responde a nosotros." # en:aaf17f23
+ amirs_regency.42.a: "Plantad la tienda del khan junto a la mía y poned a mis guardias alrededor." # en:27fdbe82
+ amirs_regency.43.title: "Nos arrebatan al khan" # en:a1a0d26d
+ amirs_regency.43.desc: "Nuestro padre custodiaba al khan y gobernaba el ulus. Heredamos sus tümens y sus pastos, y creímos haber heredado lo demás. Los emires pensaron otra cosa. Una casa más fuerte ha tomado al khan bajo su custodia, y el ulus se ha ido con él." # en:a40061f4
+ amirs_regency.43.a: "Eran los perros de mi padre. Recuperaré al khan, y sus cabezas con él." # en:3b9c8059
+ amirs_regency_lost_khan_tt: "Conservamos nuestro propio Estado y perdemos la regencia. Tenemos una pretensión para recuperar al khan por la guerra." # en:63a85b82
+
+ # --- .45 The regent is murdered ---
+ amirs_regency.45.title: "Asesinan al beg" # en:1f963f4b
+ amirs_regency.45.desc: "Salió a cazar con unos pocos compañeros y sin escolta, como había hecho cien veces. Entre ellos iba un pariente de un emir al que había desairado. Cuando la noticia llegó al ordu, los asesinos ya habían cruzado el río, y todos los emires del ulus habían empezado a contar a sus hombres." # en:cf4b6eff
+ amirs_regency.45.a: "Enterradlo. Después averiguad quién cabalga hacia la tienda del khan." # en:d1b25ae8
+
+ # --- .50 / .51 / .52 An amir house's succession ---
+ amirs_regency.50.title: "La sucesión de un emir" # en:67872bb1
+ amirs_regency.50.desc: "Ha muerto el jefe de uno de los tümens del ulus, y su casa ya ha alzado a su propio heredero. Según la costumbre del ulus, la sucesión aguarda nuestra palabra: el mando de un tümen se confirma con el yarligh del khan.\n\nPodemos confirmar al heredero que ha elegido la casa. O podemos poner al frente a otro hombre de la misma casa, uno que nos deba su puesto a nosotros." # en:2d1ff82d
+ amirs_regency.50.a: "El hijo tiene lo que tuvo el padre. Enviadle el yarligh y un manto." # en:6101318e
+ amirs_regency.50.b: "Ese tümen es del khan, y él lo da. Será para el pariente que yo nombre." # en:551adc0f
+ amirs_regency_impose_tt: "El soberano de la casa es sustituido por un pariente de nuestra elección." # en:bfea7700
+ amirs_regency_may_refuse_tt: "Los emires se han enfrentado: la casa puede aceptar al pariente o #R rechazarlo y alzarse en armas#! contra nosotros." # en:cf102a3a
+ amirs_regency.51.title: "Un pariente puesto sobre nosotros" # en:9e3284f2
+ amirs_regency.51.desc: "Ha llegado un yarligh de la sede del ulus. No confirma al heredero que alzó nuestra casa. Nombra a otro de nuestra propia sangre para mandar el tümen, y él ha llegado tras el yarligh con escolta." # en:b1605b5e
+ amirs_regency.51.a: "Él tiene el yarligh. Recordaremos quién lo escribió." # en:75dc44f2
+ amirs_regency.52.title: "La casa se niega" # en:b7699119
+ amirs_regency.52.desc: "El pariente que nombramos fue rechazado en el límite de los pastos del tümen. La casa conserva al heredero que alzó y nos ha devuelto el yarligh sin abrir, con el recado de que responderá ante un khan y no ante su carcelero." # en:3c7ab654
+ amirs_regency.52.a: "Entonces han elegido la guerra." # en:6f9ff0a3
+
+ # --- Casus belli ---
+ cb_restore_the_ulus: "Restaurar el ulus" # en:b818a1ea
+ cb_restore_the_ulus_desc: "Un khan del linaje contra el beg que gobierna el ulus a través de un khan hecho a su medida." # en:cc29902b
+ RESTORE_THE_ULUS_WAR_NAME: "$NUM$$ORDER$ guerra de $FIRSTNAME$ por restaurar el ulus" # en:09caa4c8
+ cb_take_the_khan: "Tomar al khan" # en:5689fe2b
+ cb_take_the_khan_desc: "Un emir del ulus contra el emir que custodia al khan. Quien tome el ordu del regente toma al khan." # en:f80387ee
+ TAKE_THE_KHAN_WAR_NAME: "$NUM$$ORDER$ guerra de $FIRSTNAME$ por el khan" # en:fa234f26
+
+ # --- Opinion ---
+ opinion_ulus_heir_confirmed: "Confirmó nuestra sucesión" # en:f1aa5a39
+ opinion_ulus_kinsman_imposed: "Puso a un pariente sobre nuestra casa" # en:64204030
+ opinion_ulus_two_khans: "Dos khanes en un mismo ulus" # en:e77a9649
+
+ # --- Panel: the Succession card during a regency ---
+ ULUS_REGENT_LABEL: "Regente:" # en:70b1c2a2
+ ULUS_REGENT_TT: "El beg que custodia al khan. Su Estado encabeza el ulus mientras conserve un khan y mantenga a los emires de su lado." # en:558ca870
+ ULUS_HELD_KHAN_LABEL: "Custodia al khan:" # en:1459112c
+ ULUS_HELD_KHAN_TT: "El príncipe del linaje en cuyo nombre gobierna el regente, y su edad. Un khan adulto y capaz puede intentar un día librarse de su custodio. Si el khan muere, el regente debe encontrar a otro o gobernar sin él." # en:87056835
+ ULUS_NO_HELD_KHAN: "Gobierna sin khan." # en:f51db797
+ ULUS_HEIR_BAR: "Heredero del regente frente al mejor rival" # en:19882075
+ ULUS_HEIR_BAR_TT: "Cuando el regente muere, su heredero hereda el Estado, pero no al khan. Se consulta a los emires: el heredero conserva la regencia solo si su posición alcanza al menos la proporción indicada de la del emir rival más fuerte. Si no, ese rival se queda con el khan y con el ulus." # en:beb4ac14
+ ULUS_GAP_LABEL: "Brecha de legitimidad colmada" # en:3b60b958
+ ULUS_GAP_DRAIN_LABEL: "Se vacía cada mes" # en:fd2eef58
+ ULUS_GAP_OUTWEIGHED: "Un emir supera en peso al regente: la brecha se vacía una vez y media más rápido." # en:51fdc766
+ ULUS_GAP_TT: "Un beg no tiene sangre por la que gobernar, solo hechos.\n\n#Y Se vacía#! cada mes: 0,15 en la primera etapa, 0,30 en la segunda, 0,45 en la tercera y 0,60 en la última; el doble de rápido sin un khan bajo custodia; una vez y media más rápido mientras algún emir supere en peso al regente.\n\n#Y Se colma#! con los hechos del regente: una gran batalla ganada #G +4#!, un asedio ganado #G +2#!, una guerra ganada #G +10#! (una incursión cuenta), largueza a los emires #G +10#!. Una guerra perdida cuesta #R 15#!.\n\n Si se mantiene en 60 o más durante cinco años seguidos en la última etapa, con un khan bajo custodia y una esposa del linaje, convierte al regente en #Y Sāhib-qirān#!. Si queda vacía durante tres años, el ulus se desintegra." # en:df989f19
+ ULUS_GAP_FILLED_MONTHS: "Meses colmada:" # en:da2b5308
+ ULUS_GAP_EMPTY_MONTHS: "Meses vacía:" # en:50ac116f
+ ULUS_STAGE_PROGRESS: "Hacia la siguiente etapa" # en:c499a3ae
+ ULUS_STAGE_1: "I. La paz del beglerbeg" # en:b9624af6
+ ULUS_STAGE_1_TT: "Un solo beg gobierna a través de un khan y los emires están satisfechos. Siguiente: #Y Los emires se enfrentan#!, cuando los miembros del ulus pueden hacerse la guerra entre sí y una casa de emires puede rechazar a un pariente impuesto sobre ella." # en:d290e035
+ ULUS_STAGE_2: "II. Los emires se enfrentan" # en:353a7d5c
+ ULUS_STAGE_2_TT: "Los emires pueden hacerse la guerra entre sí, y una casa puede rechazar a un pariente impuesto. Siguiente: #Y El golpe desde fuera#!, cuando los extranjeros obtienen una pretensión sobre el ulus, los miembros pueden abandonarlo y quien tome la capital del regente toma al khan." # en:387a949e
+ ULUS_STAGE_3: "III. El golpe desde fuera" # en:b2f97776
+ ULUS_STAGE_3_TT: "Los extranjeros tienen una pretensión sobre el ulus fracturado, los miembros pueden abandonarlo y el miembro que tome la capital del regente captura al khan y el liderazgo. Siguiente: #Y El Sāhib-qirān#!." # en:9d8f19d8
+ ULUS_STAGE_4: "IV. El Sāhib-qirān" # en:d23f2122
+ ULUS_STAGE_4_TT: "El beg gobierna por derecho propio detrás de su khan. Si custodia al khan, tiene una esposa del linaje y mantiene colmada la brecha de legitimidad durante cinco años seguidos, el ulus pasa a ser su reino. Si la brecha queda vacía durante tres años, se disuelve." # en:240a894b
+
+ # =====================================================================
+ # The disaster (in_game/common/disasters/05_amirs_regency.txt)
+ # =====================================================================
+ amirs_regency: "La Regencia de los Emires" # en:944f5b07
+ amirs_regency_desc: "Un beg gobierna el ulus a través de un khan al que tiene en su propio campamento. Los emires lo siguen mientras cumple, y ni un día más. Si nadie interviene, el arreglo recorre cuatro etapas en una generación más o menos: la paz del beglerbeg, el enfrentamiento de los emires, el golpe desde fuera y, al final, un beg que gobierna por derecho propio como Sāhib-qirān, o nadie que gobierne en absoluto.\n\nLa etapa, la brecha de legitimidad y el heredero del regente se muestran en el panel de [GetInternationalOrganization('ulus_chaghatay').GetName]; las acciones también están allí." # en:f72f2356
+ amirs_regency_end_tt: "Termina cuando este reino deja de custodiar al khan del ulus." # en:fd514aaf
+ AMIRS_REGENCY_STAGE_TRACK: "La etapa de la regencia" # en:a5428100
+ AMIRS_REGENCY_PANEL_POINTER: "Aquí están las acciones propias del regente: #Y Llamar a los darughas#!, #Y Emparentar con el linaje#! y #Y Repartir largueza#!. Lo que las casas se hacen unas a otras (compromisos, reclamar al khan, incursiones) está en el panel del #Y Ulus de Chagatai#!." # en:7017d9e3
+ AMIRS_REGENCY_PROGRESS_TT: "Sube cada mes mientras los begs estén por encima del umbral, y con la muerte de un khan o de un regente, una guerra perdida o el gobierno sin khan. Al llegar a 100, la regencia pasa a su siguiente etapa." # en:08b77ed9
+
+ # --- Stages ---
+ amirs_regency.100.title: "Los emires se enfrentan" # en:9417c278
+ amirs_regency.100.desc: "La paz ha terminado. Ningún beg está ya tan por encima de los demás como para que teman contrariarlo, y los tümens que se reunían juntos bajo un mismo tug asaltan los rebaños unos de otros. Un emir tiene Kesh, otro Khujand, otro el sur, y cada uno habla de la voluntad del khan como si el khan lo hubiera enviado.\n\nEl khan está en nuestra tienda. Eso es ahora un motivo para que los demás vengan a llevárselo." # en:69953f22
+ amirs_regency.100.a: "Que prueben la puerta de esta tienda." # en:eae93550
+ amirs_regency_stage_2_tt: "#Y Los emires se enfrentan.#! Los miembros del ulus pueden ahora hacerse la guerra entre sí, y un emir puede reclamarnos al khan. Una casa puede rechazar a un pariente impuesto sobre ella." # en:9c92f711
+ amirs_regency.110.title: "El golpe desde fuera" # en:64729934
+ amirs_regency.110.desc: "Un ulus cuyos emires luchan entre sí es un pasto abierto. Han cruzado la frontera jinetes en número, y no son saqueadores: vienen con una pretensión, y algunos de nuestros propios emires han salido a recibirlos con regalos.\n\nCada beg del ulus está decidiendo ahora si resistir, someterse o hacerse útil al invasor y quedarse con algo cuando este vuelva a casa." # en:c90bda67
+ amirs_regency.110.a: "Los emires que cabalgan conmigo ahora serán recordados. Los otros también." # en:0bd0c9af
+ amirs_regency_stage_3_tt: "#Y El golpe desde fuera.#! Nuestros vecinos más fuertes tienen una pretensión sobre el ulus durante diez años. Los miembros pueden abandonarlo. Quien tome nuestra capital en la guerra toma al khan, y con él el liderazgo." # en:5e7f60b7
+ amirs_regency.121.title: "El señor de la conjunción" # en:9ae8be90
+ amirs_regency.121.desc: "Las guerras han puesto a cada emir en su sitio. Los que cabalgaron contra nosotros están muertos, huidos o a nuestro servicio, y los demás ya no hablan del beg como el primero entre ellos. Lo llaman como los astrólogos llamaban a los grandes conquistadores: Sāhib-qirān, nacido bajo la conjunción de los dos planetas afortunados.\n\nSigue sin ser khan, y no puede serlo. El khan permanece en su tienda y los yarlighs salen en su nombre. Pero los tümens saben de quién son las victorias que los alimentan, y lo seguirán sabiendo exactamente mientras sigan las victorias." # en:ee6d7332
+ amirs_regency.121.a: "El khan reina. Yo conquisto. Que nadie confunda lo uno con lo otro." # en:ed0fc954
+ amirs_regency_stage_4_tt: "#Y El Sāhib-qirān.#! Custodia al khan, toma una esposa del linaje y mantén colmada la brecha de legitimidad durante cinco años seguidos, y el ulus pasará a ser nuestro reino. Deja la brecha vacía durante tres años, y se disolverá." # en:a1109796
+ amirs_regency.130.title: "El khan es nuestro" # en:2e82606f
+ amirs_regency.130.desc: "Ha caído el ordu del regente. Sus guardias aparecieron muertos alrededor de la tienda del khan, y el khan dentro, ileso, esperando saber de quién era prisionero. Lo han traído a nuestro campamento con su sello y su casa, y el primer yarligh escrito aquí ya ha salido." # en:0e52f361
+ amirs_regency.130.a: "Tratadlo como a un khan. Guardadlo como a un tesoro." # en:1325ac54
+
+ # --- Endings ---
+ amirs_regency.200.title: "El khan triunfante" # en:15bca395
+ amirs_regency.200.desc: "El khan debía quedarse en su tienda y sellar lo que se le pusiera delante. Ha hecho otra cosa. Con hombres y plata que le enviaron en secreto, golpeó en una sola noche: el beg y los hombres adultos de su casa murieron en un banquete, a sus comandantes se les dio a elegir entre el estribo del khan o la misma suerte, y al amanecer los tümens juraban fidelidad a un khan que gobierna.\n\nEl reino que custodiaba a un khan es ahora del propio khan." # en:e2307f24
+ amirs_regency.200.a: "Hay un solo khan, y no tiene carcelero." # en:a96a8e43
+ amirs_regency_khan_triumphant_tt: "El khan se convierte en nuestro soberano. La #Y Regencia del beglerbeg#! termina y, durante veinte años, el poder de la corona es mayor y el de los begs menor. Los begs no pueden alzar a otro khan durante quince años." # en:758d4ec8
+ amirs_regency.201.title: "Se detiene la mano del khan" # en:94e84d0a
+ amirs_regency.201.desc: "El khan intentó librarse de nosotros. Había encontrado amigos entre los emires y plata de alguna parte, y la noche señalada sus hombres vinieron a por nuestras tiendas. Se les esperaba. Los que no murieron han delatado a los demás.\n\nLos emires que no tomaron parte han sacado su propia conclusión: un khan con voluntad propia es un peligro para todos ellos." # en:ec1c268a
+ amirs_regency.201.a: "Un khan que muerde la mano sigue siendo un khan. Por ahora." # en:07375389
+ amirs_regency_purge_failed_tt: "La regencia pasa a su siguiente etapa. Lo más probable es que el khan sea ejecutado, y entonces habrá que encontrar a otro." # en:6e58b9bc
+ amirs_regency.205.title: "De nuevo un solo khan" # en:713b3fc5
+ amirs_regency.205.desc: "El beg que gobernaba el ulus a través de un cautivo ha sido derrotado en el campo. Sus emires vinieron a nuestro campamento uno tras otro a besar el estribo, explicando cada uno que nunca había aceptado de verdad al otro khan. Los tümens del oeste vuelven a reunirse en nombre de un khan que los manda." # en:6a87752f
+ amirs_regency.205.a: "Sirvieron a un sirviente. Ahora aprenderán a servir a un khan." # en:9f0ca7d3
+ amirs_regency_khan_triumphant_war_tt: "Nuestro reino vuelve a encabezar [GetInternationalOrganization('ulus_chaghatay').GetName]; los miembros que nos siguieron al este regresan a él. La regencia termina y, durante veinte años, el poder de la corona es mayor y el de los begs menor." # en:14068758
+ amirs_regency.210.title: "Sāhib-qirān" # en:272e9a90
+ amirs_regency.210.desc: "Los emires del ulus han acudido al kurultai, y esta vez no hay nada que decidir. Durante cinco años cada campaña ha terminado en botín y cada tümen ha tenido su parte. El khan se sienta sobre el fieltro; a su lado, un escalón más abajo, se sienta su yerno, y es al yerno a quien juran los emires, uno a uno, cruzándose el cinturón sobre la nuca.\n\nNo todos han venido. Los que se quedaron fuera recibirán una visita." # en:ca79997d
+ amirs_regency.210.a: "Soy el servidor del khan y su yerno. Que el mundo juzgue lo que puede hacer ese servidor." # en:dafeb712
+ amirs_regency_sahib_qiran_tt: "El ulus pasa a ser nuestro reino. Los miembros que nos tienen en buena opinión se convierten en nuestros vasallos; contra los demás tenemos durante veinte años una pretensión para exigir su sumisión. [GetInternationalOrganization('ulus_chaghatay').GetName] queda disuelto. Adoptamos el régimen del #Y Güregen del ulus#!.\n\nNuestro reino sale a cabalgar como un nuevo Estado conquistador bajo su Sāhib-qirān, y para él comienza el #Y Ascenso de Timur#!." # en:9f9d1bea
+ amirs_regency.220.title: "Bulqaq" # en:0a3edc49
+ amirs_regency.220.desc: "Los emires ya no acuden cuando se les convoca, y ya no envían excusas. El nombre del khan aún se lee, donde alguien se molesta en leerlo, y no manda nada. Cada tümen conserva sus propios pastos, hace sus propias guerras y no responde ante nadie.\n\nLos viejos tienen una palabra para un tiempo así: bulqaq, el gran desorden. El ulus de Chagatai es un recuerdo que varios hombres ambiciosos son ahora libres de reclamar." # en:ef635add
+ amirs_regency.220.a: "Lo sostuve mientras pudo sostenerse." # en:6d7babf5
+ amirs_regency_bulqaq_tt: "[GetInternationalOrganization('ulus_chaghatay').GetName] queda disuelto. Cada miembro queda solo. Perdemos la #Y Regencia del beglerbeg#!. Un khan en el este, si lo hay, conserva su pretensión sobre cada uno de nosotros." # en:c6038ada
+
+ # --- Actions ---
+ ulus_recall_darughas: "Llamar a los darughas" # en:74980a72
+ ulus_recall_darughas_desc: "Hacer volver al ordu a los gobernadores designados. Durante diez años la nobleza tiene menos poder en nuestro reino, y lo resiente. Durante una regencia, además, hace retroceder el reloj de la regencia." # en:f058d5a0
+ ulus_marry_into_the_line: "Emparentar con el linaje" # en:deba73e3
+ ulus_marry_into_the_line_desc: "Tomar por esposa a una mujer de la casa del khan y figurar como güregen, yerno del linaje de Gengis Kan. Hace retroceder el reloj de la regencia, se le exige a un Sāhib-qirān y permite a nuestra casa alzar a un khan de la sangre de su propia hija si muere el khan que custodiamos." # en:c1c3464b
+ ulus_not_yet_gurkan_tt: "Nuestro soberano no es ya yerno del linaje" # en:4a082765
+ ulus_holds_a_khan_tt: "Custodiamos a un khan vivo" # en:a6c86164
+ ulus_distribute_largesse: "Repartir largueza" # en:5c50f254
+ ulus_distribute_largesse_desc: "Abrir el tesoro a los emires: mantos, caballos y plata. Los ingresos de un año colman parte de la brecha de legitimidad." # en:bec261dd
+ ulus_claim_the_khan: "Reclamar al khan" # en:d5a511ce
+ ulus_claim_the_khan_desc: "Declarar ante los emires que el khan está mal custodiado y que lo estaría mejor con nosotros. Obtenemos un casus belli contra el regente durante diez años; quien tome su capital toma al khan." # en:1e734e2f
+ ulus_amirs_fallen_out_tt: "La regencia ha llegado a su segunda etapa, #Y Los emires se enfrentan#!" # en:b5605668
+ ulus_back_the_khan: "Apoyar la purga del khan" # en:f2439b7a
+ ulus_back_the_khan_desc: "Enviar en secreto hombres y plata al khan que está en la tienda del regente. Si triunfa, mata a la casa del regente y gobierna como un verdadero khan. Si fracasa, la regencia se endurece, y lo más probable es que él muera por ello. Las probabilidades son de tres entre diez, o parejas si es un soldado probado." # en:c0bcfe7f
+ ulus_khan_can_purge_tt: "El khan que custodia el regente es un hombre adulto con dotes de soldado (militar 50 o más)" # en:554ba7fb
+
+ # --- Casus belli ---
+ cb_ulus_in_disarray: "El ulus en desorden" # en:d6016b2d
+ cb_ulus_in_disarray_desc: "El ulus lo gobierna un beg contra quien sus propios emires hacen la guerra. Sus pastos están ahí para quien los tome." # en:6333ff14
+ ULUS_IN_DISARRAY_WAR_NAME: "$NUM$$ORDER$ invasión del ulus por $FIRSTNAME$" # en:269bea42
+ cb_sahib_qiran_submission: "El ajuste de cuentas del Sāhib-qirān" # en:57418893
+ cb_sahib_qiran_submission_desc: "Este emir no acudió a jurar cuando el ulus pasó a ser el reino de un solo hombre." # en:a1779e65
+ SAHIB_QIRAN_SUBMISSION_WAR_NAME: "$NUM$$ORDER$ ajuste de cuentas de $FIRSTNAME$ con $SECONDNAME$" # en:744dd06c
+
+ # --- Modifiers ---
+ STATIC_MODIFIER_NAME_amirs_regency_strain: "La regencia bajo tensión" # en:1600a559
+ STATIC_MODIFIER_DESC_amirs_regency_strain: "Cuanto más avanza la Regencia de los Emires, menos parte del ulus alcanza la convocatoria de un regente. Aumenta con cada etapa." # en:3868022d
+ STATIC_MODIFIER_NAME_khan_triumphant_mod: "El khan triunfante" # en:15bca395
+ STATIC_MODIFIER_DESC_khan_triumphant_mod: "Un khan del linaje ha roto el dominio de los begs sobre el ulus." # en:de929343
+ STATIC_MODIFIER_NAME_ulus_darughas_recalled_mod: "Darughas llamados" # en:d490ce41
+ STATIC_MODIFIER_DESC_ulus_darughas_recalled_mod: "Los gobernadores designados han sido llamados de vuelta al ordu." # en:6e12df7a
+ STATIC_MODIFIER_NAME_sahib_qiran_ascendant_mod: "Señor de la conjunción" # en:6806c90c
+ STATIC_MODIFIER_DESC_sahib_qiran_ascendant_mod: "Los tümens que juraron en el kurultai siguen al hombre cuyas victorias los alimentan." # en:9fd1a9a7
+
+ # --- The Ṣāḥib-qirān's regime (government_reforms/08_ulus_chaghatay_reforms.txt) ---
+ gurkan_of_the_ulus: "Güregen del ulus" # en:1f1554b9
+ gurkan_of_the_ulus_desc: "Es emir y yerno del linaje, y se cuida mucho de que lo llamen algo más. Un khan de la sangre de Gengis Kan se sienta sobre el fieltro y sella los yarlighs; el güregen manda los tümens, reparte el botín y decide todo lo demás. Timur gobernó así desde 1370 hasta su muerte, y nunca tomó el título de khan." # en:7682821d
+
+ # --- The Ṣāḥib-qirān's realm: names for the TIM tag when its founder is
+ # not Temür Barlas (scripted_effects/16_sahib_qiran_effects.txt) ---
+ SQR_QUN: "Gurkanato Qaraʾunas" # en:c05f8853
+ SQR_QUN_ADJ: "de los Qaraʾunas" # en:757a5b2f
+ SQR_BRL: "Gurkanato Barlas" # en:d96b49fe
+ SQR_BRL_ADJ: "de los Barlas" # en:459cff53
+ SQR_JLY: "Gurkanato Jalayir" # en:f9cf3518
+ SQR_JLY_ADJ: "de los Jalayir" # en:bffd9c46
+ SQR_SLD: "Gurkanato Suldus" # en:6c62608d
+ SQR_SLD_ADJ: "de los Suldus" # en:fe7725f0
+ SQR_ART: "Gurkanato Arlat" # en:db4c96e8
+ SQR_ART_ADJ: "de los Arlat" # en:de9c4fb3
+ SQR_APD: "Gurkanato Apardi" # en:25bbba63
+ SQR_APD_ADJ: "de los Apardi" # en:9dc80c95
+ SQR_YSU: "Gurkanato Yasaʾuri" # en:d77f0515
+ SQR_YSU_ADJ: "de los Yasaʾuri" # en:c8650cfc
+ SQR_KTT: "Gurkanato Khuttalani" # en:875e1533
+ SQR_KTT_ADJ: "de los Khuttalani" # en:07c806c4
+ SQR_NGD: "Gurkanato Negüderi" # en:e3805367
+ SQR_NGD_ADJ: "de los Negüderi" # en:a6cd7bad
+ SQR_BSD: "Gurkanato Besüd" # en:136b25b5
+ SQR_BSD_ADJ: "de los Besüd" # en:c9b25d29
+ SQR_DGH: "Gurkanato Dughlat" # en:8313dd5d
+ SQR_DGH_ADJ: "de los Dughlat" # en:45d6e5e3
+ SQR_REALM: "Reino del Sāhib-qirān" # en:91fa22fc
+ SQR_REALM_ADJ: "gurkani" # en:4c6b0b2d
+ amirs_regency.3.title: "La Regencia de los Emires" # en:944f5b07
+ amirs_regency.3.desc: "El khan ha muerto, y no reina ningún hijo suyo. [SCOPE.sCountry('ulus_new_regent').GetName] ha alzado sobre el fieltro blanco a un príncipe del linaje y lo tiene en su propio campamento. Las convocatorias al ulus salen en nombre del khan y bajo el sello de esa casa. Los begs que estuvieron allí dicen que al príncipe no se le preguntó. Cada casa del ulus tiene ahora las mismas dos preguntas que responder: cuánto durará este arreglo, y si esa casa sabría custodiar a un khan tan bien como ellas." # en:6126f796
+ amirs_regency.3.a: "Veremos cuánto tiempo lo conserva." # en:be31da08
+ amirs_regency_begins_tt: "Ha comenzado la #Y Regencia de los Emires#!. El custodio del khan encabeza el ulus mientras dure su posición entre los emires (la #Y brecha de legitimidad#! en el panel del ulus).\nPodemos #Y comprometer nuestro tümen#! con una casa, o reunir compromisos nosotros mismos. Desde la segunda etapa, cualquier emir puede #Y reclamar al khan#! por la guerra." # en:419484c5
+ opinion_ulus_largesse: "Largueza a los emires" # en:e18d7e94
+ opinion_ulus_gurkan: "Emparentado con el linaje" # en:6653b464
+ opinion_ulus_amirs_fallen_out: "Los emires se han enfrentado" # en:928972c1
+ opinion_ulus_raised_by_him_name: "Nos elevó a nuestro puesto" # en:c2937532
+ ulus_took_his_silver_tt: "No hemos aceptado la largueza del regente en los últimos dos años" # en:75253612
+ war_goal_take_the_khan_wargoal: "Tomar el ordu" # en:772121bb
+ war_goal_take_the_khan_wargoal_desc: "El objetivo es la capital de la casa que tiene al khan: ocuparla es lo que gana esta guerra más deprisa.\n\n#Y Solo necesitamos ganar la guerra.#! No hay que exigir nada en la paz.\n• Un #Y alzamiento contra el khan#!, ganado: el khan es ejecutado, un príncipe del linaje es alzado bajo nuestra custodia y la Regencia de los Emires comienza con nosotros como regentes.\n• Una #Y reclamación sobre un khan custodiado#!, en la Regencia de los Emires: quien tome la capital del custodio toma al khan, y con él el liderazgo del ulus, de inmediato, sin esperar a la paz." # en:fc486270
+ war_goal_restore_the_ulus_wargoal: "Restaurar el ulus" # en:b818a1ea
+ war_goal_restore_the_ulus_wargoal_desc: "Una guerra del linaje contra la casa que custodia a un khan, o contra un reino que fue parte del ulus. El objetivo es su capital." # en:9c6093c1
+ war_goal_ulus_in_disarray_wargoal: "El ulus en desorden" # en:d6016b2d
+ war_goal_ulus_in_disarray_wargoal_desc: "La guerra de un vecino contra un kanato cuyos begs se han enfrentado. El objetivo es la capital del custodio; tomar tierras cuesta menos que en una guerra corriente." # en:f2ba5a39
+ war_goal_sahib_qiran_submission_wargoal: "El ajuste de cuentas" # en:90f2c773
+ war_goal_sahib_qiran_submission_wargoal_desc: "El Sāhib-qirān contra una casa del viejo ulus que no quiso jurarle. El objetivo es su capital, y su sumisión." # en:015d81f6
+ war_goal_tumen_feud_wargoal: "Contienda de los tümens" # en:54f559e2
+ war_goal_tumen_feud_wargoal_desc: "Casa contra casa, por quién custodiará al khan. Se gana en el campo: derrotad a sus jinetes." # en:ea672149
+ war_goal_tumen_raid_wargoal: "La incursión" # en:a5e2b6b2
+ war_goal_tumen_raid_wargoal_desc: "Rebaños, plata y cautivos. Se gana en el campo y se cobra en botín; la tierra sale cara en la paz y no es lo que se busca." # en:963ed539
+ amirs_regency.206.title: "Un príncipe para los chagatai" # en:48c35e72
+ amirs_regency.206.desc: "El beg que custodiaba a un khan de los chagatai ha sido derrotado, y su campamento queda a nuestras órdenes. Somos del linaje de Gengis Kan, pero no nos corresponde sentarnos en el ulus de Chagatai: sus emires seguirán a un khan de su propia tierra, no a un trono lejano. Así que un príncipe de nuestra casa ha sido alzado sobre el fieltro blanco en [SCOPE.sCountry('ulus_invested_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_invested_seat').GetName], y tiene el ulus de nosotros como su parte." # en:1595fdf1
+ amirs_regency.206.a: "Que los gobierne en nuestro nombre." # en:6eb1e465
+ amirs_regency_invested_tt: "La regencia termina. Un príncipe de nuestro linaje gobierna [SCOPE.sCountry('ulus_invested_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_invested_seat').GetName], que encabeza a los chagatai y pasa a ser nuestro súbdito como #Y ulus#!. Nosotros no nos unimos al ulus. Ganamos #G 25#! de prestigio." # en:8397e2e9
+ amirs_regency.207.title: "Un gran khan envía a un príncipe" # en:c8f6cbb3
+ amirs_regency.207.desc: "El reino de [SCOPE.sCountry('ulus_investor').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_investor').GetName] ha derrotado al custodio del khan y ha alzado sobre el fieltro del ulus a un príncipe de su propia casa. Gobierna en [SCOPE.sCountry('ulus_invested_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_invested_seat').GetName] y tiene el ulus como una parte de ese trono.\n\nLa regencia ha terminado. Los emires vuelven a tener un khan, y el khan tiene un amo." # en:e49382ea
+ amirs_regency.207.a: "Un khan del linaje, y de otro." # en:718b6eac

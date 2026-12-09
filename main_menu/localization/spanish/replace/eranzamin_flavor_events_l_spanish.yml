@@ -1,0 +1,109 @@
+﻿l_spanish:
+ # ============================================================
+ # 1. The Poet's Patron — Hafez of Shiraz
+ # ============================================================
+ eranzamin_flavor.1.title: "Un maestro del gazal en Shiraz" # en:eb4e6aa0
+ eranzamin_flavor.1.desc: "Un hombre llamado Hafez (Shams ud-Dīn Muhammad, al que llaman Hafez porque sabe de memoria el Corán) ha reunido un círculo de admiradores en las madrasas de Shiraz. Sus gazales pasan de mano en mano: el vino, la rosa, el Amado ausente, la hipocresía de los devotos. El poeta no pide nada, pero sus mecenas dicen que los significados son más hondos que las palabras. No dejará Shiraz, ni por Bagdad ni por Bengala. Ahora está en nuestra ciudad. ¿Qué hacemos con él?" # en:ad4c990d
+ eranzamin_flavor.1.a: "Mecenazgo generoso: que sus versos sean la joya de nuestra Corte." # en:178fc1a7
+ eranzamin_flavor.1.b: "Un modesto estipendio. La Corte no tiene por qué ser una casa de cantores." # en:ea5e3e3a
+ eranzamin_flavor.1.c: "Sus versos se burlan de los devotos. Que se marche." # en:c04b0271
+
+ # ============================================================
+ # 2. The Mustawfi's Register
+ # ============================================================
+ eranzamin_flavor.2.title: "La Nuzhat ul-Qulūb" # en:b7b131d5
+ eranzamin_flavor.2.desc: "Hamdullah Mustawfī de Qazvín, que sirvió a Rashid al-Din y a su hijo Ghiyath ud-Dīn, ha compilado un registro: cada provincia, cada ciudad, cada río, cada base fiscal desde Corasmia hasta el Mediterráneo. Lo llama la Nuzhat ul-Qulūb, «El deleite de los corazones». El Diván lo quiere. Los emires ven en él la muerte del iqtāʿ. ¿Qué decimos nosotros?" # en:76802554
+ eranzamin_flavor.2.a: "Adoptadlo. Todo kharāj del reino se tasará según este libro." # en:473cb58f
+ eranzamin_flavor.2.b: "Recompensad al hombre. Luego archivad el libro, y que no se hagan copias." # en:d28ecf94
+ eranzamin_flavor.2.c: "¡Excelente! Ahora sabemos qué tierras conceder como iqtāʿ." # en:183d0474
+
+ # ============================================================
+ # 3. The Dilshad Question (Jalayirid only)
+ # ============================================================
+ eranzamin_flavor.3.title: "Dilshad Khatun" # en:c39829b3
+ eranzamin_flavor.3.desc: "Fue la reina de Abu Said. Ahora está en nuestra Corte, y los secretarios del Diván le rinden cuentas a ella antes que a nosotros. Habla tanto por los noyanes mongoles como por los escribas persas; quizá sea la única persona del reino capaz de hacerlo. Los emires se inquietan. Los ulemas escriben cartas afiladas sobre el lugar de una mujer. ¿Qué decreta el sultán?" # en:072f74b0
+ eranzamin_flavor.3.a: "Que se siente en el Diván por derecho propio. Quien se oponga, puede marcharse." # en:7699ee53
+ eranzamin_flavor.3.b: "Es una reliquia del régimen anterior. Que se retire a una finca tranquila." # en:55a9e50c
+ eranzamin_flavor.3.c: "Nos casaremos con ella formalmente. Su legitimidad será la nuestra." # en:2df9e713
+
+ # ============================================================
+ # 4. Yasa or Sharia
+ # ============================================================
+ eranzamin_flavor.4.title: "Yasa o sharía" # en:1babf313
+ eranzamin_flavor.4.desc: "Un noyan ha matado a un mercader por romper un pacto. El cadí exige que se le juzgue según la ley islámica. El yarghuchi, el tribunal mongol, insiste en que les corresponde a ellos juzgarlo según la Gran Yasa de Gengis Kan. Ambos se plantan ante el trono y ninguno cede. Es la pregunta que Ghazan nunca llegó a responder del todo y que Abu Said fue aplazando durante veinte años. Nosotros no podemos." # en:2955a54c
+ eranzamin_flavor.4.a: "La sharía. La Yasa es la ley de una estepa desaparecida." # en:c58d8b21
+ eranzamin_flavor.4.b: "La Yasa. A los emires no los gobernarán unos escribientes." # en:79886e1c
+ eranzamin_flavor.4.c: "Ambas, por ahora. El yarghuchi para los mongoles, el cadí para todos los demás." # en:4798471d
+
+ # ============================================================
+ # 5. The Iqta Demand
+ # ============================================================
+ eranzamin_flavor.5.title: "La exigencia de iqtāʿ" # en:02abfe3d
+ eranzamin_flavor.5.desc: "Los emires de más rango han acudido juntos al Diván, lo que nunca es buena señal. Quieren asignaciones. En concreto, quieren iqtāʿ en las provincias tributarias del kharāj de nuestro corazón del reino, con plenos derechos sobre el kotwal y los recaudadores. Nos recuerdan, con suavidad, la caballería que les debemos. Nos recuerdan, con menos suavidad, que esa caballería los sigue a ellos, no a nosotros." # en:891be331
+ eranzamin_flavor.5.a: "Un subsidio en metálico del tesoro. Las provincias siguen bajo el Diván." # en:55cac28b
+ eranzamin_flavor.5.b: "Conceded los iqtāʿ. Necesitamos la caballería más que el kharāj." # en:36fe6b8e
+ eranzamin_flavor.5.c: "Gobernaciones rotatorias: ellos poseen la tierra, pero el Diván rota a los titulares." # en:ae8799ba
+
+ # ============================================================
+ # 6. The Divan's Petition
+ # ============================================================
+ eranzamin_flavor.6.title: "La petición del Diván" # en:9d7d9f96
+ eranzamin_flavor.6.desc: "Una delegación de mustawfīs, cadíes y notables de la ciudad se presenta ante el trono. Los campesinos de las tierras de iqtāʿ han empezado a huir: a las ciudades, a las montañas, a cualquier parte lejos del látigo del arrendador de impuestos de un emir. La base del kharāj se desmorona. Preguntan, sin mucho respeto, si el reino se gobierna por la ley o por los jinetes." # en:b1520fbe
+ eranzamin_flavor.6.a: "El Diván tiene razón. Investigad en público a los peores infractores." # en:6ebfc308
+ eranzamin_flavor.6.b: "Los emires mantienen unido el reino. Los campesinos se adaptarán." # en:a957979e
+ eranzamin_flavor.6.c: "Una investigación confidencial. El Diván redactará su propia resolución." # en:e595e404
+
+ # ============================================================
+ # 7. A Shaykh at Court
+ # ============================================================
+ eranzamin_flavor.7.title: "Un shaykh en la Corte" # en:89b96814
+ eranzamin_flavor.7.desc: "Ha llegado un shaykh sufí con veinte murīds, vestidos de lana basta, que han venido a pie desde Ardabil. Lleva tres días celebrando el dhikr en el bazar, y el bazar ha dejado de trabajar para escucharle. Los ulemas lo llaman hereje. A los emires se los ha visto llorar. No pide nada al trono, pero sus discípulos piden un khānaqāh con sus fundaciones pías. Alguien se lo dará." # en:e4202c4f
+ eranzamin_flavor.7.a: "Dotad el khānaqāh. Mejor en nuestra Corte que en la de nuestro rival." # en:3b0e76eb
+ eranzamin_flavor.7.b: "Un regalo simbólico. Que construya su propia casa, en su propia tierra." # en:f3b07ee0
+ eranzamin_flavor.7.c: "Expulsadlo. La heterodoxia no debe anidar en la capital." # en:516a0cbf
+
+ # ============================================================
+ # 8. The Dervish in the Bazaar
+ # ============================================================
+ eranzamin_flavor.8.title: "El derviche del bazar" # en:829bdeff
+ eranzamin_flavor.8.desc: "Un qalandar errante se ha instalado en el gran bazar, desnudo salvo por una piel de cabra, predicando que el Día del Juicio está cerca y que los príncipes serán los primeros en arder. La multitud es grande. El kotwal pide instrucciones." # en:69af2b43
+ eranzamin_flavor.8.a: "Una pequeña asignación. Derviche bien comido, derviche callado." # en:ed6e145d
+ eranzamin_flavor.8.b: "Que lo trasladen a un khānaqāh fuera de la ciudad. Con cortesía." # en:8a8b29c1
+ eranzamin_flavor.8.c: "Ejecutadlo. Se mantendrá el orden." # en:d5730214
+
+ # ============================================================
+ # 9. The Khanqah Endowment
+ # ============================================================
+ eranzamin_flavor.9.title: "La fundación de una viuda" # en:cae73510
+ eranzamin_flavor.9.desc: "La viuda del difunto emir Kichik ha vendido las tierras de su marido. Ofrece lo obtenido para fundar un khānaqāh en la capital: alojamiento para viajeros, cocina para los pobres, una sala para el dhikr. Pide que el sultán coloque la primera piedra. Los ulemas preferirían una madrasa. El reino leerá la elección." # en:201655a6
+ eranzamin_flavor.9.a: "Colocaré la piedra en persona. Caminaré entre los murīds." # en:3431a40c
+ eranzamin_flavor.9.b: "Enviad el sello y la bendición. El sultán no necesita asistir en persona." # en:0b2066be
+ eranzamin_flavor.9.c: "Convenced a la viuda: una madrasa es más útil que un khānaqāh." # en:b4d2e566
+
+ # ============================================================
+ # 10. The Lur and Kurd Chiefs
+ # ============================================================
+ eranzamin_flavor.10.title: "Los jefes de la montaña" # en:1432c2ae
+ eranzamin_flavor.10.desc: "Tres jefes de los lures y los kurdos han cabalgado hasta la capital. Hablan más o menos el mismo iranio que los escribientes del Diván. Darán caballería, leva y un tributo anual a cambio de todo lo demás: sus propios cadíes, sus propias costumbres y ningún recaudador del kharāj enviado a las montañas. Ya han hecho la oferta antes, a otros. Ahora nos la hacen a nosotros." # en:12cc9e4a
+ eranzamin_flavor.10.a: "Aceptad sus condiciones. La caballería es real y el coste, pequeño." # en:640a5e65
+ eranzamin_flavor.10.b: "Integración plena o nada. Serán súbditos, no socios." # en:ae442727
+ eranzamin_flavor.10.c: "Rechazadlos. Ya aprenderán cómo es la alternativa." # en:0331a3f5
+
+ # ============================================================
+ # 11. The Türkmen Migration
+ # ============================================================
+ eranzamin_flavor.11.title: "La migración turcomana" # en:44196abe
+ eranzamin_flavor.11.desc: "Decenas de miles de yurtas cruzan el corredor de Diyarbakir: bayandur, yiva, döger, afshar. Las grandes confederaciones turcomanas de la Yazira han cambiado de pastos. Nuestros emires de la frontera informan de que los rebaños oscurecen las colinas de horizonte a horizonte. Pasarán por nuestras tierras de un modo u otro. La cuestión es en qué condiciones." # en:097e7492
+ eranzamin_flavor.11.a: "Concededles los pastos. Atadlos con hospitalidad, no con acero." # en:2ddbe25a
+ eranzamin_flavor.11.b: "Exigid tributo por el paso. Son huéspedes en nuestra tierra." # en:f397f1e9
+ eranzamin_flavor.11.c: "Asentadlos como askar en nuestras casas militares. Que sean nuestra caballería." # en:2e675acc
+
+ # ============================================================
+ # 12. The Anatolian Beg
+ # ============================================================
+ eranzamin_flavor.12.title: "El beg de Anatolia" # en:ac04aae8
+ eranzamin_flavor.12.desc: "Un mensajero de uno de los beylicatos de Anatolia ha cruzado en secreto la frontera eretnida. Su señor está cansado de la soberanía de los eretnidas. Se ofrece a cabalgar bajo nuestro estandarte si lo reconocemos como príncipe tributario, con sus tierras intactas. Si nos negamos, los eretnidas apretarán su dominio; si aceptamos, los eretnidas lo sabrán antes de que acabe el mes." # en:9fc4785e
+ eranzamin_flavor.12.a: "Aceptad al tributario. Anatolia es tierra disputada; queremos nuestra reclamación." # en:14122301
+ eranzamin_flavor.12.b: "Rechazad la oferta e invadamos nosotros mismos. Nada de medias tintas." # en:7cbdcdf1
+ eranzamin_flavor.12.c: "Despachadlo con las manos vacías. No se nos ha perdido nada en Anatolia." # en:b5fd045b
+ diwan_of_hafiz: "Los gazales de Hafez" # en:7f0c4044

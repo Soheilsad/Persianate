@@ -1,0 +1,18 @@
+﻿l_braz_por:
+
+ # --- Cede an Area ---
+ cede_area: "Ceder uma Área" # en:978a5ffb
+ cede_area_concept: "[area|e]" # en:79f3dce0
+ cede_area_act: "$cede_area$" # en:ed253858
+ cede_area_desc: "Entregar uma [area|e] inteira a um de nossos súditos num único ato, em vez de uma província por vez." # en:efb922dc
+ cede_area_specific: "Ceder uma Área a [SCOPE.sCountry('recipient').GetName]" # en:57446557
+ cede_area_desc_specific: "Entregar por inteiro uma [area|e] nossa a [SCOPE.sCountry('recipient').GetName]. Tudo o que detemos nela passa para eles; o que outros detêm ali não é afetado." # en:aef3d86d
+ cede_area_past: "[target_area.GetName] passa para [SCOPE.sCountry('recipient').GetName]" # en:4b91b6a9
+ cede_area_act_past: "[SCOPE.sCountry('actor').GetName] cedeu [target_area.GetName] a [SCOPE.sCountry('recipient').GetName]." # en:f7fea4a6
+
+ # --- Selection stage ---
+ select_an_area_to_cede: "Selecione uma [area|e] para ceder" # en:0fc4a684
+ cede_area_no_areas: "@trigger_no! Nenhuma [area|e] nossa faz fronteira com eles ou fica no coração de suas terras." # en:decac67f
+
+ # --- Tooltip ---
+ cede_area_effect_tt: "Toda localidade que detemos nesta [area|e] passa para [SCOPE.sCountry('recipient').GetName]. Nenhum [cores|e] é concedido — eles serão donos do solo, mas isso não o torna, por si só, sua terra natal." # en:bdbc3d02

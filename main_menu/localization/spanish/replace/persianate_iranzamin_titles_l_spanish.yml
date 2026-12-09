@@ -1,0 +1,62 @@
+﻿l_spanish:
+ # ===== Erānzamīn persianate_sultanate titles =====
+ # Selected by in_game/common/customizable_localization/country_ranks.txt
+ # for any persianate_sultanate whose capital sits in the Iran-zamīn
+ # region (persia/khorasan/caucasus/anatolia regions + iraq_arabi/jazira
+ # areas). Each rank provides: base realm name, ruler (male/female), ADJ.
+
+ # ----- Empire rank -----
+ rank_empire_persianate_iranzamin: "Padishahato" # en:b13533cc
+ rank_empire_persianate_iranzamin_ruler_male: "Padishá" # en:102586ed
+ rank_empire_persianate_iranzamin_ruler_female: "Padishá-Banú" # en:6966e725
+ rank_empire_persianate_iranzamin_ADJ: "del Padishahato" # en:b13533cc
+
+ # ----- Kingdom rank (Erānzamīn contender — succession unresolved) -----
+ # No one is Sulṭān until someone wins. Jalayirids, Chobanids, Injuids did
+ # not claim the title during the contest; they ruled as amirs in the name
+ # of puppet/absent Ilkhans. "Faction / Regent" makes that contest legible.
+ rank_kingdom_persianate_iranzamin_contender: "Facción" # en:9d269517
+ rank_kingdom_persianate_iranzamin_contender_ruler_male: "Regente" # en:d8198e37
+ rank_kingdom_persianate_iranzamin_contender_ruler_female: "Regente" # en:d8198e37
+ rank_kingdom_persianate_iranzamin_contender_ADJ: "de la Facción" # en:9d269517
+ rank_tariqa_iranzamin: "Tariqa" # en:99946731
+ # ----- Kingdom rank (post-succession — a Sulṭān has emerged) -----
+ rank_kingdom_persianate_iranzamin: "Sultanato" # en:53b728a9
+ rank_kingdom_persianate_iranzamin_ruler_male: "Sultán" # en:f5d9eb58
+ rank_kingdom_persianate_iranzamin_ruler_female: "Sultana" # en:8360d525
+ rank_kingdom_persianate_iranzamin_ADJ: "del Sultanato" # en:53b728a9
+
+ # ----- Duchy rank (Tāzīk-leaning) -----
+ rank_duchy_persianate_iranzamin_tazik: "Wilāyat" # en:24babcd4
+ rank_duchy_persianate_iranzamin_tazik_ruler_male: "Valí" # en:bae216a3
+ rank_duchy_persianate_iranzamin_tazik_ruler_female: "Valiya" # en:573cc18b
+ rank_duchy_persianate_iranzamin_tazik_ADJ: "del Wilāyat" # en:24babcd4
+
+ # ----- Duchy rank (Türk-leaning) -----
+ rank_duchy_persianate_iranzamin_turk: "Emirato" # en:5312bcb5
+ rank_duchy_persianate_iranzamin_turk_ruler_male: "Emir" # en:ae55ece5
+ rank_duchy_persianate_iranzamin_turk_ruler_female: "Emira" # en:0f4c4b18
+ rank_duchy_persianate_iranzamin_turk_ADJ: "del Emirato" # en:5312bcb5
+
+ # ----- County rank (Tāzīk-leaning) -----
+ rank_county_persianate_iranzamin_tazik: "Hukūmat" # en:a1ef566a
+ rank_county_persianate_iranzamin_tazik_ruler_male: "Hākim" # en:658d6151
+ rank_county_persianate_iranzamin_tazik_ruler_female: "Hākima" # en:13c35f59
+ rank_county_persianate_iranzamin_tazik_ADJ: "del Hukūmat" # en:a1ef566a
+
+ # ----- County rank (Türk-leaning) -----
+ rank_county_persianate_iranzamin_turk: "Tūmān" # en:31dcf9d5
+ rank_county_persianate_iranzamin_turk_ruler_male: "Tūman-bāshī" # en:d3a1ac62
+ rank_county_persianate_iranzamin_turk_ruler_female: "Tūman-bāshī" # en:d3a1ac62
+ rank_county_persianate_iranzamin_turk_ADJ: "del Tūmān" # en:31dcf9d5
+ 
+ 
+ country_rank_sarbadars: "Mancomunidad" # en:cb6e1828
+ country_rank_sarbadars_ruler_male: "Khwāja" # en:89d1b750
+ country_rank_sarbadars_ruler_female: " " # en:b858cb28
+ country_rank_sarbadars_ADJ: "de la Mancomunidad" # en:cb6e1828
+ rank_zaydi_theocracy: "Imanato" # en:36df1979
+ rank_zaydi_theocracy_ruler_male: "Imán" # en:ec71592d
+ rank_zaydi_theocracy_ruler_female: "Imana" # en:6c08f0a0
+ rank_zaydi_theocracy_ADJ: "zaydí" # en:a0e8e638
+

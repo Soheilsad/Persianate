@@ -2,9 +2,6 @@
 
 > *"The order was to come, not to write."*
 
-!!! warning "New in December 2026 — largely untested in play"
-    The governorate, a governor's roots, the recall chain, the choice at a governor's death and the khuṭba were each seen working in the author's short tests of 2 to 4 December 2026. In the two observer games that followed, **all eight governors of 1337 left Delhi between 1338 and 1358 and none was brought back**, and the cause was not established. The tests for "the court cannot answer", the AI court's answer to a khuṭba and the size of the opinion penalty were changed on 7 December and have not been run since. The claim to the throne and its pledge have no recorded test. Every number is a first setting. See [Known issues](../reference/known-issues.md).
-
 A governor of the Delhi sultanate held his province by the sultān's patent. He kept its troops and its establishment out of its revenue and sent the surplus to court. He was an officer, to be moved or recalled, and the court's oldest tool against a man who had made a province his own was to summon him and send another. The summons was also the moment of revolt, because a governor who came might be honoured or might not be seen again.
 
 What such a man wanted depended on where he sat. Near the capital, with an army, he wanted the throne: ʿAlāʾ ud-Dīn Khaljī marched from Kara and Ghāzī Malik from Dipalpur. Far away, he wanted to be let alone, and in the end to have his own name in the Friday sermon: Bengal and Maʿbar. A weak one wanted terms and a pardon. The base game has none of this; a subject is loyal or disloyal on one scale and leaves by an independence war.

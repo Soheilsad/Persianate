@@ -1,0 +1,43 @@
+﻿l_braz_por:
+ governorate: "Governadoria" # en:12ad7066
+ governorate_desc: "Uma província entregue a um governador nomeado pela corte: o walī ou muqtiʿ de uma wilāyat. Ele mantém o aparato provincial e envia o excedente, em prata e em homens. Sua lealdade acompanha a corte: quando a corte está fraca e seu sultão é posto em dúvida, a renda cessa e, por fim, a khutba é lida em nome do próprio governador. Um governador que se torna sultão devolve sua província à coroa, e o que ele conquista fora de sua província pertence à corte." # en:2c4476b0
+ AUTO_MODIFIER_NAME_governorate_court_standing: "A Posição da Corte" # en:f07ac2f8
+ AUTO_MODIFIER_DESC_governorate_court_standing: "A lealdade de um governador acompanha a corte: a média entre a estabilidade e a legitimidade do suserano dá até 30 de lealdade, para mais ou para menos." # en:b27fc2f7
+ india_harvests.1.title: "A Fome no Doab" # en:04570324
+ india_harvests.1.desc: "As chuvas faltam no Doab desde 1334, e o imposto mais pesado sobre a terra esvaziou suas aldeias. O grão está caro em Déli; o sultão retirou a corte para um acampamento em Sargadwari, às margens do Ganges, onde o grão de Awadh pode alcançá-la." # en:9caa7808
+ india_harvests.1.a: "Alimentem o acampamento e esperem as chuvas." # en:d33add0f
+ subject_pays_governorate: "Governadoria paga à Corte" # en:d891c6ec
+ MODIFIER_TYPE_NAME_subject_pays_governorate_cost_modifier: "Renda das Governadorias" # en:115483ce
+ MODIFIER_TYPE_DESC_subject_pays_governorate_cost_modifier: "Quanto nossos [subjects|e] do tipo Governadoria nos enviam." # en:3e3d6edb
+ LEAD_governorate: "$LIST$ é uma [SUBJECT_TYPE.GetName]" # en:dec609af
+ AM_governorate: "[SUBJECT_TYPE.GetName] de $LIST$." # en:7f4e0ceb
+ AUTO_MODIFIER_NAME_governorate_base_loyalty: "Um Oficial da Corte" # en:067943f9
+ AUTO_MODIFIER_DESC_governorate_base_loyalty: "Um governador detém sua província por nomeação da corte, não por nascimento: ele começa leal." # en:e0f13486
+
+ governorate.1.title: "O Governador Sobe ao Trono" # en:39d2524d
+ governorate.1.desc: "[target_character.GetName], governador de [target_country.GetName], agora ocupa o trono. Um sultão não é governador de si mesmo: a província volta à coroa, e seus oficiais passam a receber ordens da corte." # en:5ca65bbb
+ governorate.1.a: "A província é da coroa outra vez." # en:fd9d4d8b
+ governorate.2.title: "O Governador Envia as Chaves" # en:3dc8b454
+ governorate.2.desc: "[target_character.GetName], governador de [target_country.GetName], tomou terras além de sua província e enviou as chaves à corte, como exige sua carta de nomeação. Recebeu um manto de honra do próprio guarda-roupa do sultão e um presente do tesouro, e a nova terra aguarda um governador próprio." # en:34f9f07e
+ governorate.2.a: "Ele serviu bem. Que a corte o veja honrado." # en:c6ab5682
+ STATIC_MODIFIER_NAME_governorate_robes_of_honour: "Mantos de Honra" # en:f0918f05
+ STATIC_MODIFIER_DESC_governorate_robes_of_honour: "A corte honrou este governador com mantos e presentes por uma vitória na fronteira." # en:8015b994
+ governorate.5.title: "Conquistas Além da Província" # en:2adae59f
+ governorate.5.desc: "Nossos homens tomaram terras fora da província que a corte nos deu. Pelos termos de nossa carta de nomeação, o que se ganha sob o estandarte do sultão cabe ao sultão distribuir. A corte vai esperar as chaves. Nossos oficiais perguntam por que homens que sangraram por esta terra deveriam entregá-la a um escrivão de Déli." # en:54b31ec8
+ governorate.5.a: "Enviem as chaves à corte. O sultão há de se lembrar." # en:d9ff8f75
+ governorate.5.b: "O que tomamos, mantemos." # en:b3dd7cc0
+ governorate_5_send_tt: "As terras fora de nossas províncias passam para [governorate_court.GetName]. A corte nos envia meio mês de sua renda por localidade devolvida, o dobro por vila e o triplo por cidade, até seis meses no total. $STATIC_MODIFIER_NAME_governorate_robes_of_honour$, lealdade +10 por dez anos. Nossas raízes crescem 10." # en:6247d69d
+ governorate_5_keep_tt: "Mantemos as terras, que passam ao nosso encargo. Nossas raízes crescem 15. $STATIC_MODIFIER_NAME_governorate_kept_conquests$, lealdade -20 por dez anos. A corte de [governorate_court.GetName] recebe contra nós o casus belli $cb_disloyal_subject$." # en:5b172b70
+ governorate.6.title: "O Governador Fica com Suas Conquistas" # en:bce158c7
+ governorate.6.desc: "[target_character.GetName], governador de [target_country.GetName], tomou terras além de sua província e não enviou as chaves. Suas cartas falam das necessidades da fronteira. Seus oficiais ocupam os fortes." # en:66f519a2
+ governorate.6.a: "Ele vai responder por isso." # en:d4d65581
+ governorate_6_cb_tt: "Temos o casus belli $cb_disloyal_subject$ contra [target_country.GetName]." # en:96b3e957
+ STATIC_MODIFIER_NAME_governorate_kept_conquests: "Ficou com Suas Conquistas" # en:9cbffb59
+ STATIC_MODIFIER_DESC_governorate_kept_conquests: "Este governador reteve terras que tomou fora de sua província, contra os termos de sua nomeação." # en:73fad9c6
+ CANCEL_governorateTITLE: "Destituir uma Governadoria" # en:2989ceef
+ CANCEL_governorate_DESC: "Libertar [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetName] do nosso domínio." # en:88db4b73
+ CANCEL_governorate_NEWDESC: "Desejamos libertar a entidade política [COUNTRY.GetName] do nosso domínio?" # en:8547e95a
+ CANCEL_governorate_FLAVOR: "Escolha um [country|e] para libertar da condição de [ShowSubjectTypeName('governorate')]" # en:0316d317
+ CANCEL_governorate_TOOLTIP_HEADER: "Libertar o país [TARGET_COUNTRY.GetName] do nosso domínio" # en:cc9930fe
+ CANCEL_governorate_TOOLTIP_HEADER_NO_TARGET: "Libertar um [country|e] de sua governadoria" # en:56e5df9a
+ CANCEL_governorate_CATEGORY: "CATEGORY_SUBJECT_ACTIONS" # en:4ed616c7

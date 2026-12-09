@@ -1,8 +1,6 @@
 # What changed in 1.4
 
-For players coming back from the summer builds. The mod now targets **Europa Universalis V 1.4.7**, and it has grown well beyond the Iranian plateau: the last version of this wiki (June) described a government type, two estates and the Erānzamīn succession. This page lists what is new or different since then, with a link to the page that explains each item.
-
-Much of this is recent and has not yet been played through. [Known issues and systems in testing](reference/known-issues.md) says which parts.
+For players coming back from the summer builds. The mod now targets **Europa Universalis V 1.4.9**, and it has grown well beyond the Iranian plateau: the last version of this wiki (June) described a government type, two estates and the Erānzamīn succession. This page lists what is new or different since then, with a link to the page that explains each item.
 
 ## What the 1.4 engine changed for the mod
 
@@ -49,7 +47,7 @@ Much of this is recent and has not yet been played through. [Known issues and sy
 
 ## The steppe, November 2026
 
-Everything in this section was built after the wiki's last revision and is largely untested in play; see [Known issues](reference/known-issues.md). The numbers are collected on [Ulus and regency numbers](reference/ulus-and-regency-numbers.md).
+The numbers are collected on [Ulus and regency numbers](reference/ulus-and-regency-numbers.md).
 
 - **Weight decides the ulus.** A realm's weight is now 40% military strength, 30% tax base, 20% its ruler's abilities and 10% prestige. The amirs can raise a khan when the three greatest of them outweigh the khan four times over, or when the begs hold half the power in his realm. The panel shows what each house's weight and kingmaker score are made of. See [Ulus Chaghatay](concepts/ulus-chaghatay.md).
 - **Pledges.** A house can pledge its whole tümen to another, or be asked to; the khan can ask the lesser lords to stand with the seat. A pledged house drops out of the reckoning for the khan and rides in its patron's wars. Allies and patrons outside the ulus count as well, to a limit, and an outsider can **Back an Amir of the Ulus**.

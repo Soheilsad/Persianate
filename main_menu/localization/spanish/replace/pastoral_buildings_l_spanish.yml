@@ -1,0 +1,32 @@
+﻿l_spanish:
+ # ============================================================
+ # Pastoral buildings — the īl and the amīr. qanat buildings are added here because I am lazy.
+ # See in_game/common/building_types/0012_pastoral_buildings.txt
+ # ============================================================
+
+ # ----- Tribal Pasture -----
+ tribal_pasture: "Pasto tribal" # en:16818f3e
+ tribal_pasture_desc: "El propio territorio de pastoreo del īl: el circuito abierto entre yaylaq y qishlaq por el que la tribu traslada su rebaño en la estación cálida y en la fría. No es una parcela ni una yeguada, sino un derecho de trashumancia reconocido tanto por el emir como por la cancillería, sobre el que 5.000 miembros de la tribu por nivel se ganan la vida con el pastoreo. El rebaño es riqueza, alimento, montura y leva: toda la economía de la familia vive a caballo y junto al ganado.\n\nLa hierba que alimenta al rebaño es hierba que no se ara, y el edificio recorta con fuerza la capacidad de sustento de la ubicación: en su máxima extensión (cinco niveles), los labradores tienen que marcharse. Así funcionaban de verdad la meseta iraní medieval y el Jorasán posterior a los mongoles: confederaciones turcomanas que empujaban el cultivo de vuelta a los núcleos de regadío, el campo abierto convertido en un mar de pastos y las ciudades en pequeñas islas dentro de él. El Estado puede detener la marea; el edificio no." # en:b917ef11
+ tribal_pasture_grazing: "Rebaños de guerra" # en:02590e6d
+ tribal_pasture_grazing_desc: "Caballos de guerra criados con hierba. Sin forraje almacenado ni establo: el rebaño se mueve con la estación, y lo que necesita se lo da la tierra sin intermediarios. El coste está en la propia tierra: el pasto desplaza a la tierra de labor, y la capacidad de sustento humano disminuye a medida que crece la del rebaño." # en:fc967c26
+ steppe_tribal_pasture: "Pasto tribal de la estepa" # en:ef1b3f8b
+ steppe_tribal_pasture_desc: "La variante esteparia del pasto tribal: algo más productiva, pero en una tierra más pobre. El circuito abierto entre yaylaq y qishlaq de las tribus de la estepa." # en:de0dc017
+ steppe_tribal_pasture_grazing: "Rebaños de guerra" # en:02590e6d
+ steppe_tribal_pasture_grazing_desc: "Caballos de guerra criados con hierba. Sin forraje almacenado ni establo: el rebaño se mueve con la estación, y lo que necesita se lo da la tierra sin intermediarios. El coste está en la propia tierra: el pasto desplaza a la tierra de labor, y la capacidad de sustento humano disminuye a medida que crece la del rebaño." # en:fc967c26
+ tribal_livestock_production: "Ganadería tribal" # en:84da07bb
+ tribal_livestock_production_desc: "Ganado criado con hierba. Sin forraje almacenado ni establo: el rebaño se mueve con la estación, y lo que necesita se lo da la tierra sin intermediarios. El coste está en la propia tierra: el pasto desplaza a la tierra de labor, y la capacidad de sustento humano disminuye a medida que crece la del rebaño." # en:ebecd9e3
+ steppe_tribal_livestock_production: "Ganadería tribal de la estepa" # en:0a5dd483
+ steppe_tribal_livestock_production_desc: "Ganado criado con hierba. Sin forraje almacenado ni establo: el rebaño se mueve con la estación, y lo que necesita se lo da la tierra sin intermediarios. El coste está en la propia tierra: el pasto desplaza a la tierra de labor, y la capacidad de sustento humano disminuye a medida que crece la del rebaño." # en:ebecd9e3
+ # ----- Amīr's Herd -----
+ amirs_herd: "Yeguada del emir" # en:29dd50f9
+ amirs_herd_desc: "La yeguada organizada del emir: la contrapartida formal del territorio abierto del īl. Una parcela delimitada bajo la autoridad de un solo emir, en la que 3.000 miembros de la tribu por nivel cuidan de un rebaño gestionado que constituye la reserva permanente de caballería del emir. La institución está más cerca del iqtāʿ que del pasto tribal: una concesión reconocida, un límite definido y la mano responsable de un señor.\n\nPesa menos sobre la capacidad de sustento de la ubicación que el territorio abierto, porque la yeguada del emir no reclama todo el circuito de trashumancia. Rinde más leva por población, porque el emir convierte sus caballos en caballería lista para el combate con más fiabilidad que el īl abierto: sus hombres pasan alarde cuando se les llama, no cuando la estación lo permite." # en:7eb950b5
+ qanat_network: "Red de qanats" # en:f78b30ed
+ qanat_network_desc: "El qanat es la antigua técnica persa de captación de agua que hace habitables la árida meseta iraní y la estepa de Asia Central. Un qanat es un canal subterráneo de suave pendiente que capta un acuífero y lleva el agua a la superficie, donde riega los campos y abreva el ganado. El qanat es un recurso comunal: el cuerpo de los muqanni mantiene los canales, el mirab administra el reparto del agua y los aldeanos comparten los beneficios. El edificio representa un sistema de qanats en una ubicación, con hasta tres niveles de desarrollo." # en:dbc0ad37
+ damaged_qanat: "Qanat dañado" # en:8f28b027
+ damaged_qanat_desc: "Un qanat que ha caído en el abandono. Los canales están obstruidos, el caudal ha disminuido y el riego es menos eficaz. El edificio representa un sistema de qanats que no funciona a plena capacidad y reduce los beneficios de la red de qanats de la ubicación. Los aldeanos deben trabajar para reparar el qanat y devolverle toda su funcionalidad." # en:eec6470f
+
+ # ----- Riding herds (2026-12-04) -----
+ tribal_pasture_riding_herds: "Rebaños de monta" # en:c8567ce8
+ tribal_pasture_riding_herds_desc: "El mismo pasto explotado por número: caballos corrientes de monta y de carga criados con hierba para venderlos a las ciudades y a las caravanas. Da más animales que un rebaño de guerra, y cada uno vale menos." # en:ad1ec32f
+ steppe_tribal_pasture_riding_herds: "Rebaños de monta" # en:c8567ce8
+ steppe_tribal_pasture_riding_herds_desc: "El mismo pasto explotado por número: caballos corrientes de monta y de carga criados con hierba para venderlos a las ciudades y a las caravanas. Da más animales que un rebaño de guerra, y cada uno vale menos." # en:ad1ec32f

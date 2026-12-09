@@ -1,0 +1,45 @@
+﻿l_braz_por:
+
+ dates: "Frutos de Sequeiro" # en:254c06ae
+ dates_desc: "Tâmaras, pistaches, amêndoas e nozes: o produto dos palmeirais e dos pomares de nozes em terra seca. Ao contrário da fruta fresca, conservam-se por meses e viajam longe, por isso alimentavam caravanas e cidades de oásis, e Baçorá mandava suas tâmaras até a Índia e a China." # en:c0f751cb
+ palm_grove: "Palmeiral" # en:25cfe840
+ palm_grove_desc: "Uma faixa de tamareiras cultivada pelas aldeias ao redor. Exige muitas mãos e rende pouco para cada uma, mas alimenta terras secas que não poderiam produzir mais nada." # en:8f7a55e9
+ palm_grove_maintenance: "Palmeirais" # en:3989e793
+ MODIFIER_TYPE_NAME_ban_exports_of_dates: "Banir Exportações de $dates$" # en:8c4fd1f6
+ MODIFIER_TYPE_DESC_ban_exports_of_dates: "Bloqueia a [export|e] de [ShowGoodsName('dates')] de todos os [markets|e] que um [country|e] possui." # en:e17dde75
+ MODIFIER_TYPE_NAME_ban_imports_of_dates: "Banir Importações de $dates$" # en:c5ce22c2
+ MODIFIER_TYPE_DESC_ban_imports_of_dates: "Bloqueia a [import|e] de [ShowGoodsName('dates')] para todos os [markets|e] que um [country|e] possui." # en:5ce84719
+ MODIFIER_TYPE_NAME_local_dates_output_modifier: "Rendimento de $dates$ Local" # en:e63f9555
+ MODIFIER_TYPE_DESC_local_dates_output_modifier: "Modifica o [output|e] de [ShowGoodsName('dates')] neste [location|e]." # en:5c9880d2
+ MODIFIER_TYPE_NAME_global_dates_output_modifier: "Rendimento de $dates$" # en:2a55f861
+ MODIFIER_TYPE_DESC_global_dates_output_modifier: "Modifica o [output|e] de [ShowGoodsName('dates')] em todo o [country|e]." # en:badf18b5
+ MODIFIER_TYPE_NAME_global_dates_pop_demand: "Demanda Nacional por [ShowGoodsNameWithNoTooltip('dates')]" # en:aa98c3de
+ MODIFIER_TYPE_DESC_global_dates_pop_demand: "Modifica as [pop_needs|e] da [raw_material|e] [ShowGoodsName('dates')]." # en:02e5aaa9
+ MODIFIER_TYPE_NAME_can_extract_dates: "Pode Cultivar Frutos de Sequeiro" # en:d600a321
+ MODIFIER_TYPE_DESC_can_extract_dates: "Permite a extração de [ShowGoodsName('dates')] ao permitir uma [rgo|e] em um [location|e]." # en:83fcc103
+ MODIFIER_TYPE_NAME_dates_impacts_inflation: "Impacto de Frutos de Sequeiro na Inflação" # en:aee8c70d
+ MODIFIER_TYPE_DESC_dates_impacts_inflation: "Determina como a produção de [ShowGoodsName('dates')] afeta a [inflation|e] no [country|e]." # en:e2908985
+ MODIFIER_TYPE_NAME_dates_used_for_minting: "Frutos de Sequeiro Usados como Moeda" # en:11bc6cce
+ MODIFIER_TYPE_DESC_dates_used_for_minting: "Determina se é possível usar [ShowGoodsName('dates')] como moeda no [country|e]." # en:2d7e98aa
+ MODIFIER_TYPE_NAME_local_dates_establishment_speed: "Velocidade dos Estabelecimentos de $dates$ Locais" # en:8c1b7866
+ MODIFIER_TYPE_DESC_local_dates_establishment_speed: "A velocidade com que [buildings|e] recém-construídas que produzem [ShowGoodsName('dates')] neste [location|e] alcançam a produção total." # en:d1b776b4
+ MODIFIER_TYPE_NAME_global_dates_establishment_speed: "Velocidade dos Estabelecimentos de $dates$" # en:06899c9d
+ MODIFIER_TYPE_DESC_global_dates_establishment_speed: "A velocidade com que [buildings|e] recém-construídas que produzem [ShowGoodsName('dates')] em todo o [country|e] alcançam a produção total." # en:7865e5e9
+ dryland_orchard: "Pomares de Nozes" # en:dd5d190f
+ dryland_orchard_desc: "Pistaches, amêndoas e nozes cultivados em encostas secas e ao longo dos canais de irrigação. As nozes duram um ano e são levadas a todos os mercados." # en:d18d3e98
+ dryland_orchard_maintenance: "Pomares de Nozes" # en:dd5d190f
+ mulberry_grove: "Amoreiral" # en:6c46d336
+ mulberry_grove_desc: "Amoreiras cultivadas por suas folhas, que alimentam os bichos-da-seda que as famílias das aldeias criam a cada primavera." # en:affb6820
+ mulberry_grove_maintenance: "Amoreirais" # en:903defb3
+ dye_fields: "Campos de Tintura" # en:4df2229a
+ dye_fields_desc: "As raízes de garança arrancadas dos campos e o inseto carmesim colhido nas raízes do capim dos pântanos dão os vermelhos pelos quais tintureiros e tapeceiros pagam." # en:849bd890
+ dye_fields_maintenance: "Campos de Tintura" # en:4df2229a
+ rose_gardens: "Roseirais" # en:3f164e18
+ rose_gardens_desc: "Campos de rosas-damascenas com os alambiques ao lado. A água de rosas ia para a comida, os remédios e os perfumes, do Egito à China." # en:23e0759a
+ rose_gardens_maintenance: "Roseirais e Alambiques" # en:518c6ce0
+ saffron: "Açafrão e Água de Rosas" # en:790baca4
+ dates_winery_maintenance: "Vinícolas de Tâmaras" # en:28b9759e
+ dates_liquor_guild_maintenance: "Destilarias de Tâmaras" # en:ad6f1c00
+ fruit_garden: "Hortos e Vinhedos" # en:510cdd5b
+ fruit_garden_desc: "Hortos murados de videiras, melões, maçãs, peras e romãs ao redor de uma cidade, regados pelos seus canais. Seus frutos são consumidos frescos no próprio distrito." # en:dea21aa0
+ fruit_garden_maintenance: "Hortos e Vinhedos" # en:510cdd5b

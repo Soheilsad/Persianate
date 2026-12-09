@@ -2,9 +2,6 @@
 
 > *Sar be-dār — "our heads on the gallows, rather than submit."*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    Estate power now comes from pop types, and the Shaykhī dervishes' weight was rebuilt for 1.4 with a per-location multiplier. Their share is designed to read about 30% at Sabzavār on day one; that figure, and everything keyed on it (preacher dispatch, the notables' takeover), has not been confirmed in a 1.4 game.
-
 ## What it represents
 
 In 1337 the men of Bāshtīn, a village in the Bayhaq district of Khurāsān, killed an Ilkhanid fiscal agent, took Sabzavār, and held western Khurāsān for forty-four years. The Sarbadār state was an uneasy partnership between local landed and urban leaders and the *Shaykhiyya*, the dervish organisation founded by Shaykh Khalīfa and built into a disciplined network of craftsmen and villagers by Shaykh Ḥasan Jūrī. Its Twelver piety was real and was expressed in the ordinary idioms of the age: devotion to the Prophet's house, expectation of the Hidden Imām, the Sufi bond of master and disciple. Under ʿAlī-yi Muʾayyad it took institutional form: Twelver coinage, and a letter to the jurist Muḥammad b. Makkī of Jabal ʿĀmil asking for a book of law, which he answered with *al-Lumʿa al-Dimashqiyya*. Historians disagree about how consistently Shīʿī or how egalitarian the state was; twelve rulers in under half a century, most of them removed by violence, suggests how unsettled the partnership stayed. The mod's **Commonwealth of Martyrs** models that partnership as a government type of its own, and extends it past 1381 as a counterfactual.

@@ -1,0 +1,71 @@
+﻿l_spanish:
+
+ # ============================================================
+ # THE ZAYDI IMAMATE — tag, IO, tenets, reform, succession
+ # (docs/design/yemen_setup_plan.md §8, shia_imamates_plan.md)
+ # ============================================================
+
+ # --- tag ---
+ ZYD: "Imanato zaydí" # en:3ae44f99
+ ZYD_ADJ: "del Imanato zaydí" # en:a0e8e638
+
+ # --- dynasties, names ---
+ al_hamza_dynasty: "Al Hamza" # en:8487b0e0
+ al_mutahhar_dynasty: "Al al-Mutahhar" # en:6a2c5b7c
+ name_mutahhar: "al-Mutahhar" # en:c3a9d30f
+ name_al_muayyad: "al-Muayyad bi-llah" # en:32b7fe23
+ name_al_wathiq: "al-Wathiq bi-llah" # en:395fbf19
+
+ # --- the organization ---
+ imamate_living: "Imanato zaydí" # en:3ae44f99
+ imamate_living_desc: "La comunidad de un Imán vivo. Un descendiente cualificado de Alí y Fátima se ha alzado y ha sido reconocido por la bayʿa de las tribus y los sayyids; quienes le han jurado fidelidad acuden a su llamada a las armas y le pagan el azaque, y él les debe justicia y la espada contra los injustos." # en:6374a509
+ IMAMATE_LIVING_SEAT_NAME: "Imanato de [ROOT.GetVariable('seat').GetLocation.GetNameWithNoTooltip]" # en:7b69dd33
+ ZAYDI_IMAM_MALE: "Imán" # en:ec71592d
+ ZAYDI_IMAM_FEMALE: "Imán" # en:ec71592d
+ recently_left_imamate_tt: "Retiramos nuestra bayʿa a este Imán hace demasiado poco para volver a jurarla." # en:1e55b58c
+ not_already_imam_tt: "No somos nosotros mismos el Imán de un imanato." # en:5be3a8fd
+ not_committed_to_a_hidden_imam_tt: "No estamos comprometidos con un Imán Oculto: un estado duodecimano o ismailí no puede jurar la bayʿa a uno vivo sin antes redefinir su fe chií." # en:64a2c9c4
+ IS_SUBJECT_OF_THE_IMAM: "Gobernamos nuestro país por la bayʿa al Imán" # en:d41c0612
+ IS_LEADER_OF_AN_IMAMATE: "Somos el Imán" # en:aee953d6
+
+ # --- zakat ---
+ zaydi_zakat: "Azaque para el Imán" # en:ef36f9fd
+ zaydi_zakat_desc: "La segunda mitad de la bayʿa: los juramentados pagan al Imán la cuadragésima parte canónica de sus ingresos. Una tribu que la retiene ha retirado, con ese mismo acto, su juramento." # en:94d74c61
+ ZAYDI_ZAKAT_PAYMENT_MULTIPLIER: "Azaque sobre los ingresos de los juramentados" # en:166b58ba
+ zaydi_zakat_price: "Azaque" # en:6936e230
+ zaydi_tenet_price: "El dictamen del Imán" # en:2a7eb4d1
+ zaydi_tenet_price_heavy: "El dictamen del Imán, a contracorriente" # en:c76a3311
+ zaydi_tenet_price_schism: "El dictamen del Imán, contra la doctrina" # en:eee13fe5
+
+ # --- tenets ---
+ nass_tenet: "Cómo se hace un Imán" # en:ab0ed9af
+ nass_tenet_desc: "Cómo llega un hombre a ser Imán: por designación de su predecesor, por el reconocimiento de su cualificación por parte de los sabios o solo por la espada." # en:30467c97
+ nass_explicit: "Designación explícita" # en:95278d33
+ nass_explicit_desc: "El Imán nombra a su sucesor y la comunidad le debe obediencia. Es la posición yafarí, que los zaydíes rechazaron durante mucho tiempo porque convierte el imanato en una posesión." # en:fc1d7967
+ nass_implicit: "Reconocimiento del cualificado" # en:6994eec4
+ nass_implicit_desc: "Es Imán cualquier hasaní o husainí que sea docto, justo y valiente, que llame al pueblo a su causa y sea reconocido por los sabios. La norma hadawí." # en:6f5f64ce
+ khuruj_only: "Solo la espada" # en:f686f4c1
+ khuruj_only_desc: "Es Imán quien se alza y resiste. El saber puede venir después; primero van el valor y las tribus." # en:24d34295
+ imamate_succession_tenet: "Quién puede ser Imán" # en:3bc31549
+ imamate_succession_tenet_desc: "Si el imanato está abierto a todo sayyid cualificado o ha quedado en manos de una sola casa." # en:b2b4307e
+ imamate_open_to_sayyids: "Abierto a los sayyids" # en:82820173
+ imamate_open_to_sayyids_desc: "Todo descendiente cualificado de Alí y Fátima puede reclamar el imanato. Los pretendientes rivales son el precio." # en:dc6dd7f1
+ dynastic_imamate: "La Casa del Imán" # en:ccad8a93
+ dynastic_imamate_desc: "El imanato se transmite dentro de una sola familia. Los juristas lo llaman una traición a la doctrina; la familia lo llama orden." # en:dd5b0fcd
+ companions_tenet: "Los Compañeros" # en:687de5e9
+ companions_tenet_desc: "Lo que la comunidad dice de los primeros califas." # en:41880e4b
+ tafdil_without_sabb: "Preferencia sin maldición" # en:90d78ba9
+ tafdil_without_sabb_desc: "Alí era el más excelente, y el imanato del menos excelente es válido aunque inferior. Es la posición zaydí mayoritaria, y la razón por la que zaydíes y suníes podían vivir en una misma ciudad." # en:b8f58c45
+ sabb_of_companions: "Maldición de los Compañeros" # en:f549a695
+ sabb_of_companions_desc: "Los primeros califas usurparon el derecho de Alí y se los maldice desde el mimbar. Celo por la comunidad, y guerra con todo vecino suní." # en:3fe056ef
+ full_acceptance: "Aceptación de los Compañeros" # en:cfa475f5
+ full_acceptance_desc: "Se acepta sin reservas el imanato de los Compañeros. Es el camino hacia la Sunna que recorren los juristas reformistas." # en:f41c104c
+
+ # --- reform ---
+ zaydi_imamate: "El Imanato zaydí" # en:be9ca6db
+ zaydi_imamate_desc: "Un sayyid cualificado gobierna como Imán por la bayʿa de las tribus y de las casas de sayyids. Sin capital fija, sin cancillería, sin iqtāʿ: los agentes del Imán recaudan el azaque para su tesoro, sus cadíes juzgan, y las hijras, los enclaves protegidos de los sabios, son las escuelas del norte. Su ejército son los Hashid y Bakil a las órdenes de sus shaykhs." # en:ac3fb00d
+
+ # --- succession ---
+ zaydi_imamate_elective: "Alzamiento del sayyid cualificado" # en:b22e364d
+ zaydi_imamate_elective_desc: "El imanato es electivo y los electores son la propia doctrina: un hasaní o husainí, docto en la ley, valiente en el campo de batalla y reconocido por los sabios. La sangre pesa más, pero un jurista brillante supera a un príncipe mediocre, y un muchacho no queda descalificado por serlo." # en:d5d98ffc
+ HEIR_SELECTION_ZAYDI_SAYYID_DESC: "De la sangre de Alí y Fátima" # en:918bfff5

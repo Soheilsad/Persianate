@@ -1,0 +1,702 @@
+﻿l_braz_por:
+ # ============================================================
+ # Matter of Tork / Matter of Tazik — consolidation disasters
+ # ============================================================
+ # Flavor text below is PLACEHOLDER-MECHANICAL. The user produces
+ # narrative text and art in a parallel branch; these strings exist
+ # so the disasters and events display readably in-game during
+ # mechanics testing. Keys cover: disaster names, threshold events
+ # 25/50/75, firing event 100, resolution events 500/501/502, plus
+ # Tazik's 200 Safavid synthesis override.
+
+ # --- Disasters ---------------------------------------------------
+ matter_of_tork: "A Questão do Turco" # en:5ca9f590
+ matter_of_tork_desc: "Sua legitimidade está resolvida, mas respondeu a uma pergunta que a classe militar turca nunca fez. O mundo deles girava em torno da proximidade com a linhagem dourada, e a sua coroa tornou essa linhagem irrelevante. Eles não evaporaram. Estão no reino, armados, um terço da terra e a maior parte da cavalaria, à espera de que lhes digam qual é o seu lugar. Existem cinco respostas. Há vinte anos para dar uma." # en:e64576f6
+
+ # ============================================================
+ # CUSTODY OF THE ULUS — the regency's fiction under audit
+ # ============================================================
+ custody_of_the_ulus: "O Mandato Emprestado" # en:d6580277
+ custody_of_the_ulus_desc: "Sua legitimidade é emprestada, barata e alta: o nome do khan nas suas moedas, o selo do khan nos seus decretos, o próprio khan no seu palácio. O que está sob escrutínio não é você, mas A FICÇÃO: cortes rivais detêm khans rivais e chamam você de usurpador, e khans morrem, cada substituto menos crível que o anterior. Um ulus, um khan, um guardião. Torne isso verdade, cavalgue-o até o fim ou veja a máscara cair em público." # en:852960e6
+
+ custody_not_yet_fired_tt: "A Custódia ainda não foi posta sob escrutínio" # en:9eeb4d85
+ custody_not_yet_completed_tt: "A Custódia ainda não foi resolvida na história deste reino" # en:9bd0e115
+ custody_end_quiet_crown_tt: "A Coroa Silenciosa: a ficção abandonada nos seus próprios termos, a partir da Custódia Exclusiva. É preciso manter a custódia exclusiva por 24 meses e, então, escolher a primeira opção na decisão do Kurultai." # en:d76db087
+ custody_end_yarliq_tt: "O Yarligh Restaurado: o canato tornado real; o khan agora é da sua casa. É preciso manter a custódia exclusiva por 24 meses e, então, escolher a segunda opção na decisão do Kurultai." # en:4a90a4e6
+ custody_end_endured_tt: "Resistência: trezentos meses e duas sucessões superadas com a ficção intacta" # en:f5111bc0
+ custody_end_expired_tt: "A Ficção Expirou: a máscara caiu em público, e o que estava por trás dela era um exército" # en:f7d31b36
+ custody_kuriltai_gate_tt: "Custódia Exclusiva mantida por 24 meses: nenhuma regência rival e nenhum soberano Borjigin de pé em Ērānzamīn" # en:337cc5f2
+
+ CUSTODY_RIVALS_TRACK: "Custódias rivais de pé" # en:3e9e0faf
+ CUSTODY_SOLE_TRACK: "Custódia Exclusiva: meses mantidos" # en:803e4a62
+ CUSTODY_CHARADE_TRACK: "A farsa: sucessões superadas" # en:d3cc70c2
+
+ custody.31.title: "Uma Exigência de Fidelidade" # en:e4293389
+ custody.31.desc: "[scope:custody_demanding_lord.GetName] envia cavaleiros à nossa corte e, atrás deles, mulas carregadas de mantos de honra, prata e um estipêndio prometido por escrito. A mensagem por baixo dos presentes é clara: leiam o nome do khan deles na nossa khutba, entrem na casa deles como uma governadoria do ulus, e esses favores serão os primeiros de muitos. Se recusarmos, ficamos com o nosso canto e com a nossa rixa." # en:f4be8f42
+ custody.31.a: "Aceitamos. O khan deles agora é o nosso; os presentes deles, o que nos é devido." # en:002afa49
+ custody.31.b: "Recusamos. Abu Said nos fez governadores; não precisamos de um khan emprestado." # en:6c955469
+
+ custody.32.title: "Uma Governadoria Juramentada" # en:a8877622
+ custody.32.desc: "[scope:custody_sworn_gov.GetName] leu o nome do nosso khan na sua khutba e entrou na nossa casa como uma governadoria do ulus. O khilʿat foi enviado, os registros emendados, e mais um estandarte se ergue sob o nosso, onde antes estava sozinho." # en:58759cfc
+ custody.32.a: "Que os registros o mostrem. O ulus se reúne." # en:63f97f91
+
+ custody.33.title: "Fidelidade Recusada" # en:33c5ba5b
+ custody.33.desc: "[scope:custody_sworn_gov.GetName] devolveu os nossos mantos sem usá-los e a nossa prata sem contá-la. Ficam com o seu canto e com o próprio nome, e a afronta foi registrada. Um guardião que precisa pedir, e é recusado, é um guardião que ainda não é o único." # en:b48d3a40
+ custody.33.a: "Registrado. Há outros caminhos até o juramento de uma governadoria." # en:355861e0
+ custody.36.title: "Quanto Vale um Juramento" # en:c79a11b3
+ custody.36.desc: "O primeiro governador leu o nome do nosso khan na sua khutba, e os secretários já redigem as próximas cartas. O juramento é tênue: o governador ainda arrecada os próprios impostos e mantém os próprios cavaleiros. Mas o nome do khan numa segunda cidade prova que a custódia é real, e cada corte que o lê é uma corte que agora podemos alcançar com uma carta em vez de um exército. Quanto mais governadores jurarem, mais forte será a nossa pretensão de falar pelo ulus, e mais longe chegará a nossa palavra." # en:a490e6bd
+ custody.36.a: "Então que as cartas partam." # en:c89a2447
+ custody.36.a.tt: "Enquanto governarmos como Regência Gengiscânida, cada governadoria juramentada a nós concede +0,05 de legitimidade mensal e +0,10 de influência política mensal." # en:cced73b3
+ AUTO_MODIFIER_NAME_custody_sworn_governorates: "Governadorias Juramentadas" # en:8ea17348
+ AUTO_MODIFIER_DESC_custody_sworn_governorates: "Governadores que leem o nome do nosso khan na sua khutba: cada um é testemunha da custódia e uma corte que as nossas cartas podem alcançar." # en:b6223192
+
+ custody_demand_fealty: "Exigir Fidelidade" # en:6dc82bf8
+ custody_demand_fealty_desc: "Enviar mantos e presentes a uma governadoria do Ilcanato que não seja nossa súdita e convocá-la a jurar. Se aceitar, torna-se a nossa governadoria do ulus, ao custo de ouro e da legitimidade que o próprio pedido trai; a recompensa é o prestígio de um guardião cujo nome atrai juramentos." # en:c5ef7678
+ custody_drop_khan: "Deixar de Nomear o Khan no Sermão de Sexta-Feira" # en:2ff9fb62
+ custody_drop_khan_desc: "Deixar de ler o khan do guardião na nossa khutba de sexta-feira. O juramento caduca, a sujeição termina e voltamos a estar sozinhos: para o bem ou para o mal, o nosso canto é só nosso." # en:4bdbeb99
+ custody_press_claim: "Fazer Valer a Custódia" # en:443d7e70
+ custody_press_claim_desc: "Nomear os pretendentes e escolher um para quebrar. A lista dos guardiões rivais, cada corte em Ērānzamīn que detém um khan, fantoche ou Borjigin, é posta diante de você; fazer valer a pretensão contra um deles concede o casus belli da sucessão de Ērānzamīn, e a declaração de guerra fica a seu cargo." # en:5c4bb568
+ custody_proclaim_gate_tt: "Ou uma custódia rival já derrubada, ou no máximo três ainda de pé: uma denúncia precisa de uma mão vencedora" # en:dd24cf89
+ custody_sikka_gate_tt: "Ou duas custódias rivais já derrubadas, ou no máximo duas ainda de pé: a cunhagem não pode levar um nome contestado" # en:74630b2c
+ custody_proclaim_true: "Proclamar a Verdadeira Custódia" # en:53fb05b5
+ custody_proclaim_true_desc: "Denunciar os khans rivais tanto do mimbar quanto da chancelaria: os deles são cativos vestidos de soberanos; o nosso é o khan. Cinco anos de legitimidade mais ruidosa, e os rivais ouvem cada palavra." # en:6eccd6d1
+ custody_secure_household: "Proteger a Casa do Khan" # en:4e0fb8b5
+ custody_secure_household_desc: "Tutores, guardas, médicos e um herdeiro já identificado. Khans morrem; a ficção não precisa morrer com eles. O seguro do caminho da Resistência, comprado uma única vez." # en:38d6da42
+ custody_sikka_everywhere: "O Nome do Khan em Cada Moeda" # en:1fc048f1
+ custody_sikka_everywhere_desc: "Um ciclo de cunhagem em nome do khan em todas as casas da moeda que você detém. A ficção mantida em prata, onde todos podem lê-la." # en:4ae3fa49
+ custody_summon_kuriltai: "Convocar o Kurultai de Confirmação" # en:a75c9b6a
+ custody_summon_kuriltai_desc: "Sem nenhuma custódia rival de pé há dois anos, a assembleia pode ser convocada, e o que ela confirma cabe a você escolher: abandonar a ficção nos seus próprios termos (a Coroa Silenciosa) ou casar-se com a linhagem e tornar o canato real (o Yarligh Restaurado)." # en:df289047
+
+ custody.1.title: "O Mandato Emprestado" # en:d6580277
+ custody.1.desc: "O khan assina o que lhe põem à frente, e o reino corre em nome dele e pela sua mão. Mas o mandato que você detém é emprestado, e é contestado. Duas verdades agora governam o nosso destino:\n\nO mandato é INDIVISÍVEL. Em outras cortes, outros guardiões entronizam outros khans e chamam o nosso de fantoche. Enquanto uma única custódia rival estiver de pé, a nossa legitimidade sangra: cada khan que não o nosso é um argumento de que o nosso é falso. Precisamos quebrá-los: Fazer Valer a Custódia para ir a campo contra um rival, ou Exigir Fidelidade das governadorias menores que não juraram a ninguém e trazê-las para o nosso khan. Quando não restar nenhum rival e o reino tiver sido só nosso por dois anos, poderemos Convocar o Kurultai e ali escolher o que nos tornaremos: abandonar a ficção e tomar uma coroa própria (e a porta para Ērān se abre atrás dela) ou desposar a linhagem dourada e tornar o canato real.\n\nO mandato é MORTAL. Khans morrem, e cada um que entronizamos depois é uma reprodução mais pálida do anterior: um príncipe, depois uma criança, depois um primo de um primo. Proteger a Casa do Khan estabiliza a sucessão; manter O Nome do Khan em Cada Moeda sustenta a ficção. Resista o bastante, através de mortes suficientes, e a regência pode se tornar permanente como o trono de um güregen. Fique sem khans críveis, e a máscara cai em público, e só nos resta o que sempre fomos por baixo dela: um exército que detém um reino.\n\nO painel acompanha os três: os rivais de pé, os meses que governamos sozinhos, as mortes que a ficção superou." # en:290d071e
+ custody.1.a: "Um ulus. Um khan. Um guardião, e seremos nós." # en:b8cacd7e
+
+ custody.30.title: "Em Nome de Quem Governamos?" # en:7cf742ac
+ custody.30.desc: "Seguramos bem o nosso canto, mas um governador governa em nome de alguém, e os registros se inquietam com um espaço em branco onde deveria estar o do khan. Cavaleiros trazem notícia de quem está forte nesta estação: os grandes guardiões contando as suas revistas, cada um cunhando o seu próprio khan, cada um disposto a aceitar o nosso juramento. Podemos ler um desses nomes na nossa khutba e nos abrigar sob o estandarte dele, ou esperar, como temos esperado, sem responder a ninguém por enquanto." # en:229026a5
+ custody.30.a: "Juramos a [scope:steward_1.GetName], o estandarte mais forte de pé." # en:8ab3caf1
+ custody.30.b: "Juramos a [scope:steward_2.GetName]." # en:ad812931
+ custody.30.c: "Juramos a [scope:steward_3.GetName]." # en:6ac397e5
+ custody.30.d: "Ainda não. Fomos feitos governadores por Abu Said, sabia? Não por esses ladrões de cavalos com os seus khans emprestados." # en:b0d2db9c
+
+ custody.40.title: "O Kurultai de Confirmação" # en:f3b1ab20
+ custody.40.desc: "Nenhum khan rival assina coisa alguma em lugar algum de Ērānzamīn. Os begs e os bitikchis se reúnem na planície como faziam os seus avós, e o que vieram confirmar é aquilo que você lhes disser. A guerra da custódia está ganha, e a vitória comprou exatamente uma coisa: o direito de decidir em que a regência se torna." # en:c0ca185a
+ custody.40.a: "A Coroa Silenciosa: o nome do khan sai das moedas. O nosso entra." # en:a8f5e58d
+ custody.40.b: "O Yarligh Restaurado: casar com a linhagem. O canato é real, e é nosso." # en:a337c8dd
+
+ custody.50.title: "A Longa Regência" # en:68dfcfc4
+ custody.50.desc: "Vinte e cinco anos. Dois khans sepultados com honras, um terceiro assinando o que lhe põem à frente. Nenhuma corte de Ērānzamīn se lembra de um tempo anterior à sua custódia, e a ficção adquiriu a dignidade de um móvel. Ela pode ser institucionalizada, à maneira do güregen, o trono de um genro, estável e menor; ou abandonada ao preço de um sobrevivente; ou cavalgada adiante, rumo ao lugar onde todas as ficções terminam." # en:01f51192
+ custody.50.a: "Institucionalizá-la. O trono gurkani: menor, e nosso para sempre." # en:5789e271
+ custody.50.b: "Abandoná-la. O preço de um sobrevivente ainda vale a pena." # en:e5870d36
+ custody.50.c: "Seguir cavalgando. A farsa nos trouxe até aqui." # en:339e09a6
+
+ custody.90.title: "A Ficção Expira" # en:534638f8
+ custody.90.desc: "Não resta ninguém para entronizar. A linhagem de khans críveis se esgotou, uma criança, uma menina, um primo de um primo, cada um tentado, cada um gasto, e o reino viu a máscara cair em público. O que está por trás dela é o que sempre esteve: um exército que detém um reino, e o consentimento do exército como o único mandado que vale." # en:4908ff09
+ custody.90.a: "Então governaremos pelo consentimento da espada, em nosso próprio nome." # en:48711b0e
+
+ STATIC_MODIFIER_NAME_custody_proclaimed_mod: "A Verdadeira Custódia Proclamada" # en:716df5f9
+ STATIC_MODIFIER_DESC_custody_proclaimed_mod: "Os khans rivais denunciados do mimbar e da chancelaria: cativos vestidos de soberanos. O nosso é o khan." # en:41081a81
+ STATIC_MODIFIER_NAME_custody_household_mod: "A Casa do Khan Protegida" # en:f9275b4a
+ STATIC_MODIFIER_DESC_custody_household_mod: "Tutores, guardas, médicos e um herdeiro identificado. Khans morrem; a ficção não precisa morrer com eles." # en:36ece341
+ STATIC_MODIFIER_NAME_custody_sikka_mod: "O Nome do Khan em Prata" # en:b8e1ac7e
+ STATIC_MODIFIER_DESC_custody_sikka_mod: "Um ciclo de cunhagem em nome do khan em todas as casas da moeda: a ficção mantida onde todos podem lê-la." # en:c74fc75b
+ STATIC_MODIFIER_NAME_custody_restored_yarliq_mod: "O Yarligh Restaurado" # en:77d2ee87
+ STATIC_MODIFIER_DESC_custody_restored_yarliq_mod: "O trono ligado à linhagem Borjigin por casamento e entronização. A ficção consumada em fato: o khan agora é da sua casa." # en:0e773606
+ STATIC_MODIFIER_NAME_custody_expired_scar: "A Máscara Caiu" # en:bc7cc81f
+ STATIC_MODIFIER_DESC_custody_expired_scar: "Todas as chancelarias, do Cairo a Déli, viram a ficção morrer em público. O que estava por trás dela era um exército que detinha um reino." # en:77fe25f0
+ STATIC_MODIFIER_NAME_custody_contested: "O Duelo dos Khans" # en:687a5768
+ STATIC_MODIFIER_DESC_custody_contested: "Cortes rivais detêm khans rivais, e cada uma chama o khan da outra de cativo vestido de manto. Cada custódia rival de pé faz do mandato mais argumento e menos fato: o peso aumenta a cada uma." # en:b53f90c1
+
+ gurkani_regime: "O Regime Gurkani" # en:5913eb5d
+ gurkani_regime_desc: "A ficção institucionalizada: governar como güregen, genro da linhagem, com um khan domesticado cujo nome adorna e não obriga a nada. Não há mais sucessões a superar nem rivais a superar em lances. Menor que uma coroa, e estável para sempre: o pacto timúrida." # en:3dabb81b
+
+ # --- The deferral: Ilkhanate Governorate ---------------------------
+ ilkhanate_governorate: "Reforma de Governadoria do Ilcanato" # en:07dbb650
+ ilkhanate_governorate_desc: "Você não reivindica o ulus. Administra o seu canto dele, defensável, solvente e inofensivo, como os injúidas fizeram em Fars e os kártidas em Herate, e espera para ver quem vence. Um governador pode declarar fidelidade a um guardião e tornar-se a governadoria do ulus dele, a submissão pacífica que a disputa gengiscânida absorve. Sem bomba de legitimidade, sem alcance: um governador não é um rei." # en:7e01e45b
+
+ custody_declare_fealty: "Declarar Fidelidade" # en:6c204736
+ custody_declare_fealty_desc: "Escolha um guardião da lista dos que detêm um khan, seja regência, Borjigin ou pretendente de fato, e submeta-se como a governadoria do ulus dele. Você mantém a sua casa e o seu canto; ele recebe as suas levas, a sua lealdade nas guerras dele e o seu peso por trás da pretensão dele." # en:dacf44a2
+
+ ulus_governorate: "Governadoria do Ilcanato" # en:78cb28e9
+ ulus_governorate_desc: "Uma governadoria que decidiu fingir que está tudo bem no Estado, jurando fidelidade a um khan e obedecendo a ele ou ao seu leal regente." # en:18ea9750
+
+ # --- Forming Persia (IRA_f) gates ---------------------------------
+ ira_f_legitimacy_tt: "A questão do direito está resolvida a seu favor: o farr-i īzadī comprovado ou sustentado, a aposta do gazi ganha (Espada do Islã) ou mantida (Guardião dos Thughūr), ou o vínculo de murīd jurado" # en:176e778f
+ ira_f_matter_tt: "O Lugar da Espada está resolvido: a Questão do Turco encerrada (e não com as hostes fundando um rival no seu flanco), ou nunca colocada, num reino sem uma classe militar turca" # en:b300a0cd
+
+ # --- Matter of Tork: trigger & end tooltips ----------------------
+ matter_tork_not_borjigin_tt: "O governante não é da linhagem Borjigin (um Borjigin não tem Questão: o direito dele ao ulus corre pelo sangue)" # en:7ae75414
+ matter_tork_tribal_base_tt: "As hostes turcas são uma presença real no reino (uma população considerável de membros de tribos): não há Questão sem uma base para fazer a pergunta" # en:b4eb2988
+ matter_tork_not_yet_fired_tt: "A Questão do Turco ainda não foi enfrentada" # en:9c2712aa
+ matter_tork_not_yet_completed_tt: "A Questão do Turco ainda não foi resolvida na história deste reino" # en:fdec032b
+ matter_tork_end_resolved_tt: "Uma tentativa de erradicação ou uma guerra de deserção foi travada até o fim. A vitória quebrou as hostes como classe; a derrota quebrou o reino. De um jeito ou de outro, a questão está resolvida com sangue." # en:86a8b091
+ matter_tork_end_synthesis_tt: "O vínculo de murīd foi jurado: a questão se dissolve na wilāyat" # en:7b88cc12
+ matter_tork_end_lost_realm_tt: "O reino saiu da disputa por Ērānzamīn" # en:66ccce9d
+
+ # --- Matter of Tork: explainer tooltips & GUI tracks -------------
+ matter_tork_iranization_explainer_tt: "O programa: #Y 1.#! conceder o privilégio #Y Umarā no Divã#!, #Y 2.#! conceder #Y Soldo Mawājib em Moeda#!, #Y 3.#! construir uma #Y Pastagem Registrada#! em toda localidade rural com mais de 20.000 membros de tribos, #Y 4.#! conceder #Y Levas Pastorais Assalariadas#! ou #Y Comando das Armas#!. Cada passo exige emires, Divã e Tribos acima de #Y 50%#! de satisfação, e cada um devolve um ano ao horizonte. Conclusão: os quatro passos, #Y 120 meses#!, o eixo em #Y +25#! na direção tazik, os estamentos satisfeitos. O impulso de valores sociais do Conselho de Ministros ajuda na deriva." # en:a861d0c6
+ matter_tork_expulsion_explainer_tt: "Dez anos de trabalho sombrio. As hostes serão deslocadas em levas; a força de cavalaria vai com elas; o que se formar além da fronteira não terá amor por você." # en:db89e613
+ matter_tork_aftermath_explainer_tt: "A recompensa é aplicada agora, e suprimida por cinquenta anos pelas consequências. Quando o intervalo expirar, o Estado pós-tribal ficará por conta própria." # en:7f383960
+ MATTER_TORK_HORIZON_TRACK: "Meses sem uma resposta" # en:df41d63a
+ MATTER_TORK_IRANIZATION_TRACK: "Iranização: o longo trabalho" # en:27244ce9
+ MATTER_TORK_EXPULSION_TRACK: "Expulsão: as hostes deslocadas" # en:03fc4bd7
+
+ # --- Matter of Tork: created tags --------------------------------
+ MATTER_TORK_MARCH: "O Beilhique da Marca" # en:0d8b7fc7
+ MATTER_TORK_EXILE_HOST: "As Hostes Exiladas" # en:be11faf9
+
+ # --- Matter of Tork: disposition claim buttons --------------------
+ claim_iranization: "Dissolvê-los em Nós" # en:379b174c
+ claim_iranization_desc: "Cooptação, o caminho histórico por padrão. Não é uma maré a esperar: é um programa de quatro atos institucionais. Sentar os emires no Divã, pôr as hostes nos registros de pagamento em dinheiro da chancelaria, inscrever as rotas de pastagem nos róis de impostos e colocar a cavalaria tribal inteiramente sob soldo ou comando do Estado. Cada passo exige os emires, o Divã e as Tribos com metade da satisfação ou mais, e cada passo devolve um ano ao relógio. A conclusão exige os quatro passos, dez anos desde esta reivindicação, o reino derivando para o tazik e o consentimento dos estamentos." # en:20874024
+ claim_marcher_compact: "Apontá-los para Fora" # en:daf511e7
+ claim_marcher_compact_desc: "As hostes se tornam senhores de marca na fronteira do dār al-ḥarb: uma Marca de enorme força tribal, militarmente formidável, fiscalmente pobre e indisciplinada por natureza. O gazi pode fazê-los jurar a guerra santa; um rei do farr só pode contratá-los. Risco: médio, adiado; marcas fortes já fundaram dinastias antes." # en:d20b9ed3
+ claim_murid_bond: "Atá-los ao Guia" # en:a7f72028
+ claim_murid_bond_desc: "O vínculo de murīd e murshid substitui o vínculo com o khan: as hostes entram na própria ordem do trono como discípulos, com a cavalaria mantida inteira e atada com mais força que o sangue. Exige o reino imerso em misticismo. Os juristas chamarão isso de heresia, e, para um gazi da lei, jurá-lo significa suportar toda a fúria deles." # en:856ea4c0
+ claim_expulsion: "Removê-los do Reino" # en:0a0c5934
+ claim_expulsion_desc: "Expulsar as hostes: para a estepe, a Anatólia, o Hindustão. Dez anos de trabalho sombrio compram um interior sem questão tribal; a força de cavalaria vai com elas, e o que se formar além da fronteira não terá amor por você. Risco: alto." # en:d82e689f
+ claim_eradication: "Acabar com Eles como Classe" # en:dcb55d6c
+ claim_eradication_desc: "Nem deslocados, nem atados, nem comprados: extintos. A classe que está sendo destruída deserta inteira, de uma só vez: uma guerra civil contra o seu próprio braço armado, AGORA, seguida de cinquenta anos sem um. Sobreviva às duas coisas, e nenhum reino persianizado de que se tenha memória terá se erguido tão incontestável. Risco: extremo, concentrado no início; recompensa concentrada no fim." # en:d852fb3d
+ matter_of_tazik: "A Questão do Tazik" # en:9e864380
+ matter_of_tazik_desc: "As cidades estão inquietas. Sayyids pregam contra o trono nos bazares; conventos de dervixes se multiplicam na estrada que vem de Ardabil. O reino urbano e a corte tribal não se enxergam, e o Divã implora ao soberano que escolha." # en:5dab26a1
+
+ # --- Trigger tooltips -------------------------------------------
+ safavid_synthesis_polarity_tt: "Espiritualismo ≥ 75, Misticismo ≥ 75, Unidade Religiosa ≥ 80%" # en:c262d2e7
+
+ # --- Rebel breakaway names (used as `name` in create_rebel) -----
+ matter_of_tork_breakaway: "A Confederação Turcomana" # en:0578b7ca
+ matter_of_tork_breakaway_desc: "Uma secessão das hostes tribais, formada em revolta contra o trono inclinado ao tazik." # en:b6937fdf
+ matter_of_tazik_breakaway: "O Reino Urbano" # en:3994b4a7
+ matter_of_tazik_breakaway_desc: "Uma secessão das cidades, do Divã e dos conventos de dervixes, formada em revolta contra o trono inclinado ao turco." # en:96f25b60
+
+ # ============================================================
+ # MATTER OF TORK EVENTS — the five dispositions
+ # ============================================================
+
+ # --- .1 Announcement
+ matter_of_tork.1.title: "O Lugar da Espada" # en:a383ac9c
+ matter_of_tork.1.desc: "O reino é seu, e a khutba o diz sem hesitar. Mas os cavaleiros voltam das pastagens com uma pergunta que nenhuma khutba responde. Os emires das hostes, cujos avós se classificavam pela distância entre o seu sangue e a linhagem dourada, estão sentados nos seus acampamentos sem nada acima deles além de você, e sem nenhuma razão escrita em parte alguma para que se ajoelhem. Não se rebelaram. Estão esperando. Qual é o lugar deles agora?\n\n#Y Como funciona:#! o conselho define uma #Y abordagem#!, e você pode mudá-la livremente; o que uma abordagem conquistou permanece conquistado. As respostas duradouras são os #Y caminhos#!: dissolver as hostes no reino, liberá-las como uma marca de fronteira, fazê-las jurar como discípulos, expulsá-las ou destruí-las. Os caminhos se #Y acumulam#!: você pode concluir vários, e cada caminho concluído soma as suas recompensas ao acordo final. A Questão termina quando você aciona #Y A Resposta Está Dada#!, e o que você tiver concluído até lá é a resposta. Atos custosos para as hostes atrasam o relógio; com #Y 240 meses#! sem resposta, as hostes respondem por você. Somente a erradicação exclui todos os outros caminhos." # en:1c8a5903
+ matter_of_tork.1.a: "Convoquem o conselho. Eles terão uma resposta." # en:0888a363
+
+ # --- .2 The Council on the Hosts (approach choice)
+ matter_of_tork.2.title: "O Conselho sobre as Hostes" # en:f57f76ac
+ matter_of_tork.2.desc: "Os vizires, o cádi e o mestre da revista estão diante do trono, e cada um trouxe um memorando. Quatro caminhos são estendidos sobre o tapete. Nenhum é a resposta em si: cada um é uma direção de preparo, e o reino pode mudar de ideia mais tarde, embora os anos gastos não voltem. As hostes esperam do lado de fora da porta, e a porta é delas para arrombar, com o tempo." # en:d29660b0
+ matter_of_tork.2.a: "Precisamos reduzir a nossa dependência desses bárbaros." # en:ca9c0bc6
+ matter_of_tork.2.b: "Ērān é o Farol da Civilização. Até esses meio-homens podem ser iluminados pela sua luz." # en:a6777ae1
+ matter_of_tork.2.c: "Precisamos forjar uma nova Identidade que una todos num todo maior." # en:119d4d78
+ matter_of_tork.2.d: "Por que domar o que podemos soltar sobre os nossos inimigos?" # en:4e1551d6
+ matter_of_tork.2.e: "O conselho se encerra. Decidiremos mais tarde." # en:42c47e5d
+
+ # --- Approach tooltips
+ matter_tork_approach_ghulam_tt: "Queremos nos livrar deles, mas dependemos demais deles. Comece a formar o corpo de ghulams: o exército de escravos que não responde a nenhum estamento. Prepara sobretudo a Expulsão e a Erradicação, embora um reino possa formar o corpo e ainda assim manter os turcos. Desbloqueia as ações do corpo; os emires vão perceber." # en:534aed0e
+ matter_tork_approach_beacon_tt: "O longo trabalho da iranização: os emires nos róis de iqta, os filhos deles na chancelaria, aldeias subindo pelas margens das pastagens. Desbloqueia os privilégios e as ações de assimilação. Os emires precisam primeiro ter assento no Divã: o pesadelo de Nizam al-Mulk como preço da sua solução." # en:a36d5dc9
+ matter_tork_approach_vilayat_tt: "Cortejar os conventos. O reino pende para o polo místico (+0,2/mês na direção do Misticismo) e os juristas fervem de raiva. Desbloqueia as doações pias aos conventos e o convite aos shaykhs e, para os mais devotados, o caminho até o Imã Oculto. O Vínculo de Murīd exige Misticismo em −50." # en:24a74351
+ matter_tork_approach_unleash_tt: "As hostes servem para a guerra: use-as. As levas tribais cavalgam maiores e mais orgulhosas enquanto você talha a zona de fronteira que a Marca delas vai ocupar. A Marca precisa ser terra de verdade: grande o bastante, rica o bastante e fazendo fronteira com alguém que não seja nós." # en:685fcbf6
+
+ # --- Change Approach button
+ matter_tork_change_approach: "Mudar de Abordagem" # en:2a5b79c3
+ matter_tork_change_approach_desc: "Reconvocar o Conselho sobre as Hostes. O relógio do horizonte não é reiniciado, anos gastos são anos perdidos, mas tudo o que foi conquistado (privilégios concedidos, corpo formado, eixo deslocado, terras conquistadas) é mantido. Só a direção geral muda." # en:c3337ad3
+
+ # --- Approach 1: ghulam actions & events --------------------------
+ matter_tork_purchase_ghulams: "Comprar Levas de Ghulams" # en:42d40960
+ matter_tork_purchase_ghulams_desc: "Comprar meninos nos mercados do Cáucaso e criá-los nas casas de criação: assalariados, convertidos, leais ao estipêndio e ao trono. Um nível do corpo por compra. Exige um administrador (um privilégio de administração de ghulams ou a reforma de ghulams), as casas de criação e as instalações físicas: níveis de Quartel somando 1 para o primeiro nível, 3 para o segundo e 6 para o terceiro, com as caravanas de escravos institucionalizadas para os níveis além do primeiro." # en:284b396c
+ matter_tork_barracks_ladder_tt: "Níveis de Quartel: o nível I exige 1, o nível II exige 3 mais as caravanas de escravos, o nível III exige 6 mais as caravanas de escravos" # en:5ac6136c
+ matter_tork_declare_inju: "Declarar Inju Régio" # en:ac91dadb
+ matter_tork_declare_inju_desc: "Declarar uma zona tribal domínio próprio da coroa: o inju dos ilkhans, voltado contra as hostes que o inventaram. A pastagem é desfeita, os rebanhos removidos, os registros estendidos a uma terra que nunca os conheceu. Barato em ouro; o custo é político. A Erradicação exige cinco dessas declarações; a Expulsão exige duas." # en:105356e7
+ matter_tork_institutionalize_caravans: "Institucionalizar as Caravanas de Escravos" # en:57824b34
+ matter_tork_institutionalize_caravans_desc: "Fundar a estrada do Cáucaso como instituição: três caravançarais na rota e uma porta fortificada para a fronteira infiel, o seu castelo de frente para a terra sem fortes deles. Conquiste os fortes deles ou exija a sua destruição na mesa de paz. Desbloqueia os níveis II e III do corpo." # en:25e77a47
+ matter_tork_caravanserai_tt: "Níveis de Caravançarai somando pelo menos três em todo o reino (um Caravançarai de nível 3 é suficiente)" # en:d2b21ae7
+ matter_tork_inju_target_tt: "Uma localidade nossa com uma pastagem tribal ainda não declarada inju: a declaração abrange toda a sua província" # en:5a514252
+ matter_tork_slave_frontier_tt: "Um castelo ou fortaleza nosso adjacente a terras não fortificadas de um reino não muçulmano: a porta por onde as caravanas entram" # en:d5e93ad5
+ matter_tork_expulsion_inju_tt: "Pelo menos duas zonas declaradas Inju Régio: as hostes não podem ser marchadas para fora de uma terra que ainda as alimenta" # en:903b52af
+ matter_tork_eradication_inju_tt: "Pelo menos cinco zonas declaradas Inju Régio: não se pode acabar com uma classe cuja base econômica ainda está de pé" # en:14c12093
+
+ matter_of_tork.66.title: "O Protesto Aberto de um Emir" # en:a348d50a
+ matter_of_tork.66.desc: "A zona que a coroa acaba de inscrever nos próprios registros abrigou no inverno os rebanhos dos clientes dele por três gerações, e ele veio à corte para dizê-lo: em público, diante dos enviados, com o título de um velho yarligh na mão. A palavra “inju” não o impressiona. O avô dele tomou esta terra DE um inju." # en:fde004b4
+ matter_of_tork.66.a: "Indenizem-no: direitos de pasto registrados em outro lugar, e um manto." # en:c480f3c6
+ matter_of_tork.66.b: "O inju permanece. Ele pode peticionar aos registros como qualquer outro." # en:60b1097d
+
+ STATIC_MODIFIER_NAME_matter_royal_inju: "Inju Régio" # en:4a25deb8
+ STATIC_MODIFIER_DESC_matter_royal_inju: "Domínio da coroa, declarado e registrado. A pastagem foi desfeita; os rebanhos se foram; o avaliador cavalga onde cavalgava o pastor." # en:4af2ce6c
+ STATIC_MODIFIER_NAME_matter_slave_caravans: "As Caravanas de Escravos" # en:5c92f569
+ STATIC_MODIFIER_DESC_matter_slave_caravans: "A estrada do Cáucaso, concedida em franquia: caravançarais providos de pessoal, o castelo de fronteira guarnecido, os contratos selados. O corpo cresce por compra, não por recrutamento." # en:7393af5b
+ matter_tork_anger_explainer_tt: "Os emires e as tribos entendem o que o campo de parada significa. Se qualquer um desses estamentos ficar abaixo de 30% de satisfação, a conspiração se concretiza em até mais dois anos: as hostes desertarão em massa em vez de esperar para serem substituídas." # en:fdfb3daf
+
+ matter_of_tork.62.title: "A Primeira Revista" # en:4ca6ea89
+ matter_of_tork.62.desc: "Trezentos homens comprados estão em fileiras no novo campo de parada: meninos georgianos e circassianos que se tornaram soldados que nada possuem, tudo devem e não respondem a nenhum emir. Os instrutores os apresentam para a revista. O que o reino vir hoje será contado em todos os acampamentos até a primavera." # en:4cddfcc6
+ matter_of_tork.62.a: "Que desfilem." # en:fdf4f117
+
+ matter_of_tork.63.title: "Os Emires Observam o Campo de Parada" # en:1b51d72a
+ matter_of_tork.63.desc: "Uma delegação de emires comparece sem convite à revista do corpo. Observam em silêncio: as fileiras assalariadas, o novo quartel, os róis de revista mantidos por escreventes. Ao sair, o mais velho deles pergunta ao camareiro, com educação, o que o trono pretende fazer com tantos soldados sem tribo." # en:ca31522a
+ matter_of_tork.63.a: "Honrem-nos no palanque da revista. O corpo também os protege." # en:fe1468b7
+ matter_of_tork.63.b: "O corpo não é da conta deles. Acompanhem-nos até a saída." # en:f94e6954
+
+ matter_of_tork.64.title: "Um Oficial Georgiano" # en:d2fe0d2a
+ matter_of_tork.64.desc: "O corpo produziu o seu primeiro comandante digno do nome: um convertido georgiano que veio para o norte numa caravana de escravos há vinte anos e hoje treina três regimentos com uma precisão que nenhuma leva tribal jamais conheceu. Ele se ajoelha apenas ao trono. Não há tio, nem pastagem, nem linhagem por trás dele com quem negociar." # en:a8534743
+ matter_of_tork.64.a: "Deem-lhe o comando. É para isso que o corpo existe." # en:a1a135cc
+
+ matter_of_tork.60.title: "Os Emires Farejam a Conspiração" # en:cc332832
+ matter_of_tork.60.desc: "Um capitão das hostes foi encontrado bêbado e falando: “o trono compra georgianos para se livrar de nós”. Ele não estava errado, e todo mundo no bazar sabe disso. Os acampamentos estão quietos do jeito que a estepe fica quieta antes de uma tempestade. Se as hostes continuarem descontentes assim por muito mais tempo, não vão esperar para serem substituídas." # en:719ab346
+ matter_of_tork.60.a: "Vigiem os acampamentos. E apressem-se." # en:306701cc
+
+ matter_of_tork.61.title: "A Conspiração Concretizada" # en:d8db8ff1
+ matter_of_tork.61.desc: "Não esperaram. As hostes leram corretamente o campo de parada e tiraram a conclusão que o trono esperava agendar para uma década mais conveniente: os estandartes estão erguidos, as levas cavalgam contra nós, e o novo corpo, meio formado, meio treinado, é tudo o que está do nosso lado da questão." # en:e1691a65
+ matter_of_tork.61.a: "Então o corpo luta a sua primeira guerra mais cedo." # en:eb241127
+
+ # --- .10 Iranization claimed
+ matter_of_tork.10.title: "Começa o Longo Trabalho" # en:d51e8034
+ matter_of_tork.10.desc: "A decisão é tomada na chancelaria, não no acampamento: as hostes serão dissolvidas no reino. Os emires nos róis de iqta: com terras, registrados, tributados com honra. A cavalaria tribal nos registros provinciais. Assentamentos de qanat avançando pelas margens das pastagens, uma aldeia de cada vez. Nenhum decreto o anunciará; em duas gerações, o turco será um cavalheiro tazik que cria bons cavalos." # en:c9ae2092
+ matter_of_tork.10.a: "Ponham o Conselho de Ministros nisso. Todo o resto pode esperar." # en:61ffdc2d
+
+ # --- .11 Iranization complete
+ matter_of_tork.11.title: "De Turco a Tazik" # en:0fc460dd
+ matter_of_tork.11.desc: "O trabalho de uma geração está feito. Os emires têm escrituras onde os pais tinham rebanhos; os filhos leem persa e disputam cargos na chancelaria; as margens das pastagens são campos, e os campos pagam impostos. As hostes não foram quebradas: foram absorvidas, e o que as absorveu ficou mais rico com isso. A tradição de cavalaria rareia. O Estado se aprofunda." # en:f8a257e0
+ matter_of_tork.11.a: "Os registros vão da cidade à estepe, sem interrupção." # en:c42cfdf5
+
+ # --- .20 Marcher Compact
+ matter_of_tork.20.title: "As Marcas da Espada" # en:f58bb27f
+ matter_of_tork.20.desc: "A resposta é a fronteira. As hostes partem, não no exílio, mas em missão: senhores de marca na borda do dār al-ḥarb, armados, pastoris, úteis e longe da capital. A inquietação deles agora é o fio da espada do reino, apontado para fora. A força deles agora é problema deles e, um dia, talvez nosso." # en:c16f0f31
+ matter_of_tork.20.a: "Que as marcas permaneçam. Que ardam para fora." # en:29f203d3
+
+ # --- .30 Murid Bond
+ matter_of_tork.30.title: "O Vínculo da Wilāyat" # en:f4046e1f
+ matter_of_tork.30.desc: "O vínculo com o khan está morto; viva o vínculo de murīd. O que corria para a linhagem dourada agora corre para o próprio trono, não como sultão, mas como murshid, o guia perfeito, em cuja ordem as hostes entram como discípulos. A posição deles é a sua devoção. A cavalaria é mantida inteira, sem perdas, e atada por algo mais antigo que o soldo e mais forte que o sangue. Os juristas entendem exatamente o que foi reivindicado, e não vão perdoar." # en:eaaddede
+ matter_of_tork.30.a: "As hostes se ajoelham, não diante da coroa, mas diante do guia que a usa." # en:ba62420a
+
+ # --- .40 Expulsion claimed
+ matter_of_tork.40.title: "As Hostes Partirão" # en:5b7a7915
+ matter_of_tork.40.desc: "A decisão é definitiva: o reino ficará livre deles. Estepe, Anatólia, Hindustão: a direção é escolha deles; a partida, não. Dez anos de colunas nas estradas, de pastagens esvaziadas e postos de vigia construídos, de um trabalho sombrio que as crônicas registrarão em voz baixa. A força de cavalaria vai com eles, até o último cavalo." # en:f23e1c4b
+ matter_of_tork.40.a: "Comecem. O reino será, enfim, uma coisa só." # en:6795ae28
+
+ # --- .41 First tranche
+ matter_of_tork.41.title: "As Hostes do Leste Partem" # en:10218bc0
+ matter_of_tork.41.desc: "As primeiras colunas cruzaram para fora do reino: rebanhos, famílias, estandartes recolhidos. As pastagens atrás delas estão vazias de um jeito que ninguém vivo se lembra. Os que ficam vigiam as estradas e entendem." # en:d360f961
+ matter_of_tork.41.a: "Continuem." # en:5ff5105f
+
+ # --- .42 Second tranche
+ matter_of_tork.42.title: "As Pastagens se Esvaziam" # en:44040b82
+ matter_of_tork.42.desc: "A segunda leva é maior e mais furiosa. Agora há incêndios, e represálias, e emires que juraram lealdade no ano passado cavalgando para o leste com as suas levas intactas. Os róis de revista minguam a cada estação. O interior, por trás de tudo isso, se aquieta." # en:c1d2f8e5
+ matter_of_tork.42.a: "Continuem. É tarde demais para qualquer outra resposta." # en:3012f1a0
+
+ # --- .43 Expulsion complete
+ matter_of_tork.43.title: "Além da Fronteira, uma Confederação" # en:fd6fa2e3
+ matter_of_tork.43.desc: "As últimas hostes cruzaram e pararam. Logo depois da fronteira, os exilados fizeram o que hostes expulsas sempre fizeram: encontraram-se uns aos outros, encontraram um khan e fundaram um Estado. O reino de dentro é homogêneo, governável e limpo. O reino de fora tem um novo vizinho que se lembra de cada estrada por onde foi obrigado a marchar." # en:d38d36be
+ matter_of_tork.43.a: "Nós sabíamos. Escolhemos assim mesmo." # en:6160a840
+
+ # --- .50 Eradication confirm
+ matter_of_tork.50.title: "A Resposta Final" # en:017a4705
+ matter_of_tork.50.desc: "O que se propõe não tem precedente nem um nome que a chancelaria vá registrar: a classe militar turca, extinta. Nem deslocada, nem atada, nem comprada. Extinta como classe. No momento em que o primeiro iqta for anulado, eles saberão, todos, de uma vez; e a cavalaria que deve ser destruída desertará inteira, para um rival, para uma secessão, para algum shaykh dos ribats fracassados. O braço armado precisa ser cortado, e é preciso sobreviver a isso, antes que algo seja ganho. O ganho, se o reino viver para vê-lo: nenhuma questão tribal, nunca mais." # en:3585b9f4
+ matter_of_tork.50.a: "Acabem com eles. O reino não prestará contas a nenhum estamento." # en:4cb5a930
+ matter_of_tork.50.b: "Não. Isso não. A questão continua de pé." # en:1fa61c6d
+
+ # --- .51 Revolt survived
+ matter_of_tork.51.title: "Um Reino sem Tribos" # en:03b11ec0
+ matter_of_tork.51.desc: "Os estandartes estão no chão, os acampamentos queimados, a classe que cavalgou contra o reino quebrada no campo e liquidada nos registros. O que resta é algo que nenhum Estado persianizado foi em memória viva: um reino sem nenhuma questão tribal. Resta apenas sobreviver ao que vem a seguir: cinquenta anos sem braço armado, enquanto o exército de escravos é comprado, treinado e atado, e cada vizinho conta os nossos cavalos." # en:4172ca3a
+ matter_of_tork.51.a: "Comecem a reconstrução. Digam aos comandantes da fronteira que se entrincheirem." # en:c7dd68bf
+
+ # --- .90 Horizon: the tribes answer
+ matter_of_tork.90.title: "Pararam de Esperar" # en:f1043a77
+ matter_of_tork.90.desc: "Vinte anos sem resposta foram a resposta. Alguém que não é khan e não oferece nem guerra, nem devoção, nem um lugar não vale a pena seguir, e as hostes pararam de segui-lo. Os estandartes que se erguem nas pastagens não são uma petição. São uma partida, de armas na mão." # en:045adb26
+ matter_of_tork.90.a: "Então será resolvido à moda antiga." # en:60fee2e7
+
+ # --- .91 Defection war lost
+ matter_of_tork.91.title: "O Flanco Sangra" # en:42cb83e7
+ matter_of_tork.91.desc: "A guerra acabou e a confederação está de pé: talhada nas nossas pastagens, montada nos nossos cavalos, governada por emires que aprenderam as nossas fraquezas por dentro. O reino está mutilado, e as crônicas dirão que foi mutilado pelo silêncio: a questão ficou de pé por vinte anos, e ninguém a respondeu." # en:7c6b5d29
+ matter_of_tork.91.a: "Mantenham o que resta." # en:9cddfb01
+
+ # --- .92 Defection war won
+ matter_of_tork.92.title: "Uma Resposta Escrita com Sangue" # en:1ec44edb
+ matter_of_tork.92.desc: "A deserção foi esmagada. As hostes que partiram jazem sob o capim que queriam, e a questão está respondida: por uma espada que não escolhemos desembainhar, a um preço que nenhuma decisão teria pedido. O reino resiste. É menos do que poderia ter sido, e sabe disso." # en:3420f3d2
+ matter_of_tork.92.a: "Enterrem-nos. Enterrem a questão com eles." # en:e0354465
+
+ # --- .99 Eradication failed
+ matter_of_tork.99.title: "A Classe que Não Queria Morrer" # en:6b4a71f0
+ matter_of_tork.99.desc: "A tentativa fracassou da pior das maneiras previstas. A classe marcada para a extinção talhou o seu Estado a partir do nosso, e cada cavaleiro daqui até a fronteira sabe o que foi tentado e quem o tentou. O reino está mutilado, o nome está manchado, e a nova confederação no flanco não esquece." # en:5032894d
+ matter_of_tork.99.a: "Sobreviver a isso. Não resta mais nada a fazer." # en:c8ca6398
+
+ # ============================================================
+ # MATTER OF TAZIK EVENTS
+ # ============================================================
+
+ # --- .1 Announcement
+ matter_of_tazik.1.title: "A Questão do Tazik" # en:9e864380
+ matter_of_tazik.1.desc: "As cidades murmuram. Os sayyids das grandes mesquitas não olham o camareiro nos olhos. Os bazaris fecham as portas quando passa o cobrador de impostos. A Questão do Tazik começou." # en:cc6c0987
+ matter_of_tazik.1.a: "Entendido. Vamos atravessar isso." # en:d06c2f92
+
+ # --- .25 Petition from the bāzār
+ matter_of_tazik.25.title: "Uma Petição do Bazar" # en:f3c5f2cc
+ matter_of_tazik.25.desc: "Os mestres das guildas do bazar central apresentaram uma queixa formal: impostos pesados demais, a autoridade do cádi fraca demais, a guarnição turca rude demais. Ouvir, adiar ou punir?" # en:c921d4f8
+ matter_of_tazik.25.a: "Ouçam-nos em audiência pública. Cedam onde for possível." # en:44a56d67
+ matter_of_tazik.25.b: "Encaminhem ao cádi. Que a lei lenta os acalme." # en:033f493e
+ matter_of_tazik.25.c: "Confisquem as lojas dos que gritam mais alto. O bazar aprenderá." # en:42449ff3
+
+ # --- .50 Sayyid preaches against the throne
+ matter_of_tazik.50.title: "Um Sayyid Prega Contra o Trono" # en:5dad4c3b
+ matter_of_tazik.50.desc: "Um descendente do Profeta começou a pregar nas mesquitas de sexta-feira que o nosso governo é injusto. As multidões se reúnem. O camareiro aguarda ordens: matar, convidar ou doar?" # en:0df98fa9
+ matter_of_tazik.50.a: "Que seja removido discretamente. O mimbar é inimigo da espada." # en:5cbbef4b
+ matter_of_tazik.50.b: "Convidem-no à corte. Honra, e silêncio, pela proximidade." # en:1a420377
+ matter_of_tazik.50.c: "Fundem uma madraça em nome dele. Façam dele o nosso santo padroeiro." # en:e6d4c86b
+
+ # --- .75 Cities shut their gates
+ matter_of_tazik.75.title: "As Cidades Fecharam os Portões" # en:7dbf8a95
+ matter_of_tazik.75.desc: "Notícias da estrada: os portões de Isfahan, de Shiraz e de Tabriz se fecharam para o nosso cobrador de impostos. Os dervixes pregam abertamente nas praças. Marchar, abrir nós mesmos os portões ou chegar a um acordo por meio do vizir-regente, se algum caminho tiver sido mantido aberto." # en:f780a415
+ matter_of_tazik.75.a: "Marchem e esmaguem a rebelião. Cidades respondem a espadas." # en:2ca4c313
+ matter_of_tazik.75.b: "Abram os portões aos dervixes: cedam as ruas." # en:f97f372c
+ matter_of_tazik.75.c: "Convoquem o Vizir-Regente. A soberania do Divã nos manterá unidos." # en:a98e8eef
+
+ # --- .100 Disaster fires
+ matter_of_tazik.100.title: "O Reino Urbano se Liberta" # en:89de9c9b
+ matter_of_tazik.100.desc: "Em quinze dias, um novo reino foi proclamado nas grandes cidades: liderado pelo vizir, abençoado pelos sayyids, protegido pelos dervixes. Os tesouros do bazar se fecharam para nós. A guerra civil começou." # en:ebe28524
+ matter_of_tazik.100.a: "Que assim seja. Retomaremos as cidades." # en:23cc7768
+
+ # --- .200 Safavid synthesis override
+ matter_of_tazik.200.title: "A Síntese Qizilbash" # en:76c5753f
+ matter_of_tazik.200.desc: "O dervixe e o Divã, o polo do misticismo e o polo do espírito, alinharam-se sob o trono. O que ameaçava quebrar o reino acabou por refazê-lo. A Questão se resolve na nova síntese." # en:e922c160
+ matter_of_tazik.200.a: "Um novo reino. Uma nova ordem." # en:8703e399
+
+ # --- .500 Suppress
+ matter_of_tazik.500.title: "Ērānzamīn Pretoriano" # en:94ca39cf
+ matter_of_tazik.500.desc: "As cidades foram arrombadas. Os sayyids estão calados, os conventos de dervixes dispersos, os bazaris tributados na ponta da espada. O reino resiste, mas agora o Divã responde aos capitães, e não os capitães ao Divã." # en:69d0a696
+ matter_of_tazik.500.a: "Que as guarnições permaneçam." # en:f244548e
+
+ # --- .501 Concede
+ matter_of_tazik.501.title: "Um Reino Duplo" # en:4dc8a816
+ matter_of_tazik.501.desc: "A secessão urbana foi reconhecida numa paz branca. O reino de Ērānzamīn agora são dois: corte e cidade, trono e bazar." # en:12917909
+ matter_of_tazik.501.a: "Vamos conviver com isso. Por enquanto." # en:801189ae
+
+ # --- .502 Co-opt — Investiture at the City
+ matter_of_tazik.502.title: "A Investidura na Cidade" # en:2dd9f41b
+ matter_of_tazik.502.desc: "A guerra se arrasta; o caminho da cooptação continua aberto. O vizir-regente da secessão oferece um juramento de investidura: servir o trono, em troca do reconhecimento formal da soberania do Divã. Aceitar?" # en:4331d568
+ matter_of_tazik.502.a: "Aceitamos. As cidades voltam pacificamente ao reino." # en:04d8045f
+ matter_of_tazik.502.b: "Recusamos. A guerra será decidida pelas armas." # en:5cfa574b
+
+ # ============================================================
+ # MATTER OF TORK — DISPOSITION MODIFIERS
+ # ============================================================
+
+ # --- Transient: the answer given
+ STATIC_MODIFIER_NAME_matter_answer_given: "Uma Resposta Dada" # en:ecec6461
+ STATIC_MODIFIER_DESC_matter_answer_given: "As hostes ouviram qual é o seu lugar. O medo do silêncio termina; o trabalho em si continua." # en:f9a9e141
+
+ # --- A. Iranization
+ STATIC_MODIFIER_NAME_matter_iranization_underway: "O Longo Trabalho" # en:061c151b
+ STATIC_MODIFIER_DESC_matter_iranization_underway: "O Conselho de Ministros está dissolvendo as hostes no reino: emires nos róis de iqta, cavalaria nos registros provinciais, aldeias subindo pelas margens das pastagens. Não faz mais nada." # en:60d4db8f
+ STATIC_MODIFIER_NAME_matter_iranized_realm: "De Turco a Tazik" # en:0fc460dd
+ STATIC_MODIFIER_DESC_matter_iranized_realm: "As hostes foram absorvidas, não quebradas. Os emires têm escrituras; os filhos deles disputam cargos na chancelaria; a tradição de cavalaria rareia e o Estado se aprofunda." # en:e1a5925a
+
+ # --- B. Frontier Confederation
+ STATIC_MODIFIER_NAME_matter_marcher_compact: "O Pacto da Marca" # en:5df91d20
+ STATIC_MODIFIER_DESC_matter_marcher_compact: "As hostes cavalgam a fronteira do dār al-ḥarb como senhores de marca juramentados da guerra santa: armados, distantes e apontados para fora." # en:94299f32
+ STATIC_MODIFIER_NAME_matter_marcher_compact_mercenary: "Marcas de Aluguel" # en:b0a5864c
+ STATIC_MODIFIER_DESC_matter_marcher_compact_mercenary: "As hostes guardam a fronteira por pagamento, não por fé. Um rei do farr pode exilá-las para a borda; não pode lhes dar uma missão lá." # en:d038a0af
+
+ # --- C. Sufi Synthesis
+ STATIC_MODIFIER_NAME_matter_murid_bond: "O Vínculo de Murīd" # en:65c997ac
+ STATIC_MODIFIER_DESC_matter_murid_bond: "A lealdade que corria para a linhagem dourada agora corre para o murshid no trono. A cavalaria está inteira, sem perdas, e atada com mais força que o sangue. Os juristas não vão perdoar." # en:c0d03ed3
+ STATIC_MODIFIER_NAME_matter_zandaqa_storm: "O Clamor de Zandaqa" # en:d2aeab66
+ STATIC_MODIFIER_DESC_matter_zandaqa_storm: "O aparato ortodoxo que o próprio trono construiu condena a pretensão que o trono acaba de fazer. Os cádis pregam contra o seu patrono; o bastão do muhtasib aponta para o palácio." # en:fbd115b8
+
+ # --- D. Expulsion
+ STATIC_MODIFIER_NAME_matter_expulsion_underway: "As Hostes Deslocadas" # en:bf2dccc7
+ STATIC_MODIFIER_DESC_matter_expulsion_underway: "Colunas nas estradas, pastagens se esvaziando, róis de revista minguando. Trabalho sombrio, registrado em voz baixa." # en:1f9ecc97
+ STATIC_MODIFIER_NAME_matter_expelled_hosts: "Um Reino Feito Um Só" # en:77d7709c
+ STATIC_MODIFIER_DESC_matter_expelled_hosts: "O interior é homogêneo, governável e limpo. Os registros vão sem interrupção da cidade à pastagem que virou campo." # en:2e0c9250
+ STATIC_MODIFIER_NAME_matter_cavalry_gap: "O Braço que Falta" # en:39b2a8ca
+ STATIC_MODIFIER_DESC_matter_cavalry_gap: "A cavalaria partiu com as hostes, até o último cavalo. Até que um novo exército esteja de pé, o reino luta desfalcado." # en:7176d908
+ STATIC_MODIFIER_NAME_matter_exiled_confederation: "Forjada no Despejo" # en:394736f6
+ STATIC_MODIFIER_DESC_matter_exiled_confederation: "Uma confederação dos expulsos: cavalga sem nada a perder e com uma longa memória das estradas por onde foi obrigada a marchar." # en:1a804fec
+
+ # --- E. Eradication
+ STATIC_MODIFIER_NAME_matter_eradication_underway: "O Fim de uma Classe" # en:98b7c0d7
+ STATIC_MODIFIER_DESC_matter_eradication_underway: "O reino luta contra o próprio braço armado. A classe marcada para a extinção deserta inteira, e o que não consegue tomar, queima." # en:118c3b05
+ STATIC_MODIFIER_NAME_matter_post_tribal_state: "Depois das Tribos" # en:bd193c69
+ STATIC_MODIFIER_DESC_matter_post_tribal_state: "Nenhuma questão tribal, nenhuma barganha com os emires, nenhum estamento por trás do exército. Um reino que não presta contas a nada além dos próprios registros." # en:149dd80e
+ STATIC_MODIFIER_NAME_matter_eradication_aftermath: "Uma Geração sem Cavaleiros" # en:6d6ab345
+ STATIC_MODIFIER_DESC_matter_eradication_aftermath: "O braço armado foi amputado; o exército de escravos está sendo comprado, treinado e atado a partir do nada. Cada vizinho conta os nossos cavalos. Sobreviva a isso, e o Estado pós-tribal ficará de pé por conta própria." # en:28f94dbe
+
+ # --- Ghulam corps tiers & muster quality
+ STATIC_MODIFIER_NAME_matter_ghulam_corps_1: "Corpo de Ghulams do Palácio" # en:6b37f8df
+ STATIC_MODIFIER_DESC_matter_ghulam_corps_1: "Algumas centenas de homens comprados: treinados, assalariados, leais ao estipêndio e à casa real." # en:9c040c7b
+ STATIC_MODIFIER_NAME_matter_ghulam_corps_2: "Regimentos de Ghulams" # en:446a6e95
+ STATIC_MODIFIER_DESC_matter_ghulam_corps_2: "Uma força permanente com quartel e registros próprios. A revista não depende mais da boa vontade de ninguém." # en:04a39d96
+ STATIC_MODIFIER_NAME_matter_ghulam_corps_3: "O Exército Dentro do Exército" # en:0db56d3f
+ STATIC_MODIFIER_DESC_matter_ghulam_corps_3: "Três corpos de homens sem tribo, sem pastagem e sem tio com quem negociar. Os emires sabem em qual exército o trono confia." # en:ab22deeb
+ STATIC_MODIFIER_NAME_matter_ghulam_drilled: "Treinados ao Som do Tambor" # en:2a35e227
+ STATIC_MODIFIER_DESC_matter_ghulam_drilled: "A primeira revista marchou como uma muralha. O reino percebeu." # en:971982a0
+ STATIC_MODIFIER_NAME_matter_ghulam_teething: "Dificuldades Iniciais" # en:34358af8
+ STATIC_MODIFIER_DESC_matter_ghulam_teething: "Instrutores ruins, equipamento revendido, duas deserções antes do amanhecer. O corpo vai aprender, a um alto custo." # en:3103055b
+
+ # --- Approach 4: the march, earned ---------------------------------
+ matter_tork_release_march: "Liberar a Marca" # en:98dcb1c7
+ matter_tork_release_march_desc: "Soltar a conquista como uma marca da espada. Exige uma Grande Incursão proclamada, um quinto do teatro e no mínimo 25 localidades sob o seu estandarte, meio milhão de membros de tribos assentados nas suas possessões ali, paz e uma sede cuja área seja quase toda sua. Todas as possessões no teatro partem com a sede: as hostes que você enviou, os begs que as lideram e a terra que tomaram, um sultanato tributário sob um beg do seu próprio povo mais numeroso, livre para travar as próprias guerras, apontado para longe de você. Militarmente formidável, fiscalmente pobre, indisciplinado por natureza. Liberá-la sela o pacto e resolve a Questão." # en:884fd021
+
+ matter_of_tork.85.title: "Os Begs Disputam a Vanguarda" # en:6ec4a004
+ matter_of_tork.85.desc: "A notícia da marca que está por vir chegou a todos os acampamentos, e os begs começaram a se posicionar: presentes à corte, incursões para exibir bravura, uma briga de facas num casamento. Quem liderar a marca fundará uma casa. Todos sabem disso. Nós também." # en:5c48aba7
+ matter_of_tork.85.a: "Anotem o mais capaz deles. A marca vai precisar dele, e de vigiá-lo." # en:e5e41a07
+
+ # --- Dehqan revival (the amirs estate, refounded) -------------------
+ dehqan_revival: "O Renascimento dos Dehqans" # en:e4b1026e
+ dehqan_revival_desc: "A pequena nobreza de ascendência sassânida, a classe que manteve vivo o Shahnameh e que o sistema de iqta destruiu, rearmada de cima para baixo: cavaleiros da pequena nobreza com posse da terra em troca de serviço, convocados pelos róis da chancelaria. Os asvārān, com seis séculos de atraso. Mais lentos e politicamente mais caros que soldados escravos; nativos." # en:ee3da403
+ dehqan_service_tenure_registers: "Registros de Posse por Serviço" # en:9fad5299
+ dehqan_service_tenure_registers_desc: "A terra da pequena nobreza é condicional: mantida segundo os registros, não segundo a memória. É a coleira, e a pequena nobreza sabe que é uma coleira." # en:b1ef682f
+ dehqan_shahnama_endowment: "A Doação Pia do Shahnameh" # en:4e74bba6
+ dehqan_shahnama_endowment_desc: "Recitações nas cidades de guarnição, cópias ilustradas para os detentores de posse, o passado dos asvār como genealogia viva. A nova classe precisa de uma imagem de si mesma, e Ferdusi a escreveu com três séculos de antecedência." # en:4354b9d7
+
+ # --- Approach 3: khanqah & dhikr actions ----------------------------
+ matter_tork_endow_khanqah: "Doar um Khānaqāh" # en:2529fd15
+ matter_tork_endow_khanqah_desc: "Construir um convento à custa da coroa: dormitórios, uma cozinha, um túmulo em torno do qual se reunir. O vínculo de murīd precisa de quatro conventos de pé: uma devoção precisa de um lugar onde EXISTIR." # en:70c7b5a7
+ matter_tork_dhikr_festivals: "Patrocinar os Festivais de Dhikr" # en:b63219e2
+ matter_tork_dhikr_festivals_desc: "Uma temporada de devoção pública: tambores, círculos, os nomes de Deus nas praças. O reino pende para o polo místico; os acampamentos adoram; os juristas mantêm um registro." # en:a25f909d
+ matter_tork_lodge_network_tt: "Pelo menos quatro conventos sufis de pé no reino: o vínculo precisa de uma rede onde os murīds possam estar" # en:390a8d57
+
+ # --- Approach 2: madrasa & shahnama actions -------------------------
+ matter_tork_endow_madrasa: "Doar a Madraça dos Registros" # en:be0450ae
+ matter_tork_endow_madrasa_desc: "Uma escola para os filhos dos emires e os novos avaliadores: direito fiscal, método de levantamento, persa de chancelaria. Por dez anos, o Conselho de Ministros ensina em vez de administrar: o longo trabalho é pago na própria moeda do governo." # en:034794f1
+ matter_tork_shahnama_recension: "Encomendar a Recensão do Shahnameh" # en:9711f31a
+ matter_tork_shahnama_recension_desc: "Uma grande recensão ilustrada: a corte se encaderna no passado régio iraniano, em pigmento e ouro, para todo enviado ver. Uma vez por reino; o livro sobrevive à dinastia de qualquer forma." # en:0fd4651f
+
+ # --- Approach 4: raid & charter actions -----------------------------
+ matter_tork_great_raid: "Proclamar a Grande Incursão" # en:1554c7ef
+ matter_tork_great_raid_desc: "Nomear o teatro e apontar as hostes para ele. A proclamação concede uma década de licença, uma reivindicação de guerra contra todo governante que tenha terras ali, e põe as hostes em movimento: assim que você tiver terreno no teatro, membros de tribos das suas maiores pastagens começam a cavalgar para lá todo mês. Conquiste um quinto do teatro e poderá liberar as suas possessões ali como uma marca. As terras da comunidade do Profeta não são teatro para uma incursão; quase todo o resto é." # en:46fbbe04
+ matter_tork_yurt_charters: "Conceder o Yurt" # en:1e02e3a8
+ matter_tork_yurt_charters_desc: "Deslocar um il inteiro por yarligh. O seu reservatório tribal mais rico envia três quartos das suas hostes para a sua maior possessão no teatro da incursão, um ano na estrada, e os begs cavalgam com o seu povo. Os direitos de pastagem são inscritos nos registros onde eles chegam. A terra natal se aquieta exatamente na medida em que a fronteira endurece." # en:623552dd
+
+ STATIC_MODIFIER_NAME_matter_madrasa_registers: "A Madraça dos Registros" # en:1a5c3171
+ STATIC_MODIFIER_DESC_matter_madrasa_registers: "O Conselho de Ministros está ensinando, não administrando. O longo trabalho, pago na moeda do governo." # en:2a29e1ca
+ matter_tork_yurt_beachhead_tt: "Você possui pelo menos uma localidade no teatro de incursão designado" # en:fcaca281
+ matter_tork_ce_dissolve_claim_tt: "Escolhemos dissolver as hostes no reino" # en:3aed835a
+ matter_tork_ce_dissolve_time_tt: "Pelo menos #Y 120 meses#! se passaram desde a reivindicação de Dissolver" # en:bd2764dc
+ matter_tork_ce_march_theater_tt: "Um teatro de Grande Incursão foi proclamado" # en:e0affdf3
+ matter_tork_ce_march_release_tt: "A marca foi liberada do teatro (Liberar a Marca)" # en:5e40ae13
+ matter_tork_ce_murid_sworn_tt: "Escolhemos o vínculo de murīd" # en:6bc8854f
+ matter_tork_ce_expulsion_claim_tt: "A Expulsão foi reivindicada e está em andamento" # en:8d6c1ccf
+ matter_tork_ce_expulsion_time_tt: "Pelo menos #Y 120 meses#! de remoções transcorreram" # en:43ac365f
+ matter_tork_ce_step_pasture_tt: "Passo 3 de Dissolver: toda localidade rural com mais de #Y 20.000 membros de tribos#! tem uma #Y Pastagem Registrada#!" # en:1762d575
+ matter_tork_ce_dissolve_done_tt: "O programa de Dissolver está concluído: os quatro passos, #Y 120 meses#! desde a reivindicação, o eixo em #Y +25#! na direção tazik, e os emires, o Divã e as Tribos todos acima de #Y 50%#! de satisfação no momento da conclusão" # en:2cbf2758
+ matter_tork_ce_march_done_tt: "Uma marca de fronteira foi liberada: um teatro de Grande Incursão conquistado (um quinto da região, pelo menos 25 localidades, 500.000 membros de tribos assentados) e solto como tributário" # en:ce8adf0f
+ matter_tork_ce_murid_done_tt: "O vínculo de murīd foi jurado: o cortejo da Wilāyat concluído, misticismo em #Y -50#!, quatro conventos de pé e o vínculo reivindicado" # en:680e3a21
+ matter_tork_ce_expulsion_done_tt: "A Expulsão chegou ao fim: #Y 120 meses#! de remoções, leva após leva, das zonas declaradas inju" # en:47fcf989
+ matter_tork_ce_nothing_tt: "O trono proclamou que não tinha resposta. A cicatriz dessa proclamação permanece, e a Questão se fecha em torno dela." # en:2525f5f3
+ matter_tork_answer_button_tt: "Você tomou a decisão de dar às hostes a resposta sobre o seu papel no nosso Estado" # en:5babd092
+ matter_tork_murid_courtship_tt: "O cortejo dos acampamentos chegou ao fim (a abordagem da Wilāyat mantida por cinco anos)" # en:021b43fb
+ matter_tork_eradication_alone_tt: "Nenhuma outra resposta foi iniciada. O expurgo não tolera respostas paralelas." # en:6c1affa6
+ matter_tork_answer_is_given: "A Resposta Está Dada" # en:271dff49
+ matter_tork_answer_is_given_desc: "Encerrar a Questão. Todo caminho que você concluiu é proclamado como parte do acordo final, e as suas recompensas valem em conjunto. Acionar isto sem nenhum caminho concluído diz às hostes, depois de anos de espera, que o trono não tem resposta para elas. Elas tirarão as próprias conclusões." # en:7b951a11
+ matter_of_tork.31.title: "O Juramento dos Oymaqs" # en:c217ac3e
+ matter_of_tork.31.desc: "Um ano depois que o vínculo foi jurado, o registro da ordem mostra quais acampamentos mandaram os seus chefes beijar a mão e quais encontraram motivos para estar em outro lugar com os rebanhos. Os khalīfas perguntam se os recalcitrantes devem ser pressionados. O pīr é paciente. Pīrs podem se dar a esse luxo. Tronos são outra história." # en:cb27539e
+ matter_of_tork.31.a: "Todo acampamento jura. Providenciem." # en:dcabc7ea
+ matter_of_tork.31.b: "O vínculo vale onde vale." # en:8ece82fd
+ matter_of_tork.95.title: "A Resposta Está Dada" # en:271dff49
+ matter_of_tork.95.desc: "A corte se reúne em peso. O que a dinastia construiu é lido para os autos: onde as hostes foram assentadas, pagas, dotadas de terras e contadas; onde juraram ao trono como discípulos; onde cavalgam uma fronteira distante sob o seu próprio beg; onde já não estão. A pergunta que pairava sobre o reino desde a consolidação está respondida, e todo homem no salão sabe disso. Os tambores soam. A Questão do Turco está encerrada." # en:edba1877
+ matter_of_tork.95.a: "Está resolvido." # en:8acc0476
+ matter_of_tork.96.title: "A Resposta É Nada" # en:afed69ab
+ matter_of_tork.96.desc: "A corte se reúne em peso. Os begs das hostes vieram de todos os cantos do reino para ouvir o trono pronunciar o seu lugar. O chanceler lê o preâmbulo. O preâmbulo termina. Não há nada depois dele. O silêncio no salão dura muito tempo, e então os begs se levantam, fazem uma reverência de grande correção e voltam a cavalo para os seus acampamentos, a fim de considerar quanto vale um trono que responde a anos de paciência com a proclamação de nada." # en:fc37b7a8
+ matter_of_tork.96.a: "O silêncio fala por nós." # en:97791f40
+ matter_tork_host_census_tt: "Pelo menos #Y 750.000#! membros de tribos turco-mongóis vivem no reino (contagem anual)" # en:4cafb69c
+ matter_tork_release_need_tt: "Pelo menos um quinto das localidades do teatro hasteia o seu estandarte" # en:099ac8ba
+ matter_tork_release_size_tt: "Você possui pelo menos #Y 25 localidades#! no teatro" # en:7f359c08
+ matter_tork_release_tribes_tt: "Pelo menos #Y 500.000 membros de tribos#! vivem nas suas possessões no teatro" # en:195f04dd
+ STATIC_MODIFIER_NAME_matter_raid_designated: "Teatro da Grande Incursão" # en:4e6e137d
+ STATIC_MODIFIER_DESC_matter_raid_designated: "As hostes de um trono distante estão apontadas para cá. A conquista nesta região alimenta a migração delas, e conquista suficiente permite ao seu governante liberar as possessões daqui como uma marca. Enquanto o estandarte estiver de pé, as tribos desta terra mantêm as suas tendas, a sua língua e o seu rito: nada de sedentarização, nada de se fundir às aldeias, nada de novas orações." # en:21adc44e
+ cb_great_raid: "A Grande Incursão" # en:c1fb43d4
+ cb_great_raid_desc: "A incursão foi proclamada e este reino possui terras no seu teatro. As hostes não pedem duas vezes." # en:ce82e113
+ GREAT_RAID_WAR_NAME: "$NUM$$ORDER$ Grande Incursão $FIRSTNAME$ contra $SECONDNAME$" # en:f6be736a
+ STATIC_MODIFIER_NAME_matter_great_raid: "A Grande Incursão" # en:c1fb43d4
+ STATIC_MODIFIER_DESC_matter_great_raid: "As hostes cavalgam para fora com a bênção do trono: maiores, mais orgulhosas e apontadas para longe." # en:f1bf9d8b
+ STATIC_MODIFIER_NAME_matter_yurt_charter: "Carta do Yurt" # en:04a5d8da
+ STATIC_MODIFIER_DESC_matter_yurt_charter: "Direitos de pastagem, escritos e selados. A terra prometida às hostes se aquieta." # en:0509928f
+
+ # --- Approach 2: beacon action, privileges, reform & events --------
+ matter_tork_sponsor_qanat: "Patrocinar Assentamentos de Qanat" # en:1ea0a3c0
+ matter_tork_sponsor_qanat_desc: "Pagar os muqannis para abrir um canal até a margem de uma pastagem. Uma aldeia cria raízes onde os rebanhos passavam o inverno; os registros seguem a água; a assimilação corre mais rápido onde o trigo cresce. Um patrocínio a cada cinco anos." # en:05a3a235
+ iqta_commutation: "Comutação do Iqta" # en:efdca4c3
+ iqta_commutation_desc: "As obrigações tribais de leva comutadas em serviço militar ligado à terra. O emir troca a revista da hoste por uma escritura e uma tabela de soldos: o que uma elite tribal em declínio realmente quer é segurança sobre a terra, e a chancelaria sabe disso." # en:221b726f
+ chancery_commissions: "Cargos na Chancelaria para os Filhos dos Emires" # en:8df0bc4f
+ chancery_commissions_desc: "Os filhos dos emires prestam os exames e entram no Divã: com honra, com estipêndios e com o persa. O mecanismo geracional de toda iranização que já deu certo." # en:c47ea807
+ salaried_pastoral_levies: "Levas Pastorais Assalariadas" # en:4800e7dd
+ salaried_pastoral_levies_desc: "As tribos mantêm os rebanhos e as rotas de pastagem; os combatentes cavalgam por soldo, não pela linhagem. A identidade se iraniza. O pastoreio permanece." # en:7b3f2919
+ ilat_compact: "O Pacto dos Īlāt" # en:843b51f2
+ ilat_compact_desc: "As tribos como parte da economia do reino: rebanhos tributados e contados, rotas de pastagem nos registros, lã e cavalos no bazar. Pastoris, prósperas e não mais uma ordem política à parte: iranização da identidade sem sedentarização." # en:42259ed6
+
+ matter_of_tork.80.title: "O Filho do Emir Presta o Exame" # en:b70b5e09
+ matter_of_tork.80.desc: "O filho mais velho de um emir da fronteira prestou o exame da chancelaria: em persa, sobre o direito fiscal, ao lado dos filhos de escribas. Ficou em terceiro lugar no seu ano. O pai finge desagrado e conta a novidade em cada acampamento no caminho de volta. Em uma geração, é assim que a questão se responde sozinha." # en:a667a2c7
+ matter_of_tork.80.a: "Deem-lhe o cargo. Que os acampamentos ouçam isso também." # en:f9f654ae
+
+ matter_of_tork.81.title: "O Qanat Chega à Pastagem" # en:1665a4f4
+ matter_of_tork.81.desc: "O canal que a coroa pagou finalmente chegou à pastagem de inverno, e uma aldeia já cresce em torno da saída: muros de barro, um moinho, um chefe registrado. Os pastores que passaram o inverno ali por seis gerações observam o trigo brotar na sua terra." # en:05ad7f51
+ matter_of_tork.81.a: "Celebrem a aldeia. A ordem sedentária é a ordem do reino." # en:bb9a389c
+ matter_of_tork.81.b: "Indenizem os pastores: direitos de pasto registrados em outro lugar." # en:1c5069d2
+
+ matter_of_tork.82.title: "Resistência nas Margens" # en:b4e13819
+ matter_of_tork.82.desc: "Um agrimensor morto num leito de riacho seco; o moinho de uma aldeia nova incendiado; rebanhos tocados de propósito por cima do trigo novo. As margens entenderam o que é o programa, e algumas delas decidiram o que pensam dele." # en:7e5204d9
+ matter_of_tork.82.a: "Reprimam. O programa não desacelera por causa de incêndios." # en:ded83fc7
+ matter_of_tork.82.b: "Acomodem: inscrevam os corredores de pasto nos registros." # en:c672cea9
+
+ STATIC_MODIFIER_NAME_matter_qanat_settlement: "Assentamento de Qanat" # en:24037dd8
+ STATIC_MODIFIER_DESC_matter_qanat_settlement: "Um canal pago pela coroa e uma aldeia criando raízes onde os rebanhos passavam o inverno. Os registros seguem a água." # en:b5c07870
+
+ # --- Approach 3: vilayat action, privilege & events ----------------
+ matter_tork_invite_shaykhs: "Convidar os Shaykhs da Ordem" # en:ce3ccfc3
+ matter_tork_invite_shaykhs_desc: "Trazer à corte os mestres dos grandes conventos: honrados, alojados e ouvidos. Um shaykh entra na corte, e abre-se uma porta que os juristas prefeririam manter fechada: com o reino inclinado o bastante para o polo místico, pode-se fazer a reivindicação do Imã Oculto." # en:6505698e
+ dervish_lodge_endowments: "Doações Pias aos Conventos" # en:5dc41d0a
+ dervish_lodge_endowments_desc: "Receita de waqf destinada às ordens de dervixes: khānaqāhs com telhado, cozinhas abastecidas, silsilas honradas. Os conventos florescem além do alcance fiscal da coroa, e o reino pende para o polo que eles pregam." # en:54bcb072
+
+ matter_of_tork.70.title: "A Reivindicação do Imã Oculto" # en:814890b8
+ matter_of_tork.70.desc: "O shaykh parou de falar por cortesias. O que os conventos oferecem não é conselho, mas uma teoria do próprio trono: o reino alinhado à Casa do Profeta, o governante como sombra do Imã até o retorno do Oculto, as hostes juramentadas de novo não à linhagem de um khan, mas a um guia vivo. É conversão: da dinastia, depois do reino, por cada mimbar e cada convento. Os juristas dirão que é o fim de tudo o que eles guardam. Terão razão." # en:25d10d19
+ matter_of_tork.70.a: "Façam a reivindicação. O reino se volta para a Casa do Profeta." # en:3f8e7792
+ matter_of_tork.70.b: "Isso não. Os conventos podem pregar; o trono mantém o seu credo." # en:06d1beaf
+
+ matter_of_tork.71.title: "Um Shaykh Prega nos Acampamentos" # en:9b9c56c9
+ matter_of_tork.71.desc: "Relatos das pastagens: um shaykh da ordem tem pregado entre os acampamentos, e as hostes, que nunca encheram uma mesquita de sexta-feira, se aglomeram às centenas no seu círculo. A velha lealdade corria para uma linhagem de sangue. O que ele oferece corre para um homem vivo. Os acampamentos sempre souberam seguir um desses." # en:86e45290
+ matter_of_tork.71.a: "Tomem boa nota. É disso que o vínculo será feito." # en:f4892269
+
+ matter_of_tork.72.title: "O Ultimato dos Juristas" # en:1db64966
+ matter_of_tork.72.desc: "O cádi principal vem à corte com os chefes das escolas de direito atrás de si, e o que trazem não é uma petição. O cortejo do trono aos conventos tem um nome nos seus livros, e os livros prescrevem o remédio. Abandone-o, ou seja denunciado de todo mimbar que ainda responde à lei." # en:2523eb3e
+ matter_of_tork.72.a: "Ceder. O cortejo termina; os conventos ficam com o seu dhikr." # en:ccdee041
+ matter_of_tork.72.b: "Desafiá-los. O reino precisa do que os conventos têm." # en:57a615a6
+
+ matter_of_tork.73.title: "O Tāj Vermelho" # en:e065e09c
+ matter_of_tork.73.desc: "Começou num convento e agora está em todos os bazares daqui até a fronteira: os jovens das ordens passaram a usar um gorro vermelho, enrolado doze vezes. Ele marca uma devoção que treina, marcha e espera ser chamada. Ninguém a ordenou. É exatamente isso que a torna digna de atenção." # en:11c778f7
+ matter_of_tork.73.a: "Que o usem. Talvez ainda lhe demos algo para fazer." # en:d53f21d1
+
+ STATIC_MODIFIER_NAME_matter_jurists_fury: "A Fúria dos Juristas" # en:88e5904b
+ STATIC_MODIFIER_DESC_matter_jurists_fury: "As escolas de direito pregam contra os novos amigos do trono, de todo mimbar que ainda responde à lei." # en:2596dd60
+ STATIC_MODIFIER_NAME_matter_red_headgear: "O Tāj Vermelho" # en:e065e09c
+ STATIC_MODIFIER_DESC_matter_red_headgear: "Uma devoção que treina e marcha. Ninguém a ordenou: é isso que a torna formidável." # en:b03b5811
+
+ # --- Ghulam barracks building & production method
+ ghulam_barracks: "Quartel de Ghulams" # en:9bce57e3
+ ghulam_barracks_desc: "Quartéis construídos para o novo corpo: dormitórios, campos de treino, uma mesquita e a repartição de soldos. Onde os quartéis mamelucos das velhas potências foram herdados, estes são projetados, e isso se nota." # en:d81def0c
+ ghulam_barracks_maintenance: "$ghulam_barracks$" # en:fe9a9588
+
+ # --- Ghulam privileges (estate privilege names use base registry)
+ diwan_ghulam_administration: "Divã al-ʿArz" # en:45845f6f
+ diwan_ghulam_administration_desc: "O ministério do exército: róis de revista, registros de soldo, o corpo como uma coluna nos livros da chancelaria. O sistema de ghulams CORRETO, assalariado, registrado, sem prestar contas a nenhum estamento, e o monopólio da violência dos emires quebrado por contadores." # en:ca45e7f9
+ amirs_ghulam_administration: "Comandos nas Mãos dos Emires" # en:310d714e
+ amirs_ghulam_administration_desc: "Os emires supervisionam o novo corpo como sempre supervisionaram tudo o que é militar. Politicamente indolor, e o modo de fracasso seljúcida: soldados escravos administrados por emires viram casas de emires em uma geração." # en:762c8f88
+ ghulam_fostering_households: "Casas de Criação" # en:7e766b35
+ ghulam_fostering_households_desc: "Famílias de aldeia pagas para criar e instruir os meninos comprados antes do serviço no palácio: a camada sobre a qual todo sistema de ghulams de fato funcionou." # en:dd5982ff
+
+ # --- Cultural-weight rebalance auto-modifiers (05_cultural_weight_auto)
+ AUTO_MODIFIER_NAME_mongol_thin_stratum: "Um Estrato Fino" # en:db71bb8d
+ AUTO_MODIFIER_DESC_mongol_thin_stratum: "Uma elite militar sem base urbana e sem corpus literário próprio, já se persianizando na corte e se turquificando na sela. O império é vasto; a cultura é rala." # en:02fc0ae1
+ AUTO_MODIFIER_NAME_iranian_civilizational_weight: "A Continuidade Persianizada" # en:198a9cc3
+ AUTO_MODIFIER_DESC_iranian_civilizational_weight: "O corpus, a língua da chancelaria, as cidades: uma civilização que absorve os seus conquistadores, seja quem for que ocupe o trono." # en:324b8814
+ AUTO_MODIFIER_NAME_han_civilizational_weight: "A Continuidade Sínica" # en:1b1cec3b
+ AUTO_MODIFIER_DESC_han_civilizational_weight: "Os clássicos dos exames, o registro burocrático, a massa demográfica: as dinastias passam por ela; ela permanece." # en:943982b6
+ AUTO_MODIFIER_NAME_mashriqi_civilizational_weight: "A Continuidade Árabe" # en:32a46d6f
+ AUTO_MODIFIER_DESC_mashriqi_civilizational_weight: "A língua da revelação e da lei, o cinturão erudito de Bagdá e Baçorá: um peso que nenhuma conquista desaloja." # en:d53f4dba
+ AUTO_MODIFIER_NAME_iranian_core_city_native: "Coração do Mundo Persianizado" # en:1c544abf
+ AUTO_MODIFIER_DESC_iranian_core_city_native: "Uma cidade do mundo literário persa sob um trono da sua própria civilização. O corpus, a chancelaria e a coroa falam a mesma língua." # en:c80c7ffa
+ AUTO_MODIFIER_NAME_iranian_core_city_foreign: "O Pacto do Conquistador" # en:6c040a7d
+ AUTO_MODIFIER_DESC_iranian_core_city_foreign: "Uma cidade do mundo literário persa sob um trono estrangeiro. A corte aprende a língua da chancelaria, e não o contrário: quem detém esta cidade está sendo absorvido por ela." # en:10ad5313
+ AUTO_MODIFIER_NAME_han_core_city_native: "Coração do Mundo Sínico" # en:8b66e486
+ AUTO_MODIFIER_DESC_han_core_city_native: "Uma cidade dos clássicos dos exames sob um trono da sua própria civilização." # en:0374b164
+ AUTO_MODIFIER_NAME_han_core_city_foreign: "O Pacto do Conquistador" # en:6c040a7d
+ AUTO_MODIFIER_DESC_han_core_city_foreign: "Uma cidade dos clássicos dos exames sob um trono estrangeiro. As dinastias passam por esta civilização; ela permanece, e fica com os filhos da dinastia." # en:f4cc4258
+ AUTO_MODIFIER_NAME_mashriqi_core_city_native: "Coração do Mundo Árabe" # en:d4799d66
+ AUTO_MODIFIER_DESC_mashriqi_core_city_native: "Uma cidade do cinturão erudito sob um trono da sua própria civilização." # en:41249ef9
+ AUTO_MODIFIER_NAME_mashriqi_core_city_foreign: "O Pacto do Conquistador" # en:6c040a7d
+ AUTO_MODIFIER_DESC_mashriqi_core_city_foreign: "Uma cidade do cinturão erudito sob um trono estrangeiro. A língua da revelação não se curva à corte; é a corte que se curva." # en:fbfd8a1e
+
+ # --- Rank-tier variants (rural / town / megalopolis) ---------------
+ AUTO_MODIFIER_NAME_iranian_core_rural_native: "Campo Persianizado" # en:7c4cd52e
+ AUTO_MODIFIER_DESC_iranian_core_rural_native: "Um mundo de aldeias da continuidade persa sob um trono da sua própria civilização." # en:e2bcdefd
+ AUTO_MODIFIER_NAME_iranian_core_rural_foreign: "Campo Persianizado em Mãos Estrangeiras" # en:d3593652
+ AUTO_MODIFIER_DESC_iranian_core_rural_foreign: "A aldeia mantém a sua língua e os seus santos; o trono estrangeiro a tributa e nada aprende com ela, e ensina-lhe menos ainda." # en:23f6c799
+ AUTO_MODIFIER_NAME_iranian_core_town_native: "Cidade Persianizada" # en:778a2d93
+ AUTO_MODIFIER_DESC_iranian_core_town_native: "Uma cidade de bazar da continuidade persa sob um trono da sua própria civilização." # en:c6198f5a
+ AUTO_MODIFIER_NAME_iranian_core_town_foreign: "Cidade Persianizada em Mãos Estrangeiras" # en:e9d31379
+ AUTO_MODIFIER_DESC_iranian_core_town_foreign: "Os escribas da cidade preenchem os cargos da chancelaria do conquistador, em persa. A corrente corre num só sentido." # en:fbe35aca
+ AUTO_MODIFIER_NAME_iranian_core_megalopolis_native: "Joia do Mundo Persianizado" # en:305c5bcd
+ AUTO_MODIFIER_DESC_iranian_core_megalopolis_native: "Uma das grandes cidades do mundo persa sob um trono da sua própria civilização: o corpus, a chancelaria e a coroa numa só língua, em grande escala." # en:ae59ca1c
+ AUTO_MODIFIER_NAME_iranian_core_megalopolis_foreign: "Joia do Mundo Persianizado em Mãos Estrangeiras" # en:21471012
+ AUTO_MODIFIER_DESC_iranian_core_megalopolis_foreign: "Uma grande cidade do mundo persa sob um trono estrangeiro. Dinastias inteiras foram engolidas por menos." # en:05aadff6
+ AUTO_MODIFIER_NAME_han_core_rural_native: "Campo Sínico" # en:6fca1fa1
+ AUTO_MODIFIER_DESC_han_core_rural_native: "Um mundo de aldeias da continuidade sínica sob um trono da sua própria civilização." # en:7fd19da7
+ AUTO_MODIFIER_NAME_han_core_rural_foreign: "Campo Sínico em Mãos Estrangeiras" # en:0224c1a4
+ AUTO_MODIFIER_DESC_han_core_rural_foreign: "A aldeia mantém os seus registros e os seus ritos; o trono estrangeiro a tributa e é contado por ela." # en:71561469
+ AUTO_MODIFIER_NAME_han_core_town_native: "Cidade Sínica" # en:696c8699
+ AUTO_MODIFIER_DESC_han_core_town_native: "Uma cidade de mercado da continuidade sínica sob um trono da sua própria civilização." # en:3ebf1f21
+ AUTO_MODIFIER_NAME_han_core_town_foreign: "Cidade Sínica em Mãos Estrangeiras" # en:0f6dd6af
+ AUTO_MODIFIER_DESC_han_core_town_foreign: "Os escreventes da cidade mantêm os livros do conquistador, na escrita dos clássicos. A corrente corre num só sentido." # en:7d7fe0ad
+ AUTO_MODIFIER_NAME_han_core_megalopolis_native: "Joia do Mundo Sínico" # en:8334d552
+ AUTO_MODIFIER_DESC_han_core_megalopolis_native: "Uma das grandes cidades dos clássicos dos exames sob um trono da sua própria civilização." # en:1ada0e0c
+ AUTO_MODIFIER_NAME_han_core_megalopolis_foreign: "Joia do Mundo Sínico em Mãos Estrangeiras" # en:58b4e291
+ AUTO_MODIFIER_DESC_han_core_megalopolis_foreign: "Uma grande cidade dos clássicos sob um trono estrangeiro. As dinastias passam; a cidade fica com os filhos delas." # en:ab9f8c0a
+ AUTO_MODIFIER_NAME_mashriqi_core_rural_native: "Campo do Mashriq" # en:5d4e1d6b
+ AUTO_MODIFIER_DESC_mashriqi_core_rural_native: "Um mundo de aldeias do cinturão erudito árabe sob um trono da sua própria civilização." # en:678ae9c7
+ AUTO_MODIFIER_NAME_mashriqi_core_rural_foreign: "Campo do Mashriq em Mãos Estrangeiras" # en:adc86ccd
+ AUTO_MODIFIER_DESC_mashriqi_core_rural_foreign: "A aldeia mantém a língua da revelação; o trono estrangeiro a tributa e se curva a ela." # en:c5bdc331
+ AUTO_MODIFIER_NAME_mashriqi_core_town_native: "Cidade do Mashriq" # en:894d021d
+ AUTO_MODIFIER_DESC_mashriqi_core_town_native: "Uma cidade do cinturão erudito sob um trono da sua própria civilização." # en:939812bf
+ AUTO_MODIFIER_NAME_mashriqi_core_town_foreign: "Cidade do Mashriq em Mãos Estrangeiras" # en:dcdfa303
+ AUTO_MODIFIER_DESC_mashriqi_core_town_foreign: "Os cádis da cidade julgam em árabe, seja quem for que os nomeie. A corrente corre num só sentido." # en:c4676a5e
+ AUTO_MODIFIER_NAME_mashriqi_core_megalopolis_native: "Joia do Mashriq" # en:18e3cee5
+ AUTO_MODIFIER_DESC_mashriqi_core_megalopolis_native: "Uma das grandes cidades do mundo árabe sob um trono da sua própria civilização." # en:b465f84e
+ AUTO_MODIFIER_NAME_mashriqi_core_megalopolis_foreign: "Joia do Mashriq em Mãos Estrangeiras" # en:c52f1494
+ AUTO_MODIFIER_DESC_mashriqi_core_megalopolis_foreign: "Uma grande cidade do mundo árabe sob um trono estrangeiro. A língua da revelação não se curva; é a corte que se curva, em grande escala." # en:6bc37b86
+
+ # --- Approach ambients
+ STATIC_MODIFIER_NAME_matter_approach_ghulam: "Reduzindo a Dependência" # en:38546cbd
+ STATIC_MODIFIER_DESC_matter_approach_ghulam: "A coroa constrói em silêncio o exército que tornará possível uma resposta de verdade. Os emires observam o campo de parada e entendem." # en:56075b84
+ STATIC_MODIFIER_NAME_matter_approach_beacon: "O Farol da Civilização" # en:a3e42e90
+ STATIC_MODIFIER_DESC_matter_approach_beacon: "A chancelaria se dedica ao longo trabalho: registros, exames, qanats avançando pelas margens das pastagens." # en:bbec5c61
+ STATIC_MODIFIER_NAME_matter_approach_vilayat: "Cortejando a Wilāyat" # en:66ba6738
+ STATIC_MODIFIER_DESC_matter_approach_vilayat: "A corte corteja os conventos. O reino pende para o polo místico, e os juristas registram cada inclinação." # en:084185f7
+ STATIC_MODIFIER_NAME_matter_approach_unleash: "As Hostes Soltas" # en:6753e3c3
+ STATIC_MODIFIER_DESC_matter_approach_unleash: "As tribos cavalgam maiores e mais orgulhosas: estão sendo usadas para aquilo que são, e sabem disso." # en:110c7f7e
+
+ # --- Location unrest (generic, shared with farr/ghazi/tazik events)
+ STATIC_MODIFIER_NAME_ez_unrest_3: "Fermentação Local" # en:4c16b91b
+ STATIC_MODIFIER_DESC_ez_unrest_3: "O bairro está inquieto. Os mensageiros do cádi relatam reuniões depois do anoitecer." # en:383ae54a
+ STATIC_MODIFIER_NAME_ez_unrest_5: "Desafio Aberto" # en:abf999a2
+ STATIC_MODIFIER_DESC_ez_unrest_5: "O mandado do trono é lido em voz alta e recebido com risadas. Será preciso mais que um mensageiro para resolver isso." # en:db889d4d
+
+ # --- Location unrest (Matter of Tork)
+ STATIC_MODIFIER_NAME_matter_tork_unrest_minor: "Pastagens em Fermentação" # en:90ba5a9d
+ STATIC_MODIFIER_DESC_matter_tork_unrest_minor: "As hostes resistem a ser deslocadas. As estradas não são seguras; os rebanhos não são contados." # en:1bc9465d
+ STATIC_MODIFIER_NAME_matter_tork_unrest_major: "Um Emir Vacilante" # en:e06cd83d
+ STATIC_MODIFIER_DESC_matter_tork_unrest_major: "O emir daqui ainda não aderiu à deserção. Os cavaleiros dele vigiam as estradas e esperam para ver quem vence." # en:730e8878
+
+ # --- Total mobilization (on the spawned breakaway)
+ STATIC_MODIFIER_NAME_matter_total_mobilization: "Todas as Hostes na Sela" # en:6f86a3da
+ STATIC_MODIFIER_DESC_matter_total_mobilization: "Todo homem capaz de montar um cavalo cavalga. A confederação luta pela própria existência, e sabe disso." # en:b66c6685
+
+ # --- Catastrophic outcomes
+ STATIC_MODIFIER_NAME_matter_turk_defection_scar: "O Flanco que Sangra" # en:676768ab
+ STATIC_MODIFIER_DESC_matter_turk_defection_scar: "As hostes partiram armadas, e o que fundaram vigia a fronteira. As crônicas dizem que o reino foi mutilado pelo silêncio." # en:c8d2d935
+ STATIC_MODIFIER_NAME_matter_broken_hosts: "Hostes Quebradas" # en:359c3754
+ STATIC_MODIFIER_DESC_matter_broken_hosts: "A deserção foi esmagada a um preço que nenhuma decisão teria pedido. Uma resposta escrita com sangue, mais fraca que qualquer uma que poderia ter sido escolhida." # en:0af23323
+
+ # ============================================================
+ # MATTER OF TAZIK MODIFIERS — retained pending redesign/removal
+ # ============================================================
+
+ STATIC_MODIFIER_NAME_praetorian_eranzamin: "Ērānzamīn Pretoriano" # en:94ca39cf
+ STATIC_MODIFIER_DESC_praetorian_eranzamin: "As cidades foram quebradas. O reino se apoia nas lanças das suas guarnições: braço forte, receita rala." # en:8ebea4ce
+
+ STATIC_MODIFIER_NAME_dual_realm_of_eranzamin: "O Reino Duplo de Ērānzamīn" # en:9c79dc17
+ STATIC_MODIFIER_DESC_dual_realm_of_eranzamin: "O reino são dois: a corte e a secessão vivem lado a lado. O eixo está fixado pela negociação, não pela força." # en:cabb0039
+
+ STATIC_MODIFIER_NAME_convergent_eranzamin: "Ērānzamīn Convergente" # en:93802944
+ STATIC_MODIFIER_DESC_convergent_eranzamin: "As facções convergiram. O reino está inteiro, o eixo quieto, a contradição administrada pela cerimônia em vez do aço." # en:27495453
+
+ STATIC_MODIFIER_NAME_co_sovereignty_of_the_diwan: "Cossoberania do Divã" # en:4a41125a
+ STATIC_MODIFIER_DESC_co_sovereignty_of_the_diwan: "O acordo do vizir-regente formalizou uma soberania compartilhada: corte e cidade sob um só mandado." # en:5f6c36da
+
+ STATIC_MODIFIER_NAME_qizilbash_synthesis: "Síntese Qizilbash" # en:8cfbbe1a
+ STATIC_MODIFIER_DESC_qizilbash_synthesis: "O polo do misticismo e o polo do espírito se alinharam. O reino renasce sob a nova síntese: espada e coroa refeitas como uma só." # en:662e8184
+
+ # custody.34 — a governorate has sworn
+ custody.34.title: "O Sermão Já Foi Lido" # en:02a4d7fe
+ custody.34.desc: "O enviado de [SCOPE.sCountry('sworn_governorate').GetName] não veio pedir. Veio comunicar. Na última sexta-feira, em todas as mesquitas da governadoria do seu senhor, a khutba foi lida em nome do nosso khan, a fórmula inteira, o khan e depois o guardião que fala por ele, e a casa da moeda já cunhou os primeiros dirhams correspondentes. O seu senhor detém o seu canto do ulus como os governadores o detinham sob os ilkhans; apenas anunciou de quem é o nome que agora está acima do seu.\n\nA chancelaria registra o que o enviado não disse: nenhum governador se ajoelha por amor. Ajoelha-se porque os vizinhos são mais fortes, ou porque uma guerra vai mal, ou porque contou as nossas lanças e decidiu que são elas que prefere ter do seu lado do rio. Ele traz as suas levas, a sua lealdade e o seu peso na disputa pela custódia. Traz também todas as rixas que já tem. O que não traz é o direito de gastar os nossos homens nelas: isso ele ainda terá de pedir. E o que não nos é dado é escolha: não existe fórmula para recusar um homem que já reza em seu nome." # en:6bb53c4a
+ custody.34.a: "Moeda e sermão em nome do nosso khan." # en:9fc4a593
+ # custody.35 — the governorate calls for defense
+ custody.35.title: "A Governadoria Chama" # en:81a31747
+ custody.35.desc: "Um cavaleiro de [SCOPE.sCountry('sworn_governorate').GetName], com três cavalos mortos pelo caminho: [SCOPE.sCountry('ulus_attacker').GetName] declarou guerra à governadoria que lê o nosso nome na sua khutba, e o governador pergunta se o nome significa alguma coisa.\n\nÉ uma pergunta justa, e os emires já a respondem no pátio. Se cavalgarmos, a custódia deixa de ser uma fórmula e passa a ser um fato: cada governador do ulus verá quanto vale a nossa proteção, e o agressor aprenderá em que terra pisou. Se ficarmos, as lanças são guardadas para a disputa que de fato decide a custódia, o governador aprende que jurou a um título e não a uma espada, e o próximo governador que pensar em se ajoelhar vai se lembrar disso.\n\nO cavaleiro está esperando. Os outros também, à sua maneira." # en:3fcf61bb
+ custody.35.a: "Toquem os tambores. O nome do khan é defendido onde é lido." # en:fe18033d
+ custody.35.b: "Ele jurou pela khutba, não pela nossa cavalaria. Que defenda as próprias muralhas." # en:de28a7a0
+
+ # Iran o Toran formable (IOT_f — tag ILK reborn under the Turk victory)
+ IOT: "Ērān e Turã" # en:04a27179
+ IOT_ADJ: "de Ērān e Turã" # en:d1232a74
+ designation_of_region_tt: "Toda localidade da região recebe um modificador que aumenta a migração tribal ali, mas prejudica e enfurece o campesinato e a elite locais." # en:8cf0f851

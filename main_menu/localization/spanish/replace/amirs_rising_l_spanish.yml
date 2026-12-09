@@ -1,0 +1,156 @@
+﻿l_spanish:
+ # Rising against the khan, and pledges (generic_actions/amirs_rising_actions.txt)
+ ulus_rise_against_the_khan: "Alzarse contra el khan" # en:5bbabdd1
+ ulus_rise_against_the_khan_desc: "Declarar ante el ulus que el khan sentado en el fieltro no es apto para gobernar y que lo derribaremos para alzar en su lugar a un príncipe más digno del linaje de Gengis Kan. Obtenemos un casus belli contra la sede del khan durante cinco años. Si ganamos la guerra, el khan es ejecutado, el príncipe que alcemos queda en nuestro propio campamento y comienza la Regencia de los Emires con nosotros como regentes, aunque con menos posición que un regente llegado por la muerte natural de un khan. Si perdemos, el khan habrá quebrado a los begs: nosotros y cada casa comprometida con nosotros pagaremos en plata y en tierras, nuestro gobernante puede ser ejecutado y ninguna regencia podrá comenzar en diez años." # en:bad10c18
+ ulus_rising_kingmaker_tt: "Estamos entre los tres emires mejor situados para hacerse con un khan (véase #Y Posición en el ulus#!)" # en:0f28896b
+ ulus_rising_bar_tt: "Los begs pesan más que el trono: una de las dos barras de la tarjeta de Sucesión ha alcanzado su línea" # en:680fa13f
+ cb_rise_against_the_khan: "Alzamiento contra el khan" # en:26b46c45
+ cb_rise_against_the_khan_desc: "Un emir del ulus contra un khan al que los begs superan en peso. Tomad su ordu y será nuestro para reemplazarlo." # en:b69f1764
+ ulus_pledge_support: "Comprometer nuestro tümen" # en:ccf3b6df
+ ulus_pledge_support_desc: "Respaldar a otra casa de emires. Todo nuestro peso en el ulus cuenta como suyo: en la barra de los tres mayores emires frente al khan y en su posición como hacedor de khanes. Si se hace con el khan, nos deberá favores. Solo podemos comprometernos con una casa a la vez, y no con una casa que a su vez se haya comprometido con otra. Un compromiso no tiene plazo. Se mantiene hasta que lo retiremos, hasta que esa casa abandone el ulus u ocupe ella misma la sede, o hasta que sea aplastado un alzamiento que encabece. La tarjeta de Compromisos del ulus muestra todos los compromisos vigentes." # en:2eddd8c0
+ ulus_not_pledged_tt: "Aún no hemos comprometido nuestro tümen" # en:00b226da
+ ulus_pledge_effect_tt: "Todo nuestro peso cuenta como suyo, y quedamos fuera del cómputo para hacernos nosotros con el khan hasta que retiremos el compromiso. Si se hacen con el khan, obtenemos #G 20#! favores con ellos y #G 10#! de prestigio." # en:6a39cbe7
+ ulus_withdraw_pledge: "Retirar nuestro compromiso" # en:89629bd9
+ ulus_withdraw_pledge_desc: "Nuestro tümen vuelve a valerse por sí mismo. Todo nuestro peso vuelve a ser nuestro a partir del próximo cómputo." # en:109d3aa5
+ amirs_rising.1.title: "Un emir se ha alzado" # en:1102b902
+ amirs_rising.1.desc: "[SCOPE.sCountry('ulus_riser').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_riser').GetName] se ha alzado contra nosotros. Ha proclamado ante el ulus que no somos aptos para gobernar y que nos derribará para alzar en nuestro lugar a otro príncipe del linaje, retenido en su propio campamento. Ha convocado a su tümen y a los tümenes comprometidos con su causa, y pretende tomar nuestro ordu.\n\nLos señores comprometidos con la sede cabalgarán con nosotros. Las casas comprometidas con el rebelde cabalgarán con él. El resto esperará a ver quién gana." # en:aabaea71
+ amirs_rising.1.a: "Entonces servirá de escarmiento, y los demás sabrán echar cuentas." # en:cae7d828
+ amirs_rising.2.title: "El khan ha muerto" # en:6ef34b45
+ amirs_rising.2.desc: "Lo sacaron de entre los restos de su guardia, y se hizo deprisa. A un khan no se le puede retener después de un día así, ni se le puede dejar marchar.\n\nPero el fieltro tampoco puede quedar vacío. Esta noche hay en nuestro campamento un príncipe del linaje que no esperaba estar aquí. Lo alzarán por la mañana, y se le dirá qué debe firmar." # en:44846148
+ amirs_rising.2.a: "El ulus tiene un khan. Y también tiene un amo." # en:48f18485
+ amirs_rising_won_tt: "La #Y Regencia de los Emires#! comienza con nosotros como regentes. La brecha de legitimidad empieza #R 15#! puntos más baja de lo habitual: hemos matado a un khan." # en:ebb93dfe
+ amirs_rising.3.title: "El alzamiento fracasa" # en:0b5bfbc1
+ amirs_rising.3.desc: "Los emires que juraron cabalgar no cabalgaron, o lo hicieron tarde, o volvieron a casa cuando el primer día fue mal. El khan sigue en su sitio, y cada beg del ulus sabe ahora lo que cuesta un alzamiento." # en:11373d10
+ amirs_rising.3.a: "Teníamos razón, pero demasiado pronto." # en:b54db731
+ amirs_rising_lost_tt: "Perdemos #R 20#! de prestigio y #R 15#! de unidad de la horda, pagamos al khan un año de nuestros ingresos y cedemos dos lugares fuera de nuestra capital a los señores que lo apoyaron. Cada casa comprometida con nosotros paga la mitad y pierde un lugar. Ninguna regencia podrá comenzar en el ulus durante #Y 10#! años. Puede que nuestro gobernante no salga con vida de la tienda del khan; si sale, su propia casa podría apartarlo." # en:1e8848ab
+ amirs_rising.4.title: "Los begs, quebrados" # en:375cb57c
+ amirs_rising.4.desc: "El emir que pretendía retener a un khan en su tienda ha sido derrotado en el campo, y los demás han enviado regalos y a sus hijos para decir que nunca dudaron del desenlace. Mienten. Durante unos años, no importará." # en:0f8dcb96
+ amirs_rising.4.a: "Que recuerden de quién es este ulus." # en:71137441
+ amirs_rising_khan_won_tt: "Obtenemos #G 15#! de prestigio, #G 10#! de unidad de la horda y un año de los ingresos del rebelde. Sus tierras y las de sus partidarios pasan a los señores comprometidos con nosotros o, si no los hay, a nosotros. Ninguna regencia podrá comenzar en el ulus durante #Y 10#! años." # en:c33003c0
+ amirs_rising.5.title: "Un tümen se compromete con nosotros" # en:bc886dd1
+ amirs_rising.5.desc: "[SCOPE.sCountry('ulus_pledger').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_pledger').GetName] ha hecho saber que sus jinetes estarán donde estén los nuestros. Su jefe no pide nada a cambio hoy. Pedirá el día en que haya dado fruto.\n\nTodo lo que esa casa pesa en el ulus cuenta ahora como nuestro." # en:5b4f7e61
+ amirs_rising.5.a: "Ha elegido bien." # en:9241d237
+ amirs_rising.6.title: "Nuestro hombre tiene al khan" # en:818f036b
+ amirs_rising.6.desc: "La casa con la que comprometimos nuestro tümen ha tomado al khan bajo su custodia. La apoyamos cuando aquello era una apuesta. Ahora es una deuda, y él sabe lo que debe." # en:beb107c7
+ amirs_rising.6.a: "No tardaremos en cobrar." # en:cec57365
+ amirs_rising_pledge_paid_tt: "Obtenemos #G 20#! favores con el nuevo regente y #G 10#! de prestigio." # en:71e8b48f
+ ulus_ask_for_pledge: "Pedir un compromiso" # en:3be73aa8
+ ulus_ask_for_pledge_desc: "Pedir a otra casa de emires que nos respalde. Si acepta, todo su peso en el ulus cuenta como nuestro y queda fuera del cómputo para hacerse ella misma con el khan, tanto en la barra de los tres mayores emires como en nuestra posición como hacedores de khanes, y le deberemos favores el día en que nos hagamos con el khan. Una casa acepta por razones: lo que piensa de nosotros, un matrimonio o una alianza entre ambos, cuánto la superamos en peso. Una casa que aspire ella misma al khan no aceptará. Pasa el cursor sobre una casa de la lista para ver qué responderá y por qué; una casa que se niega nos cuesta igualmente la petición. Un compromiso no tiene plazo: se mantiene hasta que esa casa lo retire." # en:a9dab9d8
+ ulus_ask_not_pledged_tt: "Esta casa aún no ha comprometido su tümen" # en:5d405969
+ ulus_ask_acceptance_tt: "Esta casa aceptaría. Sopesa: su opinión de nosotros (cuenta una sexta parte), un matrimonio real con nosotros (#G +25#!), una alianza (#G +15#!), una rivalidad (#R −100#!), nuestro peso frente al suyo (#G +30#! si pesamos el doble, #G +15#! si pesamos una cuarta parte más, hasta #R −100#! si pesamos menos, según cuánto), si está ella misma entre los tres hacedores de khanes más probables (hasta #R −66#!, más cuanto más probable) y si lo estamos nosotros (#G +10#!), frente a una reticencia de #R −25#!" # en:6769a1d3
+ amirs_rising.7.title: "Un emir pide nuestro tümen" # en:9426c73d
+ amirs_rising.7.desc: "Ha llegado un mensajero de otra casa del ulus con regalos generosos sin llegar a soborno y una propuesta cortés sin resultar vaga. Pide que nuestros jinetes estén donde estén los suyos. Todo lo que pesamos en los consejos del ulus contaría como suyo, y quedaríamos fuera del cómputo para hacernos nosotros con el khan. Si llega a tener al khan, recordará quién estuvo a su lado cuando aquello era una apuesta.\n\nSi no, habremos gastado nuestro nombre en la ambición de otro." # en:c96ca666
+ amirs_rising.7.a: "Nuestro tümen está con el suyo." # en:3a690d95
+ amirs_rising.7.b: "Nuestro tümen se vale por sí mismo." # en:ff9b32a9
+ amirs_rising.8.title: "Rechazan el compromiso" # en:7f6f48db
+ amirs_rising.8.desc: "La respuesta llegó cortés y vacía. Nos desean fortuna, recuerdan la amistad entre nuestros padres, y su tümen se valdrá por sí mismo." # en:acaa71bd
+ amirs_rising.8.a: "Ya desearán haber elegido antes." # en:8e1da9f1
+
+ # The khan's side, the feud, friends outside
+ ulus_khan_ask_pledge: "Pedir a un señor que apoye a la sede" # en:c26af90b
+ ulus_khan_ask_pledge_desc: "Los grandes emires son el peligro; los señores menores, el remedio. Pedir a una casa que no esté entre los tres hacedores de khanes más probables que comprometa su tümen con el khan. Todo su peso cuenta como nuestro frente a los tres mayores emires. Se le paga ahora en plata y honores, y cuando se aplaste un alzamiento, las tierras de los rebeldes irán a los señores que nos apoyaron." # en:e1c7b14b
+ ulus_khan_ask_lesser_tt: "Esta casa no está entre los tres hacedores de khanes más probables" # en:ea900a44
+ ulus_khan_ask_acceptance_tt: "Esta casa aceptaría. Sopesa: su opinión de nosotros (cuenta una sexta parte), un matrimonio real (#G +25#!), una alianza (#G +15#!), una rivalidad (#R −100#!), si aún la superamos en peso (#G +25#! con el doble de su peso, #G +10#! si pesamos más, #R −20#! si pesamos menos), lo cerca que están los emires de imponerse a nosotros (hasta #R −30#!) y un gran emir en su propia frontera (#G +15#!), frente a una reticencia de #R −15#!" # en:f41c5b3e
+ ulus_press_the_feud: "Avivar la contienda" # en:e4dcc5f5
+ ulus_press_the_feud_desc: "Los emires se han enfrentado y los tümenes han elegido bando. Como casa que se ha comprometido, o con la que otras se han comprometido, podemos asumir la disputa de nuestro bloque contra una casa de otro: un casus belli contra ella durante cinco años." # en:82b53035
+ ulus_feud_in_a_bloc_tt: "Hemos comprometido nuestro tümen con una casa, u otra casa se ha comprometido con nosotros" # en:0584f850
+ ulus_feud_other_bloc_tt: "Esta casa está en un bloque distinto del nuestro" # en:03a21d58
+ cb_tumen_feud: "Contienda de los tümenes" # en:54f559e2
+ cb_tumen_feud_desc: "Las casas del ulus han tomado partido sobre quién debe custodiar al khan, y esta está en el bando contrario." # en:a75e2c78
+ TUMEN_FEUD_WAR_NAME: "$NUM$$ORDER$ enfrentamiento $FIRSTNAME$–$SECONDNAME$" # en:d42b7810
+ ulus_ask_outside_support: "Buscar un patrón fuera del ulus" # en:4cf3041e
+ ulus_ask_outside_support_desc: "Pedir a una potencia ajena al ulus que nos respalde. Un valedor no es un aliado: no nos debe jinetes y nosotros no le debemos ninguno. Cuenta por una parte de lo que pesaría en el ulus, menos de lo que contaría un aliado, y si llegamos a tener al khan le deberemos favores. Lo hará para incomodar al khan, así que busca un aspirante capaz de causar problemas e incapaz de ganar sin él." # en:7dcb219e
+ ulus_no_outside_backer_tt: "Aún no tenemos un patrón fuera del ulus" # en:cecf781c
+ ulus_outsider_backs_nobody_tt: "Este reino no respalda ya a otro emir" # en:61c2607d
+ ulus_outside_acceptance_tt: "Este reino aceptaría. Sopesa: su opinión de nosotros (cuenta una sexta parte), su disputa con la sede del khan (#G +30#! si son rivales, #G +10#! si son vecinos, #R −100#! si son aliados), nuestra posición entre los emires (#G +25#! si somos un aspirante real pero no el más fuerte, #R −10#! si somos el más fuerte, #R −30#! si no somos aspirante en absoluto) y su propio temperamento, frente a una reticencia de #R −20#!" # en:09ff5ed9
+ ulus_back_an_amir: "Respaldar a un emir del ulus" # en:8f3b7ada
+ ulus_back_an_amir_desc: "El khan de los Chagatai gobierna por la tolerancia de sus emires, y un emir con plata a sus espaldas es más difícil de gobernar. Elige una casa a la que respaldar. No le debemos jinetes y ella no nos los debe, pero nuestro peso cuenta a su favor en los consejos del ulus, y si llega a tener al khan nos deberá favores. El khan no nos lo agradecerá." # en:a1e6a78f
+ ulus_outsider_backs_nobody_self_tt: "Aún no respaldamos a ningún emir del ulus" # en:44dccbd0
+ ulus_no_outside_backer_theirs_tt: "Esta casa aún no tiene un patrón fuera del ulus" # en:a3af721d
+ amirs_rising.9.title: "El khan pide nuestro tümen" # en:67dcd007
+ amirs_rising.9.desc: "El mensajero del khan no vino a dar órdenes, y eso es nuevo. Vino con una túnica, una bolsa y un cuidadoso recuento de cuánto han crecido los grandes emires y de lo poco que cualquiera de ellos dejaría a una casa de nuestro tamaño una vez que el khan sea un niño en la tienda de otro.\n\nPide que nuestros jinetes cuenten como del khan. Si los grandes emires se alzan y son aplastados, sus tierras tendrán que ir a parar a alguien." # en:c55ef949
+ amirs_rising.9.a: "Estamos con la sede." # en:110d4ac4
+ amirs_rising.9.b: "Estamos donde siempre hemos estado. Aparte." # en:be32f331
+ amirs_rising_khan_pledge_tt: "Todo nuestro peso en el ulus cuenta como del khan hasta que retiremos el compromiso. Obtenemos ahora #G 5#! de prestigio. Si fracasa un alzamiento contra el khan, las tierras de los rebeldes se repartirán entre los señores comprometidos con él." # en:51636f21
+ amirs_rising.10.title: "Un señor apoya a la sede" # en:a0293c3c
+ amirs_rising.10.desc: "Una de las casas menores ha respondido. Su tümen es pequeño, pero ya cuenta con el nuestro, y los grandes emires también lo habrán contado." # en:d5bb8e25
+ amirs_rising.10.a: "De uno en uno." # en:a3068ff7
+ amirs_rising.11.title: "Un emir de los Chagatai busca un patrón" # en:07f8e9b3
+ amirs_rising.11.desc: "Una casa del ulus nos ha enviado un mensaje, con discreción. No pide jinetes ni un tratado que su khan pueda leer. Pide plata, que nuestro nombre se pronuncie a su favor cuando los emires se reúnan en consejo, y paciencia.\n\nA cambio ofrece lo que tales hombres siempre ofrecen: gratitud, más adelante, si las cosas salen bien. Lo que ofrece sin decirlo es un khan con un motivo más de preocupación." # en:87de662b
+ amirs_rising.11.a: "Que se sepa que esta casa tiene amigos." # en:a0853633
+ amirs_rising.11.b: "Las disputas del ulus son cosa suya." # en:7aa0dde3
+ amirs_rising_outside_backing_tt: "Respaldamos a esta casa: una parte de nuestro peso cuenta como suyo en el ulus. Si llega a tener al khan, obtenemos #G 20#! favores con ella. La opinión del khan sobre nosotros empeora." # en:3ce36297
+ amirs_rising.12.title: "Respaldamos al hombre equivocado" # en:4b350442
+ amirs_rising.12.desc: "El emir con el que comprometimos nuestro tümen se alzó contra el khan y fue aplastado. Los hombres del khan han venido con una lista. Nuestro nombre figura en ella, más abajo que el suyo, que es la única clemencia que contiene." # en:25d79575
+ amirs_rising.12.a: "Pagad, y no olvidéis." # en:0871c777
+ amirs_rising_supporter_tt: "Pagamos al khan seis meses de nuestros ingresos y cedemos un lugar fuera de nuestra capital. Nuestro compromiso queda anulado." # en:f39b973d
+ amirs_rising.13.title: "Un patrón más allá del ulus" # en:9a26a9f7
+ amirs_rising.13.desc: "[SCOPE.sCountry('ulus_backer').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_backer').GetName], una potencia ajena al ulus, ha dado a entender que nos respalda. Ningún tratado lo dice, ni falta que hace. Los demás emires saben contar." # en:3f78f4b5
+ amirs_rising.13.a: "Y el khan también sabe contar." # en:60dad47f
+ amirs_rising.14.title: "Nuestro hombre tiene al khan" # en:818f036b
+ amirs_rising.14.desc: "La casa que elegimos respaldar entre los Chagatai ha tomado al khan bajo su custodia. Lo que gastamos fue plata. Lo que se nos debe es la gratitud del hombre que gobierna el ulus." # en:005b888b
+ amirs_rising.14.a: "Una buena inversión." # en:f3673c3a
+ amirs_rising_backer_paid_tt: "Obtenemos #G 20#! favores con el nuevo regente." # en:9fef0265
+ # The reckoning, shown in the row's tooltip (scripted_effects/19_amirs_rising_effects.txt)
+ ulus_reckon_player_tt: "#Y Decidirán por sí mismos.#!" # en:a91bda25
+ ulus_reckon_agree_tt: "#G Aceptarán.#! Lo que sopesan:" # en:d7504efa
+ ulus_reckon_refuse_tt: "#R Se negarán#!, y pedirlo nos cuesta igualmente. Lo que sopesan:" # en:5d368832
+ ulus_reckon_reluctance_25_tt: "  Un tümen no se presta a cambio de nada: #R −25#!" # en:9e965ef2
+ ulus_reckon_reluctance_15_tt: "  La cautela de un señor: #R −15#!" # en:835bdc9d
+ ulus_reckon_reluctance_20_tt: "  La cautela de un extraño: #R −20#!" # en:549eca6b
+ ulus_reckon_opinion_high_tt: "  Nos tienen en buena estima: #G +17 o más#! (una sexta parte de su opinión)" # en:1a05db5a
+ ulus_reckon_opinion_mid_tt: "  Les somos más bien indiferentes: #G de 0 a +16#! (una sexta parte de su opinión)" # en:1afb9a44
+ ulus_reckon_opinion_low_tt: "  Nos tienen en mala estima: #R menos de 0#! (una sexta parte de su opinión)" # en:3117656b
+ ulus_reckon_marriage_25_tt: "  Nuestras casas están unidas por matrimonio: #G +25#!" # en:9df6bb7e
+ ulus_reckon_alliance_15_tt: "  Somos aliados: #G +15#!" # en:ff6022b2
+ ulus_reckon_rival_100_tt: "  Somos rivales: #R −100#!" # en:e981a63e
+ ulus_reckon_twice_30_tt: "  Pesamos el doble que ellos o más: #G +30#!" # en:41e96100
+ ulus_reckon_heavier_15_tt: "  Somos claramente la casa de más peso: #G +15#!" # en:8bb7de1f
+ ulus_reckon_even_tt: "  No pesamos más que ellos: #Y 0#!" # en:f93bee3f
+ ulus_reckon_lighter_tt: "  Somos la casa de menos peso: #R hasta −100#!, según cuánto menos" # en:30bafa55
+ ulus_reckon_own_hopes_tt: "  Aspiran ellos mismos al khan: #R hasta −66#!" # en:7ab0488f
+ ulus_reckon_we_contend_10_tt: "  Estamos entre los tres con más posibilidades de hacerse con el khan: #G +10#!" # en:c8df7f74
+ ulus_reckon_khan_twice_25_tt: "  La sede pesa el doble que ellos o más: #G +25#!" # en:82d843bb
+ ulus_reckon_khan_heavier_10_tt: "  La sede aún pesa más que ellos: #G +10#!" # en:de2b660b
+ ulus_reckon_khan_lighter_20_tt: "  Pesan más que la sede misma: #R −20#!" # en:0c31147f
+ ulus_reckon_khan_sinking_tt: "  Lo cerca que están los emires de imponerse al khan: #R hasta −30#!" # en:3be85124
+ ulus_reckon_khan_counterweight_15_tt: "  Uno de los grandes emires es su vecino: #G +15#!" # en:1dd4b347
+ ulus_reckon_out_khans_ally_tt: "  Son aliados de la sede del khan: #R −100#!" # en:11e89bb5
+ ulus_reckon_out_khans_rival_tt: "  Son rivales de la sede del khan: #G +30#!" # en:8b670ef2
+ ulus_reckon_out_khans_neighbour_tt: "  Lindan con la sede del khan: #G +10#!" # en:be71469b
+ ulus_reckon_out_too_strong_tt: "  Somos el más fuerte de los emires y no los necesitaríamos mucho tiempo: #R −10#!" # en:d4322d62
+ ulus_reckon_out_contender_tt: "  Podemos incomodar al khan, pero no ganar sin ayuda: #G +25#!" # en:5666b81c
+ ulus_reckon_out_too_weak_tt: "  No somos aspirantes: #R −30#!" # en:e4709408
+ ulus_reckon_out_temper_tt: "  Su propio temperamento, desde #R −30#! para un reino que va a lo suyo hasta #G +15#! para uno que ve una oportunidad" # en:39995d3d
+ amirs_rising.15.title: "Ningún patrón allí" # en:675521df
+ amirs_rising.15.desc: "Nuestro enviado fue recibido con toda cortesía y devuelto a casa con una carta que no dice nada. No creen que nuestra disputa merezca su plata." # en:1f104180
+ amirs_rising.15.a: "Entonces buscaremos en otra parte." # en:35d215d0
+ ulus_ask_not_a_subject_tt: "Esta casa no es súbdita de otra casa del ulus" # en:ee8e84aa
+ ulus_reckoning_already_pledged_tt: "Ya ha comprometido su tümen: #R -30#!, más una sexta parte de la diferencia entre lo que piensa de nosotros y lo que piensa de la casa a la que respalda. Si se pasa a nuestro lado, esa casa nos lo tendrá en cuenta a ambos." # en:d6c03382
+ opinion_ulus_keeps_what_is_ours: "Retiene a un khan que es tan nuestro como suyo" # en:34c9d40f
+ opinion_ulus_pledge_broken: "Nos arrebataron con palabras un tümen comprometido" # en:1151feea
+ amirs_rising.20.title: "Nos hemos alzado" # en:c9bf4a1a
+ amirs_rising.20.desc: "La noticia ha llegado a todos los campamentos del ulus: el khan sentado en el fieltro no es apto para gobernar. No sabe dominar a los begs, y el ulus empeora con cada año que pasa en el trono. Hemos dicho que lo derribaremos y alzaremos en su lugar a un príncipe más digno del linaje de Gengis Kan, bajo nuestra custodia. Contra nosotros está [SCOPE.sCountry('ulus_khan_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_khan_seat').GetName], la sede del khan.\n\nPodemos convocar a los tümenes comprometidos con nosotros. Los señores comprometidos con el khan cabalgarán por él. Las demás casas se sentarán a mirar, y recordarán quién ganó." # en:4f208698
+ amirs_rising.20.a: "A su ordu." # en:f53311b3
+ amirs_rising_riser_tt: "Tenemos una reclamación sobre [SCOPE.sCountry('ulus_khan_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_khan_seat').GetName] durante #Y cinco años#!: nos corresponde declarar la guerra.\n#Y Solo necesitamos ganar la guerra.#! No hace falta exigir nada en la paz: si somos los vencedores cuando termine, el khan es ejecutado, un príncipe del linaje es alzado bajo nuestra custodia y comienza la #Y Regencia de los Emires#! con nosotros como regentes. Tomar su #Y capital#! es el camino más seguro hacia la victoria.\nSi perdemos, pagaremos al khan un año de ingresos y cederemos tierras a los señores que lo apoyaron, y nuestro jefe podría perder la cabeza." # en:fc18038f
+ amirs_rising.21.title: "Un beg se alza contra el khan" # en:7461e1a3
+ amirs_rising.21.desc: "[SCOPE.sCountry('ulus_riser').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_riser').GetName] ha proclamado que el khan, cuya sede es [SCOPE.sCountry('ulus_khan_seat').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_khan_seat').GetName], no es apto para gobernar, y que lo derribará para alzar en su lugar a otro príncipe del linaje de Gengis Kan. No reclama el fieltro para sí: ningún beg puede hacerlo. Reclama la custodia de quien se siente en él, y lo ha dicho con su tümen detrás.\n\nSi gana, el khan muere y el nuevo príncipe es alzado en el campamento de esa casa. Si pierde, el khan habrá quebrado a los begs para una década." # en:e2b087f9
+ amirs_rising.21.a: "Sabemos dónde estamos." # en:c2472271
+ amirs_rising_side_riser_tt: "Estamos #Y comprometidos con la casa que se ha alzado#!: puede convocar a nuestro tümen, y el khan no." # en:ddca87fb
+ amirs_rising_side_khan_tt: "#Y Estamos con el khan#!: él puede convocarnos, y la casa que se ha alzado no." # en:020d0267
+ amirs_rising_side_none_tt: "#Y No hemos tomado partido#!: ninguno de los dos puede convocarnos. Aún podemos comprometer nuestro tümen con uno de ellos." # en:54d029cf
+ amirs_rising.22.title: "Reclamamos al khan" # en:ea769a23
+ amirs_rising.22.desc: "Lo hemos dicho ante los emires: el khan está mal custodiado y estaría mejor en nuestro campamento. La casa que lo custodia es [SCOPE.sCountry('ulus_regent').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_regent').GetName]. Ha oído lo que dijimos, y también todas las demás casas del ulus." # en:bc9ed125
+ amirs_rising.22.a: "Que los emires elijan dónde están." # en:86b25f24
+ amirs_rising_claimant_tt: "Tenemos una reclamación sobre [SCOPE.sCountry('ulus_regent').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_regent').GetName] durante #Y diez años#!: nos corresponde declarar la guerra. Quien tome la #Y capital#! del custodio se queda con el khan, y con él con el liderazgo del ulus.\nUn jefe que reclama al khan y pierde puede perder su tümen a manos de un pariente." # en:252aaddd
+ amirs_rising.23.title: "Disputan nuestra custodia del khan" # en:f5442271
+ amirs_rising.23.desc: "[SCOPE.sCountry('ulus_claimant').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_claimant').GetName] ha declarado ante los emires que el khan está mal custodiado en nuestro campamento y estaría mejor en el suyo. Aún no ha marchado. Solo se ha asegurado de que todos sepan que puede hacerlo." # en:4c967b66
+ amirs_rising.23.a: "Bien que calló mientras le convino." # en:d2a9ba7a
+ amirs_rising_keeper_tt: "[SCOPE.sCountry('ulus_claimant').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_claimant').GetName] tiene una reclamación sobre nosotros durante #Y diez años#!. Si toma nuestra #Y capital#! en una guerra, el khan y el liderazgo del ulus pasan a sus manos.\nPodemos convocar a las casas comprometidas con nosotros; las casas comprometidas con el aspirante cabalgarán con él." # en:b9503475
+ amirs_rising.24.title: "Reclaman al khan" # en:5471e908
+ amirs_rising.24.desc: "[SCOPE.sCountry('ulus_claimant').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_claimant').GetName] ha declarado ante los emires que el khan está mal custodiado y estaría mejor en su propio campamento. El custodio del khan es [SCOPE.sCountry('ulus_regent').GetFlagIconWithNoTooltip] [SCOPE.sCountry('ulus_regent').GetName]. Por ahora no se han desenvainado más que palabras, y cada casa ha recibido aviso para decidir a cuál de los dos prefiere ver al frente del ulus." # en:d32f57b6
+ amirs_rising.24.a: "Sabemos dónde estamos." # en:c2472271
+ amirs_claim_side_claimant_tt: "Estamos #Y comprometidos con el aspirante#!: puede convocar a nuestro tümen, y el custodio del khan no." # en:8f9e8a88
+ amirs_claim_side_keeper_tt: "#Y Estamos con el custodio del khan#!: él puede convocarnos, y el aspirante no." # en:c965aafc
+ amirs_claim_side_none_tt: "#Y No hemos tomado partido#!: ninguno de los dos puede convocarnos. Aún podemos comprometer nuestro tümen con uno de ellos." # en:54d029cf
+ opinion_ulus_sworn_against_him: "Juramentado con la casa que cabalga contra él" # en:b5624fa4

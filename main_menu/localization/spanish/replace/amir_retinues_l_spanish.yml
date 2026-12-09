@@ -1,0 +1,17 @@
+﻿l_spanish:
+
+ # --- Press the Amirs' Retinues (in_game/common/generic_actions/amir_retinue_actions.txt) ---
+ press_amir_retinues: "Convocar los tümen de los emires" # en:f19c9ea4
+ press_amir_retinues_desc: "Llamar a la caballería propia de los emires bajo el estandarte real. Sus tümen se mantienen con sus propios iqtāʿ y responden ante sus propios emires; bajo la bandera real nos toca a nosotros mandarlos, mientras se pueda hacer recordar a los emires qué nombre figura en la moneda.\n\nEsto cuesta [legitimacy|e] e [political_influence|e], y los emires lo resienten. Un [estate|e] del Diván más fuerte que el de los emires lo convierte en un trámite rutinario y no en un favor." # en:c15ae650
+ press_amir_retinues_diwan_discount_tt: "El Diván pesa más que los emires: el alarde es cosa de los registros, no de súplicas (coste de [political_influence|e] reducido)" # en:bb829aa5
+
+ PERFORM_press_amir_retinues_ACTION_SETUP: "Cuando convocamos los tümen de los emires al servicio real." # en:80514242
+ PERFORM_press_amir_retinues_ACTION_HEADER: "$MESSENGER$" # en:ac742167
+ PERFORM_press_amir_retinues_ACTION_TITLE: "Los tümen cabalgan bajo el estandarte real" # en:ab393290
+ PERFORM_press_amir_retinues_ACTION_DESC: "Los emires han traído su caballería al campamento real. Las listas del alarde nombran al sultán; los hombres siguen nombrando a sus propios emires." # en:b083c8bb
+ PERFORM_press_amir_retinues_ACTION_EFFECTS: "$EFFECT$" # en:588d48d7
+ PERFORM_press_amir_retinues_ACTION_LOG: "Convocamos los tümen del estamento [SCOPE.sEstate('target').GetName]." # en:3afc9153
+ PERFORM_press_amir_retinues_ACTION_BTN1: "Que cabalguen." # en:684fcc3e
+ PERFORM_press_amir_retinues_ACTION_BTN2: "OK" # en:9ce3bd42
+ PERFORM_press_amir_retinues_ACTION_BTN3: "$common_string_go_to$" # en:84cf5ade
+ PERFORM_press_amir_retinues_ACTION_MAP: "" # en:da39a3ee

@@ -76,3 +76,15 @@ is_nayaka_noble_pop = {
 	location ?= { has_building = building_type:nayaka_holding }
 }
 
+# Country scope: no house of lords is seated anywhere in the realm
+# (estate_privileges/08_amir_persianate_additions.txt, Open Muster Rolls).
+no_lords_seats_in_realm = {
+	NOT = {
+		any_owned_location = {
+			OR = {
+				has_building = building_type:house_seat
+				has_building = building_type:subject_chief_seat
+			}
+		}
+	}
+}

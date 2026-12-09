@@ -141,6 +141,7 @@ diplomacy_manager = {
     dependency = { first = DLH second = MLW subject_type = governorate }
     dependency = { first = DLH second = GJR subject_type = governorate }
     dependency = { first = DLH second = BHR subject_type = governorate }
+    dependency = { first = DLH second = NGX subject_type = governorate }
     dependency = { first = DLH second = IFR subject_type = governorate }
 
     #Kashmiri Subjects:

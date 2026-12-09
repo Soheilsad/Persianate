@@ -1,0 +1,366 @@
+﻿l_braz_por:
+
+ # ============================================================
+ # Ghazi: Burden of the Sword — localization
+ # Register: concrete-withheld-recognitions (per design guide §14).
+ # Each refund's description names the silence it ends.
+ # ============================================================
+
+ # ----- Disaster header -----
+ ghazi_burden_of_sword: "O Fardo da Espada" # en:2627872a
+ ghazi_burden_of_sword_desc: "Você tomou a khutba em nome da guerra santa. Os voluntários se reúnem; os pregadores da sexta-feira esperam para ouvir o que você fez a respeito. Os cádis observam quais guerras são creditadas e quais não são. Os sufis dos ribats da fronteira guardam silêncio. Até que a espada seja vista em ação — e vista em ação nos lugares certos —, a credibilidade do reino se esvai em tempos de paz." # en:e560f6b7
+
+ # ----- Disaster action buttons -----
+ claim_jihad_within: "Instituir a Hisba" # en:c896a663
+ claim_jihad_within_desc: "Estabeleça o ofício do muhtasib sob a sua sikka. O censor percorre o bazar em seu nome; os juristas, que negavam o seu aval até que o governante pusesse a própria casa em ordem, reconhecem o primeiro passo. Disponível com legitimidade ≥ 50 e a sharia desbloqueada. Custa 10 de legitimidade — o primeiro aparato da doutrina é pago com o crédito acumulado." # en:fd41aaee
+
+ claim_ribat_network: "Dotar os Conventos da Fronteira" # en:e85f84e6
+ claim_ribat_network_desc: "Pedras assentadas nas marcas: ribats nos vaus dos rios, khānaqāhs nos desfiladeiros. Os mutaṭawwiʿa têm um lar na fronteira; o corpo que a doutrina prometeu tem onde dormir. Disponível com legitimidade ≥ 60 e 100 ducados no tesouro. Custa 15 de legitimidade." # en:ddeae53d
+
+ claim_caliphal_investiture: "Buscar o Diploma do Califa" # en:8ca8bfd6
+ claim_caliphal_investiture_desc: "Envie emissários ao Cairo. O diploma do califa-sombra não sai de graça — é um fio de deferência pública aos mamelucos —, mas cobre a doutrina até que o seu próprio nome baste. Disponível com legitimidade ≥ 60. Custa 15 de legitimidade." # en:c9509063
+
+ claim_sultan_of_ghazis: "Assumir o Título de Sultão dos Gazis" # en:fdebd969
+ claim_sultan_of_ghazis_desc: "Na sikka, na khutba, no trato com os emissários: Sultão dos Gazis, Espada da Fé. A doutrina agora fala em nome próprio. Disponível com legitimidade ≥ 90, ou ≥ 75 se o diploma califal já estiver em mãos. Custa 25 de legitimidade — aqui termina o maior dos silêncios." # en:963646e3
+
+ launch_internal_campaign: "Lançar uma Campanha Interna" # en:bebb50c4
+ launch_internal_campaign_desc: "Volte o aparato do muhtasib contra o próprio reino: o vício, a heterodoxia ou o outro ramo da fé. As crônicas lerão isso como prova de que a ghazā não é só para fronteiras distantes. A primeira campanha faz barulho; a terceira é teatro de que os poetas zombam. Requer o aparato da hisba, a lei de hisba estrita ou de rei-muhtasib e ao menos um ofício de hisba. Custa 50 ducados e 3 de legitimidade. Limite de três campanhas por reinado." # en:c86572be
+
+
+ ghazi_declare_holy_war: "Pedir aos Ulemás uma Sentença sobre a Jihad" # en:31470efe
+ ghazi_declare_holy_war_desc: "Obter justificativa para guerra contra um inimigo da fé." # en:267bb4b3
+
+ ghazi_holy_war_target: "Escolha o país a ser purificado" # en:e8d9da2a
+ ghazi_no_holy_war_target_countries: "Não há alvos válidos para esta declaração." # en:e5715cee
+ # ----- can_start / can_end tooltips -----
+ ghazi_burden_not_yet_completed_tt: "A aposta da ghazā ainda não foi decidida por esta dinastia." # en:9fd0f129
+ ghazi_burden_not_yet_fired_tt: "A pretensão gazi ainda não foi posta à prova da umma." # en:91a42221
+ ghazi_burden_can_end_tt: "Termina quando a doutrina é confirmada, caduca, perdura ou é atropelada por um levante dervixe — ou quando a reforma gazi é abandonada." # en:9432eeb4
+
+ # ============================================================
+ # HISBA LAW — enforcement of public morals. The axis is
+ # mobilized vs monetized piety: the stick converts religiosity
+ # into manpower; the open bazaar converts it into custom and
+ # tax. Wired to the ghazi disaster: only a ghazi_sultanate can
+ # adopt the muhtasib-regime, and lax enforcement makes the
+ # realm a legitimate ghaza target for din-panah neighbors.
+ # ============================================================
+ hisba_law: "Hisba — Fiscalização da Moral Pública" # en:e8e89eda
+ hisba_law_desc: "Com que rigor o muhtasib percorre o bazar. O ofício confere os pesos, multa o vendedor de vinho, examina a piedade do cádi, manda para casa as mulheres sem véu. Uma fiscalização séria converte a religiosidade da população em conscritos e fervor; uma frouxa liberta o bazar e o Divã, mas desmobiliza essa mesma energia e expõe o trono a vizinhos que reivindicam o título de dīn-panāh." # en:d8adf64a
+
+ lax_hisba_enforcement: "Fiscalização Frouxa — O Bazar Aberto" # en:806e615a
+ lax_hisba_enforcement_desc: "As tavernas ficam abertas; o muhtasib é uma piada que os poetas contam. O bazar, o Divã e o tesouro prosperam; os devotos fervem de raiva e ninguém se reúne para nada. É a postura da Shiraz de Abu Ishaq Inju — e o convite permanente que fez Mubariz al-Din cair sobre ela. Aos olhos de qualquer vizinho dīn-panāh que queira o pretexto, o reino é terreno legítimo de ghazā." # en:3ed46bbc
+
+ customary_enforcement: "Fiscalização Costumeira — O Arbítrio do Cádi" # en:a5a60e20
+ customary_enforcement_desc: "O cádi aplica o que o bairro espera: ʿurf e discrição. Tavernas nos becos, não na rua principal; a mulher sem véu é multada quando os vizinhos reclamam, e só então. É a postura padrão da maioria das cortes muçulmanas, e a que menos inimigos cria." # en:5ad4f047
+
+ strict_hisba_enforcement: "Fiscalização Estrita — O Bastão no Bazar" # en:e83b9184
+ strict_hisba_enforcement_desc: "O muhtasib percorre os mercados com um bastão e um caderno. A piedade arde e se converte em contingente; a reserva de mutaṭawwiʿa se enche. Os mercadores pagam duas vezes — em multas e na freguesia que foge para uma cidade mais tranquila. Uma corte pode se sustentar assim, mas não enriquecer." # en:9b709f49
+
+ muhtasib_regime: "O Rei-Muhtasib" # en:cc1b2f19
+ muhtasib_regime_desc: "Não a fiscalização como política, mas a fiscalização como a própria identidade do trono. Mubariz al-Din Muhammad lacrando com as próprias mãos as tavernas de Shiraz — o rei como censor, o censor como rei. Só um governante que apostou a sua legitimidade na guarda da fé pode governar assim; a ninguém mais cabe tal posição. O bazar paga o preço inteiro, e Hafez escreve a sua queixa, mas os conscritos se reúnem antes que a ordem termine de ser dada. Requer a reforma do Sultanato Gazi." # en:565c0d9c
+
+ zill_allah_regime: "Ẓill Allāh — A Sombra de Deus" # en:d69be3f9
+ zill_allah_regime_desc: "A fiscalização dissolvida na pessoa do murshid. A taverna e o khānaqāh ficam na mesma rua; os ghulāt bebem à mesma mesa que o jurista que os teria chamado de hereges em qualquer outro reinado. Os murīds morrem pelo murshid, não pelo muhtasib. Disponível apenas para um trono xiita cuja preferência social tenha pendido firmemente para o misticismo — a postura safávida, antes que os juristas chegassem para impor outra ortodoxia." # en:3c5f4e68
+
+ # ============================================================
+ # STATIC MODIFIERS — name + desc require the STATIC_MODIFIER_
+ # prefix to display. Bare keys silently fail.
+ # ============================================================
+
+ # --- battle / war pulse ---
+ STATIC_MODIFIER_NAME_ghazi_conquest_glory: "O Estandarte Levado Adiante" # en:8bbbf354
+ STATIC_MODIFIER_DESC_ghazi_conquest_glory: "Uma guerra travada contra o dār al-ḥarb, e vencida. Os voluntários mandam notícias para casa; a próxima revista será maior." # en:958819cf
+
+ STATIC_MODIFIER_NAME_ghazi_defeat_shame: "A Espada Falhou em Campo" # en:dea8317e
+ STATIC_MODIFIER_DESC_ghazi_defeat_shame: "A recompensa do céu, que a doutrina prometia, visivelmente se negou. Os pregadores tomam nota do resultado; os voluntários se lembram." # en:23ce57d0
+
+ STATIC_MODIFIER_NAME_ghazi_capital_lost: "A Sede do Gazi Caiu" # en:26c8d98f
+ STATIC_MODIFIER_DESC_ghazi_capital_lost: "A própria capital, tomada. A corte do guerreiro santo não pode viver por muito tempo sob um teto emprestado." # en:b582a191
+
+ STATIC_MODIFIER_NAME_ghazi_frontier_caucasus: "Fronteira Designada: a Porta do Cáucaso" # en:ccdcc416
+ STATIC_MODIFIER_DESC_ghazi_frontier_caucasus: "Voluntários afluem rumo à Geórgia e à estepe mais além. O contingente do reino se volta para a fronteira norte." # en:1c769a43
+
+ STATIC_MODIFIER_NAME_ghazi_frontier_rum: "Fronteira Designada: a Estrada de Rum" # en:eaad9756
+ STATIC_MODIFIER_DESC_ghazi_frontier_rum: "O corpo de voluntários se reúne voltado para o oeste — Anatólia, Trebizonda, o resto de Bizâncio. O nicho otomano, disputado a partir do leste." # en:23c21c00
+
+ STATIC_MODIFIER_NAME_ghazi_frontier_hindustan: "Fronteira Designada: a Estrada Gaznévida" # en:a960be9f
+ STATIC_MODIFIER_DESC_ghazi_frontier_hindustan: "Hindustão: o precedente mais antigo e mais rico. O corpo de voluntários se reúne diante dos desfiladeiros." # en:2f2afbbd
+
+ STATIC_MODIFIER_NAME_ghazi_designation_failed_scar: "Os Voluntários Dispersados" # en:3cb94405
+ STATIC_MODIFIER_DESC_ghazi_designation_failed_scar: "O corpo de voluntários foi convocado e posto de guarnição. A notícia corre: as promessas deste gazi não viram guerras." # en:5e67e6e0
+
+ # --- apparatus refunds (cleared on disaster end) ---
+ STATIC_MODIFIER_NAME_ghazi_jihad_within_refund: "A Varredura do Censor" # en:5bf4c0a0
+ STATIC_MODIFIER_DESC_ghazi_jihad_within_refund: "O muhtasib percorre o bazar em seu nome. Os juristas admitem, ao menos, que a casa está sendo posta em ordem." # en:2cb54b2a
+
+ STATIC_MODIFIER_NAME_ghazi_ribat_network_refund: "Os Conventos da Fronteira" # en:295d4694
+ STATIC_MODIFIER_DESC_ghazi_ribat_network_refund: "Os khānaqāhs das marcas foram dotados. Os mutaṭawwiʿa têm onde se reunir; o corpo de voluntários tem uma muralha." # en:997ca200
+
+ STATIC_MODIFIER_NAME_ghazi_investiture_refund: "O Diploma do Califa" # en:8f5143f3
+ STATIC_MODIFIER_DESC_ghazi_investiture_refund: "Do Cairo, as vestes; no selo, o seu nome. Os mimbares se aquecem; a umma ouve que você é chamado de lugar-tenente." # en:336cfb27
+
+ STATIC_MODIFIER_NAME_ghazi_sultan_of_ghazis_refund: "Sultão dos Gazis" # en:53d3b8d8
+ STATIC_MODIFIER_DESC_ghazi_sultan_of_ghazis_refund: "A sikka e a khutba agora o chamam de espada da fé. Termina o maior dos silêncios; com os quatro reembolsos em vigor, a sangria está totalmente anulada." # en:bf5bacd2
+
+ # --- apparatus legacies (persist past resolution; stripped only by Dervish Rising) ---
+ STATIC_MODIFIER_NAME_ghazi_hisba_apparatus: "O Aparato da Hisba" # en:59ea46d6
+ STATIC_MODIFIER_DESC_ghazi_hisba_apparatus: "O ofício do censor é agora um órgão permanente do reino. O bazar sabe de quem é o nome lido na inspeção." # en:81b03405
+
+ STATIC_MODIFIER_NAME_ghazi_the_lodges_endowed: "Os Conventos de Pé" # en:66899d75
+ STATIC_MODIFIER_DESC_ghazi_the_lodges_endowed: "Os khānaqāhs da fronteira, dotados em nome da sua dinastia. Um pequeno vestígio permanente de conscritos; o corpo de voluntários se lembra de onde foram construídos os seus alojamentos." # en:dfa4a9f3
+
+ STATIC_MODIFIER_NAME_ghazi_caliphal_diploma: "O Diploma Existe" # en:5b3e1c1d
+ STATIC_MODIFIER_DESC_ghazi_caliphal_diploma: "As chancelarias estrangeiras viram o selo. Você é chamado de lugar-tenente; o título acompanha a dinastia, quer o Cairo ainda se importe, quer não." # en:33894b40
+
+ STATIC_MODIFIER_NAME_ghazi_sultan_of_ghazis_in_protocol: "O Título no Protocolo" # en:fbb96d7e
+ STATIC_MODIFIER_DESC_ghazi_sultan_of_ghazis_in_protocol: "As chancelarias escrevem o título. Onde antes você era tratado como malik, o tinteiro agora escreve Sultão dos Gazis por pura rotina." # en:4767a399
+
+ # --- resolutions ---
+ STATIC_MODIFIER_NAME_ghazi_sword_of_islam: "Espada do Islã" # en:e0677e27
+ STATIC_MODIFIER_DESC_ghazi_sword_of_islam: "A doutrina, paga por inteiro. O Corpo de Gazis foi consagrado na constituição do reino; a identidade do reino está selada como vizinho do dār al-ḥarb. Os voluntários agora vêm sem ser chamados." # en:3553d7f1
+
+ STATIC_MODIFIER_NAME_ghazi_guardian_of_thughur: "Guardião dos Thughūr" # en:26ab00f3
+ STATIC_MODIFIER_DESC_ghazi_guardian_of_thughur: "A resposta do murābit: ghazā é guardar a muralha. A fronteira não cedeu; a própria sobrevivência foi a prova." # en:ce72c0c7
+
+ STATIC_MODIFIER_NAME_ghazi_doctrine_lapsed_scar: "Um Título em que Ninguém Acredita" # en:f4eeb136
+ STATIC_MODIFIER_DESC_ghazi_doctrine_lapsed_scar: "A corte mantém a palavra “gazi” no protocolo e todos sabem que é mobília. As crônicas registrarão o título; os cronistas não acreditarão nele." # en:b083c83a
+
+ STATIC_MODIFIER_NAME_ghazi_dervish_rising_scar: "Depois do Levante" # en:d6b9d690
+ STATIC_MODIFIER_DESC_ghazi_dervish_rising_scar: "A rede de ribats desertou para um shaykh. A corte sobreviveu; a sua base de apoio não voltou. Os khānaqāhs da fronteira já não respondem ao trono." # en:09a36057
+
+ # --- internal-campaign scars (tier-1) ---
+ STATIC_MODIFIER_NAME_ghazi_vice_campaign_scar: "As Tavernas Lacradas" # en:b63e9eed
+ STATIC_MODIFIER_DESC_ghazi_vice_campaign_scar: "Pela mão do muhtasib: jarros de vinho quebrados, porões de jogatina fechados, as mulheres sem véu do bazar mandadas para casa. Os poetas compõem elegias ao ar perdido da cidade; os coletores da alfândega registram a arrecadação mais magra do bazar." # en:20737647
+
+ STATIC_MODIFIER_NAME_ghazi_heterodoxy_campaign_scar: "Os Shaykhs Dispersados" # en:0699e8eb
+ STATIC_MODIFIER_DESC_ghazi_heterodoxy_campaign_scar: "Os círculos dos ghulāt desfeitos, os khānaqāhs suspeitos visitados ao amanhecer. Os juristas da corte aprovam; os devotos do campo contam as perdas e se lembram das últimas palavras do shaykh." # en:e797fa56
+
+ STATIC_MODIFIER_NAME_ghazi_sectarian_campaign_scar: "O Outro Ramo Silenciado" # en:b392c3cb
+ STATIC_MODIFIER_DESC_ghazi_sectarian_campaign_scar: "Os pregadores do outro ramo escoltados para fora, as suas mesquitas transferidas, as suas doações pias redirecionadas. O registro das conversões se move; os bairros que perderam os seus pregadores não esquecerão tão cedo." # en:da8be921
+
+ # ============================================================
+ # GUI track headers
+ # ============================================================
+ GHAZI_BURDEN_SWORD_TRACK: "Espada do Islã (meses com legitimidade ≥ 75)" # en:a4299164
+ GHAZI_BURDEN_TIER3_TRACK: "Guerras vencidas contra o dār al-ḥarb" # en:ebba4781
+ GHAZI_BURDEN_LAPSE_TRACK: "Caducidade / Levante (meses com legitimidade ≤ 25)" # en:41ade3d7
+ GHAZI_BURDEN_FAILURES_TRACK: "Expectativas de fronteira frustradas" # en:bf764ed3
+ GHAZI_BURDEN_GUARDIAN_TRACK: "Resistência (total de meses do desastre)" # en:010d9297
+
+ # ============================================================
+ # EVENTS
+ # ============================================================
+
+ # ----- .1 ANNOUNCE -----
+ ghazi_burden.1.title: "Proclamado Guerreiro da Fé do Alto do Mimbar" # en:1c314505
+ ghazi_burden.1.desc: "No sermão de sexta-feira, o pregador proclama a sua dinastia espada da fé. Os cádis presentes trocam olhares; os voluntários no fundo da mesquita se endireitam. A bravata foi feita em público. A umma agora espera para ver o que você fará a respeito. A partir deste momento, a credibilidade da ghazā é a sua legitimidade, e o crédito só vem com guerras nos lugares certos." # en:8671edf4
+ ghazi_burden.1.a: "Que a espada seja vista, então." # en:c12e35ae
+ ghazi_burden.1.a.tt: "Guerras contra outras religiões agora darão grande legitimidade e contarão para o indicador do dār al-ḥarb. \n\n Guerras contra nações cuja base jurídica é a Lei Yasa mongol darão legitimidade moderada, mas não contarão como ghazā para os fins da aposta. \n\n Guerras contra muçulmanos com a lei de fiscalização frouxa da hisba / sharia darão um pequeno bônus de legitimidade, mas não contarão como ghazā para os fins da aposta. " # en:5790aa32
+
+
+ # ----- .50 JIHAD WITHIN -----
+ ghazi_burden.50.title: "O Censor Percorre o Bazar" # en:8a331094
+ ghazi_burden.50.desc: "O ofício do muhtasib está estabelecido sob a sua sikka. O censor percorre os mercados em seu nome, conferindo as medidas dos mercadores, examinando a piedade do cádi, multando o vendedor de vinho. Os juristas que negavam o seu aval agora admitem, ao menos, que o governante põe a própria casa em ordem antes de levar a mão à espada maior." # en:e7c5857b
+ ghazi_burden.50.a: "O primeiro passo da doutrina é dado no bazar." # en:b8812d86
+
+ # ----- .65 RIBAT NETWORK -----
+ ghazi_burden.65.title: "Os Conventos da Fronteira Dotados" # en:a5d3923a
+ ghazi_burden.65.desc: "Pedras são assentadas nas marcas: ribats nos vaus dos rios, khānaqāhs nos desfiladeiros das montanhas. Os mutaṭawwiʿa agora têm um lar na fronteira, um lugar onde se reunir, um shaykh sufi que lhes lê o Alcorão antes que a coluna parta. O corpo que a doutrina prometeu tem, enfim, onde se reunir." # en:0a6cb047
+ ghazi_burden.65.a: "A muralha começa onde os voluntários podem dormir." # en:7d770c3f
+
+ # ----- .80 INVESTITURE -----
+ ghazi_burden.80.title: "O Diploma do Cairo" # en:31105e48
+ ghazi_burden.80.desc: "Chega um emissário de libré, com as vestes da investidura dobradas sobre o braço. O califa-sombra sob custódia egípcia o nomeou seu lugar-tenente. O diploma é lido; as chancelarias estrangeiras saberão disso. As vestes não saem de graça — há agora, entre a sua dinastia e os mamelucos, um fio de deferência pública. A doutrina toma emprestado do Cairo o que ainda não construiu para si." # en:b021e43e
+ ghazi_burden.80.a: "Aceitamos as vestes." # en:3651962d
+
+ # ----- .90 SULTAN OF THE GHAZIS -----
+ ghazi_burden.90.title: "Sultão dos Gazis" # en:53d3b8d8
+ ghazi_burden.90.desc: "Na sikka, na khutba, no trato com os emissários, o novo título é escrito: Sultão dos Gazis, Espada da Fé. A doutrina já não toma emprestado o nome do califa; fala com o seu próprio. Se o Cairo ainda guarda a sua investidura no arquivo, é uma folha num livro esquecido. A corte de Tabriz agora cunha a sua própria moeda." # en:94015874
+ ghazi_burden.90.a: "Assumimos o título." # en:b7f3fb58
+
+ # ----- .35 EROSION -----
+ ghazi_burden.35.title: "O Pregador Esfria" # en:7b441527
+ ghazi_burden.35.desc: "Na maior mesquita da capital, o pregador de sexta-feira louva a guerra santa em abstrato — como virtude, como obrigação, como estação do crente. O nome do gazi do reino é mencionado, mas de passagem, entre outros nomes. Os mimbares sabem para que lado sopra o vento." # en:58bfece0
+ ghazi_burden.35.a: "Dote a mesquita com generosidade. Compre o calor de volta." # en:4bd82edd
+ ghazi_burden.35.b: "Que o sermão fique como está. A doutrina não está à venda." # en:36f25daf
+
+ # ----- .20 EROSION -----
+ ghazi_burden.20.title: "A Khutba de Sexta-Feira Esfria" # en:278b6390
+ ghazi_burden.20.desc: "Numa cidade de província, o cádi lê o sermão sem nomear o gazi. A omissão é ouvida; a notícia corre. Se o silêncio não for corrigido, outros o imitarão." # en:36b768e6
+ ghazi_burden.20.a: "Convoquem o cádi. Lembrem-lhe de quem é este reino." # en:94e0db6d
+ ghazi_burden.20.b: "Dote uma nova madraça naquela cidade. Compre de volta o calor do mimbar." # en:145d7cd2
+
+ # ----- .10 EROSION -----
+ ghazi_burden.10.title: "Bī-Ghazā" # en:a722f6b2
+ ghazi_burden.10.desc: "A palavra é ouvida na revista: bī-ghazā — sem ghazā. Um insulto sussurrado. Os voluntários que vieram esperando a guerra santa agora resmungam que a doutrina que o reino proclama e as guerras que o reino trava são coisas diferentes. Os cronistas, é claro, ouvem tudo." # en:4f7ee5d6
+ ghazi_burden.10.a: "Organizem uma grande revista. Teatro não se confunde com doutrina, mas compra paciência." # en:bdf324d2
+ ghazi_burden.10.b: "Suportemos o sussurro. Que a aposta siga." # en:43c87e42
+
+ # ----- .40 DESIGNATION EXPECTATION FAILED -----
+ ghazi_burden.40.title: "Os Voluntários Vieram para a Guerra" # en:50057bc5
+ ghazi_burden.40.desc: "O corpo de voluntários se reuniu para a fronteira designada. Alojaram-se nos conventos, treinaram, afiaram lâminas, cantaram os versos devidos. E, por anos, nada se moveu. Os capitães se queixam por meio dos cádis; os cádis se queixam por meio dos cronistas; os cronistas, pagos por você, queixam-se com polidez." # en:a81c591f
+ ghazi_burden.40.a: "Dispensem a revista com honra. Engulamos a perda." # en:e2bdf7c9
+ ghazi_burden.40.b: "Redirecionem o corpo. Prometam-lhes um novo teatro." # en:837887b0
+
+ # ----- .100 OMEN: PREACHER'S SERMON TURNS -----
+ ghazi_burden.100.title: "O Sermão de um Pregador Famoso Muda de Tom" # en:9adbb145
+ ghazi_burden.100.desc: "Numa grande cidade, um pregador famoso — daqueles cujo sermão de sexta-feira é copiado e circula de mão em mão — profere um sermão em que se ouve a palavra gazi, mas não o nome do governante. A omissão é estudada." # en:420cd3bd
+ ghazi_burden.100.a: "Patrocinem-no. Comprem o calor do próximo sermão." # en:8f84db50
+ ghazi_burden.100.b: "Ignoremos a afronta. Que os mimbares digam o que quiserem." # en:1e63a7ac
+
+ # ----- .101 OMEN: VOLUNTEERS DRIFT -----
+ ghazi_burden.101.title: "Os Voluntários se Dispersam" # en:f5e1fcb1
+ ghazi_burden.101.desc: "A notícia chega aos conventos: há outro estandarte, em outro reino, que também se diz gazi, e esse estandarte está em guerra. Um filete de voluntários parte. A credibilidade, entre pretendentes rivais, é um jogo de soma zero." # en:bfdff041
+ ghazi_burden.101.a: "Enviem cádis aos conventos. Chamem os voluntários de volta." # en:0a61d9de
+ ghazi_burden.101.b: "Que se vão. Nós os chamaremos de volta sendo vistos em guerra." # en:120d3038
+
+ # ----- .102 OMEN: FATWA-QUESTIONING -----
+ ghazi_burden.102.title: "Chega uma Fátua que Questiona as Suas Guerras" # en:051cd680
+ ghazi_burden.102.desc: "Um estudioso — respeitado, pago por ninguém ou pago por um inimigo; a diferença não se descobre depressa — fez circular uma fátua observando que as guerras recentes foram contra muçulmanos, não contra infiéis. A doutrina que você proclama, escreve ele, não cobre isso. Os cádis da corte leem a fátua com atenção." # en:d2694587
+ ghazi_burden.102.a: "Paguem os estudiosos. Comprem o silêncio da dissidência." # en:3777c411
+ ghazi_burden.102.b: "Mantemos as nossas guerras. Aguentaremos o golpe." # en:534a33ca
+
+ # ----- .103 OMEN: INFIDEL VICTORY -----
+ ghazi_burden.103.title: "Notícias de uma Vitória Infiel" # en:81de53b3
+ ghazi_burden.103.desc: "De algum ponto nos confins da umma — um ataque georgiano a uma caravana muçulmana, um revés de Déli, uma frota cipriota num porto do Levante —, o inimigo venceu. A notícia chega à sua corte; chegará a todas as cortes. Os olhos da umma se voltam por um momento. Abre-se a janela de mobilização: uma resposta dentro de quatro anos contará em dobro." # en:a764c1d8
+ ghazi_burden.103.a: "Atendemos ao chamado. Direcionem o corpo." # en:33fecc44
+ ghazi_burden.103.b: "O reino tem as suas próprias guerras. O mundo voltará os olhos para outro lugar." # en:ebb454b0
+
+ # ----- .104 OMEN: MUHTASIB TURNS -----
+ ghazi_burden.104.title: "O Muhtasib se Volta Contra a Corte" # en:1153463d
+ ghazi_burden.104.desc: "O aparato do censor, criado pela doutrina, ficou sem bazar para inspecionar. Precisa atacar alguma coisa. A corte — a sua corte — é o pecado mais próximo. Chegam relatórios: a mesa do camareiro, o vinho do vizir, os cães de caça do príncipe. O regime devora o seu senhor." # en:7f4efc74
+ ghazi_burden.104.a: "Submetemo-nos à auditoria. A doutrina exige coerência." # en:2cf29a68
+ ghazi_burden.104.b: "Contenham o muhtasib. Lembrem ao ofício a que reino ele serve." # en:f9e5666d
+
+ # ----- .105 OMEN: THE RETURNED GHAZI -----
+ ghazi_burden.105.title: "O Gazi que Voltou" # en:05bd5327
+ ghazi_burden.105.desc: "Ele voltou da fronteira com duas cicatrizes, um estandarte tomado com as próprias mãos e um séquito de rapazes que repetem as suas histórias em cada zōrkhāna da cidade. A doutrina está de pé no seu salão de audiências, esperando ser honrada. Seja o que for que você lhe der, os rapazes estão observando quanto vale a ghazā nesta corte — e darão preço às próprias espadas de acordo." # en:a0e6eebc
+ ghazi_burden.105.a: "Vistam-no com honra. Deem-lhe terras. Sentem-no à direita, onde os rapazes possam ver." # en:adbda1bc
+ ghazi_burden.105.b: "Uma audiência educada e uma bolsa pequena. Heróis custam caro." # en:a89c5790
+
+ # ----- .106 OMEN: THE NEGLECTED RIBAT -----
+ ghazi_burden.106.title: "O Ribat Abandonado" # en:c053e2c4
+ ghazi_burden.106.desc: "Notícias da fronteira, com dez dias de atraso: o ribat nos confins do reino foi tomado durante a noite — os seus dervixes mortos ou levados, o seu celeiro queimado. Ninguém diz em voz alta que a guarnição estava sem pagamento desde o inverno, nem que a corte festejava quando as cartas pedindo homens ficaram sem resposta. Ninguém precisa dizer. Os thughūr são o fardo do sultão; todos na fronteira sabem contar os dias entre a carta e o banquete." # en:d57c9950
+ ghazi_burden.106.a: "Reconstruam-no duas vezes mais forte, dotado em nosso próprio nome. A fronteira saberá que ouvimos." # en:50bf25f5
+ ghazi_burden.106.b: "Guardemos luto em público. A fronteira está longe, e o tesouro está perto." # en:8480885c
+
+ # ----- .108 OMEN: THE BANNERS FLOCK (positive) -----
+ ghazi_burden.108.title: "Os Estandartes Afluem" # en:55e58592
+ ghazi_burden.108.desc: "Um shaykh da fronteira, cuja palavra vai dos ribats às casas de luta, pregou-o abertamente: esta corte é a verdadeira sede da ghazā na nossa era — as suas guerras são guerras de verdade, as suas designações são cumpridas, o seu sultão é sultão dos thughūr e não do banquete. E os rapazes acreditaram. Estão chegando agora, em bandos de dez e vinte, empoeirados, armados e esperando ser alimentados. A credibilidade entre os gazis é um jogo de soma zero; hoje a corrente corre em nossa direção." # en:a261942c
+ ghazi_burden.108.a: "Banqueteiem-nos e alistem-nos. Que todas as cortes rivais saibam para onde foram os voluntários." # en:f35d1623
+ ghazi_burden.108.b: "Abençoem-nos e apontem-lhes a fronteira. Custa-nos pouco." # en:d99815f0
+
+ # ----- .109 OMEN: THE CAPTIVES RETURN (positive) -----
+ ghazi_burden.109.title: "Os Cativos Retornam" # en:c8eb2690
+ ghazi_burden.109.desc: "Dois anos de coletas dos cádis, de fianças dos mercadores e de uma negociação de fronteira conduzida em três línguas deram resultado: a coluna atravessou o desfiladeiro esta manhã — cativos muçulmanos, resgatados e trazidos para casa, alguns deles homens dados por mortos desde antes do início do seu reinado. O saldo do resgate ainda está em aberto. Quem o pagar será dono da história, e a história será contada em todas as mesquitas do reino na sexta-feira." # en:d55f2b29
+ ghazi_burden.109.a: "O tesouro paga o saldo. O sultão resgata os seus." # en:b3c94e1c
+ ghazi_burden.109.b: "As famílias e os cádis carregaram isso até aqui. Que terminem." # en:ba2ee436
+
+ # ----- .150 FATWA CHAIN -----
+ ghazi_burden.150.title: "O Estudioso Propõe uma Sentença" # en:16aefb30
+ ghazi_burden.150.desc: "Um estudioso da corte — formado em Damasco, afiado, ambicioso — propõe uma sentença: um príncipe muçulmano que governa pela yasa em vez da sharia não entrou na lei. Combatê-lo não é apenas permitido, mas obrigatório. A sentença, se adotada, consideraria as suas guerras de segundo nível ghazā em sentido pleno." # en:0f70f9d5
+ ghazi_burden.150.a: "Endossamos a sentença. O clero não vai gostar, mas a doutrina vai." # en:0d54b307
+ ghazi_burden.150.b: "Patrocinem o estudioso com generosidade. Paguemos em ducados, não com o clero." # en:554b4ef2
+ ghazi_burden.150.c: "Recusamos a doutrina. Preservemos a ordem mais ampla." # en:204884a3
+
+ # ----- .160 FRONTIER DESIGNATION -----
+ ghazi_burden.160.title: "Os Voluntários Estão Reunidos — Mas Onde?" # en:9c8f7c82
+ ghazi_burden.160.desc: "O corpo de voluntários está em revista; os capitães aguardam ordens. Fala-se de três teatros nos conventos. Cada um promete um império diferente." # en:10d48774
+ ghazi_burden.160.a: "A Porta do Cáucaso — Geórgia, Derbent, a estepe." # en:078d2ee4
+ ghazi_burden.160.b: "A Estrada de Rum — Anatólia, Trebizonda, o que resta de Constantinopla." # en:c1aacb2c
+ ghazi_burden.160.c: "A Estrada Gaznévida — o Hindustão." # en:51b03b99
+ ghazi_burden.160.d: "Mandem-nos para casa. O reino tem o seu próprio chão." # en:5fe9f805
+
+ # ----- .200 SWORD OF ISLAM -----
+ ghazi_burden.200.title: "Espada do Islã" # en:e0677e27
+ ghazi_burden.200.desc: "A doutrina, paga por inteiro. Os voluntários já não esperam pela revista; chegam antes dela. A khutba de sexta-feira o proclama espada da fé sem hesitar. O dār al-ḥarb sabe que faz fronteira com um Estado gazi, e uma fronteira assim designada não se acalma com facilidade." # en:6f048ba8
+ ghazi_burden.200.a: "A aposta foi ganha." # en:46a2bb6a
+
+ # ----- .201 DERVISH RISING -----
+ ghazi_burden.201.title: "O Levante Dervixe" # en:72b97f21
+ ghazi_burden.201.desc: "O corpo que se reuniu para as suas guerras já não marcha sob o seu estandarte. Um shaykh carismático — descalço, de olhos em chamas, dizendo ter visões — reuniu em torno de si a rede de ribats. Os conventos agora o seguem; os voluntários juram por ele; os cronistas, com fraseado experiente, registram que o projeto gazi da dinastia foi suplantado. O trono sobrevive. A doutrina — e a base que lhe dava corpo — passou a outro vaso." # en:77b197be
+ ghazi_burden.201.a: "O reino se mantém. A fé escolheu outro." # en:55589182
+
+ # ----- .202 GUARDIAN OF THE THUGHUR -----
+ ghazi_burden.202.title: "Guardião dos Thughūr" # en:26ab00f3
+ ghazi_burden.202.desc: "Passou-se um quarto de século. A dinastia não venceu guerras deslumbrantes; tampouco perdeu a sua fronteira. A resposta do murābit é lida como ghazā: guardar a muralha é servir à fé. As crônicas o registrarão assim. Os bônus são modestos; o veredito é honroso." # en:3f660f90
+ ghazi_burden.202.a: "Guardemos a muralha, então." # en:2c9157d3
+
+ # ----- .203 DOCTRINE LAPSES -----
+ ghazi_burden.203.title: "A Doutrina Caduca" # en:184c98bf
+ ghazi_burden.203.desc: "Nenhuma usurpação, nenhum levante, nenhuma perda catastrófica — apenas os anos passaram e as guerras não vieram, ou vieram contra os inimigos errados, ou vieram e não foram creditadas. A corte mantém a palavra gazi no protocolo; todos sabem que é mobília. Os primos se lembram; as crônicas registram." # en:8606a84d
+ ghazi_burden.203.a: "Que seja mobília, então." # en:a2ce7cc3
+
+ # ----- .300 INDICATOR: BATTLE WON -----
+ ghazi_burden.300.title: "Uma Batalha Vencida" # en:25ad3e84
+ ghazi_burden.300.desc: "Enquanto a doutrina da ghazā está sob auditoria, o resultado das batalhas alimenta o registro. Vitórias contra o dār al-ḥarb dão crédito ao reino; batalhas comuns são anotadas, mas passam sem comentário." # en:3fd60bc0
+ ghazi_burden.300.a: "Entendido." # en:8e574a0f
+ ghazi_burden.300.b: "Parar de mostrar notificações de batalhas vencidas." # en:58920970
+ ghazi_burden.300.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .301 INDICATOR: BATTLE LOST -----
+ ghazi_burden.301.title: "Uma Batalha Perdida" # en:6ea967b8
+ ghazi_burden.301.desc: "Derrotas enquanto a doutrina está sob auditoria não passam despercebidas. Os voluntários anotam quem deixou o campo; os cronistas anotam quem pagou os soldos." # en:08e6f12f
+ ghazi_burden.301.a: "Entendido." # en:8e574a0f
+ ghazi_burden.301.b: "Parar de mostrar notificações de batalhas perdidas." # en:2f6be002
+ ghazi_burden.301.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .302 INDICATOR: WAR WON -----
+ ghazi_burden.302.title: "Uma Guerra Vencida" # en:72fad865
+ ghazi_burden.302.desc: "O resultado das guerras é creditado por nível: guerras contra o dār al-ḥarb são o alimento natural da doutrina (crédito pleno, contador de terceiro nível); guerras contra muçulmanos só de nome dão meio crédito sem a fátua e crédito pleno com ela; guerras comuns contra sunitas não dão crédito algum, apenas queixas." # en:7b4a5db2
+ ghazi_burden.302.a: "Entendido." # en:8e574a0f
+ ghazi_burden.302.b: "Parar de mostrar notificações de guerras vencidas." # en:c6c21669
+ ghazi_burden.302.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .303 INDICATOR: WAR LOST -----
+ ghazi_burden.303.title: "Uma Guerra Perdida" # en:f4244c79
+ ghazi_burden.303.desc: "Uma guerra perdida enquanto a ghazā está sob auditoria é o pesadelo da doutrina: a espada falhou em campo; a recompensa do céu, que a doutrina prometia, visivelmente se negou." # en:446e84d9
+ ghazi_burden.303.a: "Entendido." # en:8e574a0f
+ ghazi_burden.303.b: "Parar de mostrar notificações de guerras perdidas." # en:12b0b52b
+ ghazi_burden.303.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .304 INDICATOR: CAPITAL LOST -----
+ ghazi_burden.304.title: "A Capital Perdida" # en:ecda558a
+ ghazi_burden.304.desc: "A própria sede, tomada. A corte do gazi não pode viver por muito tempo sob um teto emprestado; a doutrina pressupõe um trono numa cidade, e essa cidade mudou de mãos." # en:5c981779
+ ghazi_burden.304.a: "Entendido." # en:8e574a0f
+ ghazi_burden.304.b: "Parar de mostrar notificações de perda da capital." # en:9b9db050
+ ghazi_burden.304.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .305 INDICATOR: PROVINCE LOST -----
+ ghazi_burden.305.title: "Uma Província Perdida" # en:ea8b9541
+ ghazi_burden.305.desc: "Terras que o gazi prometeu defender foram tomadas. Cada perda assim alimenta o juízo silencioso dos cronistas; é o fracasso nas pequenas coisas que desacredita as doutrinas." # en:74b2a997
+ ghazi_burden.305.a: "Entendido." # en:8e574a0f
+ ghazi_burden.305.b: "Parar de mostrar notificações de províncias perdidas." # en:6b94d7a6
+ ghazi_burden.305.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .306 INDICATOR: PROVINCE GAINED -----
+ ghazi_burden.306.title: "Uma Província Conquistada" # en:b3ae4b6a
+ ghazi_burden.306.desc: "Terras tomadas em guerra enquanto a doutrina vigora são lidas pelas crônicas como crédito. Terras tomadas do dār al-ḥarb contam em dobro." # en:42ac0633
+ ghazi_burden.306.a: "Entendido." # en:8e574a0f
+ ghazi_burden.306.b: "Parar de mostrar notificações de províncias conquistadas." # en:f7f0b823
+ ghazi_burden.306.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .307 INDICATOR: CONSOLIDATION -----
+ ghazi_burden.307.title: "Uma Mesquita em Solo Conquistado" # en:ce41c1f5
+ ghazi_burden.307.desc: "Em solo tomado do dār al-ḥarb, a consolidação da doutrina agora é visível: uma mesquita, um ribat, uma madraça. É para isso que serve a ghazā, e a umma fica sabendo." # en:fc86bfaf
+ ghazi_burden.307.a: "Entendido." # en:8e574a0f
+ ghazi_burden.307.b: "Parar de mostrar notificações de consolidação." # en:d3c87b6c
+ ghazi_burden.307.c: "Parar de mostrar todas estas notificações." # en:70202a63
+
+ # ----- .500 INTERNAL CAMPAIGN -----
+ ghazi_burden.500.title: "O Muhtasib Aguarda Ordens" # en:1188b59a
+ ghazi_burden.500.desc: "O aparato do censor está pronto. Os conventos foram contados; o bazar, inventariado; os bairros suspeitos, mapeados. Os cadernos do muhtasib estão abertos diante de você; os juristas mais graduados vieram ao seu chamado. Uma campanha no próprio reino — a ghazā interna — será lida nas crônicas como prova de que a doutrina não é só para fronteiras distantes. A primeira campanha fará barulho; a terceira será teatro de que os poetas zombam. Escolha, então, que tipo de pecado será expurgado." # en:722d918b
+ ghazi_burden.500.a: "Fechem as tavernas. Quebrem os jarros de vinho. O vício do bazar será a primeira lição." # en:59036044
+ ghazi_burden.500.b: "Dispersem os shaykhs suspeitos. Os círculos dos ghulāt e os khānaqāhs sem licença não serão tolerados." # en:31c5ecf2
+ ghazi_burden.500.c: "Avancem sobre o outro ramo. As suas mesquitas transferidas, os seus pregadores escoltados para fora, as suas doações pias redirecionadas." # en:ba7b3853
+
+ # ghazi_burden.170: the ghāzī whose taverns are open (the modifier
+ # ghazi_lord_lax_hisba) is made to choose.
+ ghazi_burden.170.title: "O Vinho e a Espada" # en:f93088f1
+ ghazi_burden.170.desc: "Foi dito do mimbar, numa sexta-feira. O pregador acabara de nos abençoar como espada da fé. Então pediu aos fiéis que o seguissem e os conduziu para fora da mesquita, rua principal abaixo, passando pelas tavernas abertas, até o escritório onde os nossos próprios escribas cobram o imposto sobre o vinho. Ali leu o livro de contas em voz alta. O último lançamento era o soldo dos nossos voluntários.\n\nFizemos guerra a outros homens por serem maus muçulmanos. Os homens que cavalgam por nós começaram a perguntar quem cuida das contas em casa. Os juristas querem uma resposta, e não se deixarão enrolar: podemos ficar com as tavernas ou podemos ficar com o título." # en:c7161d60
+ ghazi_burden.170.a: "Tragam-me as chaves das tavernas. Lacrarei as portas com as minhas próprias mãos, e que Deus ajude quem tiver sede." # en:7604a765
+ ghazi_burden.170.b: "Retirem o título, então. Eu governava melhor antes de ser santo." # en:bba786cb
+ ghazi_burden.170.b.tt: "Abrimos mão da pretensão à guerra santa. Se nada mais responder à questão de quem é o nome lido na sexta-feira, a nossa legitimidade ficará abalada." # en:1d36a0a3
+ ghazi_burden.170.c: "O pregador também come desse imposto. Lembrem-no disso, e sirvam o vinho." # en:d954b1aa
+ ghazi_burden.170.c.tt: "Ficamos com as tavernas e com o título. A questão não nos será posta de novo, a menos que nos emendemos e recaiamos uma segunda vez." # en:ec902808

@@ -1,0 +1,17 @@
+﻿l_russian:
+
+ # --- Press the Amirs' Retinues (in_game/common/generic_actions/amir_retinue_actions.txt) ---
+ press_amir_retinues: "Созвать тумены эмиров" # en:f19c9ea4
+ press_amir_retinues_desc: "Призвать собственную конницу эмиров под государево знамя. Их тумены кормятся с их собственных икта и подчиняются своим эмирам; под государевым знаменем они в нашей воле — пока эмиров удаётся заставить помнить, чьё имя стоит на монете.\n\nЦена: [legitimacy|e] и [political_influence|e], а эмиры будут недовольны. Если [estate|e] Дивана сильнее эмиров, это становится обычным делом, а не одолжением." # en:c15ae650
+ press_amir_retinues_diwan_discount_tt: "Диван перевешивает эмиров: смотр — дело реестров, а не уговоров (снижена цена в виде [political_influence|e])" # en:bb829aa5
+
+ PERFORM_press_amir_retinues_ACTION_SETUP: "Когда мы призываем тумены эмиров на государеву службу." # en:80514242
+ PERFORM_press_amir_retinues_ACTION_HEADER: "$MESSENGER$" # en:ac742167
+ PERFORM_press_amir_retinues_ACTION_TITLE: "Тумены идут под государевым знаменем" # en:ab393290
+ PERFORM_press_amir_retinues_ACTION_DESC: "Эмиры привели свою конницу в государев стан. В смотровых списках значится султан; сами люди по-прежнему называют своих эмиров." # en:b083c8bb
+ PERFORM_press_amir_retinues_ACTION_EFFECTS: "$EFFECT$" # en:588d48d7
+ PERFORM_press_amir_retinues_ACTION_LOG: "Мы созвали тумены сословия [SCOPE.sEstate('target').GetName]." # en:3afc9153
+ PERFORM_press_amir_retinues_ACTION_BTN1: "Пусть выступают." # en:684fcc3e
+ PERFORM_press_amir_retinues_ACTION_BTN2: "OK" # en:9ce3bd42
+ PERFORM_press_amir_retinues_ACTION_BTN3: "$common_string_go_to$" # en:84cf5ade
+ PERFORM_press_amir_retinues_ACTION_MAP: "" # en:da39a3ee

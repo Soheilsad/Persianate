@@ -1,0 +1,156 @@
+﻿l_braz_por:
+ # =========================================================
+ # SHATTERED RUM — situation rename + Anatolian legitimacy arc
+ # =========================================================
+ rise_of_the_ottomans: "Rum Despedaçado" # en:b73c845e
+ rise_of_the_ottomans_desc: "A Casa Seljúcida se foi em 1308, e os ilkhans que mantinham o seu cadáver em ordem deixaram de responder há dois anos. O que resta é uma terra de marcas. Begs defendem os seus vales pela espada, gazis saqueiam a costa romana que encolhe, e em Cônia a khutba é lida diante de um trono vazio.\n\nTodo beilhique de [ShowRegionName('anatolia_region')] corre a mesma corrida de revista, impostos e subjugação, mas espadas sozinhas nunca coroaram ninguém aqui. Desde Köse Dağ, todo governante desta terra precisou de um título que o legitimasse: o diploma do ilkhan, o manto do Califa ou o nome seljúcida. Os begs da fronteira buscam o seu na ghazā, combatendo até que o Cairo confirme o título. Os senhores do interior olham para Cônia, onde a velha capital, a velha moeda e os velhos registros esperam por uma mão forte o bastante para tomá-los.\n\nQuem não encontrar título acabará como vassalo de alguém, e as tendas não o chorarão." # en:6f02505e
+ 
+ # ----- reforms -----
+ seljuk_claimant: "Pretendente à Herança Seljúcida" # en:bae32c62
+ seljuk_claimant_desc: "Em 1277, Karamanoğlu Mehmed Beg entrou a cavalo em Cônia, ergueu um pretendente sobre a cidade e decretou que o seu Divã falaria turco. A cidade o expulsou antes de terminar o ano, e a lição vem sendo estudada em todas as marcas desde então: tomar Cônia é fácil. Conservar o que Cônia significa exige a moeda, as estradas e os registros de um sultanato que funcione. Quem se declarar herdeiro será medido pelo próprio Kayqubad, e todo beg da Anatólia rezará para vê-lo fracassar." # en:e8d080cf
+ sultanate_of_rum: "Sultanato de Rum" # en:d1224ced
+ sultanate_of_rum_desc: "A moeda leva o seu nome e os bazares a aceitam. As caravanas circulam sob a sua proteção, o Divã mantém os seus registros em Cônia como fazia sob Kayqubad, e os begs que juraram vê-lo fracassar ajoelharam-se em vez disso. Os túmulos da colina da cidadela têm de novo um guardião. O que a Casa Seljúcida deixou, a sua casa tomou para si." # en:2b06e004
+ 
+ # ----- disaster -----
+ seljuk_inheritance: "A Herança Seljúcida" # en:221b7f5b
+ seljuk_inheritance_desc: "A reivindicação de Cônia foi pronunciada, e toda a Anatólia agora observa para ver se ela se sustenta. Um sultanato é moeda em que os bazares confiam, estradas em que as caravanas confiam e registros mantidos por uma chancelaria que responde a um só homem. Enquanto isso não estiver de pé, a reivindicação é bravata, e cada mês de bravata tem o seu preço." # en:8be4bc24
+ rum_inheritance_not_completed_tt: "A Herança Seljúcida ainda não chegou ao fim" # en:5a4530da
+ rum_inheritance_not_fired_tt: "A Herança Seljúcida ainda não começou" # en:a32d368c
+ rum_inheritance_end_vindicated_tt: "#G Confirmada#!: conclua todos os #Y 4#! passos do programa (Proclamar a Custódia da Velha Capital, Cunhar Moeda em Nosso Nome, Restaurar o Divã de Rum, Reabrir a Grande Estrada), mantenha a [legitimacy|e] em #Y 60+#! por um total de #Y 36 meses#! e domine a Anatólia (#Y 60+#! [locations|e] com a sua capital na Anatólia, OU #Y 3+#! [subjects|e]). Recompensa: a reforma Sultanato de Rum e o ranque de Reino." # en:143f279e
+ rum_inheritance_end_broken_tt: "#R Fracassada#!: a sua [legitimacy|e] cai para #R 5#! ou menos. A reivindicação é retirada e a sua dinastia NUNCA mais poderá declará-la." # en:c047d29f
+ rum_inheritance_end_abandoned_tt: "Abandonada: você não detém mais a reforma Pretendente à Herança Seljúcida" # en:266f958e
+ 
+ # ----- disaster actions -----
+ rum_strike_the_sikka: "Cunhar Moeda em Nosso Nome" # en:86c838ae
+ rum_strike_the_sikka_desc: "Retirar de circulação os dirhams ilcânidas e cunhar moeda em seu próprio nome em Cônia, pelo padrão de peso do antigo sultanato. Todo cambista da Anatólia lerá a inscrição antes de ler qualquer outra coisa." # en:cf22b339
+ rum_reopen_trunk_road: "Reabrir a Grande Estrada" # en:1b239018
+ rum_reopen_trunk_road_desc: "Guarnecer os grandes caravançarás entre Cônia e Sivas, os hans do sultão que Kayqubad ergueu a um dia de cavalgada um do outro. Os mercadores pagavam de bom grado aos antigos sultões, porque a caravana roubada na grande estrada era ressarcida pelo tesouro." # en:1eeddd0c
+ rum_restore_the_diwan: "Restaurar o Divã de Rum" # en:c6b50b88
+ rum_restore_the_diwan_desc: "Chamar de volta os escribas e reabrir os registros à maneira persa da antiga chancelaria. Exige um #Y Divã Regional#! e #Y dois Divãs Locais#! construídos; custa #R -30#! de [legitimacy|e], #R -5#! de [stability|e] e a renda de um ano. Se a sua corte já mantém uma chancelaria persa, os escribas só precisam de novas ordens: #R -10#! de [legitimacy|e] e a renda do ano, nada mais. Os begs sabem exatamente o que um registro significa para eles." # en:10ff50a7
+ 
+ # ----- situation actions (ghazi road) -----
+ endow_chancery_of_rum: "Dotar uma Chancelaria" # en:d2c62f8f
+ endow_chancery_of_rum_desc: "A espada conquistou mais do que a tenda consegue governar. Contrate os escribas, compre os registros e pague o preço inteiro de um aparato montado às pressas: #R a renda de três anos#!, #R -40#! de [legitimacy|e], #R -20#! de [stability|e], com um #Y Divã Regional#! já construído." # en:cc1195f0
+ petition_caliph_for_rum: "Pedir Rum ao Califa" # en:114a4937
+ petition_caliph_for_rum_desc: "Enviar uma embaixada ao califa abássida no Cairo, com presentes dignos de uma investidura, e pedir o título que a fronteira já lhe concede em canções: Sultão de Rum. Os secretários do Califa vão querer ver uma chancelaria por trás do pedido antes de cortar o manto." # en:cadfd3c1
+ rum_petition_strongest_tt: "Você precisa ser a potência mais forte de Rum Despedaçado" # en:9153ccf7
+ rum_two_doors_tt: "Você detém uma reivindicação completa sobre Rum: a Herança Seljúcida confirmada ou a investidura do Califa" # en:c2ea6055
+ 
+ # ----- static modifiers -----
+ STATIC_MODIFIER_NAME_rum_sikka_struck_mod: "A Moeda de Cônia" # en:989c3b0a
+ STATIC_MODIFIER_DESC_rum_sikka_struck_mod: "Moeda cunhada em nome do próprio governante na velha capital. Sikka e khutba são os dois antigos direitos de um soberano, e um deles agora viaja em cada bolsa." # en:53bacd51
+ STATIC_MODIFIER_NAME_rum_trunk_road_mod: "A Grande Estrada Reaberta" # en:83984455
+ STATIC_MODIFIER_DESC_rum_trunk_road_mod: "Os caravançarás entre Cônia e Sivas estão guarnecidos, e as caravanas pagam os seus pedágios às nossas portas." # en:0ce5a6af
+ STATIC_MODIFIER_NAME_rum_diwan_restored_mod: "O Divã de Rum" # en:ac748ff4
+ STATIC_MODIFIER_DESC_rum_diwan_restored_mod: "A chancelaria mantém os registros como os sultões os mantinham, e o que está escrito pode ser tributado." # en:3c388dc1
+ STATIC_MODIFIER_NAME_rum_old_capital_mod: "A Velha Capital" # en:680a9270
+ STATIC_MODIFIER_DESC_rum_old_capital_mod: "Cônia está em nosso poder: a cidadela, a Mesquita de Alaeddin, os túmulos de oito sultões. Perca a cidade e a reivindicação fica nua até que seja retomada." # en:5038904c
+ STATIC_MODIFIER_NAME_rum_program_relief_mod: "A Reivindicação Avança" # en:ac8762ce
+ STATIC_MODIFIER_DESC_rum_program_relief_mod: "Mais uma prova de custódia está concluída, e por algum tempo os céticos encontram plateias menores." # en:e8963bc7
+ STATIC_MODIFIER_NAME_rum_conquest_glory: "Glória das Armas do Pretendente" # en:01d8f554
+ STATIC_MODIFIER_DESC_rum_conquest_glory: "Uma guerra vencida sob a reivindicação. Vitórias convencem a Anatólia mais depressa que qualquer jurista." # en:3a60c321
+ STATIC_MODIFIER_NAME_rum_defeat_shame: "Vergonha das Armas do Pretendente" # en:2b1190d1
+ STATIC_MODIFIER_DESC_rum_defeat_shame: "Uma guerra perdida sob a reivindicação. A esta altura, todas as tendas da Anatólia já ouviram falar." # en:8ec902f5
+ 
+ # ----- events -----
+ rum.1.title: "A Khutba em Cônia" # en:d5c035f5
+ rum.1.desc: "Na Mesquita de Alaeddin, na colina da cidadela, o khatib faz uma pausa onde cabe o nome de um sultão. Desde 1308 essa pausa foi preenchida pelo nome do ilkhan, depois pelo silêncio. Hoje ele lê o nosso.\n\nNa congregação há cádis que se lembram da antiga chancelaria, mercadores que se lembram das estradas seguras e pelo menos três homens que cavalgarão esta noite para contar aos seus begs o que foi dito. Os nossos pais recebiam as suas patentes dos governadores do ilkhan, e acabamos de declarar morta toda aquela ordem. Até cunharmos moeda, guardarmos estradas e mantermos registros, somos um beilhique que disse uma palavra grande demais." # en:fadc0c17
+ rum.1.a: "A palavra foi dita. Agora a tornamos verdade." # en:6f0eddb7
+ rum.10.title: "A Moeda Cunhada" # en:3c70af75
+ rum.10.desc: "Os primeiros dirhams saem dos cunhos em Cônia, com o nosso nome e o peso do antigo sultanato. Os cambistas do bazar os testam contra a moeda ilcânida, dão de ombros e os aceitam ao par. Aquele dar de ombros vale mais que qualquer cerimônia. A partir de hoje, toda bolsa que atravessa a Anatólia leva a nossa reivindicação dentro dela." # en:58f45c36
+ rum.10.a: "Que passe de mão em mão." # en:47c504bb
+ rum.11.title: "A Estrada Resiste" # en:51a94f93
+ rum.11.desc: "Uma caravana vinda de Tabriz chegou a Cônia pela grande estrada, dormiu nos hans do sultão sob as nossas guarnições, pagou os nossos pedágios e nada perdeu no caminho. Os mercadores já contam a história em três bazares. Os antigos sultões ergueram o seu trono exatamente sobre isto: uma estrada onde o pedágio saía mais barato que o roubo." # en:564727f7
+ rum.11.a: "Mais seguro sob uma só mão." # en:da360bab
+ rum.12.title: "O Divã de Rum" # en:ac748ff4
+ rum.12.desc: "A chancelaria está constituída, e escribas formados à maneira persa assumem a custódia dos registros: os róis de impostos, as concessões de terra, as listas de revista que os begs guardavam em suas próprias casas desde a queda do sultanato. Uma propriedade que foi medida e registrada pode ser convocada, tributada e redistribuída. Os begs entenderam isso antes de nós, e é por isso que os registros precisavam vir cedo." # en:47066ecb
+ rum.12.a: "O que está escrito pode ser governado." # en:0d39d293
+ rum.13.title: "A Velha Capital" # en:680a9270
+ rum.13.desc: "Cônia é nossa. A cidadela, a Mesquita de Alaeddin, os túmulos dos oito sultões cuja herança reivindicamos, tudo está sob a nossa guarnição, e a khutba na colina agora leva o nosso nome.\n\nEm 1277 os Karamanoğlu tomaram esta cidade por uma estação e a perderam, e os homens ainda contam a história. A primeira prova de custódia é a posse. A segunda é conservá-la." # en:c4c1b92e
+ rum.13.a: "A sede foi tomada. Agora, o trabalho." # en:f74afbae
+ rum.14.title: "A Velha Capital Perdida" # en:4d13ac58
+ rum.14.desc: "Cônia escapou das nossas mãos, e com ela a primeira prova de tudo o que reivindicamos. Os begs trocam a notícia ao redor das fogueiras das tendas, os cádis guardam um silêncio cauteloso, e a moeda que cunhamos ali passa de mão em mão acompanhada de um sorriso de escárnio.\n\nA reivindicação sobrevive. Ficará nua até que a cidade volte a ser nossa." # en:ce9493d3
+ rum.14.a: "Retomem-na. Nada mais conserta isto." # en:37f8f392
+ rum.20.title: "A Herança Comprovada" # en:d902a8ed
+ rum.20.desc: "A moeda circula, a estrada resiste, o Divã mantém os registros, e os begs que juraram que cairíamos ajoelharam-se, uns sob a espada e outros ao ver os demais ajoelhados. Na Mesquita de Alaeddin o khatib lê o nome de um Sultão de Rum, e desta vez ninguém na Anatólia ri.\n\nO que a Casa Seljúcida deixou, a nossa casa tomou para si." # en:3bad7043
+ rum.20.a: "O Sultanato de Rum vive outra vez, e é nosso." # en:fd4806b3
+ rum.21.title: "A Reivindicação se Rompe" # en:f9c3d619
+ rum.21.desc: "Acabou, e acabou conosco. A palavra que dissemos na Mesquita de Alaeddin não pôde ser tornada verdade. Em algum ponto entre a moeda, as estradas, os registros e a obediência, o aparato falhou, e toda a Anatólia o viu falhar.\n\nOs begs contarão esta história aos seus filhos: a casa que estendeu a mão para a coroa de Kayqubad e a deixou cair. Ninguém do nosso nome voltará a pronunciar aquela khutba." # en:7a0a3efc
+ rum.21.a: "Fomos longe demais. Isso será lembrado." # en:215da0f1
+ rum.2.title: "As Marcas Sem Senhor" # en:aad4e0b7
+ rum.2.desc: "Os mensageiros já não vêm. A chancelaria do ilkhan, que confirmava os nossos pais em suas marcas e cobrava o seu dízimo dos nossos saques, deixou de existir. Todo beg da Anatólia detém hoje exatamente o que a sua espada detém.\n\nOs begs da fronteira dizem que a resposta está escrita na própria fronteira: levar adiante a ghazā e deixar que o Cairo confirme o que a espada já provou. As velhas famílias de cádis do interior dizem que a Anatólia já foi um sultanato, que os registros e as estradas se lembram de Cônia, e que quem toma essa herança toma uma coroa. Os mais velhos nas tendas dizem o que sempre disseram: o beg que estende a mão além da sua marca perde também a marca." # en:ded3e6c1
+ rum.2.a: "A fronteira é a nossa patente. Levemos adiante a ghazā." # en:fcfdad80
+ rum.2.b: "A Herança Seljúcida espera em Cônia. Nós a reivindicamos." # en:676fe984
+ rum.2.c: "Os nossos pais foram begs. As suas tendas nos bastam." # en:3388e6e4
+ RUM_INHERITANCE_PROGRAM_TRACK: "As Quatro Provas" # en:267c21e9
+ # ----- base start events, reframed (the .1 desc is shared by .2) -----
+ rise_of_the_ottomans.1.title: "A Mais Forte das Marcas" # en:4cff4a31
+ rise_of_the_ottomans.1.desc: "A ordem do ilkhan está morta e Rum jaz sem senhor, uma terra de marcas onde cada beg detém o que a sua espada detém. Nenhuma coroa paira sobre a Anatólia. Está em aberto a questão de quem forjará uma, e cada rol de revista e cada registro de impostos é um argumento nessa disputa.\n\nHoje, a mais forte das marcas é [target_country.GetName], sob [target_character.GetName]. Hoje. Os begs fazem as suas próprias contas, e a conta muda a cada temporada de campanha.\n\nA força decide quem é temido. Nunca decidiu ainda quem é sultão. A casa que quiser mais do que uma marca precisa encontrar um título que a terra aceite, e a terra já viu títulos fracassarem." # en:e5d95030
+ rise_of_the_ottomans.1.a: "Um beg não é um sultão. Alguém devia lembrá-los disso." # en:a46e4a79
+ rise_of_the_ottomans.2.title: "Primazia entre as Marcas" # en:4405b21c
+ rise_of_the_ottomans.2.a: "Primazia hoje. A coroa quando a tivermos merecido." # en:6bda2c94
+ RUM_INHERITANCE_HIGH_TRACK: "Rumo à Confirmação" # en:0b09f4fb
+ # Base string uses Country.GetTownsAndCities, a data promote removed in
+ # 1.2.0 (it throws "FetchData failed" whenever the end conditions render).
+ # Overridden without the dead promote.
+ strongest_beylik_has_over_75_locations: "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetName] possui pelo menos 500 [locations|e] (atualmente: [SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetOwnedLocationCount]) e 50 [towns_or_cities|e]." # en:f0e67e49
+ # ----- panel track tooltips (plain language) -----
+ RUM_INHERITANCE_PROGRAM_TRACK_TT: "#T As quatro provas de custódia#!\nConclua as quatro para poder vencer. Cada uma é um botão neste painel. O preço em [legitimacy|e] sobe a cada passo, e cada passo se paga com o tempo:\n#Y 1.#! #b Proclamar a Custódia da Velha Capital#! (#R -10#! de [legitimacy|e]): exige possuir #Y Cônia#!. Se você perder Cônia depois, este passo é #R revogado#! até que você a retome e a proclame de novo.\n#Y 2.#! #b Cunhar Moeda em Nosso Nome#! (#R -20#!): cunhar moedas em seu próprio nome. Exige o passo 1.\n#Y 3.#! #b Restaurar o Divã de Rum#! (#R -30#!, #R -5#! de [stability|e], a renda de um ano): funda a sua chancelaria à maneira persa. Exige o passo 2, além de um #Y Divã Regional#! e #Y dois Divãs Locais#! construídos em suas terras.\n#Y 4.#! #b Reabrir a Grande Estrada#! (#R -40#!): exige o passo 3 e possuir #Y Cônia#! e #Y Sivas#!." # en:44594052
+ RUM_INHERITANCE_HIGH_TRACK_TT: "#T Por quanto tempo o reino acreditou em você#!\nConta cada mês em que a sua [legitimacy|e] está em #Y 60 ou mais#! (no total, não consecutivos). Aos #Y 36 meses#!, este requisito para a vitória está cumprido.\n\nA sua reivindicação drena [legitimacy|e] todo mês. Estar #b em guerra#! compensa a perda, e #b vencer guerras#!, #b vencer batalhas#! e #b tomar terras#! somam mais. Cada passo concluído do programa também acrescenta uma recuperação permanente." # en:a397410b
+ # ----- proclamation action -----
+ rum_proclaim_old_capital: "Proclamar a Custódia da Velha Capital" # en:e11e81a6
+ rum_proclaim_old_capital_desc: "Ficar de pé na Mesquita de Alaeddin, em Cônia, e fazer a khutba nomeá-lo guardião da sede da Casa Seljúcida. Exige possuir Cônia e custa [legitimacy|e] ao ser proclamada. Desbloqueia a ação Intimar à Obediência contra os outros beilhiques." # en:3acd47a8
+ # ----- summons action + CB -----
+ rum_summon_to_obedience: "Intimar à Obediência" # en:7ca9ff28
+ rum_summon_to_obedience_desc: "O guardião da Velha Capital exige a obediência de uma marca vizinha e ganha o direito de tomá-la pela espada se ela recusar. Custa #R 5#! de [legitimacy|e]; concede um [casus_belli|e] de conquista limitado à Anatólia." # en:0d4557d6
+ rum_summon_select_country: "Intimar qual marca?" # en:e782805e
+ rum_summon_no_countries: "Nenhum beilhique vizinho pode ser intimado." # en:e5401e1b
+ cb_rum_custody: "Custódia de Rum" # en:1b8f97d5
+ cb_rum_custody_desc: "Esta marca foi intimada à obediência pelo guardião da Velha Capital e recusou. A reivindicação de Cônia traz consigo a espada, dentro da Anatólia e em nenhum outro lugar." # en:b1ed77c1
+ RUM_CUSTODY_WAR_NAME: "$NUM$$ORDER$ Intimação $FIRSTNAME$ contra $SECONDNAME$" # en:d5f61b4a
+ # ----- hook notifications (rum.30-36) -----
+ rum.30.title: "Vitória sob a Reivindicação" # en:0428ba3e
+ rum.30.desc: "O campo é nosso, e a Anatólia estava olhando. Os cádis vão mencioná-lo depois das orações de sexta-feira, e os begs que duvidaram de nós vão passar a noite recontando os seus cavaleiros." # en:56dfdd48
+ rum.30.a: "Que se conte isto nos bazares." # en:8cd121a3
+ rum.30.b: "Pare de me mostrar notificações de batalhas vencidas." # en:58920970
+ rum.30.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.31.title: "Derrota sob a Reivindicação" # en:b54c50de
+ rum.31.desc: "O campo está perdido, e a Anatólia também estava olhando. Esta noite, todo cético em toda tenda recebe o seu argumento de mão beijada." # en:f2a44c2e
+ rum.31.a: "Responderemos a isto em campo." # en:8b3b4619
+ rum.31.b: "Pare de me mostrar notificações de batalhas perdidas." # en:2f6be002
+ rum.31.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.32.title: "Uma Guerra Vencida sob a Reivindicação" # en:9f763514
+ rum.32.desc: "A guerra está ganha e os termos são nossos. O pretendente de Cônia defendeu o que reivindicava e tomou o que lhe era devido, e nenhum jurista da Anatólia pode discutir com um tratado. Por uma temporada, os céticos seguram a língua." # en:3c5a1dc6
+ rum.32.a: "Que a khutba faça menção a isto." # en:64310769
+ rum.32.b: "Pare de me mostrar notificações de guerras vencidas." # en:c6c21669
+ rum.32.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.33.title: "Uma Guerra Perdida sob a Reivindicação" # en:0b261052
+ rum.33.desc: "A guerra está perdida. Um guardião que não consegue defender a própria reivindicação guarda muito pouco, e essa frase está sendo dita esta noite em todos os bazares da grande estrada." # en:26a886d2
+ rum.33.a: "Suportemos. Reconstruamos." # en:7ae8c1ea
+ rum.33.b: "Pare de me mostrar notificações de guerras perdidas." # en:12b0b52b
+ rum.33.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.34.title: "A Própria Sede Está Perdida" # en:d04ab64e
+ rum.34.desc: "A nossa própria capital caiu nas mãos do inimigo. Os begs já não sussurram as suas dúvidas nas tendas. Dizem-nas em voz alta, às nossas custas, em verso." # en:2a203ede
+ rum.34.a: "Ainda não acabamos." # en:7b749e85
+ rum.34.b: "Pare de me mostrar notificações de perda da capital." # en:9b9db050
+ rum.34.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.35.title: "Terreno Perdido sob a Reivindicação" # en:c5be05d6
+ rum.35.desc: "Uma província escapou das nossas mãos, e a terra mantém a conta. Pequenas perdas dão pequenos argumentos, e os céticos os colecionam como avarentos colecionam moedas de cobre." # en:5bb45930
+ rum.35.a: "Será recuperada." # en:96cb3146
+ rum.35.b: "Pare de me mostrar notificações de províncias perdidas." # en:6b94d7a6
+ rum.35.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ rum.36.title: "Terreno Tomado sob a Reivindicação" # en:3d1d2194
+ rum.36.desc: "Uma província passou para a nossa mão, e a terra também mantém essa conta. O antigo sultanato foi montado exatamente assim da primeira vez, a obediência de um vale depois da outra." # en:f95b672c
+ rum.36.a: "Mais um vale obedece." # en:d0cbeb82
+ rum.36.b: "Pare de me mostrar notificações de províncias conquistadas." # en:f7f0b823
+ rum.36.c: "Pare de me mostrar qualquer uma destas notificações." # en:70202a63
+ # ----- program v2: requirement tooltips, integrate action, mandate bleed -----
+ rum_diwan_buildings_tt: "Você construiu um #Y Divã Regional#! e pelo menos #Y dois Divãs Locais#!" # en:a94055fb
+ rum_chancery_building_tt: "Você construiu um #Y Divã Regional#!" # en:ffc9dabf
+ rum_consolidate_the_conquest: "Consolidar a Conquista" # en:9f056ec9
+ rum_consolidate_the_conquest_desc: "Integrar por completo, de uma só vez, uma província anatólia conquistada: os cádis nomeados, os registros abertos, os filhos dos begs levados à corte como hóspedes. Remanejar cádis, porém, vai afetar a nossa própria estabilidade e legitimidade." # en:8ff6409a
+ rum_consolidate_select_province: "Consolidar qual província?" # en:1152b273
+ rum_consolidate_no_provinces: "Nenhuma província anatólia conquistada para consolidar." # en:82ef4480
+ AUTO_MODIFIER_NAME_rum_march_without_mandate: "Marca sem Mandato" # en:df2bf658
+ AUTO_MODIFIER_DESC_rum_march_without_mandate: "O ilkhan que confirmava esta casa em sua marca se foi, e a casa nada reivindicou em seu lugar: nem a ghazā, nem Cônia. A cada mês sem resposta, os juramentos dos begs valem um pouco menos. Adote o Sultanato Gazi ou declare a reivindicação seljúcida para estancar a sangria." # en:f6ce26ca
+ strongest_beylik_holds_anatolia_tt: "O beilhique mais forte é independente, está em paz e detém (com os seus súditos) pelo menos sete décimos da Anatólia" # en:7944417a

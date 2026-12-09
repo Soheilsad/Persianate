@@ -1,0 +1,99 @@
+﻿l_spanish:
+ # The Khān's Authority (scripted_effects/24_khan_authority_effects.txt)
+ ULUS_AUTHORITY_CARD: "La Autoridad del khan" # en:96f057ae
+ ULUS_AUTHORITY_FROZEN: "Aquí nada se mueve mientras un beg tenga al khan en su poder." # en:3150675d
+ ULUS_AUTHORITY_LABEL: "Autoridad (sobre 100)" # en:4bc03dfd
+ ULUS_AUTHORITY_MONTH_LABEL: "Cambio mensual" # en:62e9da47
+ ULUS_AUTHORITY_TT: "La posición del khan ante sus emires. Es suya y de nadie más: un nuevo khan recibe la mitad de la de su predecesor, y nunca menos de 10.\n\n#Y Cada mes:#! #G +0.03#! mientras reine un khan adulto (#R -0.05#! bajo un niño o un regente), #G +0.04#! mientras su corona pese más que sus propios begs, #G +0.05#! una vez vigente el Kurultai anual, #G +0.02#! por cada señor comprometido con la sede, #R -0.10#! por cada casa en abierta rebeldía.\n\n#Y Hechos:#! una guerra ganada #G +8#!, una gran batalla #G +1#!, una casa rebelde quebrada en la guerra #G +10#!, un decreto que todas las casas acatan #G +3#!. Una guerra perdida #R -10#!, un decreto rechazado por la parte de más peso del ulus #R -15#!, una carta de inmunidad concedida #R -8#!." # en:f0f6e794
+ ULUS_AUTHORITY_BAR_LABEL: "Los tres mayores emires deben superar su peso en" # en:2adbc131
+ ULUS_AUTHORITY_BAR_TT: "Cuántas veces el peso del khan deben reunir entre sus tres mayores emires para poder alzar un khan propio a su muerte, o para que uno de ellos pueda alzarse contra él.\nEs 4 veces (0.5 + autoridad ÷ 100): #Y 2.0#! sin autoridad, #Y 4.0#! con 50, #Y 6.0#! con 100." # en:7cb2d392
+ ULUS_DECREES_LABEL: "Decretos vigentes (de 5)" # en:6a4f1eef
+ ULUS_DECREES_TT: "Los decretos del khan, cada uno de los cuales requiere el anterior y más autoridad que el último:\n1. #Y El Kurultai anual#! (autoridad 20)\n2. #Y La tasación de Kebek#! (30)\n3. #Y Darughas en las ciudades#! (40)\n4. #Y El khan confirma#! (50)\n5. #Y Los tümenes son del khan#! (60)\nDespués, #Y Un ulus, un khan#! (75, ninguna casa en rebeldía y todas las casas sin carta dispuestas a acatar): el ulus se convierte en un solo reino.\n\nLos proclama el khan desde las acciones del ulus." # en:6983ba5f
+ ULUS_DECREE_FOR_LABEL: "Próximo decreto: peso que acataría (incluido el del khan)" # en:124f3f25
+ ULUS_DECREE_AGAINST_LABEL: "Próximo decreto: peso que lo rechazaría" # en:afb3f9a5
+ ULUS_DECREE_RECKONING_TT: "Se consulta a cada casa de emires, una por una. Una casa acata si su cómputo no es negativo:\n#G +#! el peso del khan × (0.5 + autoridad ÷ 100)\n#R −#! el peso propio de la casa, con los tümenes y los aliados que la respaldan\n#R −#! 1.5 por cada decreto ya vigente\n#G +#! una vigésima parte de lo que opina del khan\n#G +#! 3 por un matrimonio con la sede\nUna casa comprometida con el khan, o súbdita suya, acata siempre. Pasa el cursor sobre cualquier casa de la lista de emires para ver su cómputo.\n\n#Y Si el peso que rechaza es mayor que el peso que acata, el decreto fracasa#!: se retira, el khan pierde 15 de autoridad y no puede volver a intentarse en diez años.\n#Y En caso contrario, queda vigente#! y obliga a las casas que acataron. Cada casa que lo rechazó queda en abierta rebeldía." # en:a29def66
+ ULUS_DECREE_HOUSE_LINE: "#T Ante el próximo decreto del khan#!\nCómputo: [Country.MakeScope.GetVariable('ulus_decree_margin').GetValue|1+=] (acata con 0 o más)" # en:7151cb3d
+ ULUS_DEFIANT_HEADER: "Casas en abierta rebeldía" # en:9c65250a
+ ULUS_DEFIANT_TT: "Estas casas rechazaron un decreto. No cumplen ninguno de sus términos, cada una le cuesta al khan #R 0.10#! de autoridad al mes, y él tiene contra cada una un casus belli que le permite hacerle la guerra dentro del ulus.\n\nPuede poner fin a la rebeldía de una casa de cuatro maneras:\n• #Y quebrarla#!: si gana la guerra, la casa acata todos los decretos vigentes (#G +10#! de autoridad);\n• #Y ganársela#! con regalos (la acción Ganarse una casa), si no tiene demasiado mala opinión de él;\n• #Y concederle una carta#! (la acción Conceder una carta): queda libre para siempre de los decretos que rechazó, y él pierde #R 8#! de autoridad;\n• #Y esperar a que ceda#!: al cabo de cinco años entra en razón por sí sola si su cómputo ha cambiado." # en:875c3b9d
+ ULUS_DEFIANT_ROW_TT: "$ULUS_WEIGHT_BREAKDOWN$\n\n$ULUS_DECREE_HOUSE_LINE$" # en:6a992f5c
+ ULUS_DEFIANT_ROW_WEIGHT: "peso [Country.MakeScope.GetVariable('ulus_weight_eff').GetValue|1]" # en:4431731d
+ ULUS_DECREE_ASSESSMENT_MULTIPLIER: "Tasación de Kebek sobre las casas que la acatan" # en:e20aefb0
+ ulus_decree_1: "Decreto: el Kurultai anual" # en:b29ceb51
+ ulus_decree_1_desc: "El khan reúne a las casas cada año, como exige la yasa, y estas acuden. Su autoridad crece #G 0.05#! al mes mientras esté vigente.\n\nSe pregunta a cada casa de emires si acatará. El decreto queda vigente si el peso que acata, incluido el del khan, es al menos igual al peso que lo rechaza; la casa que lo rechace quedará entonces en abierta rebeldía. Si lo rechaza la parte de más peso, el decreto fracasa." # en:7fafabdb
+ ulus_decree_1_effect_tt: "#T El Kurultai anual#!\nEl khan reúne a las casas cada año, como exige la yasa, y estas acuden. Su autoridad crece #G 0.05#! al mes mientras esté vigente." # en:47c3f8a9
+ ulus_decree_needs_authority_1_tt: "La autoridad del khan es de al menos #Y 30#!" # en:d11f46ff
+ ulus_decree_2: "Decreto: la tasación de Kebek" # en:75094bfe
+ ulus_decree_2_desc: "Una sola moneda y una sola tasación en todo el ulus. Las casas que acatan pagan un qubchur un cincuenta por ciento mayor.\n\nSe pregunta a cada casa de emires si acatará. El decreto queda vigente si el peso que acata, incluido el del khan, es al menos igual al peso que lo rechaza; la casa que lo rechace quedará entonces en abierta rebeldía. Si lo rechaza la parte de más peso, el decreto fracasa." # en:43f46321
+ ulus_decree_2_effect_tt: "#T La tasación de Kebek#!\nUna sola moneda y una sola tasación en todo el ulus. Las casas que acatan pagan un qubchur un cincuenta por ciento mayor." # en:b9d83adf
+ ulus_decree_needs_authority_2_tt: "La autoridad del khan es de al menos #Y 35#!" # en:e0cf8c1f
+ ulus_decree_3: "Decreto: darughas en las ciudades" # en:6ee01123
+ ulus_decree_3_desc: "Los propios hombres del khan se instalan en las ciudades de las casas que acatan. Por cada una de esas casas gana un #G 1%#! de poder de la corona; cada una de ellas pierde un #R 10%#! del poder de sus begs.\n\nSe pregunta a cada casa de emires si acatará. El decreto queda vigente si el peso que acata, incluido el del khan, es al menos igual al peso que lo rechaza; la casa que lo rechace quedará entonces en abierta rebeldía. Si lo rechaza la parte de más peso, el decreto fracasa." # en:67132140
+ ulus_decree_3_effect_tt: "#T Darughas en las ciudades#!\nLos propios hombres del khan se instalan en las ciudades de las casas que acatan. Por cada una de esas casas gana un #G 1%#! de poder de la corona; cada una de ellas pierde un #R 10%#! del poder de sus begs." # en:0e0c22cc
+ ulus_decree_needs_authority_3_tt: "La autoridad del khan es de al menos #Y 40#!" # en:a47bc23f
+ ulus_decree_4: "Decreto: el khan confirma" # en:3e791c86
+ ulus_decree_4_desc: "Ninguna casa que acate puede instalar a un nuevo jefe sin el yarligh del khan. Cada una de esas casas cuenta solo la mitad a la hora de alzar un nuevo khan cuando muere el anterior.\n\nSe pregunta a cada casa de emires si acatará. El decreto queda vigente si el peso que acata, incluido el del khan, es al menos igual al peso que lo rechaza; la casa que lo rechace quedará entonces en abierta rebeldía. Si lo rechaza la parte de más peso, el decreto fracasa." # en:2fd8c5fc
+ ulus_decree_4_effect_tt: "#T El khan confirma#!\nNinguna casa que acate puede instalar a un nuevo jefe sin el yarligh del khan. Cada una de esas casas cuenta solo la mitad a la hora de alzar un nuevo khan cuando muere el anterior." # en:f1ddf3eb
+ ulus_decree_needs_authority_4_tt: "La autoridad del khan es de al menos #Y 50#!" # en:6694b810
+ ulus_decree_5: "Decreto: los tümenes son del khan" # en:8cc27f9d
+ ulus_decree_5_desc: "El khan puede asignar los mandos de las casas que acatan. Una cuarta parte del peso de cada una de esas casas respalda a la sede y cuenta a su favor en la barra.\n\nSe pregunta a cada casa de emires si acatará. El decreto queda vigente si el peso que acata, incluido el del khan, es al menos igual al peso que lo rechaza; la casa que lo rechace quedará entonces en abierta rebeldía. Si lo rechaza la parte de más peso, el decreto fracasa." # en:ffb7471a
+ ulus_decree_5_effect_tt: "#T Los tümenes son del khan#!\nEl khan puede asignar los mandos de las casas que acatan. Una cuarta parte del peso de cada una de esas casas respalda a la sede y cuenta a su favor en la barra." # en:63a22752
+ ulus_decree_needs_authority_5_tt: "La autoridad del khan es de al menos #Y 60#!" # en:783c1bc8
+ ulus_decree_not_failed_lately_tt: "Ningún decreto ha sido rechazado por la parte de más peso del ulus en los últimos diez años" # en:4d112ebd
+ ulus_decree_reckoning_tt: "#T Cómo responderán las casas#!\n#G Acatarían:#! [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_obey_count').GetValue|0] casas. #R Rechazarían:#! [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_refuse_count').GetValue|0] casas. Sus nombres figuran en el panel del ulus, bajo La Autoridad del khan; pasa el cursor sobre una casa de la lista de emires para ver su cómputo." # en:b9623557
+ ulus_decree_will_stand_tt: "#G El decreto quedará vigente.#! Peso que acata, incluido el nuestro: #Y [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_for').GetValue|1]#!. Peso que rechaza: #Y [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_against').GetValue|1]#!.\nContra cada casa que lo rechace obtenemos un casus belli que nos permite hacerle la guerra dentro del ulus, y perdemos #R 0.10#! de autoridad al mes mientras dure su rebeldía. Si todas las casas acatan, ganamos #G 3#! de autoridad." # en:46569578
+ ulus_decree_will_fail_tt: "#R El decreto FRACASARÁ.#! Peso que acata, incluido el nuestro: #Y [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_for').GetValue|1]#!. Peso que rechaza: #Y [GetUniqueInternationalOrganization('ulus_chaghatay').MakeScope.GetVariable('ulus_decree_against').GetValue|1]#!.\nSe retirará. Perdemos #R 15#! de autoridad, las casas que lo rechazaron pensarán peor de nosotros y no podrá proclamarse ningún decreto en diez años." # en:c6439caa
+ ulus_decree_6: "Decreto: un ulus, un khan" # en:5f7b8188
+ ulus_decree_6_desc: "Los cinco decretos están vigentes y ninguna casa los desafía. El khan declara lo que ya han hecho realidad: hay un solo ulus y es suyo. Las casas que acatan pasan a formar parte de su reino; las que tienen su carta, y los reyes clientes, quedan como súbditos suyos." # en:c2ed28d4
+ ulus_decree_6_effect_tt: "#T Un ulus, un khan#!\nToda casa que acata pasa a formar parte de nuestro reino con sus hombres, su tesoro y su gente. Las casas que tienen nuestra carta y los reyes clientes pasan a ser súbditos nuestros. #Y El Ulus de Chagatai deja de existir como organización: nosotros somos el kanato.#!\nGanamos #G 50#! de unidad de la horda y #G 50#! de prestigio, y durante treinta años #G +25%#! de tamaño de leva, #G +10%#! de moral, #G -50%#! de antagonismo y un casus belli, renovado cada año, contra cada otra horda con la que tengamos frontera." # en:179426a2
+ ulus_decree_needs_authority_6_tt: "La autoridad del khan es de al menos #Y 75#!" # en:31526859
+ ulus_decree_no_defiance_tt: "Ninguna casa está en abierta rebeldía" # en:371721d2
+ ulus_decree_all_would_obey_tt: "Todas las casas sin carta acatarían" # en:16cb68bd
+ ulus_win_over_a_house: "Ganarse una casa" # en:a53593eb
+ ulus_win_over_a_house_desc: "Envía a una casa en abierta rebeldía túnicas, caballos y un lugar de honor en el kurultai. Si no tiene demasiado mala opinión de nosotros, los acepta, abandona su rebeldía y acata todos los decretos vigentes." # en:e5a7a4d2
+ ulus_win_over_opinion_tt: "Su opinión de nosotros es de al menos #Y -50#!" # en:66b828b5
+ ulus_win_over_effect_tt: "Esta casa abandona su rebeldía y acata todos los decretos vigentes contra los que no tenga carta. Mejora su opinión de nosotros (#G +40#! de opinión) y ganamos #G 2#! de autoridad." # en:f88b0366
+ ulus_grant_tarkhan: "Conceder una carta" # en:028e9ea5
+ ulus_grant_tarkhan_desc: "Libera a una casa rebelde, por nuestro yarligh, de todos los decretos que rechazó. Una casa tarkhan queda exenta para siempre: zanja hoy la disputa, y esa casa nunca estará obligada por esos decretos." # en:666c8885
+ ulus_tarkhan_effect_tt: "La rebeldía de esta casa termina de inmediato. Queda #Y exenta para siempre#! de todos los decretos que rechazó. Perdemos #R 8#! de autoridad. Si alguna vez el ulus se convierte en un solo reino, una casa con carta queda como súbdita nuestra y no pasa a formar parte de nuestro propio reino." # en:bc993f81
+ cb_enforce_the_decree: "Imponer el decreto" # en:c2aa759c
+ cb_enforce_the_decree_desc: "El khan contra una casa que rechazó su decreto. Basta con ganar la guerra: la casa acatará entonces todos los decretos vigentes." # en:b2c2288f
+ cb_gather_the_uluses: "Reunir los ulus" # en:c98ea84c
+ cb_gather_the_uluses_desc: "El khan que hizo de los Chagatai un solo reino, contra otra horda de la estepa." # en:297e5b81
+ opinion_ulus_decreed_too_far: "Decretó más allá de sus fuerzas" # en:be186975
+ opinion_ulus_won_over: "Ganada con regalos" # en:0ea92f47
+ STATIC_MODIFIER_NAME_ulus_decree_darugha_seated_mod: "El darugha del khan" # en:a74ae87a
+ STATIC_MODIFIER_DESC_ulus_decree_darugha_seated_mod: "El hombre del khan se ha instalado en nuestras ciudades y cuenta lo que es del khan." # en:b9bba123
+ STATIC_MODIFIER_NAME_ulus_decree_darughas_mod: "Darughas en las ciudades de los emires" # en:c39612ec
+ STATIC_MODIFIER_DESC_ulus_decree_darughas_mod: "Los hombres del khan se han instalado en las ciudades de las casas que acatan el tercer decreto." # en:c1f4c728
+ STATIC_MODIFIER_NAME_ulus_tarkhan_mod: "Casa tarkhan" # en:06ce97bf
+ STATIC_MODIFIER_DESC_ulus_tarkhan_mod: "Por el yarligh del khan, esta casa está libre de decretos que obligan a las demás." # en:70b383ae
+ STATIC_MODIFIER_NAME_khan_of_one_ulus_mod: "Un ulus, un khan" # en:a710e229
+ STATIC_MODIFIER_DESC_khan_of_one_ulus_mod: "Las casas de Chagatai vuelven a ser un solo reino bajo un khan que las gobierna." # en:f58b48b3
+ khan_authority.1.title: "El decreto del khan" # en:57e6d311
+ khan_authority.1.desc: "El decreto del khan se ha leído ante las casas del ulus, y queda vigente. La mayor parte del peso del ulus ha dicho que acatará. Las casas que no quisieron lo han dicho abiertamente, y saben lo que el khan puede hacer ahora al respecto." # en:d64e02eb
+ khan_authority.1.a: "Es la palabra del khan." # en:6014d087
+ khan_authority_decree_stands_tt: "El decreto obliga a todas las casas que acataron. Cada casa que lo rechazó queda en #Y abierta rebeldía#!: el khan tiene un casus belli contra ella y puede hacerle la guerra dentro del ulus. El panel del ulus las enumera." # en:187b72d6
+ khan_authority.2.title: "El decreto es rechazado" # en:9c3a7428
+ khan_authority.2.desc: "El decreto del khan se leyó ante las casas, y la mayor parte del ulus no lo quiso. Ha sido retirado. Nadie ha desenvainado la espada, pero ahora todos los begs saben hasta dónde llega la palabra del khan y dónde se detiene." # en:6dbf707b
+ khan_authority.2.a: "Quiso abarcar más de lo que podía." # en:b414d980
+ khan_authority_decree_failed_tt: "El decreto se retira. El khan pierde #R 15#! de autoridad y no podrá proclamarse ningún decreto en diez años. Contra un khan más débil es más fácil alzarse: consulta la barra en el panel del ulus." # en:293cc5a1
+ khan_authority.3.title: "Nos plegamos al decreto" # en:313a5e86
+ khan_authority.3.desc: "Nuestra rebeldía ha terminado. Ya sea por el ejército del khan, por sus regalos o por la simple aritmética del ulus, hemos aceptado lo que rechazamos, y a sus hombres se les comunica que esta casa acata." # en:853f623b
+ khan_authority.3.a: "La palabra del khan, pues." # en:d67a8e41
+ khan_authority.4.title: "La carta del khan" # en:7fde0147
+ khan_authority.4.desc: "El yarligh del khan ha llegado bajo su sello rojo. De lo que rechazamos quedamos libres, por nombre y para siempre. Somos tarkhan: sus demás casas están obligadas, y nosotros no." # en:458d902e
+ khan_authority.4.a: "Guardad el sello donde pueda mostrarse." # en:2d3f6553
+ khan_authority.5.title: "Un ulus, un khan" # en:a710e229
+ khan_authority.5.desc: "Ya no quedan casas a las que preguntar. Los begs que mandaban tümenes por derecho de sus padres los mandan ahora por nombramiento del khan, y sus pastos son suyos para darlos. Por primera vez desde los días de Kebek, el país de Chagatai responde ante un solo hombre, y más allá se extienden las demás hordas de la estepa, cada una gobernada por un derecho menor que el suyo." # en:94e3cc65
+ khan_authority.5.a: "Ahora, a por el resto de la herencia." # en:5c4bfe32
+ khan_authority_one_ulus_tt: "El Ulus de Chagatai es un solo reino. Durante treinta años tenemos un casus belli, renovado cada año, contra cada otra horda con la que tengamos frontera." # en:923fb2f6
+ ULUS_DECREE_OBEYERS: "Acatarían el próximo decreto" # en:90829c9b
+ ULUS_DECREE_REFUSERS: "Rechazarían el próximo decreto" # en:df63c541
+ ULUS_DECREE_LISTS_TT: "La respuesta de cada casa de emires al PRÓXIMO decreto del khan, tal como está hoy el ulus. Pasa el cursor sobre una casa para ver su cómputo; acata con 0 o más." # en:ba089580
+ ulus_decree_wait_tt: "Han pasado cinco años desde que se proclamó el último decreto" # en:20c294d5
+ ulus_decree_cost_1_tt: "Proclamar este decreto cuesta 30 de Autoridad del khan, quede vigente o sea rechazado" # en:c7adf4a1
+ ulus_decree_cost_2_tt: "Proclamar este decreto cuesta 35 de Autoridad del khan, quede vigente o sea rechazado" # en:cbe11a0d
+ ulus_decree_cost_3_tt: "Proclamar este decreto cuesta 40 de Autoridad del khan, quede vigente o sea rechazado" # en:21b434d8
+ ulus_decree_cost_4_tt: "Proclamar este decreto cuesta 45 de Autoridad del khan, quede vigente o sea rechazado" # en:a33daf37
+ ulus_decree_cost_5_tt: "Proclamar este decreto cuesta 50 de Autoridad del khan, quede vigente o sea rechazado" # en:a0e428da
+ ulus_decree_cost_6_tt: "Proclamar este decreto cuesta 55 de Autoridad del khan, quede vigente o sea rechazado" # en:1949f4d3

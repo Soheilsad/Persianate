@@ -74,6 +74,7 @@ hindustan_monthly = {
 	set_local_variable = { name = hind_r value = 0 }
 	set_local_variable = { name = hind_s value = 0 }
 	set_local_variable = { name = hind_x value = 0 }
+	set_local_variable = { name = hind_w value = 0 }
 	set_local_variable = { name = hind_ob value = 0 }
 	every_international_organization_member = {
 		limit = { NOT = { is_leader_of_international_organization = scope:hind_io } }
@@ -105,6 +106,7 @@ hindustan_monthly = {
 			limit = {
 				is_subject_type = governorate
 				subject_loyalty >= 60
+				governor_counts_for_authority = yes
 			}
 			change_local_variable = { name = hind_loyal add = 1 }
 		}
@@ -119,6 +121,25 @@ hindustan_monthly = {
 			else_if = {
 				limit = { governor_would_ask_terms = yes }
 				set_variable = hind_d_asks
+			}
+			# What he costs the court each month (author, 2026-12-08): a governor who
+			# would refuse a summons, OR come only on terms, costs 0.15; a major one
+			# (a quarter of the court's strength or more) costs 0.25. It was 0.05 and
+			# only for outright refusal, so leaving rooted men in place cost nothing.
+			if = {
+				limit = {
+					OR = {
+						governor_would_refuse_recall = yes
+						governor_would_ask_terms = yes
+					}
+				}
+				if = {
+					limit = { governor_is_major = yes }
+					change_local_variable = { name = hind_w add = 0.25 }
+				}
+				else = {
+					change_local_variable = { name = hind_w add = 0.15 }
+				}
 			}
 			# Loyal (50 or more) and would not refuse: counted for the
 			# reforms (laws/11).
@@ -140,6 +161,7 @@ hindustan_monthly = {
 				limit = {
 					exists = scope:hind_seat
 					capital ?= { NOT = { area = scope:hind_seat.capital.area } }
+					governor_counts_for_authority = yes
 				}
 				change_local_variable = { name = hind_far add = 1 }
 			}
@@ -182,8 +204,8 @@ hindustan_monthly = {
 	change_local_variable = {
 		name = hind_auth
 		add = {
-			value = local_var:hind_x
-			multiply = -0.05
+			value = local_var:hind_w
+			multiply = -1
 		}
 	}
 	if = {
@@ -214,13 +236,148 @@ hindustan_monthly = {
 			}
 		}
 	}
-	set_variable = { name = hindustan_auth_refusing value = { value = local_var:hind_x multiply = -0.05 } }
+	set_variable = { name = hindustan_auth_refusing value = { value = local_var:hind_w multiply = -1 } }
 	set_variable = { name = hindustan_auth_loyal value = { value = local_var:hind_loyal multiply = 0.03 } }
 	set_variable = { name = hindustan_auth_reforms value = { value = local_var:hind_reforms multiply = 0.03 } }
 	set_variable = { name = hindustan_auth_hereditary value = 0 }
 	if = {
 		limit = { international_organization_has_policy = policy:governors_hereditary }
 		set_variable = { name = hindustan_auth_hereditary value = -0.10 }
+	}
+	# WHAT ELSE WEARS THE COURT'S AUTHORITY DOWN (author, 2026-12-08).
+	#  - Ruined land: a location whose prosperity is below nothing. 0.01 a month
+	#    for each in the sultan's own land, half that in a governor's (he chose
+	#    the governor).
+	#  - Debt: 0.10 a month when the court owes a year of its income, in
+	#    proportion, 0.30 at most.
+	#  - A regent on the throne: 0.10 a month.
+	set_local_variable = { name = hind_ruin value = 0 }
+	set_local_variable = { name = hind_debt value = 0 }
+	set_local_variable = { name = hind_regency value = 0 }
+	set_local_variable = { name = hind_estates value = 0 }
+	set_local_variable = { name = hind_unpaid value = 0 }
+	if = {
+		limit = { exists = leader_country }
+		leader_country = {
+			every_owned_location = {
+				limit = { prosperity < 0 }
+				change_local_variable = { name = hind_ruin add = 0.01 }
+			}
+			every_subject = {
+				limit = { is_subject_type = governorate }
+				every_owned_location = {
+					limit = { prosperity < 0 }
+					change_local_variable = { name = hind_ruin add = 0.005 }
+				}
+			}
+			if = {
+				limit = { num_loans > 0 }
+				set_local_variable = {
+					name = hind_debt
+					value = {
+						value = total_debt
+						divide = {
+							value = monthly_income_trade_and_tax
+							multiply = 12
+							add = 1
+						}
+						multiply = 0.10
+					}
+				}
+				if = {
+					limit = { local_var:hind_debt > 0.30 }
+					set_local_variable = { name = hind_debt value = 0.30 }
+				}
+				if = {
+					limit = { local_var:hind_debt < 0 }
+					set_local_variable = { name = hind_debt value = 0 }
+				}
+			}
+			if = {
+				limit = { has_regent = yes }
+				set_local_variable = { name = hind_regency value = 0.10 }
+			}
+			# The court's own two estates (author, 2026-12-08): the Amīrs and the Dīwān
+			# each cost up to 0.25 a month when under half content (nothing at 50%,
+			# all of it at 0%), counted separately: 0.50 at the worst.
+			if = {
+				limit = {
+					country_has_estate = estate_type:amirs_estate
+					estate_satisfaction:amirs_estate < 0.5
+				}
+				change_local_variable = {
+					name = hind_estates
+					add = {
+						value = 0.5
+						subtract = estate_satisfaction:amirs_estate
+						multiply = 0.5
+						min = 0
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_has_estate = estate_type:diwan_estate
+					estate_satisfaction:diwan_estate < 0.5
+				}
+				change_local_variable = {
+					name = hind_estates
+					add = {
+						value = 0.5
+						subtract = estate_satisfaction:diwan_estate
+						multiply = 0.5
+						min = 0
+					}
+				}
+			}
+			# The dīwān paid under half (the slider on its main department): 0.10 a
+			# month. A court with no main department is never "unpaid".
+			if = {
+				limit = {
+					any_current_bureaucracy = {
+						OR = {
+							bureaucracy_type = bureaucracy_type:indian_diwan_bureaucracy
+							bureaucracy_type = bureaucracy_type:persianate_diwan_bureaucracy
+							bureaucracy_type = bureaucracy_type:mamluk_diwan_bureaucracy
+							bureaucracy_type = bureaucracy_type:yemeni_diwan_bureaucracy
+							bureaucracy_type = bureaucracy_type:timurid_diwan_bureaucracy
+							bureaucracy_type = bureaucracy_type:niyaba_diwan_bureaucracy
+						}
+						bureaucracy_maintenance < 0.5
+					}
+				}
+				set_local_variable = { name = hind_unpaid value = 0.10 }
+			}
+		}
+	}
+	change_local_variable = { name = hind_auth subtract = local_var:hind_ruin }
+	change_local_variable = { name = hind_auth subtract = local_var:hind_debt }
+	change_local_variable = { name = hind_auth subtract = local_var:hind_regency }
+	change_local_variable = { name = hind_auth subtract = local_var:hind_estates }
+	change_local_variable = { name = hind_auth subtract = local_var:hind_unpaid }
+	set_variable = { name = hindustan_auth_ruin value = { value = local_var:hind_ruin multiply = -1 } }
+	set_variable = { name = hindustan_auth_debt value = { value = local_var:hind_debt multiply = -1 } }
+	set_variable = { name = hindustan_auth_regency value = { value = local_var:hind_regency multiply = -1 } }
+	set_variable = { name = hindustan_auth_estates value = { value = local_var:hind_estates multiply = -1 } }
+	set_variable = { name = hindustan_auth_unpaid value = { value = local_var:hind_unpaid multiply = -1 } }
+	# A client king who has left the seat (gone over to another lord, or free)
+	# while his country still stands: 5 at once for each. Annexed clients are
+	# not counted, since their countries are gone.
+	every_international_organization_member = {
+		limit = {
+			NOT = { is_leader_of_international_organization = scope:hind_io }
+			is_subject_type = samanta
+			NOT = { has_variable = hindustan_client_marked }
+		}
+		set_variable = hindustan_client_marked
+	}
+	every_country = {
+		limit = {
+			has_variable = hindustan_client_marked
+			NOT = { is_member_of_international_organization = scope:hind_io }
+		}
+		remove_variable = hindustan_client_marked
+		scope:hind_io = { hindustan_change_authority = { BY = -5 } }
 	}
 	# Share of governors who are loyal and would come (0-100).
 	set_variable = { name = hindustan_obedient_share value = 0 }
@@ -250,6 +407,17 @@ hindustan_monthly = {
 	}
 	set_variable = { name = hindustan_authority_monthly value = local_var:hind_auth }
 	hindustan_change_authority = { BY = local_var:hind_auth }
+	# What the authority is doing at this moment, for the tooltip's "Right now".
+	set_variable = { name = hindustan_now_loyalty value = { value = var:hindustan_authority subtract = 50 multiply = 0.4 } }
+	set_variable = { name = hindustan_now_sat value = 0 }
+	set_variable = { name = hindustan_now_tax value = 0 }
+	if = {
+		limit = { var:hindustan_authority < 50 }
+		set_variable = { name = hindustan_now_sat value = { value = var:hindustan_authority subtract = 50 multiply = 0.5 } }
+		set_variable = { name = hindustan_now_tax value = { value = var:hindustan_authority subtract = 50 multiply = 0.3 } }
+	}
+	# mirrored on the seat for the low-authority modifier (auto_modifiers/zz_hindustan_authority.txt)
+	leader_country ?= { set_variable = { name = hind_seat_authority value = scope:hind_io.var:hindustan_authority } }
 	set_variable = { name = hindustan_authority_bar value = { value = var:hindustan_authority divide = 100 } }
 	if = {
 		limit = { exists = leader_country }
@@ -583,8 +751,21 @@ governor_claim_throne_effect = {
 hindustan_gain_rebels = {
 	hindustan_seat_authority = { BY = 3 }
 }
+# var:hindustan_heel_gain is reckoned in the hook (on_action/49): 1.25 for each
+# province the governor holds, half of what a new governorate beyond the region
+# earns, and never less than the old flat 10 (author, 2026-12-08).
 hindustan_gain_heel = {
-	hindustan_seat_authority = { BY = 10 }
+	if = {
+		limit = { has_variable = hindustan_heel_gain }
+		save_scope_as = hindustan_gain_seat
+		international_organization:hindustan = {
+			hindustan_change_authority = { BY = scope:hindustan_gain_seat.var:hindustan_heel_gain }
+		}
+		remove_variable = hindustan_heel_gain
+	}
+	else = {
+		hindustan_seat_authority = { BY = 10 }
+	}
 }
 hindustan_gain_city = {
 	hindustan_seat_authority = { BY = 1.5 }

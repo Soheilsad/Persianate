@@ -2,9 +2,6 @@
 
 > *In whose name is the khuṭba read and the sikka struck?*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The four chancery "dresses" outside Iran (Mamluk, Delhi, Rasulid, Timurid) and the Age of Discovery reforms are in the files as described here but have not yet been checked through a full campaign.
-
 This page is the complete list of the government reforms the mod adds or rewrites, with the name each carries in game. Reforms of the [Persianate Sultanate](persianate-sultanate.md) are given in full; reforms that belong to another government or another system are listed by name at the end with a link to their own page.
 
 ## What the tree represents
@@ -89,9 +86,6 @@ These are sketches, not rails.
 - **The governor's road.** Ilkhanate Governorate, fealty to a steward, and patience. See [Ilkhanate Governorate](ilkhanate-governorate.md).
 
 ## Georgia: the Council of Viziers
-
-!!! warning "New — not yet verified in play"
-    Added on 2026-12-02.
 
 Georgia is not a Persianate Sultanate, but it faces the same cavalry states with a weaker state of its own. Base gives it only the generic Eastern European feudal kit. The **Council of Viziers** (*savaziro*) gives it a smaller version of the chancery, an army shaped for its mountains, and the mountains themselves.
 

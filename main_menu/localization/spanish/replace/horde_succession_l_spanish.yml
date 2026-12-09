@@ -1,0 +1,24 @@
+﻿l_spanish:
+
+ # --- The re-gated civil war disaster ---
+ horde_civil_war_blood_has_failed_tt: "No queda vivo ningún hombre del linaje, y ningún regente gobierna en nombre de un khan" # en:9510f184
+
+ # --- (a) A clean accession ---
+ horde_succession.10.title: "El kurultai es unánime" # en:3a78040d
+ horde_succession.10.desc: "Salió como se supone que salen estas cosas y como casi nunca salen.\n\nEntraron los príncipes y entraron los begs, y los chamanes y los cadíes y los hombres que cuentan los rebaños, y para cuando el kumis hubo dado la vuelta ya no quedaba nada que discutir. Lo alzaron sobre el fieltro y se pronunciaron los nombres en el orden debido, y todo hombre que hubiera podido quererlo para sí estaba lo bastante cerca para que se le viera asentir.\n\nVendrá una temporada de vigilarse unos a otros. Siempre la hay. Pero nadie ha salido a caballo en plena noche, y los tümenes saben a qué nombre responden." # en:de81632a
+ horde_succession.10.a: "Que se acuñe moneda a su nombre." # en:2c9d1bc6
+
+ # --- (b) A contested field ---
+ horde_succession.20.title: "Demasiados hijos del linaje" # en:d2afe9e1
+ horde_succession.20.desc: "Está sobre el fieltro. Eso no es lo mismo que ser khan.\n\nHay otros de la sangre con un derecho tan bueno como el suyo y mejores hombres detrás, y no vinieron al kurultai a ponerse de acuerdo: vinieron a ver cómo asentaba la cosa, y a contar quién se ponía dónde mientras tanto. Algunos tienen pastos propios y pueden poner tümenes en campaña sin pedir permiso a nadie. Uno o dos ni siquiera vinieron, cosa que todos notaron y nadie dijo en voz alta.\n\nLa vieja regla sigue en pie: el kanato es de aquel a quien el linaje quiera seguir, y el linaje no se ha decidido. Se decidirá a caballo.\n\n[TODO: the purge-or-appanage choice belongs here. Ozbeg struck first in 1313 and got twenty-eight quiet years; Tinibeg did not and got one.]" # en:9333a4d3
+ horde_succession.20.a: "Entonces se zanjará como se zanja siempre." # en:e11eb091
+
+ # --- (c) The begs make their play ---
+ horde_succession.30.title: "Los emires han hecho cuentas" # en:35972597
+ horde_succession.30.desc: "Los hombres que nos guardan los distritos han caído en la cuenta de que son ellos quienes tienen los distritos.\n\nNinguno puede sentarse sobre el fieltro: no corre en ellos ni una gota del linaje, y todos los tümenes del ulus lo saben. Nunca se trató de eso. Un beg no necesita ser khan. Necesita tener en la mano al que lo es: los registros, las guarniciones y los caminos del tributo bajo su control, y un khan de la sangre debida plantado donde la jutba pueda alcanzarlo.\n\nNo piden el kanato. Preguntan quién hablará en su nombre, y han traído tantos hombres a la pregunta que la respuesta está casi dada.\n\n[TODO: the regency contest belongs here — the beglerbeg's terms, and what it costs to refuse them.]" # en:73e44402
+ horde_succession.30.a: "Veamos, pues, a cuánto se cotiza ahora su lealtad." # en:815771ba
+
+ # --- (d) The blood has failed ---
+ horde_succession.40.title: "No queda nadie a quien alzar" # en:7ea53a81
+ horde_succession.40.desc: "Hemos buscado, y no hay nadie.\n\nNi un hijo, ni un hermano, ni un primo lo bastante lejano para no ser un peligro y lo bastante cercano para resultar creíble. Las purgas se llevaron a unos, las pestes a otros, y el resto se consumió luchando entre sí por tierras que hoy están en manos de hombres que no pueden heredarlas. El fieltro yace en el suelo y no hay nadie a quien levantar.\n\nTodo vínculo de este reino pasa por el linaje. El príncipe conserva sus pastos porque el khan es el mayor de su casa; el beg conserva su distrito porque el khan lo nombró; el tributo remonta el Volga porque en algún lugar, allá arriba, hay un nombre que conviene temer. Si se arranca ese nombre, nada de todo ello queda sujeto a nada.\n\nHabrá khanes. Habrá muchísimos khanes, y la mayoría serán hechura de alguien, y no durarán." # en:ad42ebf0
+ horde_succession.40.a: "Entonces cada cual tomará lo que pueda retener." # en:40384b74

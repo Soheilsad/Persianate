@@ -1,0 +1,20 @@
+﻿l_spanish:
+
+ # --- The succession law itself ---
+ horde_toru_succession: "La törü del ulus" # en:e1e47976
+ horde_toru_succession_desc: "Es un tipo de [heir_selection|e] en el que ningún hombre hereda y ningún hombre queda excluido. Hijos, hermanos, sobrinos y primos del linaje entran todos en la cuenta, y a su manera también los grandes begs que tienen los distritos, que nunca podrán ser alzados sobre el fieltro pero han aprendido que no les hace falta. Lo que decide no es el orden de nacimiento, sino el juicio del kurultai: la ascendencia que un hombre puede alegar, los tümen y distritos que ya manda, si el viejo khan pronunció su nombre antes de morir y, sobre todo, si la hueste cree que es capaz de dirigir una campaña.\n\nComo la cuenta es pública, también lo es la clasificación. Un khan puede leer la posición de cada hombre que podría sucederle, ver a un hermano subir en ella a medida que se ensanchan sus pastos o a un emir a medida que se multiplican sus sedes, y saber mucho antes de su propio funeral lo que le va a costar al reino." # en:04099c7b
+
+ # --- Tag and eligibility rule shown in the UI ---
+ horde_toru_acclamation: "Aclamado por el kurultai" # en:3bdf67af
+ horde_toru_power_rule: "• Descender de $borjigin_dynasty$ pesa mucho, pero no es imprescindible: un hombre que tiene en su mano lo bastante del reino puede ser alzado sin ello" # en:59d85de2
+
+ # --- Scoring terms ---
+ HORDE_TORU_OF_THE_LINE: "Del linaje de $borjigin_dynasty$" # en:6a3ccb5d
+ HORDE_TORU_SON_OF_THE_KHAN: "Hijo del difunto khan" # en:3e6bb3c8
+ HORDE_TORU_GRANDSON_OF_THE_KHAN: "Nieto del difunto khan" # en:1309ea5f
+ HORDE_TORU_NAMED_BY_THE_KHAN: "Designado por el difunto khan antes de morir" # en:9816cdb9
+ HORDE_TORU_HOLDS_A_SHARE: "Tiene una parte del patrimonio y los tümen que cabalgan con ella" # en:8dabd2b7
+ HORDE_TORU_THE_DISTRICT: "Tiene un distrito por el khan: una guardia, un séquito y un nombre que las ciudades conocen" # en:a952b927
+ HORDE_TORU_THE_POWER_OF_THE_ESTATE: "El peso que su estamento tiene en el reino" # en:10b77a73
+ HORDE_TORU_THE_SWORD: "Fama en el campo de batalla: la hueste sigue al hombre capaz de dirigir una campaña" # en:f499be24
+ HORDE_TORU_SENIORITY: "Antigüedad en años" # en:65603e20

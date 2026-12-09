@@ -1,0 +1,53 @@
+﻿l_spanish:
+ # ============================================================
+ # Iranic religious building set — 1337
+ # See in_game/common/building_types/05_Iranic_religious_buildings.txt
+ # ============================================================
+
+ # ----- The astāna: mother lodge / saint-shrine complex -----
+ astana_complex: "Āstāna" # en:0c10efb6
+ astana_complex_desc: "El convento madre de una orden sufí: el umbral (āstāna) del principal shaykh vivo y el santuario funerario de su fundador. Ardabil bajo el shaykh Sadr ud-Dīn (Safaviyya), Chisht en Jorasán (Chishtiyya), Turbat-i Jām (Ahmad-i Jām), Bastām (Bāyazīd), Yasi (Ahmad Yasawī), Konya (Mevleviyya): cada uno es una economía de peregrinación sostenida por waqf, con una población residente de derviches, sayyids y servidores del santuario que ningún convento ordinario podría mantener.\n\nEl Estado persianizado no construyó las āstānas; fueron las āstānas las que construyeron el Estado persianizado. De ellas salieron la conversión de la estepa, el consuelo de los pobres de las ciudades y el prestigio del islam carismático frente a los juristas ortodoxos. Una por provincia: el centro de la orden es, por definición, un solo lugar. Se levanta sobre un convento sufí ya existente: la orden madura en su sitio en lugar de surgir de la nada." # en:336a48aa
+ astana_maintenance: "Establecimiento del convento-santuario" # en:5f17c48b
+ astana_maintenance_desc: "La rutina diaria del convento: papel para los registros de la orden y para la silsila que remonta su linaje hasta Alí, libros con los discursos y las hagiografías del fundador, telas finas para las túnicas de iniciación (khirqa) y para los paños del santuario, y el modesto mobiliario de una sala de audiencias donde el shaykh recibe a peregrinos y discípulos." # en:77753f3f
+
+ astana_one_per_province_tt: "Solo puede existir una Āstāna por provincia." # en:7747c9cf
+
+ # ----- The madrasa: orthodox legalist seminary -----
+ madrasa: "Madrasa" # en:1e2ccc2b
+ madrasa_desc: "Invento de Nizam al-Mulk y omnipresente hacia 1337: el seminario jurídico ortodoxo, consagrado al fiqh de una sola madhhab y a formar cadíes, kātibs y muftíes. La Nizāmiyya de Bagdad aún enseñaba cuando Ibn Battūta pasó por allí; la Mustansiriyya, muy cerca; los grandes complejos de madrasa y mausoleo de la Tabriz ilkánida y la Isfahán selyúcida; El Cairo y Damasco de los mamelucos, salpicados de ellas.\n\nLa madrasa es la contrainstitución de la āstāna en el eje entre ortodoxia y heterodoxia. Donde el convento cultiva el carisma, la madrasa cultiva la ley; donde el convento convierte por la devoción, la madrasa convierte por la doctrina. Sus graduados ocupan tanto el tribunal del cadí como las oficinas de la cancillería: ese solapamiento entre cadí y kātib explica que una madrasa eleve la alfabetización de la nobleza además de la del clero." # en:4bd7c5b2
+ madrasa_maintenance: "Funcionamiento del seminario" # en:e5b9ff8f
+ madrasa_maintenance_desc: "Papel ante todo: la madrasa es una economía de la copia, en la que el maestro dicta el manual canónico y los estudiantes lo transcriben para sus futuras bibliotecas. Libros de la madhhab para el plan de estudios y una modesta cantidad de tela fina para la toga de oficio del mudarris y el sello de la institución." # en:6b90c1ad
+
+ # ----- The ḥisba office: the muḥtasib's jurisdiction -----
+ hisba_office: "Oficina de la hisba" # en:eee443de
+ hisba_office_desc: "La sede del almotacén: el magistrado del mercado, de los pesos, de los precios y de la moral pública. Su oficina verifica las balanzas del bazar, persigue el vino y el juego, vigila la asistencia a la oración del viernes y hace cumplir las normas de vestimenta de las comunidades dhimmíes. Mubāriz ud-Dīn Muzaffar de Yazd hizo famosa la institución al cerrar las tabernas y las casas de música de Shiraz tras conquistar la ciudad en 1353; Hafez dedicó todo un poemario a quejarse de él.\n\nEs una institución pequeña comparada con la madrasa o el convento, pero decisiva para la vía del Estado ortodoxo: el almotacén es el modo en que la ley religiosa penetra en el comercio. El malestar de los burgueses no es un defecto, sino una consecuencia buscada: el bazar se resiente de la vigilancia, y un soberano dīn-panāh acepta ese resentimiento como el precio del orden." # en:c5de7f13
+ hisba_maintenance: "Oficina del almotacén" # en:455f009d
+ hisba_maintenance_desc: "Una modesta cantidad de papel para los registros de quejas, denuncias y multas, y una pequeña biblioteca de manuales de fiqh sobre el derecho del mercado (el Maʿālim al-Qurba y sus parientes). Nada más: la autoridad del almotacén procede de sus ayudantes sobre el terreno, no de una gran casa." # en:5d35b303
+
+ # ----- The ḥawza ʿilmiyya: Shia scholarly center -----
+ hawza_ilmiyya: "Ḥawza ʿIlmiyya" # en:be8f9c88
+ hawza_ilmiyya_desc: "El círculo erudito de los mujtahids chiíes duodecimanos. En 1337 esto significa Hilla por encima de todo: doce años después de la muerte de ʿAllāma al-Ḥillī, sistematizador del ijtihād chií y artífice de la conversión de Öljeitü. Su hijo Fakhr al-Muhaqqiqīn aún enseña; los eruditos de Yabal Amil llevan su programa al Líbano; el eje entre Hilla y Nayaf proporcionará mujtahids durante siglos.\n\nLa ḥawza es la cantera intelectual del chiismo duodecimano: el edificio del que nace el lenguaje doctrinal de la jurisprudencia Uṣūlī y del que, en una época posterior, el establecimiento de los mujtahids sacará a sus mujtahids y el tashayyuʿ imamí a sus ulemas. Solo puede construirse en ubicaciones con una comunidad chií real (10% o más): por debajo de esa cifra, la institución carece de base." # en:f60bbe53
+ hawza_maintenance: "Círculo erudito" # en:7bba5601
+ hawza_maintenance_desc: "El mayor consumo de papel de todos los edificios religiosos: la ḥawza vive de la transcripción. El estudiante copia de su puño y letra el tratado del maestro (al-Mukhtalaf, Mabādiʾ al-Wusūl), anota los márgenes y le presenta la copia en limpio para obtener la ijāza. Libros de hadiz, de rijāl y los grandes mukhtasarāt; una sola toga para el marjaʿ." # en:bca9845c
+
+ hawza_requires_shia_population_tt: "La ubicación debe tener una población chií de al menos el 10%." # en:49087f07
+
+ # ----- The imām-shrine: the atabāt and the great mashhads -----
+ imam_shrine: "Santuario del imán" # en:e27e34cc
+ imam_shrine_desc: "El santuario de un Infalible: Nayaf (el imán Alí), Kerbala (el imán Ḥusayn), Kāẓimayn (los imanes Mūsā al-Kāẓim y Muḥammad al-Jawād), Samarra (los imanes al-Hādī y al-ʿAskarī, y la casa de la ocultación del Duodécimo), Mashhad-i Riḍā (el imán al-Rida en Tus), Qom (Fátima al-Maʿsūma, hermana de al-Rida). Los cuatro atabāt de Irak y los dos grandes santuarios iraníes.\n\nO existen o no existen: los santuarios de los imanes duodecimanos no son algo que un Estado pueda fundar por decreto. Son economías de peregrinación de una magnitud distinta a la de cualquier āstāna, que atraen a zāʾirīn por encima de las fronteras confesionales (ilkanes suníes reconstruyeron Nayaf; emires mongoles dotaron Kerbala; Öljeitü, antes de su conversión, peregrinó a la tumba de Alí). La población de clérigos que el santuario mantiene es inmensa, y la autoridad moral de su mutawallī rivaliza con la del emir local." # en:0fa44254
+ imam_shrine_maintenance: "Establecimiento del santuario" # en:791bd7d8
+ imam_shrine_maintenance_desc: "La oficina del mutawallī: registros del santuario y de peregrinos en papel, libros de manuales de ziyāra y de hadiz del imán, y el mayor consumo textil de todos los edificios del conjunto: paños para el zarīh, túnicas para los khuddām, estandartes para los ʿalams. Mármol para el mantenimiento continuo de la cúpula y los iwanes; un modesto mobiliario para las dependencias del santuario." # en:93fda800
+ a_ghazi_volunteers: "Voluntarios gazis" # en:c8763640
+ a_ghazi_volunteers_desc: "Los mutaṭawwiʿa: estudiantes de madrasa, piadosos vecinos de las ciudades y buscadores de la frontera, que cabalgan una temporada de guerra santa como acto de devoción y como título al Paraíso. Acuden en gran número y no se desbandan, porque quien ha aceptado el martirio no huye. Pero cabalgan con armadura ligera y escasas provisiones, y frente a un enemigo paciente en filas cerradas su ardor se consume. Son el fervor de la fe a caballo, no su hierro." # en:69078d9b
+ 
+ # --- The Ghazis (levy type) ---
+ levy_ghazi_volunteers: "Llamar a los gazis" # en:fc8f805c
+ levy_ghazi_volunteers_desc: "Allí donde se alza un ribat en la frontera y el reino ha enarbolado el estandarte de la guerra santa, los voluntarios se reúnen por sí solos. Sirven mientras dura la ghazā y, cuando termina, regresan a sus libros y a sus bazares." # en:85e589de
+ 
+ # --- The Shahr Militia (unit type) ---
+ a_shahr_militia: "Milicia urbana (shahr)" # en:6b3afebb
+ a_shahr_militia_desc: "Los jóvenes de la ciudad, organizados en la zōrkhāna y en las hermandades de la futuwwa, que toman lanza y escudo para defender sus propios barrios. En campo abierto, la caballería los arrolla. Pero tras sus murallas y en la maraña de sus propias calles son harina de otro costal: el caballo no sirve de nada entre los callejones, y estos hombres, juramentados entre sí y combatiendo ante sus propias puertas, sostienen posiciones que soldados entrenados abandonarían. No marchan lejos ni ganan batallas en la llanura. Hacen que tomar una ciudad cueste más de lo que vale." # en:e2502dae
+ 
+ # --- The Shahr Militia (levy type) ---
+ levy_shahr_militia: "Alzar los barrios" # en:a0b98f10
+ levy_shahr_militia_desc: "Allí donde una zōrkhāna sostiene la futuwwa de una ciudad, sus hermandades pueden llamarse a las armas como infantería urbana: una leva defensiva, temible en el asedio y en la calle, de poca utilidad en una guerra de maniobras." # en:79886a4b

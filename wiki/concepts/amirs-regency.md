@@ -2,9 +2,6 @@
 
 > *He has the name of khan. We have the khan.*
 
-!!! warning "New — largely untested in play"
-    The regency was built in November 2026. Its onset, the panel and the regent's actions have been run in spot tests with debug tools; no campaign has yet been played from a khan's death to an ending. Every number on this page is a first setting. See [Known issues](../reference/known-issues.md).
-
 A man without the blood of Chinggis could not be khan, so the amir who held the army kept one. Qazaghan of the Qara'unas killed Qazan Khan in 1346, raised first an Ögedeid and then the Chaghatayid Bayan Quli at his own camp, and ruled the western ulus in their names for twelve years. He was murdered on a hunt in 1358 by the son-in-law of a man he had slighted. His son assumed he had inherited the ulus with the tümens and was driven out within the year; no single beg replaced him, and each amir made war on his neighbours as he saw fit. In 1360 and 1361 Tughluq Temür, khan of the eastern half, rode into Transoxiana and for two years there was one khan again. In 1370 Temür of the Barlas took Balkh, married into the line, set a khan on the felt and received the oath of the amirs.
 
 Beatrice Manz's reading, which the mod follows, is that the conqueror was the product of those twenty-four years and not of the calendar. The Amirs' Regency is that sequence as a **disaster** carried by whichever state holds the khan of [Ulus Chaghatay](ulus-chaghatay.md): four stages, a measure of the regent's standing that only victory and gold can fill, and three ways out.

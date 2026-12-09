@@ -1,0 +1,479 @@
+﻿l_braz_por:
+
+ # The organisation
+ hindustan: "Hindustão" # en:069be2ae
+ hindustan_desc: "O império dos sultões de Déli: um só trono, cujo ocupante é nomeado na khutba e na moeda, sobre províncias mantidas por governadores nomeados e sobre rāys que conservam suas próprias terras em troca de tributo. O trono sobreviveu a todas as casas que nele se sentaram. Quem tomar Déli pode tomar a sede, e com ela os governadores e os reis clientes.\n\nUm governador cria raízes em sua província ano após ano: arregimenta mais homens, comanda-os melhor e precisa menos da Corte. A Autoridade do Sultão é o que a Corte gasta para convocá-lo de volta, para mudar as leis ou para assumir diretamente uma província." # en:2b727d60
+ HINDUSTAN_SULTAN: "Sultão" # en:f5d9eb58
+ HINDUSTAN_SULTAN_MALE: "Sultão" # en:f5d9eb58
+ HINDUSTAN_SULTAN_FEMALE: "Sultão" # en:f5d9eb58
+ hindustan_governor: "Governador do Hindustão" # en:e0d2ef47
+ hindustan_governor_plural: "Governadores do Hindustão" # en:20dd134a
+ hindustan_governor_desc: "Um governador que mantém uma das províncias do sultão por nomeação. Envia uma parte de sua receita e de seus homens, luta nas guerras do sultão, e o que conquista fora de sua província vai para a Corte. Toda $governorate$ da sede tem essa condição." # en:30346fc4
+ hindustan_samanta: "Rei Cliente" # en:ad3d3353
+ hindustan_samanta_plural: "Reis Clientes" # en:612cd00e
+ hindustan_samanta_desc: "Um rāy que conserva sua própria terra e sua própria fé, e paga tributo ao sultão por isso. Todo sāmanta da sede tem essa condição." # en:7ca41977
+ hindustan_governor_count: "Governadores" # en:aa85305c
+ hindustan_governor_count_desc: "As governadorias da sede." # en:af955f38
+ hindustan_rooted_count: "Governadores Enraizados" # en:040f0599
+ hindustan_rooted_count_desc: "Governadores cujas raízes chegaram a 60 ou mais. Um governador enraizado com lealdade abaixo de 50 recusará a convocação e romperá com a Corte." # en:5d9c8b97
+ hindustan_samanta_count: "Reis Clientes" # en:612cd00e
+ hindustan_samanta_count_desc: "Os sāmantas da sede." # en:a39521f6
+ HINDUSTAN_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+
+ # A governor's roots
+ AUTO_MODIFIER_NAME_governor_roots_standing: "As Raízes do Governador" # en:cf203dbd
+ AUTO_MODIFIER_DESC_governor_roots_standing: "Um homem recém-enviado da Corte é leal e fraco: as tropas e os notáveis da província ainda não são dele. A cada mês que ocupa o cargo, suas raízes crescem 0,5, chegando a 100 em cerca de dezessete anos.\n\nCom raízes 0: lealdade +20, conscritos -20%, moral -7%, disciplina -3%.\nCom raízes 40: nenhum efeito.\nCom raízes 100: lealdade -30, conscritos +30%, moral +10%, disciplina +5%.\n\nUma nova nomeação recomeça do 0." # en:18096b4d
+ STATIC_MODIFIER_NAME_governorate_confirmed_house: "Confirmado na Sede do Pai" # en:0b4f432a
+ STATIC_MODIFIER_DESC_governorate_confirmed_house: "A Corte deixou o filho manter a província que seu pai governava." # en:6bb54f57
+ STATIC_MODIFIER_NAME_governorate_court_resumes: "A Corte Retoma Províncias" # en:6b51e6c7
+ STATIC_MODIFIER_DESC_governorate_court_resumes: "Com a morte de um governador, a Corte assumiu diretamente sua província. Os outros governadores tiraram a lição." # en:39c379b0
+ STATIC_MODIFIER_NAME_hindustan_new_seat: "Um Novo Senhor em Déli" # en:c132bcb2
+ STATIC_MODIFIER_DESC_hindustan_new_seat: "O trono de Déli mudou de mãos. Os que serviram ao antigo sultão esperam para ver quanto vale o novo." # en:adf6e1d9
+
+ # Laws
+ hindustan_law_price: "O decreto do sultão" # en:fc89104d
+ hindustan_governors_law: "Mandato dos Governadores" # en:8ffe53be
+ hindustan_governors_law_desc: "Como um governador mantém sua província: pela carta de nomeação da Corte, podendo ser convocado de volta ou substituído quando morrer, ou como herança de sua casa." # en:e01a521b
+ governors_appointed: "Governadores por Nomeação" # en:f2bb68f7
+ governors_appointed_desc: "O governador mantém sua província pela carta de nomeação do sultão. Quando ele morre, a Corte escolhe de novo: um homem da Corte, um príncipe, o filho do falecido, ou a província volta à coroa. Um governador em exercício pode ser convocado de volta.\n\nPromulgar esta lei custa 40 de Autoridade do Sultão." # en:fc6c46e7
+ governors_hereditary: "Governadores Hereditários" # en:53766c46
+ governors_hereditary_desc: "O filho sucede ao pai. Nenhuma província volta à coroa com a morte de um governador, nenhum governador pode ser convocado de volta, e sua casa conserva as raízes de uma geração para a outra. Os governadores são muito mais leais e enviam um quarto a menos. A Autoridade do Sultão perde 0,10 por mês. Esta é a paz que Fīrūz Shah comprou.\n\nPromulgar esta lei custa 20 de Autoridade do Sultão; voltar atrás custa 40." # en:25f5d2d7
+ hindustan_princes_law: "Príncipes da Casa" # en:68e37c34
+ hindustan_princes_law_desc: "Se os filhos e parentes do sultão podem governar províncias." # en:50be54c2
+ princes_in_the_provinces: "Príncipes Governam Províncias" # en:9de5efa1
+ princes_in_the_provinces_desc: "Um príncipe da casa pode ser enviado para governar uma província. Sob a Sucessão dos Sultões, a receita de sua província, seus homens e suas raízes ali contam a favor dele quando o trono fica vago.\n\nPromulgar esta lei custa 20 de Autoridade do Sultão." # en:bd2a975b
+ princes_at_court: "Príncipes Mantidos na Corte" # en:91607ee0
+ princes_at_court_desc: "Nenhum príncipe da casa governa uma província. A sucessão depende da capacidade, da palavra do sultão e do comando do exército. Os governadores, sem nenhum príncipe acima deles, ficam um pouco mais leais.\n\nPromulgar esta lei custa 20 de Autoridade do Sultão." # en:14368de3
+ hindustan_share_law: "O Quinhão da Corte" # en:64ed801b
+ hindustan_share_law_desc: "Quanto da receita e dos homens de uma província o governador envia à Corte." # en:8040830e
+ court_share_light: "Um Quinhão Leve" # en:71d2ab85
+ court_share_light_desc: "Os governadores enviam um quarto a menos e são mais leais por isso (+10).\n\nPromulgar esta lei custa 25 de Autoridade do Sultão." # en:c1f4a5c9
+ court_share_customary: "O Quinhão Costumeiro" # en:4367fdd4
+ court_share_customary_desc: "Os governadores enviam o que a carta de nomeação estabelece.\n\nPromulgar esta lei custa 10 de Autoridade do Sultão." # en:a20ac8c4
+ court_share_heavy: "Um Quinhão Pesado" # en:842cbd75
+ court_share_heavy_desc: "Os governadores enviam um quarto a mais e se ressentem disso (lealdade -15).\n\nPromulgar esta lei custa 20 de Autoridade do Sultão." # en:66eb3fdd
+ hindustan_samanta_law: "Os Reis Clientes" # en:5ae23384
+ hindustan_samanta_law_desc: "O que a Corte exige dos rāys que mantêm suas próprias terras sob ela." # en:5363f5da
+ samantas_tribute_only: "Apenas Tributo" # en:77b636d3
+ samantas_tribute_only_desc: "O rāy paga seu tributo e é deixado em paz.\n\nPromulgar esta lei custa 10 de Autoridade do Sultão." # en:ee9f1d1f
+ samantas_attend_court: "Filhos na Corte" # en:1aa02838
+ samantas_attend_court_desc: "O rāy envia um filho para viver na Corte e paga metade do tributo. Os reis clientes são mais leais (+15), e a Corte ganha prestígio com a presença deles.\n\nPromulgar esta lei custa 25 de Autoridade do Sultão." # en:34002c57
+
+ # A governor dies
+ governorate.3.title: "Morreu o Governador de [target_country.GetName]" # en:2288c845
+ governorate.3.desc: "O governador de [target_country.GetName] está morto, e sua casa pôs [target_character.GetName] em seu lugar sem esperar nossa palavra. A província era mantida por nossa carta de nomeação, e a carta morreu com o homem. Cabe à Corte dizer quem governa ali agora." # en:b1f2fe89
+ governorate.3.a: "A província nunca foi da família dele para ser deixada em herança. Mandem um homem da Corte." # en:2f5664f4
+ governorate.3.b: "Que [target_prince.GetName] aprenda a governar ali." # en:0c5e46aa
+ governorate.3.c: "O filho conhece a província. Que fique com ela." # en:ece30dc4
+ governorate.3.d: "Não precisa de governador. A coroa a manterá." # en:2a8849b3
+ governorate_3_new_man_tt: "Um novo governador da cultura e da fé de nossa Corte assume [target_country.GetName]. Suas raízes começam em 0. É o que os emires e o Divã esperam." # en:a9f891a9
+ governorate_3_prince_tt: "[target_prince.GetName], o príncipe adulto mais capaz de nossa casa que não tem trono (somando as capacidades administrativa, diplomática e militar), torna-se governador de [target_country.GetName]. Suas raízes começam em 0. Ele permanece na linha de sucessão e, sob a Sucessão dos Sultões, a província contará a seu favor." # en:45b0d3f6
+ governorate_3_son_tt: "[target_character.GetName] fica com [target_country.GetName]. Herda as raízes do pai menos 20 e é confirmado em sua sede por dez anos (lealdade +15)." # en:cadfe739
+ governorate.4.title: "O Governador Recusa a Convocação" # en:d1b522c2
+ governorate.4.desc: "Nossa ordem chegou a [target_country.GetName], e [target_character.GetName] não veio. Tem as tropas da província atrás de si e já viu o que acontece aos homens que atendem a uma convocação. Ainda lê a khutba em nosso nome e manda suas desculpas junto com a receita." # en:d040f2ac
+ governorate.4.a: "Então será buscado." # en:68ecb6f1
+ governorate_4_cb_tt: "[target_country.GetName] deixa de ser nosso súdito, e temos o casus belli Submeter o Governador contra ele por dez anos. A opinião de cada lado sobre o outro cai 200." # en:732b597c
+
+ # Post to a Governorate
+
+ # The seat changes hands
+ hindustan.1.title: "O Trono de Déli" # en:92c47fb7
+ hindustan.1.desc: "Déli é nossa. O palácio, os registros do tesouro e o mimbar da sexta-feira estão sem senhor. Casa após casa se sentou aqui, e cada uma tomou a sede da anterior. Os governadores em suas províncias e os rāys em seus fortes esperam para ouvir que nome será lido." # en:00523fc3
+ hindustan.1.a: "Nosso. Que seja lido de todos os mimbares do Hindustão." # en:cd2c873f
+ hindustan.1.b: "Viemos pelo saque. Que o trono junte poeira." # en:e53a1b01
+ hindustan_1_take_seat_tt: "Tornamo-nos a sede do $hindustan$. Toda governadoria e todo rei cliente de [target_country.GetName] passam a ser nossos, com lealdade -15 por dez anos. Depois, poderemos formar o Hindustão quando dominarmos metade do Sul da Ásia." # en:83c90a0b
+
+ # The succession
+ sultanic_succession: "Sucessão dos Sultões" # en:4547a6c2
+ sultanic_succession_desc: "O sultão indica o filho que prefere, e os emires pesam isso contra quem tem uma província e um exército atrás de si.\n\nTodo homem da casa do sultão que esteja em sua Corte, ou que governe uma de suas províncias, está na linha de sucessão, e a maior pontuação é a do herdeiro. A proximidade de sangue não decide. Sua pontuação é:\n• suas três capacidades\n• +200 se o sultão o tiver nomeado herdeiro\n• +1 por ano de idade\n• +50 se for filho do próprio sultão\n• até +90 pela base fiscal de sua província (total quando ela for um quarto da do próprio sultão)\n• até +40 pela força militar de sua província (total com um quarto da do próprio sultão)\n• até +40 por suas raízes na província\n• até +100 pela parcela dos exércitos do sultão que comanda (total com a metade)\n• -150 enquanto ainda não for maior de idade\n\nQuando um governador sucede ao trono, sua província volta à coroa." # en:9151e07f
+ HEIR_SELECTION_PROVINCE_TAX_DESC: "• Base fiscal da província que governa (até 90)" # en:2ac69083
+ HEIR_SELECTION_PROVINCE_MEN_DESC: "• Força militar da província que governa (até 40)" # en:164ce45b
+ HEIR_SELECTION_PROVINCE_ROOTS_DESC: "• Suas raízes na província que governa (até 40)" # en:0f2118a6
+ HEIR_SELECTION_ARMY_COMMAND_DESC: "• Parcela dos exércitos do sultão sob seu comando (até 100)" # en:bbc061f0
+
+ # Status modifier types (main_menu/common/modifier_type_definitions/09_hindustan_modifier_types.txt)
+ MODIFIER_TYPE_NAME_hindustan_governor_can_participate_in_parliament: "$hindustan_governor$ no Parlamento" # en:8831aed3
+ MODIFIER_TYPE_DESC_hindustan_governor_can_participate_in_parliament: "Permite que o grupo [ShowSpecialStatusName('hindustan_governor')] proponha [parliament_agendas|e] no [parliament|e] de uma [international_organization|e]." # en:e7ef99b4
+ MODIFIER_TYPE_NAME_hindustan_governor_agenda_impact: "Impacto das Pautas de $hindustan_governor$" # en:59f186f7
+ MODIFIER_TYPE_DESC_hindustan_governor_agenda_impact: "Modifica o apoio que recebem as [parliament_agendas|e] propostas pelo grupo [ShowSpecialStatusName('hindustan_governor')]." # en:f0ec52cb
+ MODIFIER_TYPE_NAME_hindustan_samanta_can_participate_in_parliament: "$hindustan_samanta$ no Parlamento" # en:2d90e46b
+ MODIFIER_TYPE_DESC_hindustan_samanta_can_participate_in_parliament: "Permite que o grupo [ShowSpecialStatusName('hindustan_samanta')] proponha [parliament_agendas|e] no [parliament|e] de uma [international_organization|e]." # en:58801563
+ MODIFIER_TYPE_NAME_hindustan_samanta_agenda_impact: "Impacto das Pautas de $hindustan_samanta$" # en:231e406c
+ MODIFIER_TYPE_DESC_hindustan_samanta_agenda_impact: "Modifica o apoio que recebem as [parliament_agendas|e] propostas pelo grupo [ShowSpecialStatusName('hindustan_samanta')]." # en:e08dc8e0
+
+ # The panel (in_game/gui/panels/organization/hindustan.gui)
+ HIND_SULTAN_CARD: "O Sultão" # en:dda57c07
+ HIND_SULTAN_CARD_TT: "A sede do Hindustão, o homem em seu trono e seu herdeiro." # en:72da7ab4
+ HIND_HEIR_LABEL: "Herdeiro:" # en:cb9fbc37
+ HIND_HEIR_TT: "Sob a $sultanic_succession$, a província de um príncipe e os exércitos que ele comanda contam ao lado de suas capacidades e da palavra do sultão. A dica do próprio herdeiro lista cada linha de sua pontuação." # en:745c625b
+ HIND_NO_HEIR: "O sultão não tem herdeiro." # en:1d9ab690
+ HIND_GOVERNORS_CARD: "Os Governadores" # en:510412bb
+ HIND_GOVERNORS_CARD_TT: "Todas as governadorias da sede. As raízes vão de 0 (um homem novo, leal e fraco) a 100 (senhor de si mesmo, forte e inquieto). A lealdade é a lealdade dele à sede, de 0 a 100. A última coluna diz o que ele faria se fosse convocado hoje: obedecer, pedir condições (raízes 60 ou mais, lealdade 50 ou mais) ou recusar (raízes 60 ou mais, lealdade abaixo de 50)." # en:0e0245d7
+ HIND_COL_PROVINCE: "Província" # en:f5e19223
+ HIND_COL_GOVERNOR: "Governador" # en:156cca7b
+ HIND_COL_ROOTS: "Raízes" # en:4d78ec7d
+ HIND_COL_LOYALTY: "Lealdade" # en:e2b312e0
+ HIND_NO_GOVERNORS: "O sultão não tem governadores." # en:7f0eee2a
+ HIND_GOVERNOR_ROW_TT: "#T [Country.GetName]#!\nGovernador: [Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]\nRaízes: [Country.MakeScope.GetVariable('governor_roots').GetValue|0] de 100\nLealdade: [Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0] de 100\n\nUm governador com raízes 60 ou mais e lealdade abaixo de 50 recusa a convocação e rompe com a Corte." # en:58ad62ce
+ HIND_SAMANTAS_CARD: "Os Reis Clientes" # en:5ae23384
+ HIND_SAMANTAS_CARD_TT: "Os rāys que mantêm suas próprias terras sob a sede em troca de tributo, cada um com sua lealdade de 0 a 100." # en:95ce514e
+ HIND_NO_SAMANTAS: "O sultão não tem reis clientes." # en:155398a0
+ HIND_SAMANTA_ROW_TT: "#T [Country.GetName]#!\nGovernante: [Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]\nLealdade: [Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0] de 100" # en:2223e9ea
+ hindustan_authority: "Autoridade do Sultão" # en:27e115fd
+ hindustan_authority_desc: "Até onde chega a palavra do sultão em suas províncias, de 0 a 100. É gasta para mudar uma lei, convocar um governador de volta e assumir diretamente uma província, e eleva ou reduz em até 20 a lealdade de cada governador e rei cliente." # en:424be6ee
+ HIND_AUTHORITY_LABEL: "Autoridade do Sultão" # en:27e115fd
+ HIND_AUTHORITY_TT: "#T Autoridade do Sultão#!\nAté onde chega a palavra do sultão em suas províncias, de 0 a 100.\n\n#T Neste momento#!\n• Lealdade de cada governador e rei cliente [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_loyalty').GetValue|1+=]\n• A satisfação dos Emires e do Divã se estabiliza em [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_sat').GetValue|1+=]%\n• Os gastos com a corte e com estabilidade rendem [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_sat').GetValue|1+=]%\n• Impostos arrecadados [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_tax').GetValue|1+=]%\n\n#T Este mês#!\n• Governadores instalados além das terras em torno da capital [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_base').GetValue|3+=] (0,0125 cada; apenas cargos de dez locais ou mais, mantidos por dez anos)\n• A legitimidade do sultão [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_legit').GetValue|2+=] (nada em 50, até 0,20 para mais ou para menos)\n• Governadores que recusariam uma convocação ou só viriam sob condições [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_refusing').GetValue|2+=] (0,15 cada, 0,25 para quem tiver um quarto de nossa força)\n• Desses governadores, os que têm lealdade 60 ou mais [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_loyal').GetValue|2+=] (0,03 cada)\n• Reformas estabelecidas [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_reforms').GetValue|2+=] (0,03 cada)\n• Governadorias hereditárias [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_hereditary').GetValue|2+=]\n• Terras arruinadas [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_ruin').GetValue|2+=] (0,01 para cada um de nossos locais com prosperidade abaixo de zero, metade disso nos de um governador)\n• Dívida [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_debt').GetValue|2+=] (0,10 quando devemos um ano de nossa renda, 0,30 no máximo)\n• Um regente no trono [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_regency').GetValue|2+=]\n• Os Emires ou o Divã com menos de metade de satisfação [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_estates').GetValue|2+=] (até 0,25 para cada um, com satisfação nula)\n• O Divã pago abaixo da metade [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_unpaid').GetValue|2+=]\n• No total [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_monthly').GetValue|2+=]\n\n#T Também muda quando#!\n• uma lei é mudada ou uma reforma estabelecida\n• um governador é convocado (-10), recusa (mais -10), é perdoado (-15) ou é deixado em seu posto (-5)\n• uma província é assumida diretamente com a morte de um governador (-25)\n• uma guerra é vencida (+2,5, +0,5 por local tomado, +0,25 por local de um governante tornado nosso súdito)\n• deixamos de pagar nossas dívidas (-30)\n• o sultão perde uma batalha que comanda pessoalmente (-5 numa grande batalha, -2 numa menor)\n• um rei cliente nos abandona (-5)\n• um governador que rompeu com a Corte é derrotado (+1,25 por província que ele mantém, no mínimo +10)\n• rebeldes são esmagados (+3), uma vila nossa se torna cidade (+1,5)\n• uma nova governadoria mantém duas ou mais províncias fora da região do Hindustão (+2,5 cada)\n• um governador envia as chaves de suas conquistas (+5) ou as retém (-5)\n• a vassalagem é exigida (-5) e recusada (-10), ou aceita (+0,25 por local)\n\nA lealdade de cada governador e rei cliente a acompanha: -20 em 0, nada em 50, +20 em 100.\n\nAbaixo de 50, pesa sobre a própria Corte, em cheio em 0: a satisfação dos Emires e do Divã se estabiliza 25% mais baixa, os gastos com a corte e com estabilidade rendem 25% menos, e os impostos são arrecadados 15% pior." # en:af68d4a8
+ AUTO_MODIFIER_NAME_hindustan_authority_standing: "A Autoridade do Sultão" # en:41d14cfe
+ AUTO_MODIFIER_DESC_hindustan_authority_standing: "A lealdade acompanha a Autoridade do Sultão: -20 quando ela está em 0, nada em 50, +20 em 100." # en:26be786c
+ HIND_COL_RECALL: "Se convocado" # en:46e3f6d3
+ HIND_RECALL_REFUSES: "#N Recusa#!" # en:c73470e9
+ HIND_RECALL_OBEYS: "Obedece" # en:3f3a0e68
+ hindustan_law_needs_authority_20_tt: "A Autoridade do Sultão é de pelo menos 20" # en:263547fd
+ hindustan_law_needs_authority_25_tt: "A Autoridade do Sultão é de pelo menos 25" # en:d353b891
+ hindustan_law_needs_authority_40_tt: "A Autoridade do Sultão é de pelo menos 40" # en:78d0079d
+ hindustan_law_costs_authority_10_tt: "Autoridade do Sultão #N -10#!" # en:158dd073
+ hindustan_law_costs_authority_20_tt: "Autoridade do Sultão #N -20#!" # en:80d4a709
+ hindustan_law_costs_authority_25_tt: "Autoridade do Sultão #N -25#!" # en:e5ead949
+ hindustan_law_costs_authority_40_tt: "Autoridade do Sultão #N -40#!" # en:c45353e8
+ hindustan_recall_governor: "Convocar um Governador" # en:d8ebcd66
+ hindustan_recall_governor_desc: "Convocar um governador à Corte e nomear o homem que o sucederá: um dos nossos, ou um homem novo da Corte se ninguém for escolhido.\n\nO governador responde por si mesmo. Quem estiver enraizado (raízes 60 ou mais) e for desleal (lealdade abaixo de 50) recusará. Quem estiver enraizado mas for leal pedirá condições. Qualquer outro virá." # en:9a9ae0d2
+ hindustan_recall_choose_province: "Qual governador será convocado?" # en:8cd7d613
+ hindustan_recall_no_province: "@trigger_no! Não temos governadorias." # en:e04b97e8
+ hindustan_recall_choose_man: "Quem será enviado em seu lugar?" # en:1daa2cd0
+ hindustan_recall_no_man: "@trigger_no! Nenhum homem de nossa Corte está apto a ser enviado; um homem novo será encontrado." # en:2f8cd55f
+ hindustan_recall_not_hereditary_tt: "As governadorias não são hereditárias" # en:d0b01503
+ hindustan_recall_needs_authority_tt: "A Autoridade do Sultão é de pelo menos 10" # en:ddac9d64
+ hindustan_recall_recent_tt: "Nenhum novo governador foi enviado para lá nos últimos cinco anos" # en:794ffd35
+ hindustan_recall_at_war_tt: "A governadoria está em paz" # en:620a464a
+ hindustan_recall_cost_tt: "Autoridade do Sultão #N -10#! (nada depois que Mandatos de Prazo Fixo estiver estabelecido)." # en:8d6bc7bb
+ hindustan_recall_refuses_tt: "#N Este governador RECUSARÁ.#! Ele está enraizado (raízes 60 ou mais) e é desleal (lealdade abaixo de 50), ou já está em desafio aberto. Ficará em sua província, e então teremos de perdoá-lo, marchar contra ele ou deixar como está." # en:ad73b32a
+ hindustan_recall_obeys_tt: "Este governador virá, ou pedirá condições se suas raízes forem 60 ou mais." # en:5439dd8e
+ governorate_3_annex_cost_tt: "Autoridade do Sultão #N -25#! (exige 25). Cada local da província recebe controle máximo -10 por cinco anos." # en:aed0580f
+ hindustan_formable_seat_tt: "A organização $hindustan$ não existe mais, ou somos sua sede" # en:0628d4c3
+ diplomatic_status_hindustan_name: "Do Hindustão" # en:d1360a1d
+ diplomatic_status_hindustan_tooltip: "Este reino pertence ao Hindustão: é a sede do próprio sultão, uma de suas governadorias ou um rei cliente." # en:18a90c46
+ hindustan_list_who_tt: "O sultão, seus governadores e seus reis clientes:" # en:4c61b462
+ hindustan_debug_kill_governor.title: "DEBUG: Um Governador Morre" # en:4f295f2e
+ hindustan_debug_kill_governor.desc: "Ferramenta de teste. O governador de uma de nossas governadorias morre hoje." # en:f47f8fb1
+ hindustan_debug_kill_governor.a: "Que morra." # en:b759e637
+ hindustan_debug_roots.title: "DEBUG: Governadores Criam Raízes" # en:7ca2ce13
+ hindustan_debug_roots.desc: "Ferramenta de teste. Cada um de nossos governadores ganha 40 de raízes." # en:be668345
+ hindustan_debug_roots.a: "Adicionar 40 de raízes." # en:b40ab9bb
+ hindustan_debug_authority.title: "DEBUG: Autoridade do Sultão +25" # en:8face6a8
+ hindustan_debug_authority.desc: "Ferramenta de teste. Aumenta a Autoridade do Sultão em 25." # en:add2c0ce
+ hindustan_debug_authority.a: "Adicionar 25." # en:356b8ab8
+ hindustan_debug_authority_down.title: "DEBUG: Autoridade do Sultão -25" # en:b0adef5f
+ hindustan_debug_authority_down.desc: "Ferramenta de teste. Reduz a Autoridade do Sultão em 25." # en:1546b54d
+ hindustan_debug_authority_down.a: "Remover 25." # en:b4baeef3
+ hindustan_debug_governor_cbs.title: "DEBUG: Governadores Recebem Casus Belli" # en:725153c0
+ hindustan_debug_governor_cbs.desc: "Ferramenta de teste. Cada um de nossos governadores recebe um casus belli de conquista contra um vizinho que não seja nosso." # en:3d0afd9e
+ hindustan_debug_governor_cbs.a: "Distribuir." # en:a018a94a
+ hindustan_debug_my_cb.title: "DEBUG: Um Casus Belli para Este Governador" # en:2a5e1c27
+ hindustan_debug_my_cb.desc: "Ferramenta de teste. Recebemos um casus belli de conquista contra cada vizinho que não pertença ao nosso suserano." # en:7527b0db
+ hindustan_debug_my_cb.a: "Conceder." # en:27bcc131
+ hindustan_debug_my_loyalty.title: "DEBUG: Este Governador Torna-se Desleal" # en:03818a3f
+ hindustan_debug_my_loyalty.desc: "Ferramenta de teste. Nossa lealdade à Corte cai 40 por cinco anos, e nossas raízes sobem para 70." # en:2d21569a
+ hindustan_debug_my_loyalty.a: "Que assim seja." # en:32391932
+ STATIC_MODIFIER_NAME_hindustan_debug_disloyal: "DEBUG: Desleal" # en:1deb4e9e
+ STATIC_MODIFIER_DESC_hindustan_debug_disloyal: "Ferramenta de teste." # en:62cd77b8
+ name_makhduma_jahan: "Makhdūma-yi Jahān" # en:194798da
+ name_mubarak_khan: "Mubārak Khan" # en:1dd450b1
+ name_khudavandzada: "Khudāvandzāda" # en:85046d09
+ name_davar_malik: "Dāvar Malik" # en:28d925d4
+ governorate.3.e: "Há homens melhores entre os recém-chegados do Khorasan e do Iraque do que entre os nossos." # en:0bf83c14
+ governorate_3_foreigner_tt: "Um notável das terras islâmicas do oeste (um khorasani, um persa, um árabe ou um turco) assume [target_country.GetName] com raízes 0. Ele não tem ninguém no Hindustão além do sultão, por isso sua lealdade é +10 por dez anos." # en:1f725958
+ governorate.3.f: "Um hindu que conhece a terra nos servirá melhor que um turco que não a conhece." # en:be685ba8
+ governorate_3_hindu_tt: "Um hindu da província assume [target_country.GetName] com raízes 0.\n\nEnquanto houver governadores hindus em exercício sob nosso domínio, um deles dá aos Senhores Hindus e aos dhimmis +10% de satisfação e aos Senhores Hindus +50% de poder; dois dão +12,5% e +75%; três ou mais dão +15% e +100%. Os emires perdem metade da satisfação que os Senhores Hindus ganham.\n\nTodos os demais governadores recebem lealdade -10 por dez anos." # en:8577f584
+ STATIC_MODIFIER_NAME_governorate_sultans_creature: "O Homem do Sultão" # en:3e509592
+ STATIC_MODIFIER_DESC_governorate_sultans_creature: "Um estranho posto à frente da província, sem ninguém na terra além do sultão que o enviou." # en:a6912e6f
+ STATIC_MODIFIER_NAME_governorate_hindu_colleague: "Um Hindu entre os Governadores" # en:1c12e420
+ STATIC_MODIFIER_DESC_governorate_hindu_colleague: "A Corte entregou uma província a um hindu. Os outros governadores tomam isso como afronta." # en:46718b16
+ STATIC_MODIFIER_NAME_governorate_taken_in_hand: "Nas Mãos da Coroa" # en:186d3245
+ STATIC_MODIFIER_DESC_governorate_taken_in_hand: "A província perdeu de uma só vez seu governador e a casa dele. Os oficiais da coroa ainda estão se ajeitando." # en:96ae0316
+ STATIC_MODIFIER_NAME_court_hindu_governors_1: "Um Governador Hindu em Exercício" # en:82e97eef
+ STATIC_MODIFIER_DESC_court_hindu_governors_1: "Uma de nossas províncias é governada por um hindu." # en:583e2967
+ STATIC_MODIFIER_NAME_court_hindu_governors_2: "Dois Governadores Hindus em Exercício" # en:e5b0ea1d
+ STATIC_MODIFIER_DESC_court_hindu_governors_2: "Duas de nossas províncias são governadas por hindus." # en:13f18ab9
+ STATIC_MODIFIER_NAME_court_hindu_governors_3: "Governadores Hindus em Exercício" # en:4e2d32f3
+ STATIC_MODIFIER_DESC_court_hindu_governors_3: "Três ou mais de nossas províncias são governadas por hindus." # en:86abd599
+ governor_refused_summons: "Recusou a Convocação" # en:1425a6d9
+ HEIR_SELECTION_CHILD_DESC: "• Ainda não é maior de idade (-150)" # en:a559e9c4
+ HEIR_SELECTION_SULTANS_SON_DESC: "• Filho do sultão (+50)" # en:4e48e198
+ MODIFIER_TYPE_NAME_hindustan_law_price_cost_modifier: "Custo do Decreto do Sultão" # en:fda5198f
+ MODIFIER_TYPE_DESC_hindustan_law_price_cost_modifier: "Altera o custo de mudar uma lei do Hindustão." # en:f91481e1
+ io_opinion_hindustan: "Também Membro do Hindustão" # en:dd52a08a
+ governorate.10.title: "Uma Convocação à Corte" # en:22c8fb4a
+ governorate.10.desc: "A ordem do sultão chegou. Devemos entregar a província a outro homem e nos apresentar na Corte. Alguns que atenderam a uma convocação assim foram honrados e enviados a províncias mais ricas. Outros nunca mais foram vistos. Nossos oficiais observam para ver o que faremos." # en:49ca060b
+ governorate.10.a: "O sultão ordena, e nós obedecemos." # en:ac5d5eb8
+ governorate.10.b: "A fronteira não pode ficar sem nós. Mandem nosso filho e nossos presentes, e peçam licença para ficarmos." # en:2d20eb69
+ governorate.10.c: "Não poremos o pescoço sob aquela espada." # en:21e0fc52
+ governorate_10_come_tt: "Entregamos a província. A Corte nos paga seis meses de nossa renda, de seu próprio tesouro, pela viagem e pela casa. O homem que nos sucede começa com raízes 15. O que o sultão fará conosco na Corte cabe a ele decidir." # en:504dd89a
+ governorate_10_terms_tt: "Enviamos três meses de nossa renda como presente, e um filho para viver na Corte. O sultão pode aceitar e nos deixar em nossa província por cinco anos, ou insistir. Só podemos pedir isso uma vez a cada cinco anos." # en:cf24dce7
+ governorate_10_refuse_tt: "Ficamos, em desafio aberto, com lealdade -30 até que a questão se resolva, e nossas raízes crescem 10. A Autoridade do Sultão cai 10. O sultão terá de nos perdoar, marchar contra nós ou deixar como está." # en:7b7410b9
+ governorate.11.title: "O Governador Vem à Corte" # en:707575d5
+ governorate.11.desc: "[target_character.GetName], até há pouco governador de [target_country.GetName], entregou sua província e se apresentou, como lhe foi ordenado. Está de pé na sala de audiências com os filhos atrás de si, e todos os governadores do Hindustão vão ouvir o que lhe acontecerá agora." # en:a2cfa78e
+ governorate.11.a: "Um manto de honra e um lugar junto ao trono. Que se veja que a obediência compensa." # en:041574fa
+ governorate.11.b: "Tem licença para se retirar para sua casa." # en:c07a4843
+ governorate.11.c: "Ninguém fica tão rico com o soldo de governador. Tomem tudo de volta." # en:b2c99b78
+ governorate_11_honour_tt: "Gastamos três meses de nossa renda com suas vestes, sua casa e seu estipêndio. Cada governador recebe lealdade +5 por cinco anos. Um emir poderoso e de renome passa a ter assento na Corte, para sempre, e cada homem assim dá aos emires e ao Divã um quarto a mais de poder. Autoridade do Sultão +3, a menos que Mandatos de Prazo Fixo esteja estabelecido." # en:b54a26be
+ governorate_11_strip_tt: "Tomamos um ano da renda de sua província, e ele não sai vivo do palácio. Autoridade do Sultão +5, a menos que Mandatos de Prazo Fixo esteja estabelecido. Cada governador recebe lealdade -10 por dez anos, e cada um se lembrará disso quando chegar sua própria convocação." # en:fa1982cd
+ governorate.12.title: "O Governador Pede para Ficar" # en:5774b561
+ governorate.12.desc: "[target_character.GetName] de [target_country.GetName] não veio. Em seu lugar vieram um filho, uma comitiva de presentes e uma carta: a fronteira está agitada, a receita foi arrecadada só pela metade e nenhum outro homem conhece a terra. Ele suplica que o deixem onde está." # en:c514f8a1
+ governorate.12.a: "Fiquem com o filho e os presentes. Ele pode ficar." # en:ffe08608
+ governorate.12.b: "A ordem era vir, não escrever." # en:1632cac4
+ governorate_12_accept_tt: "Autoridade do Sultão -5. Ele mantém sua província e não pode ser convocado por cinco anos. Sua lealdade +10 por cinco anos." # en:7870a42b
+ governorate_12_insist_tt: "Agora ele terá de vir ou recusar." # en:c85f7a8a
+ governorate.13.title: "A Corte Insiste" # en:93412e05
+ governorate.13.desc: "Nossos presentes foram aceitos e nosso filho foi retido, e a resposta é a mesma ordem de antes, em menos palavras." # en:003dcf23
+ governorate.4.b: "Escrevam que ele está perdoado e confirmado." # en:5a715eaa
+ governorate.4.c: "Que fique por lá. Há problemas mais próximos." # en:1a123fe8
+ governorate_4_pardon_tt: "Autoridade do Sultão -15. Seu desafio termina, e ele não pode ser convocado por cinco anos." # en:aaf0ced8
+ governorate_4_ignore_tt: "Ele continua em desafio aberto, com lealdade -30, e a Autoridade do Sultão perde 0,05 por mês enquanto isso durar. Mais tarde, podemos convocá-lo de novo, perdoá-lo ou marchar contra ele." # en:da712242
+ STATIC_MODIFIER_NAME_governorate_in_defiance: "Em Desafio à Corte" # en:b96eb9b0
+ STATIC_MODIFIER_DESC_governorate_in_defiance: "Este governador recusou uma convocação e permanece em sua província." # en:9982eaef
+ STATIC_MODIFIER_NAME_governorate_pleaded_the_frontier: "Deixado em Seu Posto" # en:b54a7ada
+ STATIC_MODIFIER_DESC_governorate_pleaded_the_frontier: "A Corte aceitou o pedido deste governador para ficar." # en:f6eb470b
+ STATIC_MODIFIER_NAME_governorate_men_who_came: "O Que Acontece a Quem Vem" # en:6bf2d983
+ STATIC_MODIFIER_DESC_governorate_men_who_came: "Um governador que atendeu à convocação foi despojado e morto." # en:43f93c0b
+ STATIC_MODIFIER_NAME_governorate_honoured_at_court: "Obediência Honrada" # en:dfdb5edd
+ STATIC_MODIFIER_DESC_governorate_honoured_at_court: "Um governador que atendeu à convocação foi honrado na Corte." # en:95fe9b2b
+ governor_decision_rooted_tt: "Nossas raízes na província são 60 ou mais" # en:3b8c508b
+ governor_khutba_opening_tt: "A Corte não tem como responder, porque já a desafiamos, ou a Autoridade do Sultão está abaixo de 30, ou a Corte está em guerra e sua exaustão de guerra passa de um quarto do limite, ou nossa própria força militar é maior que a da Corte, ou é pelo menos metade da dela enquanto a Corte está perdendo uma guerra (sua pontuação de guerra está abaixo de -25, ou abaixo de 0 numa guerra com mais de três anos)" # en:21846b6f
+ governor_khutba_disloyal_tt: "Nossa lealdade à Corte está abaixo de 50" # en:3e2202b4
+ governor_read_khutba.title: "Ler a Khutba em Nosso Próprio Nome" # en:92bb0cd4
+ governor_read_khutba.desc: "O sermão de sexta-feira nomeia o governante, e a moeda traz o nome dele. Aqui, ambos ainda trazem o nome de um sultão que está longe e tem seus próprios problemas. A província, suas tropas e sua receita já são nossas. Fazer ler nosso nome no mimbar é dizê-lo em voz alta." # en:efb951e9
+ governor_read_khutba.a: "Que seja lida na sexta-feira e cunhada na casa da moeda no sábado." # en:43096aa2
+ governor_read_khutba_effect_tt: "Deixamos de ser governador e reinamos como sultão por direito próprio, com a categoria de reino. A Corte perde 10 de Autoridade do Sultão e terá de escolher entre nos punir ou deixar passar." # en:80967f59
+ governor_claim_throne.title: "Reivindicar o Trono" # en:a1612440
+ governor_claim_throne.desc: "O trono de Déli já foi mais de uma vez para o governador com o exército mais forte e o caminho mais curto. Antes de marcharmos, podemos prometer algo aos outros governadores, e os que ficarem do nosso lado vão nos cobrar a promessa." # en:87c1b89b
+ governor_claim_throne.a: "Digam-lhes que seus filhos manterão suas províncias." # en:a032ce38
+ governor_claim_throne.b: "Digam-lhes que a Corte tomará um quinhão mais leve." # en:43e4ae16
+ governor_claim_throne.c: "Não prometemos nada. O exército é promessa suficiente." # en:8d5edae9
+ governor_claim_near_or_prince_tt: "Fazemos fronteira com terras que o próprio sultão mantém, ou nosso governador é um príncipe da casa do sultão" # en:12eba543
+ governor_claim_strength_tt: "Nossa força militar é de pelo menos 40% da do sultão" # en:7ef39e28
+ governor_claim_pledge_hereditary_tt: "Prometemos a lei Governadores Hereditários. Se tomarmos o trono, teremos dois anos para promulgá-la. Cumprida: Autoridade do Sultão +10 e lealdade +10 para cada governador. Quebrada: Autoridade do Sultão -30 e lealdade -30 para cada governador por dez anos. Os governadores têm o dobro de chance de ficar do nosso lado." # en:05913f98
+ governor_claim_pledge_share_tt: "Prometemos a lei Um Quinhão Leve. Se tomarmos o trono, teremos dois anos para promulgá-la. Cumprida: Autoridade do Sultão +10 e lealdade +10 para cada governador. Quebrada: Autoridade do Sultão -30 e lealdade -30 para cada governador por dez anos. Os governadores têm o dobro de chance de ficar do nosso lado." # en:6c4ec0ba
+ governor_claim_no_pledge_tt: "Não prometemos nada, e nada devemos se vencermos." # en:f9f94ab6
+ governor_claim_throne_effect_tt: "Deixamos a Corte e vamos à guerra pela capital do sultão. Cada um dos outros governadores escolhe se fica do nosso lado; os que ficarem se tornam nossos aliados, e nossos governadores se vencermos. Os vizinhos independentes da Corte são chamados a ajudar. Se tomarmos a capital da sede do Hindustão, o trono será nosso." # en:eedbab70
+ governorate.20.title: "Um Governador Se Proclama Sultão" # en:99d9572d
+ governorate.20.desc: "Na sexta-feira, a khutba em [target_country.GetName] foi lida em nome de [target_character.GetName], e a casa da moeda de lá está cunhando moedas com o nome dele. Ele não mandou carta. Não era preciso." # en:017fe3f4
+ governorate.20.a: "Ele vai pagar por isso com a cabeça." # en:e512ca24
+ governorate.20.b: "Temos problemas mais próximos. Que brinque de rei." # en:1d7163c1
+ governorate_20_punish_tt: "Temos o casus belli Submeter o Governador contra [target_country.GetName] por dez anos. A opinião de cada lado sobre o outro cai 200." # en:cca94bdd
+ governorate_20_ignore_tt: "A Autoridade do Sultão cai mais 15. As raízes de cada governador restante crescem 5, e sua lealdade cai 10 por dez anos." # en:fa4c1312
+ governorate.21.title: "Um Governador Reivindica o Trono" # en:2e20812c
+ governorate.21.desc: "[target_character.GetName] de [target_country.GetName] deixou sua província com todo o seu exército e marcha sobre a capital. Suas cartas aos outros governadores dizem que o trono é dele. Alguns deles ainda não nos responderam." # en:d72d4efd
+ governorate.21.a: "Convoquem o exército." # en:87b88b12
+ governorate_21_war_tt: "Estamos em guerra por nossa capital. Se ela cair nas mãos dele, o trono também cairá." # en:68a17873
+ governorate.22.title: "Um Pretendente Pede Nosso Apoio" # en:ebcd9a08
+ governorate.22.desc: "[target_character.GetName] de [target_country.GetName] proclamou-se pretendente ao trono e marcha sobre a capital. Seu mensageiro está em nosso salão com uma carta e uma promessa, e quer uma resposta antes de partir." # en:61990981
+ governorate.22.a: "Ficamos do lado dele." # en:fef33c7f
+ governorate.22.b: "Mantemos nossa província para o sultão." # en:dd9ef80c
+ governorate_22_back_tt: "Deixamos a Corte e nos tornamos aliados do pretendente. Se ele tomar o trono, voltamos a ser seus governadores, e ele nos deve o que prometeu." # en:0bcd4113
+ governorate_22_loyal_tt: "Nossa lealdade +15 por dez anos." # en:b8639b18
+ governorate.23.title: "Um Pretendente a Déli Busca Nossa Ajuda" # en:c31b8f5f
+ governorate.23.desc: "[target_character.GetName], até há pouco governador de [governorate_court.GetName], proclamou-se pretendente ao trono de lá e nos pede que fiquemos do seu lado contra a Corte." # en:6c0a5bb7
+ governorate.23.a: "O inimigo dele é nosso. Vamos ajudar." # en:1da0447b
+ governorate.23.b: "Que se dilacerem sem nós." # en:6b26e6da
+ governorate_23_help_tt: "Tornamo-nos aliados do pretendente." # en:b3c9d8b5
+ hindustan.3.title: "A Promessa Cumprida" # en:65217b6d
+ hindustan.3.desc: "O que foi prometido durante a marcha virou lei. Os governadores que passaram para o nosso lado o fizeram confiando em nossa palavra, e ela foi cumprida." # en:01e92640
+ hindustan.3.a: "A palavra de um sultão deve valer alguma coisa." # en:9ccc70ed
+ hindustan_3_tt: "Autoridade do Sultão +10. Cada governador recebe lealdade +10 por dez anos." # en:4a398f01
+ hindustan.4.title: "A Promessa Quebrada" # en:76ef8f0e
+ hindustan.4.desc: "Dois anos no trono, e a lei que prometemos aos governadores durante a marcha não foi feita. Eles pararam de perguntar. Começaram a escrever uns aos outros." # en:f30f6781
+ hindustan.4.a: "Vão aprender a conviver com isso." # en:b4c9cbbf
+ hindustan_4_tt: "Autoridade do Sultão -30. Cada governador recebe lealdade -30 por dez anos." # en:60929c52
+ STATIC_MODIFIER_NAME_governorate_khutba_in_own_name: "A Khutba em Seu Próprio Nome" # en:3f3f2cec
+ STATIC_MODIFIER_DESC_governorate_khutba_in_own_name: "Este governante era um governador e fez ler seu próprio nome no mimbar." # en:a0d0d231
+ STATIC_MODIFIER_NAME_governorate_a_governor_made_himself_sultan: "Um Governador Se Fez Sultão" # en:6e7d55a4
+ STATIC_MODIFIER_DESC_governorate_a_governor_made_himself_sultan: "Um dos governadores da Corte se fez sultão e não foi punido." # en:c1bb1653
+ STATIC_MODIFIER_NAME_governorate_stood_by_the_sultan: "Ficou ao Lado do Sultão" # en:06f81614
+ STATIC_MODIFIER_DESC_governorate_stood_by_the_sultan: "Este governador recusou a carta de um pretendente." # en:ebfd4f77
+ STATIC_MODIFIER_NAME_hindustan_pledge_broken: "A Palavra Quebrada do Sultão" # en:3b0639de
+ STATIC_MODIFIER_DESC_hindustan_pledge_broken: "O sultão tomou o trono com uma promessa a seus governadores e não a cumpriu." # en:f8822ed4
+ STATIC_MODIFIER_NAME_hindustan_pledge_kept: "A Palavra do Sultão" # en:753cc9f4
+ STATIC_MODIFIER_DESC_hindustan_pledge_kept: "O sultão cumpriu a promessa que fez a seus governadores durante a marcha." # en:2166d6eb
+ hindustan_debug_summon_me.title: "DEBUG: A Corte Nos Convoca" # en:bd8619fb
+ hindustan_debug_summon_me.desc: "Ferramenta de teste. Envia imediatamente a este governador a convocação à Corte." # en:f0131550
+ hindustan_debug_summon_me.a: "Enviar." # en:28f53cea
+ hindustan_debug_seat_heir.title: "DEBUG: Nomear o Herdeiro de Maior Pontuação" # en:8fe5ed4d
+ hindustan_debug_seat_heir.desc: "Ferramenta de teste. Designa como herdeiro o homem da casa com a maior pontuação, caso o jogo tenha nomeado outro." # en:0c070f3f
+ hindustan_debug_seat_heir.a: "Nomeá-lo." # en:c80ceae6
+ hindustan_law_needs_authority_45_tt: "A Autoridade do Sultão é de pelo menos 45" # en:1fb07d61
+ hindustan_law_needs_authority_50_tt: "A Autoridade do Sultão é de pelo menos 50" # en:6c91f2de
+ hindustan_law_needs_authority_55_tt: "A Autoridade do Sultão é de pelo menos 55" # en:5e88e327
+ hindustan_law_needs_authority_65_tt: "A Autoridade do Sultão é de pelo menos 65" # en:548652c3
+ hindustan_law_needs_authority_80_tt: "A Autoridade do Sultão é de pelo menos 80" # en:cbb7312c
+ hindustan_law_costs_authority_15_tt: "Autoridade do Sultão #N -15#!" # en:08ef70f1
+ hindustan_law_costs_authority_30_tt: "Autoridade do Sultão #N -30#!" # en:96ebb03f
+ hindustan_reform_newswriters: "Escrivães de Notícias nas Províncias" # en:ab5ec00a
+ hindustan_reform_newswriters_desc: "Um escrivão de notícias em cada província, nomeado pela Corte e respondendo somente a ela.\n\n#T Uma vez estabelecida#!\nUm quarto da lealdade que um governador perde por suas raízes é devolvido.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 60 ou mais\n• Pelo menos metade dos governadores leais (50 ou mais) e dispostos a vir se convocados\n• Custa 35 de Autoridade do Sultão" # en:46554908
+ newswriters_not_yet: "Sem Escrivães de Notícias" # en:fcbfa89a
+ newswriters_not_yet_desc: "A Corte só sabe de suas províncias o que os governadores decidem contar." # en:b4bc682c
+ newswriters_established: "Escrivães de Notícias Estabelecidos" # en:b2e69b97
+ newswriters_established_desc: "Um escrivão de notícias está instalado em cada província e escreve à Corte a cada correio. Um governador vigiado tem menos espaço para se desviar: um quarto da lealdade que um governador perde por suas raízes é devolvido.\n\nPrimeira das seis reformas. Custa 35 de Autoridade do Sultão; exige 60." # en:4eb78cc1
+ hindustan_reform_needs_newswriters_tt: "A reforma Escrivães de Notícias nas Províncias está estabelecida" # en:c7f1e837
+ hindustan_reform_muster_roll: "O Rol da Revista" # en:7abeaa8e
+ hindustan_reform_muster_roll_desc: "Cada cavalo marcado a ferro e cada soldado descrito num rol, para que se possam contar os homens que um governador é pago para manter.\n\n#T Uma vez estabelecida#!\nOs governadores enviam à Corte metade a mais.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 65 ou mais\n• Pelo menos 60% dos governadores leais (50 ou mais) e dispostos a vir se convocados\n• Reforma Escrivães de Notícias nas Províncias estabelecida\n• Custa 40 de Autoridade do Sultão" # en:82ca356c
+ muster_roll_not_yet: "Sem Rol da Revista" # en:22f87587
+ muster_roll_not_yet_desc: "As tropas de um governador são tantas quantas ele diz que são." # en:0ba85272
+ muster_roll_established: "O Rol da Revista em Uso" # en:5bb51205
+ muster_roll_established_desc: "Os cavalos são marcados a ferro e os homens descritos, e os inspetores da Corte os contam. Os governadores enviam à Corte metade a mais.\n\nSegunda das seis reformas. Custa 40 de Autoridade do Sultão; exige 65 e os escrivães de notícias." # en:3fc8a527
+ hindustan_reform_needs_muster_roll_tt: "A reforma O Rol da Revista está estabelecida" # en:e739fedd
+ hindustan_reform_provincial_diwans: "Divãs Provinciais" # en:38a06732
+ hindustan_reform_provincial_diwans_desc: "Um oficial da receita ao lado de cada governador, que mantém as contas da província e responde à Corte, não a ele.\n\n#T Uma vez estabelecida#!\nOs governadores enviam à Corte metade a mais, e mais um quarto da lealdade perdida pelas raízes é devolvido.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 70 ou mais\n• Pelo menos 70% dos governadores leais (50 ou mais) e dispostos a vir se convocados\n• Reforma O Rol da Revista estabelecida\n• Custa 45 de Autoridade do Sultão" # en:047f3150
+ provincial_diwans_not_yet: "Sem Divãs Provinciais" # en:6370a7cc
+ provincial_diwans_not_yet_desc: "O próprio governador arrecada a receita e mantém as contas dela." # en:27202106
+ provincial_diwans_established: "Divãs Provinciais Nomeados" # en:063eddc5
+ provincial_diwans_established_desc: "A espada e a bolsa de uma província estão em mãos diferentes. Os governadores enviam metade a mais, e mais um quarto da lealdade perdida pelas raízes é devolvido.\n\nTerceira das seis reformas. Custa 45 de Autoridade do Sultão; exige 70 e o rol da revista." # en:9a687dee
+ hindustan_reform_needs_provincial_diwans_tt: "A reforma Divãs Provinciais está estabelecida" # en:b9331d33
+ hindustan_reform_fixed_terms: "Mandatos de Prazo Fixo" # en:913eceba
+ hindustan_reform_fixed_terms_desc: "Uma governadoria mantida por um prazo de anos e depois entregue, como coisa normal.\n\n#T Uma vez estabelecida#!\nUma convocação não custa autoridade, só um governador já em desafio aberto a recusa, o homem seguinte começa com raízes 30, e mais um quarto da lealdade perdida pelas raízes é devolvido.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 75 ou mais\n• Pelo menos 80% dos governadores leais (50 ou mais) e dispostos a vir se convocados\n• Reforma Divãs Provinciais estabelecida\n• Custa 45 de Autoridade do Sultão" # en:a59ad79c
+ fixed_terms_not_yet: "Cargo ao Bel-Prazer" # en:fef2b6db
+ fixed_terms_not_yet_desc: "Um governador mantém sua província até ser chamado de volta, e um chamado é um acontecimento." # en:bc0e3f19
+ fixed_terms_established: "Mandatos de Prazo Fixo Estabelecidos" # en:af59807c
+ fixed_terms_established_desc: "Uma convocação à Corte é o fim comum de um mandato, não uma ameaça. Não custa autoridade, só um governador já em desafio aberto a recusa, e o homem seguinte começa com raízes 30. Mais um quarto da lealdade perdida pelas raízes é devolvido.\n\nQuarta das seis reformas. Custa 45 de Autoridade do Sultão; exige 75 e os Divãs provinciais." # en:bf06f246
+ hindustan_reform_needs_fixed_terms_tt: "A reforma Mandatos de Prazo Fixo está estabelecida" # en:ec253343
+ hindustan_reform_treasury_salaries: "Salários Pagos pelo Tesouro" # en:44a19f4a
+ hindustan_reform_treasury_salaries_desc: "Governadores pagos com um estipêndio da Corte, e não com o que conseguem arrecadar em suas províncias.\n\n#T Uma vez estabelecida#!\nAs raízes deixam de custar lealdade a um governador. Os governadores enviam 15% a menos e ficam um pouco mais leais.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 85 ou mais\n• Pelo menos 90% dos governadores leais (50 ou mais) e dispostos a vir se convocados\n• Reforma Mandatos de Prazo Fixo estabelecida\n• Custa 50 de Autoridade do Sultão" # en:7bd0a64d
+ treasury_salaries_not_yet: "Pagos pela Província" # en:7e1560de
+ treasury_salaries_not_yet_desc: "Um governador vive de sua província, e quanto mais tempo a mantém, mais dela é dele." # en:910ad5f9
+ treasury_salaries_established: "Salários Pagos pelo Tesouro" # en:faf96300
+ treasury_salaries_established_desc: "O pagamento de um governador vem da Corte, seja qual for a província que ele mantenha. As raízes deixam de custar lealdade: um governador enraizado é simplesmente um governador forte. Os governadores enviam 15% a menos e ficam um pouco mais leais.\n\nQuinta das seis reformas. Custa 50 de Autoridade do Sultão; exige 85 e os mandatos de prazo fixo." # en:bcc5bcb9
+ hindustan_reform_needs_treasury_salaries_tt: "A reforma Salários Pagos pelo Tesouro está estabelecida" # en:760e4522
+ hindustan_reform_one_coin: "Uma Moeda, uma Khutba" # en:174e9b5f
+ hindustan_reform_one_coin_desc: "Só a moeda do sultão cunhada em todas as casas da moeda, e só o nome dele lido em todos os mimbares.\n\n#T Uma vez estabelecida#!\nLealdade dos governadores +10 e, enquanto a Autoridade do Sultão for 30 ou mais, nenhum governador pode ler a khutba em seu próprio nome.\n\n#T Para estabelecer#!\n• Autoridade do Sultão de 100 ou mais\n• Todos os governadores leais (50 ou mais) e dispostos a vir se convocados\n• Reforma Salários Pagos pelo Tesouro estabelecida\n• Custa 60 de Autoridade do Sultão" # en:2be4b126
+ one_coin_not_yet: "Muitas Casas da Moeda" # en:94091431
+ one_coin_not_yet_desc: "As casas da moeda provinciais cunham o que seus governadores mandam." # en:f992ab92
+ one_coin_established: "Uma Moeda, uma Khutba" # en:174e9b5f
+ one_coin_established_desc: "Todas as casas da moeda do Hindustão cunham a moeda do sultão. Lealdade dos governadores +10 e, enquanto a Autoridade do Sultão for 30 ou mais, nenhum governador pode ler a khutba em seu próprio nome.\n\nÚltima das seis reformas. Custa 60 de Autoridade do Sultão; exige 100 e os salários pagos pelo tesouro." # en:af37c860
+ hindustan_reform_needs_one_coin_tt: "A reforma Uma Moeda, uma Khutba está estabelecida" # en:2c6453da
+ governor_khutba_one_coin_tt: "A Corte não estabeleceu Uma Moeda, uma Khutba, ou a Autoridade do Sultão está abaixo de 30" # en:1e3e1c47
+ AUTO_MODIFIER_NAME_governor_roots_relief: "As Reformas da Corte" # en:ae6726c3
+ AUTO_MODIFIER_DESC_governor_roots_relief: "As reformas do Hindustão devolvem parte da lealdade que um governador perde por suas raízes: um quarto cada pelos escrivães de notícias, pelos Divãs provinciais e pelos mandatos de prazo fixo, e tudo quando os salários passam a ser pagos pelo tesouro." # en:3ba7c60e
+ hindustan_law_needs_authority_60_tt: "A Autoridade do Sultão é de pelo menos 60" # en:0c7bd07e
+ hindustan_law_needs_authority_70_tt: "A Autoridade do Sultão é de pelo menos 70" # en:1ec4f829
+ hindustan_law_needs_authority_75_tt: "A Autoridade do Sultão é de pelo menos 75" # en:c338f3ae
+ hindustan_law_needs_authority_85_tt: "A Autoridade do Sultão é de pelo menos 85" # en:65ea72f4
+ hindustan_law_needs_authority_100_tt: "A Autoridade do Sultão é de pelo menos 100" # en:de11b417
+ hindustan_law_costs_authority_35_tt: "Autoridade do Sultão #N -35#!" # en:b6e7dc49
+ hindustan_law_costs_authority_45_tt: "Autoridade do Sultão #N -45#!" # en:bf8f0cb6
+ hindustan_law_costs_authority_50_tt: "Autoridade do Sultão #N -50#!" # en:c6c6a8a9
+ hindustan_law_costs_authority_60_tt: "Autoridade do Sultão #N -60#!" # en:dec25487
+ hindustan.11.title: "Rebeldes Esmagados" # en:7c01aa29
+ hindustan.11.desc: "O levante acabou. Seus líderes estão mortos ou em fuga, e as províncias que esperavam para ver para que lado ele penderia já viram." # en:d1e8983e
+ hindustan.11.a: "Que as cabeças sejam expostas no portão." # en:b073ba15
+ hindustan_11_tt: "Autoridade do Sultão +3." # en:e4cc22a8
+ hindustan.12.title: "Uma Guerra Vencida" # en:72fad865
+ hindustan.12.desc: "A guerra terminou e o exército do sultão levou a melhor. A vitória é o argumento mais claro que um trono pode apresentar, e ela é ouvida em todas as províncias." # en:5b65ad41
+ hindustan.12.a: "Que a vitória seja proclamada dos mimbares." # en:8dd57e5a
+ hindustan_12_tt: "Autoridade do Sultão +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_victory_gain').GetValue|1]: 2,5 pela vitória, 0,5 por local tomado na paz e 0,25 por local de um governante que terminou a guerra como nosso súdito." # en:d5c88de0
+ hindustan.13.title: "O Governador Submetido" # en:57f311a7
+ hindustan.13.desc: "O governo de [target_country.GetName] desafiou a Corte, e a Corte cavalgou contra ele e venceu. Nenhum governador do Hindustão terá deixado de aprender a lição." # en:6c09b6c2
+ hindustan.13.a: "Que a notícia seja enviada a todos os governadores." # en:ecf5bc52
+ hindustan_13_tt: "Autoridade do Sultão +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_heel_gain').GetValue|1]: 1,25 por província que ele mantém, no mínimo 10." # en:163deda8
+ hindustan.14.title: "Uma Nova Cidade" # en:60175489
+ hindustan.14.desc: "[target_location.GetName] cresceu até se tornar uma cidade sob nosso domínio: muralhas, uma mesquita de sexta-feira, um mercado que atrai toda a região ao redor. Um sultão é conhecido pelas cidades que deixa." # en:b7a39066
+ hindustan.14.a: "Que prospere em nosso nome." # en:4ac6d57c
+ hindustan_14_tt: "Autoridade do Sultão +1,5." # en:a7647611
+ hindustan.15.title: "Uma Governadoria Além do Hindustão" # en:80239e0b
+ hindustan.15.desc: "Um novo governador mantém [target_country.GetName] em nosso nome, numa terra que nunca antes respondeu a Déli. A carta de nomeação do sultão agora chega mais longe do que antes." # en:ace6157f
+ hindustan.15.a: "O nome dele será lido ali na sexta-feira." # en:de7cd820
+ hindustan_15_tt: "Autoridade do Sultão +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_new_provinces_gain').GetValue|1]: 2,5 por província que a governadoria mantém fora da região do Hindustão." # en:a1ecea5e
+ hindustan.11.b: "Parar de me mostrar relatórios de rebeldes esmagados." # en:ce3cc607
+ hindustan.12.b: "Parar de me mostrar relatórios de guerras vencidas." # en:5e8bce27
+ hindustan.13.b: "Parar de me mostrar relatórios de governadores submetidos." # en:9695507e
+ hindustan.14.b: "Parar de me mostrar relatórios de novas cidades." # en:18d139c7
+ hindustan.15.b: "Parar de me mostrar relatórios de novas governadorias." # en:14e340a5
+ hindustan_report.c: "Parar de me mostrar todos esses relatórios." # en:8292df2b
+ hindustan_reform_obedient_50_tt: "Pelo menos 50% dos governadores são leais (50 ou mais) e viriam se convocados" # en:ba35eecd
+ hindustan_reform_obedient_60_tt: "Pelo menos 60% dos governadores são leais (50 ou mais) e viriam se convocados" # en:fb5241f4
+ hindustan_reform_obedient_70_tt: "Pelo menos 70% dos governadores são leais (50 ou mais) e viriam se convocados" # en:5d84582d
+ hindustan_reform_obedient_80_tt: "Pelo menos 80% dos governadores são leais (50 ou mais) e viriam se convocados" # en:852d1d3d
+ hindustan_reform_obedient_90_tt: "Pelo menos 90% dos governadores são leais (50 ou mais) e viriam se convocados" # en:cba74618
+ hindustan_reform_obedient_100_tt: "Todos os governadores são leais (50 ou mais) e viriam se convocados" # en:68f6cd86
+ HIND_RECALL_TERMS: "Pede condições" # en:2f0b77e8
+ AUTO_MODIFIER_NAME_court_amirs_of_repute: "Emires Poderosos e de Renome na Corte" # en:4e529428
+ AUTO_MODIFIER_DESC_court_amirs_of_repute: "Governadores que vieram quando chamados e receberam um lugar junto ao trono. Cada um dá aos emires e ao Divã um quarto a mais de poder, para sempre." # en:3ec8fe36
+ governorate.14.title: "O Sultão Perdoa" # en:73bdbbc7
+ governorate.14.desc: "Chegou de [governorate_court.GetName] uma carta com o selo do próprio sultão. Nossa recusa está perdoada e nossa província, confirmada. Nada se diz da convocação." # en:a01a7edd
+ governorate.14.a: "Então não é preciso dizer mais nada sobre isso aqui." # en:b99f3903
+ governorate_14_tt: "Nosso desafio acabou, e não podemos ser convocados por cinco anos." # en:e9db7f11
+ governorate.15.title: "O Sultão Marcha" # en:5c4baa27
+ governorate.15.desc: "O governo de [governorate_court.GetName] nos declarou rebeldes. Nossa carta de nomeação foi retirada, e o exército que deveria estar sob nosso comando está sendo convocado contra nós." # en:1b56f02c
+ governorate.15.a: "Sabíamos o que significava recusar." # en:6235bc8e
+ governorate_15_tt: "Não somos mais governadores. A Corte tem um casus belli contra nós por dez anos, e a opinião de cada lado sobre o outro caiu 100." # en:f1c4e2ed
+ governorate.16.title: "Nenhuma Resposta da Corte" # en:8f67580f
+ governorate.16.desc: "Recusamos a convocação, e nada veio de [governorate_court.GetName]: nem perdão, nem exército. A Corte tem problemas mais próximos, ou quer que pensemos assim." # en:0ec344a5
+ governorate.16.a: "Então esperamos, e mantemos os portões vigiados." # en:4588dbac
+ governorate_16_tt: "Continuamos em desafio aberto, com lealdade -30. Mais tarde, a Corte pode nos convocar de novo, nos perdoar ou marchar contra nós. Agora podemos ler a khutba em nosso próprio nome." # en:b527b36c
+ hindustan_demand_fealty: "Exigir Vassalagem" # en:6dc82bf8
+ hindustan_demand_fealty_desc: "Chamar um governante hindu do subcontinente a manter suas terras de nós como rei cliente.\n\nSe ele aceitar, torna-se nosso sāmanta, e a Autoridade do Sultão sobe um quarto de ponto por local que ele mantém. Se recusar, recebemos um casus belli para submetê-lo e perdemos 10 de autoridade pela afronta. Um governante com pelo menos metade de nossa força militar sempre recusa.\n\nCusta 5 de Autoridade do Sultão. Uma vez a cada cinco anos." # en:5384b295
+ hindustan_demand_fealty_choose: "Qual governante será chamado?" # en:87865fb1
+ hindustan_demand_fealty_none: "@trigger_no! Não há nenhum governante hindu independente no subcontinente a quem chamar." # en:b8a6049a
+ hindustan_demand_fealty_needs_authority_tt: "A Autoridade do Sultão é de pelo menos 5" # en:56563986
+ hindustan_demand_fealty_cooldown_tt: "Não exigimos vassalagem nos últimos cinco anos" # en:8c6e6e24
+ hindustan_demand_fealty_effect_tt: "Autoridade do Sultão #N -5#!. O governante terá de aceitar e se tornar nosso rei cliente, ou recusar e nos dar um casus belli para submetê-lo (o que nos custa mais 10 de autoridade)." # en:907a9f7f
+ hindustan_name_holy_war: "Designar um Alvo de Guerra Santa" # en:3e4f707f
+ hindustan_name_holy_war_desc: "Fazer proclamar dos mimbares a guerra contra um governante não muçulmano do subcontinente. Recebemos um casus belli sobre a província de sua capital por dez anos.\n\nCusta 5 de Autoridade do Sultão. Uma vez a cada cinco anos." # en:9fe020c1
+ hindustan_name_holy_war_choose: "Contra qual governante?" # en:ceec1edb
+ hindustan_name_holy_war_none: "@trigger_no! Não há nenhum governante não muçulmano no subcontinente a designar." # en:aaf4d5c0
+ hindustan_name_holy_war_needs_authority_tt: "A Autoridade do Sultão é de pelo menos 5" # en:56563986
+ hindustan_name_holy_war_cooldown_tt: "Não designamos um alvo nos últimos cinco anos" # en:afc37883
+ hindustan_name_holy_war_effect_tt: "Autoridade do Sultão #N -5#!. Recebemos o casus belli Conquistar Província sobre a província de sua capital." # en:1528ae60
+ hindustan.20.title: "O Sultão Exige Vassalagem" # en:213c400b
+ hindustan.20.desc: "Um enviado de [governorate_court.GetName] está em nosso salão com um manto, um estandarte e uma carta. Devemos manter nossa própria terra como dádiva do sultão, enviar tributo e vir quando chamados. Ele não diz o que se segue a uma recusa. Não precisa." # en:10b7fb83
+ hindustan.20.a: "Manteremos nossa terra dele, já que não podemos mantê-la contra ele." # en:80619795
+ hindustan.20.b: "Nossos pais não mantiveram esta terra de ninguém." # en:775e3735
+ hindustan_20_accept_tt: "Tornamo-nos rei cliente de [governorate_court.GetName]: mantemos nossa terra e nossa fé, e pagamos tributo." # en:e99cf896
+ hindustan_20_refuse_tt: "O governo de [governorate_court.GetName] recebe um casus belli para nos submeter, válido por dez anos." # en:3093fcff
+ hindustan.21.title: "[target_country.GetName] Dobra o Joelho" # en:b4c962cc
+ hindustan.21.desc: "O governante de [target_country.GetName] aceitou o manto e o estandarte, e mantém sua terra de nós. Nenhum exército marchou." # en:ac69535c
+ hindustan.21.a: "Que seu tributo seja lançado no registro." # en:e8b3a447
+ hindustan_21_tt: "A Autoridade do Sultão sobe um quarto de ponto por local que ele mantém." # en:c45b3719
+ hindustan.22.title: "[target_country.GetName] Recusa" # en:40cd91bb
+ hindustan.22.desc: "Nosso enviado voltou de [target_country.GetName] com o manto ainda dobrado. A recusa foi pública, e será repetida em todas as cortes que estão observando." # en:f723a044
+ hindustan.22.a: "Então ele escolheu o outro caminho." # en:83f85fd7
+ hindustan_22_tt: "Autoridade do Sultão #N -10#!. Temos o casus belli Subjugação contra [target_country.GetName] por dez anos." # en:e8a1e98c
+ hindustan_debug_legitimacy.title: "DEBUG: Legitimidade +25" # en:141d08d1
+ hindustan_debug_legitimacy.desc: "Ferramenta de teste. Adiciona 25 de legitimidade." # en:5776c4b4
+ hindustan_debug_legitimacy.a: "Adicionar 25." # en:356b8ab8
+ hindustan_debug_stability.title: "DEBUG: Estabilidade +25" # en:741cc7c2
+ hindustan_debug_stability.desc: "Ferramenta de teste. Adiciona 25 de estabilidade." # en:fb2e0b57
+ hindustan_debug_stability.a: "Adicionar 25." # en:356b8ab8
+ hindustan_debug_hindu_cbs.title: "DEBUG: Casus Belli contra Vizinhos Hindus" # en:876cdcf1
+ hindustan_debug_hindu_cbs.desc: "Ferramenta de teste. Dá-nos um casus belli de conquista e um de subjugação contra cada vizinho hindu." # en:d7371eb2
+ hindustan_debug_hindu_cbs.a: "Distribuir." # en:a018a94a
+ hindustan_debug_new_city.title: "DEBUG: Uma Nova Cidade" # en:399be0d3
+ hindustan_debug_new_city.desc: "Ferramenta de teste. Mostra o relatório de nova cidade para uma de nossas cidades." # en:0f48bc7a
+ hindustan_debug_new_city.a: "Mostrar." # en:6862ae4d
+ cb_rebel_governor: "Submeter o Governador" # en:ce334237
+ cb_rebel_governor_desc: "Ele mantinha a província por nossa carta de nomeação e a rejeitou. É barato fazê-lo responder de novo à Corte, e caro tomar suas terras para nós." # en:0b1e1509
+ war_goal_hindustan_recall_wargoal: "Fazê-lo responder de novo à Corte." # en:0e3d07c0
+ war_goal_hindustan_recall_wargoal_desc: "Tomar sua capital. Torná-lo governador de novo custa um oitavo do preço habitual; tomar suas terras diretamente custa metade a mais que o habitual." # en:e846dfa0
+ HINDUSTAN_RECALL_WAR_NAME: "A Guerra $FIRSTNAME$ para Convocar $SECONDNAME$" # en:e54c7cb9
+ hindustan.30.title: "A Província Perdida" # en:5908d3e1
+ hindustan.30.desc: "Há dois anos, o governador de Maʿbar, a costa do extremo sul com sede em Madurai, cunhou moeda em seu próprio nome e se proclamou sultão. Ele mantinha aquela terra pela carta de nomeação da Corte. O sultão marchou para o sul para submetê-lo, e a doença destroçou o exército no caminho antes que chegasse perto. Desde então, nada se fez. O homem ainda reina em Madurai, o caminho até ele atravessa todo o Decão, e todos os governadores do Hindustão sabem que um deles rompeu com a Corte e não foi obrigado a responder por isso." # en:dc5ea09b
+ hindustan.30.a: "Ele a mantém por nossa carta de nomeação, ou não a mantém de forma alguma." # en:e5b0f10f
+ hindustan.30.b: "O sul é longe, e há muito a fazer mais perto de casa." # en:6d76ec1e
+ hindustan_30_cb_tt: "Por quinze anos, podemos ir à guerra para recuperar Maʿbar. Torná-la de novo uma governadoria custa um oitavo do preço habitual, e tomar suas terras diretamente custa metade a mais que o habitual. Uma província recuperada como governadoria eleva a Autoridade do Sultão como qualquer nova governadoria." # en:20840f45
+ hindustan_30_let_go_tt: "A Autoridade do Sultão cai 5, uma única vez. Os governadores viram que uma província pode ser perdida sem que nada aconteça." # en:311e3e90
+ hindustan.31.title: "As Províncias Voltam a Responder a Déli" # en:7be0077a
+ hindustan.31.desc: "Há algum tempo não existe um sultão do Hindustão, apenas governantes que dominavam esta ou aquela cidade. Agora Déli é nossa, e um governador mantém uma província por nossa carta de nomeação e de mais ninguém. Foi assim que começou da outra vez: uma corte em Déli, governadores enviados dela e reis clientes que pagavam por sua paz. Os velhos registros podem ser abertos e as velhas formas usadas de novo, se decidirmos reivindicar o que a cidade já significou." # en:73e9b792
+ hindustan.31.a: "Que a khutba nomeie um sultão do Hindustão." # en:0de651c2
+ hindustan.31.b: "Governamos o que temos. O nome não é necessário." # en:096ff812
+ hindustan_31_found_tt: "A organização do Hindustão é fundada de novo, conosco como sede. Nossos governadores e reis clientes são inscritos nela. Suas leis são as da antiga Corte, sem nenhuma reforma adotada, e a Autoridade do Sultão começa em 25." # en:b1bb2d9a
+ hindustan_31_decline_tt: "Nada muda. A questão não volta a ser levantada por dez anos." # en:249aa0f0
+ AUTO_MODIFIER_NAME_hindustan_low_authority: "A Palavra do Sultão Não Chega Longe" # en:30f3615f
+ AUTO_MODIFIER_DESC_hindustan_low_authority: "Uma corte a quem os próprios governadores não obedecem também não é obedecida em casa. Cresce à medida que a Autoridade do Sultão cai abaixo de 50, e se faz sentir em cheio em 0." # en:1b7cbdfc
+ governorate_20_lost_tt: "A khutba dele já nos custou 10 de Autoridade do Sultão, e ele não é mais nosso governador" # en:c3ffd75f
+ governorate_21_lost_tt: "A reivindicação dele já nos custou 10 de Autoridade do Sultão, e ele não é mais nosso governador" # en:d579eb21
+ cb_fealty_refused: "Vassalagem Recusada" # en:33c5ba5b
+ cb_fealty_refused_desc: "Pedimos sua vassalagem e eles mandaram nossos enviados de volta. Vamos à guerra para fazê-los nossos clientes." # en:b18c4630
+ war_goal_hindustan_fealty_wargoal: "Fazê-los responder à sede." # en:80958b33
+ war_goal_hindustan_fealty_wargoal_desc: "Tomar sua capital. Torná-los nosso súdito custa um quarto do preço habitual, e a guerra gera um quarto do antagonismo habitual." # en:53dadf96
+ HINDUSTAN_FEALTY_WAR_NAME: "A Guerra $FIRSTNAME$ da Vassalagem" # en:7ec70558
+ governorate_2_authority_tt: "As chaves enviadas à Corte elevaram a Autoridade do Sultão em 5" # en:2d76f168
+ governorate_6_authority_tt: "Ao ficar com o que tomou, ele nos custou 5 de Autoridade do Sultão" # en:54c26192
+ hindustan_22_authority_tt: "A recusa nos custou 10 de Autoridade do Sultão. Temos o casus belli Vassalagem Recusada contra eles por dez anos" # en:6a0d6e0c

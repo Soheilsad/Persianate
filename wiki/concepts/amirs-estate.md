@@ -2,9 +2,6 @@
 
 > *The men of the sword: the state does not own an army, it borrows theirs.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The amirs' private regiments and the **Summon the Amirs' Tümens** action were added for 1.4 and have not yet been confirmed in a played campaign. They are described here as designed.
-
 The Amirs are the military service aristocracy of a Persianate state. Together with [the Dīwān](diwan-estate.md) they take the place the nobility holds in a European realm. In game they appear on the estate panel as **The Amirs Estate**.
 
 ## What it represents
@@ -108,7 +105,7 @@ While the Amirs hold at least 25% of estate power, three events can come up on t
 
 | Event | Choices |
 |-|-|
-| **Demands of the Sword** (only without Amīr al-Umarāʾ) | Grant **Amīr al-Umarāʾ** and gain 15% Amirs satisfaction, or refuse and lose 20% |
+| **Demands of the Sword** (only with the [Muster](paid-diwan.md#the-specialist-offices) open, and without Amīr al-Umarāʾ) | Grant **Amīr al-Umarāʾ** and gain 15% Amirs satisfaction, or refuse and lose 20% |
 | **Contented Amirs** | +10% Amirs satisfaction |
 | **Amir Encroachment** | In a location the Amirs dominate: allow it and lose 10% control there, or uphold the centre and lose 5% Amirs satisfaction |
 

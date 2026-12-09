@@ -1,6 +1,9 @@
 namespace = diwan_estate_events
 
-# Diwan demand administrative control
+# Diwan demand administrative control. Merit Examinations needs
+# Meritocracy embraced (paid dīwān gate, diwan_estate.txt), and a granted
+# privilege skips that check, so the event makes it. Without Meritocracy
+# the clerks' "merit" turns out to mean their sons: Office Sinecures.
 diwan_estate_events.1 = {
 	type = country_event
 	title = diwan_estate_events.1.title
@@ -10,6 +13,17 @@ diwan_estate_events.1 = {
 	trigger = {
 		country_has_estate = estate_type:diwan_estate
 		"estate_power(estate_type:diwan_estate)" >= 0.25
+		# They ask only for what they do not have yet.
+		OR = {
+			AND = {
+				has_embraced_institution = institution:meritocracy
+				NOT = { has_estate_privilege = estate_privilege:diwan_merit_examinations }
+			}
+			AND = {
+				NOT = { has_embraced_institution = institution:meritocracy }
+				NOT = { has_estate_privilege = estate_privilege:diwan_office_sinecures }
+			}
+		}
 	}
 
 	illustration_tags = {
@@ -23,9 +37,20 @@ diwan_estate_events.1 = {
 
 	option = {
 		name = diwan_estate_events.1.a
+		trigger = {
+			has_embraced_institution = institution:meritocracy
+		}
 		add_estate_satisfaction = { type = estate_type:diwan_estate value = estate_satisfaction_severe_bonus }
 		# Grant an administrative privilege
 		grant_estate_privilege = estate_privilege:diwan_merit_examinations
+	}
+	option = {
+		name = diwan_estate_events.1.c
+		trigger = {
+			NOT = { has_embraced_institution = institution:meritocracy }
+		}
+		add_estate_satisfaction = { type = estate_type:diwan_estate value = estate_satisfaction_severe_bonus }
+		grant_estate_privilege = estate_privilege:diwan_office_sinecures
 	}
 	option = {
 		name = diwan_estate_events.1.b

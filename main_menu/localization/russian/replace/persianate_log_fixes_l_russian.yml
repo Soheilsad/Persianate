@@ -1,0 +1,255 @@
+﻿l_russian:
+ STATIC_MODIFIER_NAME_turk_progress_cabinet_efficiency: "$CABINET_INFLUENCING$" # en:50db5f47
+ STATIC_MODIFIER_NAME_tazik_progress_cabinet_efficiency: "$CABINET_INFLUENCING$" # en:50db5f47
+
+ # =========================================================================
+ # Log-fix loc batch — silences the TODO / MISSING keys from the game log.
+ #
+ # The engine reads a modifier's description from MODIFIER_TYPE_DESC_<x>. The
+ # mod's earlier MODIFIER_TYPE_NAME_<x>_desc keys are dead (the engine never
+ # reads them), which is why every estate-modifier description fell back to
+ # "TODO". The DESC keys below are the correct ones, with text harvested from
+ # what the mod already wrote.
+ # =========================================================================
+
+ # --- Estate modifier descriptions (Diwan) ---
+ MODIFIER_TYPE_DESC_diwan_estate_target_satisfaction: "Точка равновесия, к которой стремится довольство Дивана." # en:b6480ba6
+ MODIFIER_TYPE_DESC_global_diwan_estate_power: "Повышает политическое влияние сословия Дивана." # en:95496540
+ MODIFIER_TYPE_DESC_diwan_estate_power: "Местное влияние Дивана." # en:415cfa66
+ MODIFIER_TYPE_DESC_local_diwan_estate_power: "Сила присутствия Дивана в этом районе — его писцы, его реестры, его кади." # en:d481952f
+ MODIFIER_TYPE_DESC_diwan_estate_levy_size: "Вклад Дивана в армейское ополчение." # en:13f125d9
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_in_cabinet: "Могут ли члены сословия Дивана занимать места в совете." # en:dc13e67a
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_leading_military: "Можно ли назначать членов сословия Дивана командовать полевыми армиями державы." # en:0849e01c
+ MODIFIER_TYPE_DESC_monthly_diwan_estate_rebel_growth: "Скорость, с которой недовольные члены сословия Дивана порождают мятежников." # en:882c00d3
+ MODIFIER_TYPE_DESC_diwan_estate_max_tax: "Предел налогов, которые можно взимать с сословия Дивана. Управление вакфами, изъятия из жалованья и льготы канцелярского сословия — всё это понемногу урезает это число." # en:523c40f1
+
+ # --- Estate modifier descriptions (Amirs) ---
+ MODIFIER_TYPE_DESC_amirs_estate_target_satisfaction: "Точка равновесия, к которой стремится довольство эмиров." # en:57e51f19
+ MODIFIER_TYPE_DESC_global_amirs_estate_power: "Повышает политическое влияние сословия эмиров." # en:484406cd
+ MODIFIER_TYPE_DESC_amirs_estate_power: "Местное влияние эмиров." # en:0cddf2e5
+ MODIFIER_TYPE_DESC_local_amirs_estate_power: "Сила присутствия эмиров в этом районе — их дружины, их икта, их племенные приверженцы." # en:96435394
+ MODIFIER_TYPE_DESC_amirs_estate_levy_size: "Вклад эмиров в армейское ополчение." # en:88ef309e
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_in_cabinet: "Могут ли члены сословия эмиров занимать места в совете." # en:2169a047
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_leading_military: "Можно ли назначать членов сословия эмиров командовать полевыми армиями державы." # en:ee48a26c
+ MODIFIER_TYPE_DESC_monthly_amirs_estate_rebel_growth: "Скорость, с которой недовольные члены сословия эмиров порождают мятежников." # en:b7034db4
+ MODIFIER_TYPE_DESC_amirs_estate_max_tax: "Предел налогов, которые можно взимать с сословия эмиров. Льготы икта, пожалования союргалов и обычное право конной аристократии кормиться с земли — всё это снижает это число." # en:a0d76154
+
+ # --- Axis slider modifier descriptions ---
+ MODIFIER_TYPE_DESC_monthly_towards_turk: "Сдвигает равновесие сил в пользу военно-племенной аристократии." # en:c8976f2a
+ MODIFIER_TYPE_DESC_monthly_towards_tazik: "Сдвигает равновесие сил в пользу гражданской бюрократии." # en:823d46b8
+
+ # --- Modifiers missing both NAME and DESC ---
+ MODIFIER_TYPE_NAME_can_build_ghulam_barracks: "Разрешены казармы гулямов" # en:f99cdc17
+ MODIFIER_TYPE_DESC_can_build_ghulam_barracks: "Может ли держава строить казармы гулямов — учреждение, на котором держится постоянный корпус воинов-рабов." # en:6b6e7790
+ MODIFIER_TYPE_NAME_amirs_estate_can_participate_in_parliament: "Эмиры заседают в мазалиме" # en:fd44f4c2
+ MODIFIER_TYPE_DESC_amirs_estate_can_participate_in_parliament: "Заседает ли сословие эмиров в собрании и может ли выносить свои требования к престолу." # en:4575a607
+ MODIFIER_TYPE_NAME_amirs_estate_agenda_impact: "Влияние эмиров на требования" # en:43d52c06
+ MODIFIER_TYPE_DESC_amirs_estate_agenda_impact: "Вес требований сословия эмиров, когда их отстаивают в собрании." # en:81ad2de9
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_to_build_rgo: "Эмирам разрешено строить добывающие предприятия" # en:5c977619
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_to_build_rgo: "Может ли сословие эмиров возводить добывающие постройки в своих владениях." # en:2a23a17e
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_to_build_roads: "Эмирам разрешено строить дороги" # en:8af502a8
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_to_build_roads: "Может ли сословие эмиров прокладывать дороги в своих владениях." # en:61ad54ea
+ MODIFIER_TYPE_NAME_diwan_estate_can_participate_in_parliament: "Диван заседает в мазалиме" # en:b3c5a263
+ MODIFIER_TYPE_DESC_diwan_estate_can_participate_in_parliament: "Заседает ли сословие Дивана в собрании и может ли выносить свои требования к престолу." # en:77dd8f4a
+ MODIFIER_TYPE_NAME_diwan_estate_agenda_impact: "Влияние Дивана на требования" # en:6dcb9405
+ MODIFIER_TYPE_DESC_diwan_estate_agenda_impact: "Вес требований сословия Дивана, когда их отстаивают в собрании." # en:0ddca767
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_to_build_rgo: "Дивану разрешено строить добывающие предприятия" # en:417e8a54
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_to_build_rgo: "Может ли сословие Дивана возводить добывающие постройки в своих владениях." # en:51d73460
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_to_build_roads: "Дивану разрешено строить дороги" # en:dc9440dc
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_to_build_roads: "Может ли сословие Дивана прокладывать дороги в своих владениях." # en:e86eae38
+
+ # --- Estate stat labels ---
+ diwan_estate_satisfaction: "Довольство Дивана" # en:031064c2
+ diwan_estate_power: "Власть Дивана" # en:cc6871a3
+ amirs_estate_satisfaction: "Довольство эмиров" # en:cdc8c4da
+ amirs_estate_power: "Власть эмиров" # en:1e13d3a0
+
+ # --- Misc ---
+ opinion_rival_regent: "Соперник в борьбе за регентство" # en:e8841baf
+
+ # --- Cabinet matters ---
+ matter_purchase_ghulams: "Купить гулямов" # en:499a825b
+ matter_sponsor_qanat: "Оплатить постройку каната" # en:a435837b
+ matter_declare_inju: "Объявить земли инджу" # en:f2d35eaf
+ matter_institutionalize_caravans: "Упорядочить караванную торговлю" # en:676635d3
+ matter_endow_khanqah: "Учредить ханаку" # en:2529fd15
+ matter_dhikr_festivals: "Устраивать праздники зикра" # en:fb0331a7
+ matter_endow_madrasa: "Учредить медресе" # en:955cabbe
+ matter_shahnama_recension: "Заказать новую редакцию «Шахнаме»" # en:eeecf0a6
+ matter_yurt_charters: "Выдать грамоты на юрты" # en:9597eb0e
+
+ # --- Prices ---
+ iqta_price: "Пожалование икта" # en:e64a143b
+ ilkhanate_integration_price: "Ильханидская интеграция" # en:19759e7c
+ ilkhanate_rally_price: "Ильханидский сбор" # en:677b617f
+ ilkhanate_bureaucracy_price: "Ильханидская бюрократия" # en:f5a5cde7
+
+ # --- Laws ---
+ persian_nobles_rights_laws: "Права персидской знати" # en:62f61f12
+ persian_nobles_rights_laws_desc: "Свод законов, определяющих привилегии и обязанности землевладельческой и военной аристократии." # en:3659aa10
+ persian_bureaucracy_law: "Персидская бюрократия" # en:83eabea6
+ persian_bureaucracy_law_desc: "Правовая основа канцелярского государства — реестры, ревизия и писец на жалованье." # en:9b6e7e8b
+
+ # --- Goods demands ---
+ ghulam_purchase_demand: "Покупка гулямов" # en:6cb0b69d
+ iqta_grant_maintenance: "Содержание пожалований икта" # en:11b62fb7
+ adobe_production: "Производство сырцового кирпича" # en:d2511be5
+ qanat_maintenance: "Содержание канатов" # en:d71cc243
+ desert_clay_pit_maintenance: "Содержание глиняного карьера" # en:404a30e0
+
+ # --- Ilkhanate governorate subject type ---
+ # NOTE: the internal key stays `ulus_governorate` (it is referenced across
+ # the custody chain), but nothing player-facing should read "Ulus" — that
+ # word now belongs to the princely share in subject_types/ulus.txt. A
+ # governorate that swore fealty to a steward is a contract, not a share.
+ LEAD_ulus_governorate: "Сюзерен наместничеств" # en:2af12813
+ AM_ulus_governorate: "Наместничество Ильханата" # en:78cb28e9
+
+ # --- Erānzamīn international organization ---
+ eranzamin: "Эранзамин" # en:6b8cf2b6
+ eranzamin_desc: "Оспариваемое наследие державы Ильханидов — союз равных сил, добивающихся единого персо-исламского престола над землями Эрана. Ни главы, ни признанного претендента — одни соперники. Членство облегчает завоевания в оспариваемом регионе, но беспорядки в державе без утвердившегося государя велики." # en:3d0197d8
+ diplomatic_status_eranzamin_name: "Претендент на Эранзамин" # en:d50088e0
+ diplomatic_status_eranzamin_tooltip: "Эта держава добивается престола Эранзамина — наследия Ильханидов над землями Эрана." # en:7cdf99b6
+ eranzamin_list_who_tt: "Державы, борющиеся за престол Эранзамина:" # en:114a8dcd
+
+ # --- Erānzamīn flavor event log entries ---
+ eranzamin_flavor.1.entry: "Хафиз из Шираза собирает вокруг своих газелей кружок почитателей." # en:4fb7c6fe
+ eranzamin_flavor.2.entry: "Мустауфи представляет «Нузхат аль-кулуб» — реестр всей державы." # en:b0b42df4
+ eranzamin_flavor.3.entry: "Дильшад-хатун, вдова Абу Саида, прибывает к нашему двору." # en:67fb2840
+ eranzamin_flavor.11.entry: "Туркменские конфедерации перегоняют стада через Джазиру." # en:71e01152
+ eranzamin_flavor.12.entry: "Анатолийский бек предлагает выступить под нашим знаменем." # en:cab277dd
+
+ # Log-driven fixes (0.4 cleanup pass)
+ khanqah_building_demand: "Строительство ханаки" # en:e623ca15
+ a_dervish_corps: "Корпус дервишей" # en:015b6fa0
+ a_zagros_skirmishers: "Загросские застрельщики" # en:78515ff2
+ a_zagros_skirmishers_desc: "Горное ополчение иранских племён. Дротик и лук, высоты и местность, губящая конницу. С такими людьми Хазараспиды два века удерживали Луристан." # en:739948ca
+ a_tofang_levies: "Ополчение тофангчи" # en:f23baf48
+ a_tofang_levies_desc: "Те же горцы, но теперь с огнестрельным оружием. Лурские, курдские и бахтиярские тофангчи стали лучшей мушкетной пехотой Эрана, и их нанимала всякая армия, которая могла себе это позволить." # en:b4324561
+ levy_iranic_tribal_foot: "Загросское племенное ополчение" # en:beadcdd8
+ levy_iranic_tribal_tofang: "Племенное ополчение тофангчи" # en:e02ced16
+ levy_iranic_tribal_retinue: "Дружина правителя-мира" # en:9920dc4a
+ a_dervish_corps_desc: "Присягнувшие братья под оружием: ремесленники и крестьяне из сети ханак, которые и есть войско, потому что другого нет. Они мало едят, далеко ходят и верят, что само время сражается на их стороне." # en:9986614c
+ persian_caravanserai_advance: "Сеть караван-сараев" # en:f0a1209f
+ persian_caravanserai_advance_desc: "Стоянки на средства вакфов, в дне пути друг от друга на главных дорогах, с водой, фуражом и вооружённым смотрителем. Мир в державе, сложенный кирпич за кирпичом." # en:c9450495
+ matter_of_tork_breakaway_country: "Туркменские беки" # en:11ded61a
+ matter_of_tork_breakaway_country_adjective: "туркменский" # en:87c59f47
+ matter_of_tazik_breakaway_country: "Таджикские нотабли" # en:72df26b2
+ matter_of_tazik_breakaway_country_adjective: "таджикский" # en:59574962
+ diwan_of_hafiz_desc: "Газели величайшего лирического голоса эпохи, наконец собранные воедино — в «Диван». Каждый грамотный двор от Рума до Бенгалии перепишет его в течение одного поколения." # en:c91ff66c
+ safavid_qizilbash_rally_tt: "Кызылбаши собираются под наше знамя." # en:c2af9b14
+ STATIC_MODIFIER_NAME_borjigin_puppet_sequestered: "Хан взаперти" # en:f90caf05
+ STATIC_MODIFIER_DESC_borjigin_puppet_sequestered: "Хана возвели на престол и держат при себе. На его письма отвечает канцелярия покровителя, и ни один посол не доберётся до него без сопровождения." # en:08c53e7c
+
+ # The diwan's ultimatum (diwan_vizierate.1)
+ diwan_vizierate.1.title: "Реестры закрыты" # en:fd930216
+ diwan_vizierate.1.desc: "В этом месяце мустауфи не принёс в совет реестры. Он принёс прошение, скреплённое печатью каждого катиба канцелярии, и прочёл его стоя.\n\nСовет, сказал он, полон людей, не умеющих прочесть шифр сияк: царевичей, двоюродных братьев, шурина. От Дивана требуют исполнять то, о чём с ним не советовались, и находить деньги на решения людей, ни разу не видевших податного списка. Диван делал это, говорится в прошении, в последний раз.\n\nУсловия просты. Перо займёт стол — большинство мест, как в любой благоустроенной державе, — или перо остановится. Реестры закрыты, пока не ответит султан. За стенами зала царевичи смеются. Внутри деньги не движутся." # en:af005ab7
+ diwan_vizierate.1.a: "Родня султана сидит там, где угодно султану. Откройте реестры — или лишитесь рук." # en:f37cdc74
+ diwan_vizierate.1.b: "Очистить стол. Посадить перо." # en:23fb6cc4
+ diwan_vizierate_pen_takes_table_tt: "Члены совета не из Дивана #bold отстраняются#!, пока Диван не получит #bold строгое большинство#! мест. Каждое освободившееся место занимают куттаб из сословия Дивана — если свободных людей пера нет, канцелярия выдвигает новых, — а если совет никто не возглавляет, #bold главой совета#! становится человек Дивана." # en:04bdb7b2
+ STATIC_MODIFIER_NAME_diwan_spurned_by_the_throne: "Диван отвергнут" # en:06dfb30e
+ STATIC_MODIFIER_DESC_diwan_spurned_by_the_throne: "Канцелярии в лицо сказали, что двоюродные братья султана стоят выше её реестров. Десять лет реестры будут вестись ровно так, как того заслуживает такое отношение." # en:7c271492
+
+ # The amirs demand iqta (iqta.1)
+ iqta.1.title: "Эмиры просят земли" # en:2c793eb5
+ iqta.1.desc: "Они пришли на приём вместе — по этому и видно, что всё было отрепетировано: эмир аль-умара и дюжина военачальников за ним, в ещё пыльных сапогах, стоя там, где обычно преклоняют колени просители.\n\nРечь была краткой. Всадников не содержат обещаниями. Их покупают, сажают на коней, одевают в доспехи, обучают и кормят — каждый год, из чьих-то доходов, а доходы казны приходят поздно, если приходят вообще. Отдайте эмиру вместо этого подати с участка — икта, записанное в реестр и скреплённое печатью, собираемое от его имени, — и он сам заплатит за султана: урожай обратится в сменных коней, кольчуги и жалованье дружинникам, а когда загремят барабаны, он явится с копейщиками, которым уже заплачено. Деревня должна ему свои подати, и ничего более. Султан не должен ему ничего.\n\nМустауфи, которого спросили потом, не стал делать вид, что ему это по душе. Каждый пожалованный участок — это участок, чьих податей Диван больше никогда не увидит, и реестры будут тощать там, где будет густеть конница. Но о другом пути он сказал честно: копья стоят серебра, в казне его мало, а участки, о которых просят эмиры, — именно те, куда грамоты канцелярии и так едва доходят. Лучше эмир, который откликается на призыв, чем долина, которая не откликается никому." # en:13f66f85
+ iqta.1.a: "Записать три пожалования. Пусть всадники осядут на земле — и пусть откликаются на барабаны." # en:832fd414
+ iqta.1.b: "Реестры останутся целыми. Эмиры будут служить за плату — или служить кому-то другому." # en:bac7a128
+ iqta_grant_three_tt: "Даёт эмирам #bold привилегию икта#!, если у них её нет, а затем записывает #bold три пожалования икта#! на сельских участках, где их ещё нет и где местный контроль ниже 60%. Каждое пожалование передаёт подати участка эмиру, который содержит на них тяжёлую конницу: оседает больше знати, ополчение растёт — ценой сельских податей участка, которых Диван больше никогда не увидит." # en:cad37738
+ iqta_refuse_tt: "Никаких пожалований. Эмиры воспринимают отказ как оскорбление, каковым он и является; Диван с одобрением отмечает, что реестры остались нетронутыми." # en:00e94f24
+ registered_pasture: "Учтённое пастбище" # en:4845c107
+ registered_pasture_desc: "Кочевые пути, внесённые в податные реестры: стада пересчитаны, маршруты разрешены, выпас — аренда у короны. С учтённых пастбищ приходит меньше коней, и племена прекрасно знают, для чего нужен реестр. Требуется по одному в каждом сельском районе, где больше 20 000 соплеменников, чтобы завершить третий шаг программы роспуска." # en:1333aeed
+ hosts_cantonment: "Лагерь кочевых станов" # en:36610e5e
+ hosts_cantonment_desc: "Учтённые кочевые станы, обученные как собственная сила державы: плацы, платёжные ведомости и офицеры, подчинённые Дивану. То, что племенное ополчение некогда давало даром, это даёт за деньги — и оно остаётся, когда вожди дуются." # en:b9522ecf
+ a_divani_cavalry: "Конница Дивана" # en:fa24d716
+ a_divani_cavalry_desc: "Конница реестра: те же кочевые станы, но обученные и получающие жалованье, а не набранные в ополчение. Вымуштрованы там, где ополчение было лишь храбрым." # en:04ed1bae
+ STATIC_MODIFIER_NAME_matter_hosts_of_the_state: "Войско державы" # en:e9a3ef15
+ STATIC_MODIFIER_DESC_matter_hosts_of_the_state: "Племенной договор расторгнут. Вместе с ним ушла даровая конница старого порядка, а на её место корона обучает, оплачивает и пересчитывает своих: лагеря и конница Дивана открыты." # en:7a37fc42
+
+ # Engine-derived estate / special-status modifier types (text follows the base nobles_estate / emperor wording).
+ MODIFIER_TYPE_NAME_amirs_estate_allowed_noble_marriage: "Эмиры могут вступить в брак" # en:d5239ea0
+ MODIFIER_TYPE_DESC_amirs_estate_allowed_noble_marriage: "[estate|e] «[ShowEstateTypeName('amirs_estate')]»: его [characters|e] могут вступать в брак с тем, кто у нас [ruler|e] или [heir|e]." # en:d632e546
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_cabinet: "Эмирам запрещено занимать места в совете" # en:f5584ac1
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_cabinet: "[estate|e] «[ShowEstateTypeName('amirs_estate')]»: его [characters|e] не могут занимать должности в совете ([cabinet|e])." # en:36b43b68
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_leading_military: "Эмирам запрещено командовать войсками" # en:ecb6865a
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_leading_military: "[estate|e] «[ShowEstateTypeName('amirs_estate')]»: его [characters|e] не могут выйти в [generals|e] или [admirals|e]." # en:f0242ebd
+ MODIFIER_TYPE_NAME_amirs_estate_blocked_from_parliament: "Эмиров нет в мазалиме" # en:b7386fd4
+ MODIFIER_TYPE_DESC_amirs_estate_blocked_from_parliament: "Сословие «[ShowEstateTypeName('amirs_estate')]» не может участвовать в мазалиме ([parliament|e])." # en:b85b3ffd
+ MODIFIER_TYPE_NAME_amirs_estate_cannot_marry: "Эмиры не могут вступать в брак" # en:4147f025
+ MODIFIER_TYPE_DESC_amirs_estate_cannot_marry: "Указывает, могут ли представители этого сословия вступать в брак." # en:2d86f31e
+ MODIFIER_TYPE_NAME_amirs_estate_min_tax: "Минимальный налог для эмиров" # en:64b1b480
+ MODIFIER_TYPE_DESC_amirs_estate_min_tax: "Влияет на то, каким будет [minimum_tax|e] для сословия «[ShowEstateTypeName('amirs_estate')]»." # en:841f3534
+ MODIFIER_TYPE_NAME_amirs_estate_power_from_cabinet: "Власть эмиров от должности в совете" # en:3a3a15a9
+ MODIFIER_TYPE_DESC_amirs_estate_power_from_cabinet: "Влияет на то, насколько вырастет [estate_power|e] сословия «[ShowEstateTypeName('amirs_estate')]», если один из его персонажей ([characters|e]) назначен в совет ([cabinet|e])." # en:bf27f549
+ MODIFIER_TYPE_NAME_amirs_estate_satisfaction_decay: "Упадок довольства эмиров" # en:7aab6d55
+ MODIFIER_TYPE_DESC_amirs_estate_satisfaction_decay: "Влияет на то, как быстро [estate_satisfaction|e] сословия «[ShowEstateTypeName('amirs_estate')]» в этой державе ([country|e]) падает до уровня, который задаёт [estate_satisfaction_equilibrium|e]." # en:8d412774
+ MODIFIER_TYPE_NAME_base_amirs_estate_power_modifier: "Базовая власть эмиров" # en:f1ec1010
+ MODIFIER_TYPE_DESC_base_amirs_estate_power_modifier: "Изменяет базовый [political_power|e], который дают [pops|e] сословия «[ShowEstateTypeName('amirs_estate')]». Учитывается вся [country|e]." # en:f1d10cd4
+ MODIFIER_TYPE_NAME_base_diwan_estate_power_modifier: "Базовая власть Дивана" # en:2a23b6d5
+ MODIFIER_TYPE_DESC_base_diwan_estate_power_modifier: "Изменяет базовый [political_power|e], который дают [pops|e] сословия «[ShowEstateTypeName('diwan_estate')]». Учитывается вся [country|e]." # en:728d432f
+ MODIFIER_TYPE_NAME_base_shaykhi_dervishes_estate_power_modifier: "Базовая власть шейхитов" # en:d7142f47
+ MODIFIER_TYPE_DESC_base_shaykhi_dervishes_estate_power_modifier: "Изменяет базовый [political_power|e], который дают [pops|e] сословия «[ShowEstateTypeName('shaykhi_dervishes_estate')]». Учитывается вся [country|e]." # en:00fa3797
+ MODIFIER_TYPE_NAME_base_sufyani_notables_estate_power_modifier: "Базовая власть суфьяни" # en:5f0ac02c
+ MODIFIER_TYPE_DESC_base_sufyani_notables_estate_power_modifier: "Изменяет базовый [political_power|e], который дают [pops|e] сословия «[ShowEstateTypeName('sufyani_notables_estate')]». Учитывается вся [country|e]." # en:4c7c37e8
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_noble_marriage: "Члены Дивана могут вступить в брак" # en:1660dac6
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_noble_marriage: "[estate|e] «[ShowEstateTypeName('diwan_estate')]»: его [characters|e] могут вступать в брак с тем, кто у нас [ruler|e] или [heir|e]." # en:cd97fed9
+ MODIFIER_TYPE_NAME_diwan_estate_allowed_private_army: "Дивану разрешены частные армии" # en:8a8cdefb
+ MODIFIER_TYPE_DESC_diwan_estate_allowed_private_army: "Сословию «[ShowEstateTypeName('diwan_estate')]» разрешено набирать и содержать частные армии за свой счёт." # en:d2943d29
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_cabinet: "Дивану запрещено занимать места в совете" # en:22245cf2
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_cabinet: "[estate|e] «[ShowEstateTypeName('diwan_estate')]»: его [characters|e] не могут занимать должности в совете ([cabinet|e])." # en:ac502b57
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_leading_military: "Дивану запрещено командовать войсками" # en:ae5eb8ce
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_leading_military: "[estate|e] «[ShowEstateTypeName('diwan_estate')]»: его [characters|e] не могут выйти в [generals|e] или [admirals|e]." # en:152a4084
+ MODIFIER_TYPE_NAME_diwan_estate_blocked_from_parliament: "Дивана нет в мазалиме" # en:5fad6745
+ MODIFIER_TYPE_DESC_diwan_estate_blocked_from_parliament: "Сословие «[ShowEstateTypeName('diwan_estate')]» не может участвовать в мазалиме ([parliament|e])." # en:dbb00ee1
+ MODIFIER_TYPE_NAME_diwan_estate_cannot_marry: "Члены Дивана не могут вступать в брак" # en:e01fd1d3
+ MODIFIER_TYPE_DESC_diwan_estate_cannot_marry: "Указывает, могут ли представители этого сословия вступать в брак." # en:2d86f31e
+ MODIFIER_TYPE_NAME_diwan_estate_min_tax: "Минимальный налог для Дивана" # en:d35cd215
+ MODIFIER_TYPE_DESC_diwan_estate_min_tax: "Влияет на то, каким будет [minimum_tax|e] для сословия «[ShowEstateTypeName('diwan_estate')]»." # en:1d472a1b
+ MODIFIER_TYPE_NAME_diwan_estate_power_from_cabinet: "Власть Дивана от должности в совете" # en:4264f986
+ MODIFIER_TYPE_DESC_diwan_estate_power_from_cabinet: "Влияет на то, насколько вырастет [estate_power|e] сословия «[ShowEstateTypeName('diwan_estate')]», если один из его персонажей ([characters|e]) назначен в совет ([cabinet|e])." # en:14e99041
+ MODIFIER_TYPE_NAME_diwan_estate_satisfaction_decay: "Упадок довольства Дивана" # en:1d8987b2
+ MODIFIER_TYPE_DESC_diwan_estate_satisfaction_decay: "Влияет на то, как быстро [estate_satisfaction|e] сословия «[ShowEstateTypeName('diwan_estate')]» в этой державе ([country|e]) падает до уровня, который задаёт [estate_satisfaction_equilibrium|e]." # en:2b9c7bac
+ MODIFIER_TYPE_NAME_local_amirs_estate_unrest: "Беспорядки среди эмиров" # en:e8d87d0c
+ MODIFIER_TYPE_DESC_local_amirs_estate_unrest: "Влияет на то, насколько велики [unrest|e] сословия «[ShowEstateTypeName('amirs_estate')]» в пределах одного района ([location|e])." # en:0ec39773
+ MODIFIER_TYPE_NAME_local_diwan_estate_unrest: "Беспорядки среди членов Дивана" # en:f4e5a44b
+ MODIFIER_TYPE_DESC_local_diwan_estate_unrest: "Влияет на то, насколько велики [unrest|e] сословия «[ShowEstateTypeName('diwan_estate')]» в пределах одного района ([location|e])." # en:0b98fbfd
+ MODIFIER_TYPE_NAME_local_shaykhi_dervishes_estate_unrest: "Беспорядки среди шейхитов" # en:206d1503
+ MODIFIER_TYPE_DESC_local_shaykhi_dervishes_estate_unrest: "Влияет на то, насколько велики [unrest|e] сословия «[ShowEstateTypeName('shaykhi_dervishes_estate')]» в пределах одного района ([location|e])." # en:a3fc3a6a
+ MODIFIER_TYPE_NAME_local_sufyani_notables_estate_unrest: "Беспорядки среди суфьяни" # en:a581780d
+ MODIFIER_TYPE_DESC_local_sufyani_notables_estate_unrest: "Влияет на то, насколько велики [unrest|e] сословия «[ShowEstateTypeName('sufyani_notables_estate')]» в пределах одного района ([location|e])." # en:7095f6bd
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_noble_marriage: "Шейхиты могут вступить в брак" # en:0b5aeb01
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_noble_marriage: "[estate|e] «[ShowEstateTypeName('shaykhi_dervishes_estate')]»: его [characters|e] могут вступать в брак с тем, кто у нас [ruler|e] или [heir|e]." # en:d54b7afc
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_private_army: "Шейхитам разрешены частные армии" # en:2426e82b
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_private_army: "Сословию «[ShowEstateTypeName('shaykhi_dervishes_estate')]» разрешено набирать и содержать частные армии за свой счёт." # en:fa740f1a
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_cabinet: "Шейхитам запрещено занимать места в совете" # en:8bd77dff
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_cabinet: "[estate|e] «[ShowEstateTypeName('shaykhi_dervishes_estate')]»: его [characters|e] не могут занимать должности в совете ([cabinet|e])." # en:7a77ab3b
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_leading_military: "Шейхитам запрещено командовать войсками" # en:5b4d44b8
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_leading_military: "[estate|e] «[ShowEstateTypeName('shaykhi_dervishes_estate')]»: его [characters|e] не могут выйти в [generals|e] или [admirals|e]." # en:2dae6438
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_blocked_from_parliament: "Шейхитов нет в государственном совете" # en:f5dca37f
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_blocked_from_parliament: "Сословие «[ShowEstateTypeName('shaykhi_dervishes_estate')]» не может участвовать в государственном совете ([parliament|e])." # en:37454dba
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_cannot_marry: "Шейхиты не могут вступать в брак" # en:99438b74
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_cannot_marry: "Указывает, могут ли представители этого сословия вступать в брак." # en:2d86f31e
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_min_tax: "Минимальный налог для шейхитов" # en:4fc63ee5
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_min_tax: "Влияет на то, каким будет [minimum_tax|e] для сословия «[ShowEstateTypeName('shaykhi_dervishes_estate')]»." # en:3535c8df
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_power_from_cabinet: "Власть шейхитов от должности в совете" # en:7a27c572
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_power_from_cabinet: "Влияет на то, насколько вырастет [estate_power|e] сословия «[ShowEstateTypeName('shaykhi_dervishes_estate')]», если один из его персонажей ([characters|e]) назначен в совет ([cabinet|e])." # en:e4547e82
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_satisfaction_decay: "Упадок довольства шейхитов" # en:c2ffdeb9
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_satisfaction_decay: "Влияет на то, как быстро [estate_satisfaction|e] сословия «[ShowEstateTypeName('shaykhi_dervishes_estate')]» в этой державе ([country|e]) падает до уровня, который задаёт [estate_satisfaction_equilibrium|e]." # en:657697f2
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_noble_marriage: "Суфьяни могут вступить в брак" # en:3ebb40af
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_noble_marriage: "[estate|e] «[ShowEstateTypeName('sufyani_notables_estate')]»: его [characters|e] могут вступать в брак с тем, кто у нас [ruler|e] или [heir|e]." # en:81128d64
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_private_army: "Суфьяни разрешены частные армии" # en:8ac08594
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_private_army: "Сословию «[ShowEstateTypeName('sufyani_notables_estate')]» разрешено набирать и содержать частные армии за свой счёт." # en:f986d78b
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_cabinet: "Суфьяни запрещено занимать места в совете" # en:d3b7520b
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_cabinet: "[estate|e] «[ShowEstateTypeName('sufyani_notables_estate')]»: его [characters|e] не могут занимать должности в совете ([cabinet|e])." # en:558e6f1f
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_leading_military: "Суфьяни запрещено командовать войсками" # en:da7effe2
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_leading_military: "[estate|e] «[ShowEstateTypeName('sufyani_notables_estate')]»: его [characters|e] не могут выйти в [generals|e] или [admirals|e]." # en:f8b5f931
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_blocked_from_parliament: "Суфьяни нет в государственном совете" # en:56d4b9cf
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_blocked_from_parliament: "Сословие «[ShowEstateTypeName('sufyani_notables_estate')]» не может участвовать в государственном совете ([parliament|e])." # en:a9e51ffa
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_cannot_marry: "Суфьяни не могут вступать в брак" # en:051e1578
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_cannot_marry: "Указывает, могут ли представители этого сословия вступать в брак." # en:2d86f31e
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_min_tax: "Минимальный налог для суфьяни" # en:67d1be7f
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_min_tax: "Влияет на то, каким будет [minimum_tax|e] для сословия «[ShowEstateTypeName('sufyani_notables_estate')]»." # en:5ab76e01
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_power_from_cabinet: "Власть суфьяни от должности в совете" # en:bc70b2cc
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_power_from_cabinet: "Влияет на то, насколько вырастет [estate_power|e] сословия «[ShowEstateTypeName('sufyani_notables_estate')]», если один из его персонажей ([characters|e]) назначен в совет ([cabinet|e])." # en:57994710
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_satisfaction_decay: "Упадок довольства суфьяни" # en:35ece163
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_satisfaction_decay: "Влияет на то, как быстро [estate_satisfaction|e] сословия «[ShowEstateTypeName('sufyani_notables_estate')]» в этой державе ([country|e]) падает до уровня, который задаёт [estate_satisfaction_equilibrium|e]." # en:c2582900

@@ -1,0 +1,96 @@
+﻿l_braz_por:
+ # The Beglerbeg's Regency (the Golden Horde's regency)
+ beglerbegs_regency: "A Regência do Beglerbeg" # en:335d59b8
+ beglerbegs_regency_desc: "Um beg governa o canato por meio de um khan que mantém sob sua guarda. Os begs e os príncipes o seguem enquanto ele cumpre o que promete, e nem um dia a mais. Um príncipe da linhagem pode derrubá-lo, sua casa pode tornar o cargo seu, ou o canato pode se desfazer em seus quinhões." # en:10d31e22
+ beglerbegs_regency_end_tt: "Termina quando um khan da linhagem voltar a governar, quando o cargo se tornar propriedade da casa ou quando o canato for repartido." # en:34094aa9
+ BGL_STAGE_1: "I. A Paz do Beglerbeg" # en:b9624af6
+ BGL_STAGE_1_TT: "Um beg governa por meio de um khan e os príncipes estão quietos. Próxima: #Y Os Príncipes se Agitam#!, quando um príncipe com quinhão poderá se declarar khan." # en:7d7ea025
+ BGL_STAGE_2: "II. Os Príncipes se Agitam" # en:5664d2d7
+ BGL_STAGE_2_TT: "A cada ano, um príncipe com quinhão pode romper com o regente e reivindicar o trono pela guerra. Próxima: #Y O Choque de Fora#!." # en:084ca2dc
+ BGL_STAGE_3: "III. O Choque de Fora" # en:b2f97776
+ BGL_STAGE_3_TT: "Vizinhos fortes têm uma reivindicação sobre o canato por dez anos, e quinhões se separam sob seus príncipes. Próxima: a última etapa, em que os desfechos são apurados." # en:f7dc3c57
+ BGL_STAGE_4: "IV. O Cargo ou os Quinhões" # en:7fef61d1
+ BGL_STAGE_4_TT: "Com um khan sob guarda e a lacuna de legitimidade preenchida por cinco anos seguidos, o cargo se torna propriedade da casa do regente. Se o relógio se completar com a lacuna abaixo da linha, o canato é repartido." # en:48b5bb68
+ BGL_REGENCY_PANEL_POINTER: "As ações do regente estão abaixo: #Y Distribuir Largueza#!, #Y Casar com a Linhagem#! e #Y Chamar de Volta os Darughas#!. Um príncipe sem terras pode ser comprado com um quinhão (a ação de personagem #Y Conceder um Quinhão#!), ao preço de lhe dar uma base." # en:7484f4a3
+ bgl_distribute_largesse: "Distribuir Largueza" # en:5c50f254
+ bgl_distribute_largesse_desc: "Abrir o tesouro aos begs e aos príncipes: mantos, cavalos e prata. A renda de um ano preenche parte da lacuna de legitimidade e compra dois anos de sossego." # en:99f8815c
+ bgl_largesse_tt: "A lacuna de legitimidade ganha #G 10#!. A nobreza ganha #G 5%#! de satisfação. Por dois anos, um príncipe com quinhão tem um quarto da chance de se declarar khan." # en:7a8871f1
+ bgl_marry_into_the_line: "Casar com a Linhagem" # en:deba73e3
+ bgl_marry_into_the_line_desc: "Tomar uma esposa da casa de Gêngis Khan. Um beg não pode ser khan, mas pode ser genro de um khan, e homens que não obedeceriam a um comandante darão ouvidos a um güregen." # en:564a5127
+ bgl_marriage_tt: "A lacuna de legitimidade ganha #G 5#! e se esvazia um quarto mais devagar enquanto este governante viver." # en:e6d78e86
+ bgl_recall_darughas: "Chamar de Volta os Darughas" # en:74980a72
+ bgl_recall_darughas_desc: "Convocar os begs nomeados de volta de seus distritos. Isso só vale dentro do nosso próprio reino: o estamento da nobreza fica enfraquecido por dez anos e o relógio da regência retrocede, e eles não vão perdoar." # en:03430bd1
+ opinion_bgl_a_beg_on_the_felt: "Um beg governa no lugar do khan" # en:44392ba7
+ STATIC_MODIFIER_NAME_bgl_house_holds_mod: "O Cargo É da Casa" # en:2e422fa6
+ STATIC_MODIFIER_DESC_bgl_house_holds_mod: "A guarda do khan passou a esta casa como herança." # en:397a687b
+ STATIC_MODIFIER_NAME_bgl_partitioned_mod: "O Canato Repartido" # en:1a2ee6b9
+ STATIC_MODIFIER_DESC_bgl_partitioned_mod: "Os quinhões seguiram cada um o seu caminho sob seus príncipes." # en:0528249d
+ beglerbeg_regency.1.title: "O Beglerbeg" # en:cb216ba2
+ beglerbeg_regency.1.desc: "O kurultai não elevou um príncipe. Elevou o homem que comanda o exército, porque o exército estava ali e os príncipes não chegavam a um acordo. Ele não tomou o título, e não o tomará: um khan tem de ser da casa de Gêngis Khan, e todos no acampamento sabem de quem o comandante é filho. Assim, um príncipe da linhagem foi encontrado e posto sobre o feltro branco; as moedas levarão o nome desse príncipe, e as ordens levarão o selo do comandante." # en:9024b202
+ beglerbeg_regency.1.a: "O khan reina. Do resto cuidamos nós." # en:bf0f84a6
+ beglerbeg_regency_begins_tt: "#Y A Regência do Beglerbeg#! começou. Nossa posição entre os begs e os príncipes é a #Y lacuna de legitimidade#! no painel do desastre: ela se esvazia todo mês e é preenchida por batalhas e cercos vencidos, guerras vencidas e largueza.\nA partir da segunda etapa, um príncipe com quinhão pode se declarar khan. Um khan adulto com talento de soldado pode tentar governar." # en:5b4e4caf
+ beglerbeg_regency.2.title: "Outro Khan" # en:a0c610da
+ beglerbeg_regency.2.desc: "O khan está morto, e durante um mês as ordens saíram em nome de ninguém. Outro príncipe da linhagem foi trazido ao acampamento e elevado. Os begs vieram à cerimônia. Menos deles se ajoelharam tão baixo quanto da última vez." # en:273259f5
+ beglerbeg_regency.2.a: "Khan é khan." # en:61f63412
+ beglerbeg_regency.3.title: "O Herdeiro do Beglerbeg" # en:a23a674d
+ beglerbeg_regency.3.desc: "O beglerbeg está morto e seu herdeiro ocupa o seu lugar, com o mesmo khan na mesma tenda. O que o pai havia conquistado em vinte anos de campanhas era só dele e foi para a cova com ele. O filho tem o cargo e o khan, e ainda precisa mostrar aos begs por que deveria ficar com qualquer um dos dois." # en:b46d2631
+ beglerbeg_regency.3.a: "Ele terá de conquistar tudo de novo." # en:a137c423
+ beglerbeg_regency_heir_tt: "A regência continua sob o novo governante. A lacuna de legitimidade perde #R 15#!, o relógio avança #R 20#! rumo à próxima etapa, e uma esposa da linhagem terá de ser encontrada de novo." # en:f45a45f2
+ beglerbeg_regency.10.title: "Os Príncipes se Agitam" # en:c303cbcb
+ beglerbeg_regency.10.desc: "Os príncipes que detêm quinhões do canato começaram a escrever uns aos outros. Nenhum deles questiona o khan. Todos perguntam, com estas ou com outras palavras, por que um homem que não é da casa dá ordens a homens que são." # en:652ae375
+ beglerbeg_regency.10.a: "Vigiem o que tem mais cavaleiros." # en:9a440f68
+ beglerbeg_regency_stage_2_tt: "#Y Os Príncipes se Agitam.#! Todo príncipe com quinhão pensa pior de nós (#R -60#! de opinião). A cada ano, o mais forte deles pode romper conosco e reivindicar o trono pela guerra: é mais provável nas etapas finais e quando a lacuna de legitimidade está abaixo de 30, e bem menos provável nos dois anos seguintes a uma largueza." # en:9034d82b
+ beglerbeg_regency.11.title: "O Choque de Fora" # en:64729934
+ beglerbeg_regency.11.desc: "Os vizinhos do canato entenderam o que os príncipes entenderam dois anos atrás. Enviados que antes traziam presentes agora trazem listas de agravos. Nas pastagens distantes, os príncipes deixaram de mandar seus filhos ao acampamento." # en:5432895a
+ beglerbeg_regency.11.a: "Então seguramos o que estiver ao nosso alcance." # en:0ef45d37
+ beglerbeg_regency_stage_3_tt: "#Y O Choque de Fora.#! Todo vizinho forte tem uma reivindicação sobre o canato por dez anos. Cada príncipe com quinhão tem chance igual de se separar como khan por conta própria." # en:d19f8ffc
+ beglerbeg_regency.12.title: "O Cargo ou os Quinhões" # en:b1405ab8
+ beglerbeg_regency.12.desc: "Isso já dura tanto que os homens pararam de dizer que não pode durar. Agora dizem que vai terminar de um de dois jeitos: o filho do beglerbeg será beglerbeg depois dele, ou haverá quatro canatos onde havia um." # en:d3b0694d
+ beglerbeg_regency.12.a: "Será o primeiro." # en:1840b119
+ beglerbeg_regency_stage_4_tt: "#Y A última etapa.#! Com um khan sob guarda e a lacuna de legitimidade em 60 ou mais por cinco anos seguidos, o cargo se torna propriedade da nossa casa. Se o relógio se completar com a lacuna abaixo de 60, ou se a lacuna ficar vazia por três anos, o canato é repartido." # en:3e40a69c
+ beglerbeg_regency.15.title: "Um Príncipe se Declara Khan" # en:8e27d89c
+ beglerbeg_regency.15.desc: "A corte de [SCOPE.sCountry('bgl_claimant').GetName] devolveu o nosso selo. Seu príncipe fez-se elevar sobre o feltro por seus próprios begs e escreveu a todos os acampamentos do canato: há um khan da linhagem que não precisa de guardião, e o guardião que venha se explicar." # en:0765ae4c
+ beglerbeg_regency.15.a: "Que ele se explique ao nosso exército." # en:c7b982ba
+ beglerbeg_regency.16.title: "O Feltro É Nosso para Tomar" # en:545f466b
+ beglerbeg_regency.16.desc: "Os begs do nosso próprio quinhão nos elevaram. O homem que governa no grande acampamento não é da casa; o príncipe que ele guarda é um menino a quem ninguém perguntou nada. Nós somos da casa, somos adultos e temos cavaleiros. Não haverá ano melhor do que este." # en:b18c8e30
+ beglerbeg_regency.16.a: "Ao grande acampamento." # en:91eb8e5d
+ beglerbeg_regency_claim_tt: "Deixamos de ser súditos do regente e temos uma reivindicação sobre o seu reino. Se o vencermos na guerra, governaremos o canato inteiro como seu khan, e o nosso quinhão será unido a ele." # en:d114ce44
+ beglerbeg_regency.20.title: "O Cargo É da Casa" # en:2e422fa6
+ beglerbeg_regency.20.desc: "Ninguém vivo no acampamento conheceu outro arranjo. O khan é elevado, o beglerbeg governa, e quando o beglerbeg morrer seu filho governará. Um dia foi uma usurpação. Hoje é um costume, e costumes não precisam ser defendidos." # en:3230ed40
+ beglerbeg_regency.20.a: "Que se registre como costume." # en:5011de1e
+ beglerbeg_regency_house_holds_tt: "#Y A Casa se Mantém.#! O desastre termina. Mantemos o khan e a reforma, e ganhamos #G 20#! de união de horda e #G 15#! de prestígio. Com a morte do nosso governante, seu herdeiro recomeça a regência, com a lacuna de legitimidade já em 60." # en:59db13df
+ beglerbeg_regency.30.title: "Os Quinhões Seguem seu Caminho" # en:7d4a51ad
+ beglerbeg_regency.30.desc: "Os príncipes não marcharam sobre o grande acampamento. Simplesmente pararam de responder a ele. Cada um fez-se elevar por seus próprios begs e cunha moeda em seu próprio nome, e cada um pode dizer, com verdade, que é da casa e que o homem do grande acampamento não é." # en:a716ce7c
+ beglerbeg_regency.30.a: "Ficamos com o que temos." # en:658088eb
+ beglerbeg_regency_partition_tt: "#Y A Partilha.#! Cada quinhão se torna um canato independente sob seu príncipe. Ficamos com o que governamos diretamente, sem khan e sem cargo, e perdemos #R 30#! de união de horda e #R 25#! de prestígio." # en:e956b720
+ beglerbeg_regency.40.title: "O Khan Governa" # en:6331350e
+ beglerbeg_regency.40.desc: "O khan devia caçar, assinar e ser visto. Passou o inverno aprendendo quais begs o beglerbeg havia preterido. Quando o acampamento se mudou na primavera, a guarda do beglerbeg foi trocada durante a noite por homens que recebiam ordens da tenda que ele julgava vazia." # en:b5a49d60
+ beglerbeg_regency.40.a: "A casa de Gêngis Khan lembrou-se de si mesma." # en:749c65c1
+ beglerbeg_regency_purge_won_tt: "#Y O Khan Triunfante.#! O khan sob guarda assume o trono e o beglerbeg é executado. A regência e a sua reforma terminam." # en:e6333ee4
+ beglerbeg_regency.41.title: "Os Amigos do Khan" # en:7a867c89
+ beglerbeg_regency.41.desc: "O khan andava escrevendo aos príncipes. Uma das cartas foi parar na tenda errada. Agora o beglerbeg tem os nomes, e o khan sabe que ele os tem." # en:819ef9a2
+ beglerbeg_regency.41.a: "Um khan que conspira é um khan sobrando." # en:ad24d6c9
+ beglerbeg_regency_purge_failed_tt: "O khan tentou governar e fracassou. O relógio avança #R 25#! rumo à próxima etapa. Em três de cada quatro vezes ele é executado, e outro terá de ser elevado." # en:885c876d
+ beglerbeg_regency.42.title: "Um Khan da Linhagem" # en:9ebeee3f
+ beglerbeg_regency.42.desc: "O príncipe que reivindicou o trono tomou o grande acampamento. O beglerbeg está morto, o menino que ele guardava foi mandado para uma pastagem tranquila, e o canato e o quinhão do próprio príncipe voltaram a ser um só reino, sob um homem que não precisa do selo de ninguém além do seu." # en:f3c04d01
+ beglerbeg_regency.42.a: "A linhagem governa." # en:927730eb
+ beglerbeg_regency.43.title: "A Linhagem Retorna" # en:3e6239cb
+ beglerbeg_regency.43.desc: "O beglerbeg está morto, e desta vez o kurultai elevou um príncipe e lhe deu também o exército. Ninguém lutou por isso. Os begs que haviam servido ao velho arranjo ajoelharam-se diante do novo antes que o feltro esfriasse." # en:21821ccb
+ beglerbeg_regency.43.a: "Um khan que governa." # en:5c2225d1
+ BGL_STAGE_PROGRESS: "Rumo à próxima etapa" # en:c499a3ae
+ # DEBUG — remove with the decisions
+ persianate_debug_bgl_begin.title: "DEBUG: Iniciar a Regência do Beglerbeg" # en:9519b783
+ persianate_debug_bgl_begin.desc: "FERRAMENTA DE TESTE. Inicia a Regência do Beglerbeg nesta horda como se um beg tivesse acabado de vencer a sucessão (o nosso governante continua sendo quem é)." # en:ab1bd555
+ persianate_debug_bgl_begin.a: "Iniciar." # en:50db47ff
+ persianate_debug_bgl_advance.title: "DEBUG: Regência do Beglerbeg, Próxima Etapa" # en:e0a46dc6
+ persianate_debug_bgl_advance.desc: "FERRAMENTA DE TESTE. +100 de progresso; a etapa muda no próximo mês." # en:2e528fcd
+ persianate_debug_bgl_advance.a: "Avançar." # en:ea9eb6a4
+ persianate_debug_bgl_fill_gap.title: "DEBUG: Regência do Beglerbeg, Preencher a Lacuna" # en:475106cc
+ persianate_debug_bgl_fill_gap.desc: "FERRAMENTA DE TESTE. Lacuna em 100 e cinco anos de meses preenchidos: na etapa 4, com um khan sob guarda, A Casa se Mantém ocorre no mês seguinte." # en:4af294b6
+ persianate_debug_bgl_fill_gap.a: "Preencher." # en:7a902bc7
+ persianate_debug_bgl_empty_gap.title: "DEBUG: Regência do Beglerbeg, Esvaziar a Lacuna" # en:104e19cf
+ persianate_debug_bgl_empty_gap.desc: "FERRAMENTA DE TESTE. Lacuna em 0 e três anos de meses vazios: a Partilha ocorre no mês seguinte." # en:0d2d884b
+ persianate_debug_bgl_empty_gap.a: "Esvaziar." # en:da95cc74
+ persianate_debug_bgl_prince.title: "DEBUG: Um Príncipe se Declara Khan" # en:c13a0c50
+ persianate_debug_bgl_prince.desc: "FERRAMENTA DE TESTE. O príncipe mais forte com quinhão rompe conosco e reivindica o trono." # en:aa82db28
+ persianate_debug_bgl_prince.a: "Que tente." # en:3cbe93ee

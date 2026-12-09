@@ -1,0 +1,43 @@
+﻿l_russian:
+ governorate: "Наместничество" # en:12ad7066
+ governorate_desc: "Провинция под властью наместника, назначенного двором: вали или мукта вилаята. Он содержит провинциальное управление и отсылает излишки серебром и людьми. Его верность следует за двором: когда двор слаб, а в его султане сомневаются, доходы перестают поступать, и в конце концов хутбу читают с именем самого наместника. Наместник, ставший султаном, возвращает свою провинцию короне, а всё, что он завоюет за её пределами, отходит двору." # en:2c4476b0
+ AUTO_MODIFIER_NAME_governorate_court_standing: "Положение двора" # en:f07ac2f8
+ AUTO_MODIFIER_DESC_governorate_court_standing: "Верность наместника следует за двором: стабильность и легитимность сюзерена, взятые в среднем, дают до 30 лояльности в ту или иную сторону." # en:b27fc2f7
+ india_harvests.1.title: "Голод в Доабе" # en:04570324
+ india_harvests.1.desc: "С 1334 года дожди в Доабе не приходят, а возросший поземельный налог опустошил его деревни. Зерно в Дели дорого; султан перенёс двор в лагерь у Саргадвари на Ганге, куда может дойти зерно из Авадха." # en:9caa7808
+ india_harvests.1.a: "Кормить лагерь и ждать дождей." # en:d33add0f
+ subject_pays_governorate: "Наместничество отчисляет двору" # en:d891c6ec
+ MODIFIER_TYPE_NAME_subject_pays_governorate_cost_modifier: "Доход от наместничеств" # en:115483ce
+ MODIFIER_TYPE_DESC_subject_pays_governorate_cost_modifier: "Сколько нам присылают наши [subjects|e] типа «Наместничество»." # en:3e3d6edb
+ LEAD_governorate: "$LIST$ — [SUBJECT_TYPE.GetName]" # en:dec609af
+ AM_governorate: "[SUBJECT_TYPE.GetName]: $LIST$." # en:7f4e0ceb
+ AUTO_MODIFIER_NAME_governorate_base_loyalty: "Слуга двора" # en:067943f9
+ AUTO_MODIFIER_DESC_governorate_base_loyalty: "Наместник держит провинцию по назначению двора, а не по праву рождения: поначалу он верен." # en:e0f13486
+
+ governorate.1.title: "Наместник восходит на престол" # en:39d2524d
+ governorate.1.desc: "[target_character.GetName], наместник владения [target_country.GetName], теперь сидит на престоле. Султан не может быть наместником самому себе: провинция возвращается короне, и её чиновники получают приказы от двора." # en:5ca65bbb
+ governorate.1.a: "Провинция снова принадлежит короне." # en:fd9d4d8b
+ governorate.2.title: "Наместник присылает ключи" # en:3dc8b454
+ governorate.2.desc: "[target_character.GetName], наместник владения [target_country.GetName], взял земли за пределами своей провинции и, как велит его грамота, отослал ключи от них ко двору. Ему пожалован почётный хилат из собственной гардеробной султана и дар из казны, а новые земли ждут своего наместника." # en:34f9f07e
+ governorate.2.a: "Он хорошо послужил. Пусть двор увидит, как его чествуют." # en:c6ab5682
+ STATIC_MODIFIER_NAME_governorate_robes_of_honour: "Почётные хилаты" # en:f0918f05
+ STATIC_MODIFIER_DESC_governorate_robes_of_honour: "Двор почтил этого наместника хилатами и дарами за победу на границе." # en:8015b994
+ governorate.5.title: "Завоевания за пределами провинции" # en:2adae59f
+ governorate.5.desc: "Наши люди взяли земли вне провинции, данной нам двором. По условиям нашей грамоты всё, что добыто под знаменем султана, распределяет султан. Двор будет ждать ключей. Наши командиры спрашивают, почему люди, проливавшие кровь за эту землю, должны отдавать её писарю из Дели." # en:54b31ec8
+ governorate.5.a: "Отошлите ключи ко двору. Султан это запомнит." # en:d9ff8f75
+ governorate.5.b: "Что мы взяли, то наше." # en:b3dd7cc0
+ governorate_5_send_tt: "Земли за пределами наших провинций переходят к державе [governorate_court.GetName]. Двор присылает нам половину своего месячного дохода за каждый возвращённый район, вдвое больше за город и втрое за крупный город, но в сумме не более шести месяцев дохода. $STATIC_MODIFIER_NAME_governorate_robes_of_honour$, лояльность +10 на десять лет. Наши корни растут на 10." # en:6247d69d
+ governorate_5_keep_tt: "Мы сохраняем земли, и они входят в наше управление. Наши корни растут на 15. $STATIC_MODIFIER_NAME_governorate_kept_conquests$, лояльность -20 на десять лет. Держава [governorate_court.GetName] получает против нас повод к войне $cb_disloyal_subject$." # en:5b172b70
+ governorate.6.title: "Наместник удерживает завоёванное" # en:bce158c7
+ governorate.6.desc: "[target_character.GetName], наместник владения [target_country.GetName], взял земли за пределами своей провинции и не прислал ключей. В его письмах говорится о нуждах границы. Крепости держат его люди." # en:66f519a2
+ governorate.6.a: "Он за это ответит." # en:d4d65581
+ governorate_6_cb_tt: "У нас есть повод к войне $cb_disloyal_subject$ против державы [target_country.GetName]." # en:96b3e957
+ STATIC_MODIFIER_NAME_governorate_kept_conquests: "Удержал завоёванное" # en:9cbffb59
+ STATIC_MODIFIER_DESC_governorate_kept_conquests: "Этот наместник удержал земли, взятые за пределами своей провинции, вопреки условиям своего назначения." # en:73fad9c6
+ CANCEL_governorateTITLE: "Распустить наместничество" # en:2989ceef
+ CANCEL_governorate_DESC: "Освободить [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetName] от нашей власти." # en:88db4b73
+ CANCEL_governorate_NEWDESC: "Желаем ли мы освободить [COUNTRY.GetName] от нашей власти?" # en:8547e95a
+ CANCEL_governorate_FLAVOR: "Выберите: [country|e], освобождаемая от статуса «[ShowSubjectTypeName('governorate')]»" # en:0316d317
+ CANCEL_governorate_TOOLTIP_HEADER: "Освободить [TARGET_COUNTRY.GetName] от нашей власти" # en:cc9930fe
+ CANCEL_governorate_TOOLTIP_HEADER_NO_TARGET: "Освободить от статуса наместничества: [country|e]" # en:56e5df9a
+ CANCEL_governorate_CATEGORY: "CATEGORY_SUBJECT_ACTIONS" # en:4ed616c7

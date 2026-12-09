@@ -1,0 +1,292 @@
+﻿l_russian:
+ # Government Type
+ commonwealth_of_martyrs: "Содружество мучеников" # en:eb9e44bf
+ commonwealth_of_martyrs_desc: "Держава, рождённая восстанием в Баштине в 1337 году, когда люди Хорасана дали обет сар-ба-дар — «голова на виселице» — и поднялись против монгольских эмиров. На монете чеканят имя Сокрытого имама; престол хранится для Него до Его возвращения. Власть здесь двойная: [Concept('sufyani_notables_estate', 'нотабли-суфьяни')|E] держат города и канцелярию, а [Concept('shaykhi_dervishes_estate', 'дервиши-шейхиты')|E] — войско и минбар. Престолонаследие чередуется между двумя партиями — это двоевластное избрание, — и каждая смена правителя грозит гражданской войной. Кербельская парадигма искупительного мученичества здесь не метафора, а движущий принцип государства." # en:751d167d
+
+ # Setup Template
+ commonwealth_of_martyrs_starter: "Содружество мучеников (Баштинское устроение)" # en:7ce639a9
+ commonwealth_of_martyrs_starter_desc: "Исходное устройство любой державы сербедарской традиции: антиаристократический передел земли, двунадесятническое джафаритское право, воинствующий корпус дервишей и Баштинская прокламация как основополагающая реформа. В начале игры его используют сербедары, а при выполнении условий Пути 3 — позднейшие махдистские державы наподобие мушаша." # en:807ceec1
+
+ # Estates
+ sufyani_notables_estate: "Нотабли-суфьяни" # en:d801b0c2
+ sufyani_notables_estate_desc: "Городское, аристократическое и консервативное крыло сербедарской державы, названное по партии суфьяни, которую возглавляли малики. Сейиды, городские нотабли и главы купеческих семей; они служат в канцелярии, ведут суды кади и управляют вакфами. Им нужны порядок, исправный сбор податей и трезвые двунадесятнические улемы, а не дервишеский экстаз. Они презирают [Concept('shaykhi_dervishes_estate', 'шейхитов')|E] и жалеют каждую монету, потраченную на корпус дервишей." # en:2167cf28
+ shaykhi_dervishes_estate: "Дервиши-шейхиты" # en:271999a4
+ shaykhi_dervishes_estate_desc: "Вооружённый религиозный орден в сердце сербедарской державы, восходящий к сети ханак, которую основали шейх Халифа и шейх Хасан Джури. В пору наибольшей силы корпус насчитывал около пяти тысяч вооружённых дервишей; они разом и главное войско государства, и источник его махдистской законности. Они живут в обителях, владеют имуществом сообща и возвещают скорое возвращение Сокрытого имама. Они презирают [Concept('sufyani_notables_estate', 'суфьяни')|E] за то, что те душат махдистскую миссию своей любовью к порядку." # en:9e8e9caf
+
+ # Sufyānī Privileges
+ sufyani_civic_assembly: "Городское собрание суфьяни" # en:0a336894
+ sufyani_civic_assembly_desc: "Постоянные места для нотаблей в государственном совете. Их политическая энергия уходит в прения, а не в уличное насилие и межпартийные стычки на базарах." # en:d407417c
+ sufyani_waqf_administration: "Управление вакфами суфьяни" # en:d4edafc2
+ sufyani_waqf_administration_desc: "Нотабли распоряжаются религиозными вакфами — мечетями, медресе, бесплатными кухнями, караван-сараями. Это самостоятельная финансовая опора, которая подрывает власть дервишей над благочестивыми учреждениями." # en:0ed55fa2
+ sufyani_judicial_office: "Судебное ведомство суфьяни" # en:ce2c87d8
+ sufyani_judicial_office_desc: "Кади назначают нотабли-миряне, а не революционные трибуналы под началом дервишей, которые в истории судили (и нередко казнили) эмиров, лишённых владений. Формальные суды, письменные решения, предсказуемое правосудие." # en:ba498002
+ sufyani_urban_militia_rights: "Городское ополчение суфьяни" # en:254c784c
+ sufyani_urban_militia_rights_desc: "Ополчения горожан под началом нотаблей — традиция ахдас и айяров средневековых исламских городов, поднятая как противовес корпусу дервишей. Сильны на стенах, слабы в открытом поле." # en:d3bf6844
+ sufyani_tax_collection_rights: "Налоговый откуп суфьяни" # en:3737370f
+ sufyani_tax_collection_rights_desc: "Городские нотабли берут на откуп налоги собственных кварталов. Сборы резко растут, но корона теряет прямой контроль над доходами, а отменить эту привилегию потом будет очень дорого." # en:310fffe9
+ sufyani_sayyid_pensions: "Сейидские пенсии суфьяни" # en:ef29ded9
+ sufyani_sayyid_pensions_desc: "Постоянное содержание потомкам Пророка, выплачиваемое через семьи нотаблей. Сейиды освящают светскую элиту как хранительницу имамитского благочестия против дервишеского инакомыслия." # en:bf35ee4e
+
+ # Shaykhī Privileges
+ shaykhi_dervish_corps: "Корпус дервишей-шейхитов" # en:673a4854
+ shaykhi_dervish_corps_desc: "Официальное признание вооружённого дервишеского братства постоянным войском державы. Исторически сеть, которую собрал шейх Хасан Джури, выставляла около пяти тысяч бойцов — дервиши и есть армия, и они сражаются в убеждении, что смерть в бою приближает возвращение Сокрытого имама." # en:8b521e12
+ shaykhi_khanaqah_network: "Сеть ханак шейхитов" # en:395f3db0
+ shaykhi_khanaqah_network_desc: "Дервишеские обители становятся параллельной властью: вербуют, воспитывают в духе ордена, разбирают местные тяжбы. Религиозное рвение взлетает, государственная бюрократия приходит в упадок. Каждая ханака — свой центр власти." # en:fa0b74f6
+ shaykhi_mahdist_proclamation: "Махдистский призыв шейхитов" # en:76a76f0a
+ shaykhi_mahdist_proclamation_desc: "Дервиши возвещают, что возвращение Сокрытого имама близко — может быть, завтра, может быть, через год, но скоро. Воины сражаются с устрашающим неистовством; держава клонится к войне на выживание и прочь от устойчивого правления." # en:d90eb682
+ shaykhi_anti_aristocratic_purges: "Антиаристократические чистки шейхитов" # en:8138edfc
+ shaykhi_anti_aristocratic_purges_desc: "Узаконенное изъятие владений эмиров и монгольской знати. Исторически сербедары прибегали к конфискациям, изгнанию, а нередко и к казням. Военно-племенное сословие внутри страны раздавлено; вместе с ним рушатся отношения со всем монгольским и тюркским за её пределами." # en:cfa1db32
+ shaykhi_dergah_endowments: "Вакфы шейхитских даргахов" # en:fc0a2a87
+ shaykhi_dergah_endowments_desc: "Благочестивые пожертвования напрямую содержат дервишеские обители — параллельно управлению вакфами [Concept('sufyani_notables_estate', 'суфьяни')|E] и в соперничестве с ним. Две религиозные системы, две соперничающие финансовые опоры, одна держава." # en:6f3d6fc6
+ shaykhi_jihad_authority: "Право шейхитов объявлять джихад" # en:15f97ce0
+ shaykhi_jihad_authority_desc: "Дервишеский шейх притязает на право объявлять джихад самостоятельно, не спрашивая светских правителей. Начало войны становится религиозным актом; кербельская парадигма становится внешней политикой." # en:1b5b942a
+
+ # Government Reforms — the Sarbedār jurisprudential arc
+ bashtin_proclamation_reform: "Баштинская прокламация" # en:d6859733
+ bashtin_proclamation_reform_desc: "Час основания, 1337 год: Абд ар-Раззак Баштини и его люди убивают монгольского сборщика податей и поднимают знамя сар-ба-дар в селении Баштин в Бейхаке. Прокламация ставит державу на традиционалистское двунадесятническое основание: общинный махдизм в ожидании возвращения Сокрытого имама, антиаристократический передел земли, двоевластное участие нотаблей-мирян и вооружённых дервишей. Ни постоянной аристократии, ни утвердившейся династии, ни притязаний на законность, кроме права отсутствующего Двенадцатого имама. Монета чеканится только с Его именем." # en:50d72a97
+ niyaba_amma_charter_reform: "Хартия ниябы амма" # en:b4b12cef
+ niyaba_amma_charter_reform_desc: "Счётная книга обретает законность. Когда канцелярия Нишапура в руках нотаблей, совет учреждает Диван от имени отсутствующего имама — общее наместничество обретает административное тело. Реестры, оценки и назначения отныне выходят под печатью государя, который сокрыт; писцы служат хранимому престолу, а не царю. Это самая странная канцелярия во всём персо-исламском мире, а через поколение — самая упорядоченная." # en:0d1db7ad
+ sarbadar_movement: "Движение сербедаров" # en:9afa98ef
+ sarbadar_movement_desc: "Обет первичнее государства. Сеть присягнувших — обители, общины, братья — существует везде, где люди предпочли виселицу покорности, и всякое содружество, рождённое восстанием, принадлежит ей по праву рождения. Сегодня она держит один город. Это начало, а не предел." # en:92f7aa89
+ THE_VOW_BINDS_US: "Нас связывает обет" # en:617e6c5d
+ usuli_consolidation_reform: "Утверждение усулизма" # en:2f250307
+ usuli_consolidation_reform_desc: "Переход от традиционалистского общинного ахбаризма к рационалистическому усулитскому праву: правомочный законовед (муджтахид) получает право на иджтихад, самостоятельное правовое суждение. Формальные суды, кодифицированные решения, сословие книжников. Дервиши ропщут: их харизматическую власть теперь ограничивают книги законоведов. В истории этот переход не успел свершиться: сербедары пали в 1381 году, а победы усулитов пришлось ждать ещё четыре века. Здесь она наступает." # en:e363e641
+ marjaiyya_reform: "Марджаийя" # en:49174843
+ marjaiyya_reform_desc: "Марджа ат-таклид — «источник подражания» — становится обязательной властью для верующих. Решениям одного правомочного законоведа отныне повинуются все; личное благочестие вверено его учёному суждению. Нотабли-миряне меркнут перед всезатмевающим авторитетом законоведа. Харизма дервишей, некогда движущая сила державы, становится украшением." # en:67bcf7f5
+ wilayat_e_faqih_reform: "Вилаят-и факих" # en:2e305dbb
+ wilayat_e_faqih_reform_desc: "Опека законоведа над общиной, пока Сокрытый имам остаётся вдали, объявлена полной — политической так же, как духовной. Правомочный законовед — действующий наместник имама (наиб хасс) в правлении, а не только в толковании закона. Исторически эту идею сформулировали лишь в XX веке; здесь она предстаёт естественным завершением сербедарско-усулитского пути. Духовенство становится державой. Дервиши приручены. Кербельская парадигма искупительного мученичества претворяется в правовую власть — и людские силы, которые она некогда поднимала, иссякают вместе с ней." # en:93a82d02
+
+ # Opinion modifier descriptions
+ SUFYANI_HATES_SHAYKHI_POWER: "Нотабли-суфьяни ненавидят засилье дервишей" # en:f3cbd701
+ SHAYKHI_HATES_SUFYANI_POWER: "Дервиши-шейхиты ненавидят засилье суфьяни" # en:dfbeb6b7
+ SHAYKHI_OPINION_TWELVER_RULER: "Правитель-двунадесятник — хранитель имени имама" # en:07212667
+
+ # Sufyānī parliament issues
+ sufyani_codify_qadi_courts: "Кодифицировать суды кади" # en:16044a8c
+ sufyani_codify_qadi_courts_desc: "Нотабли добиваются письменного процессуального кодекса — упорядоченных слушаний, записанных решений, предсказуемого правосудия. Порядок прежде рвения." # en:33c6f8e9
+ sufyani_curb_dervish_excesses: "Обуздать дервишеские крайности" # en:7f0f3cd9
+ sufyani_curb_dervish_excesses_desc: "Публичные проповеди с призывом к умеренности; негласные меры против самых подстрекательских ханак. Крыло суфьяни сдерживает своего соправителя." # en:270640f3
+ sufyani_negotiate_amir_reconciliation: "Договориться с эмирами" # en:488ac1ae
+ sufyani_negotiate_amir_reconciliation_desc: "Негласная дипломатия с уцелевшими монгольскими и тюркскими эмирами пограничья: признание их первенства на своих землях в обмен на ненападение. Кербельская парадигма ненадолго отложена; шейхиты в ярости." # en:d34ebe26
+ sufyani_endow_great_madrasa: "Учредить великое медресе" # en:3aac84f7
+ sufyani_endow_great_madrasa_desc: "Крупный вакф для учебной мечети-школы: формальное двунадесятническое право, арабская грамматика, науки хадиса. Рациональное знание, письменный авторитет, аппарат улемов, которые со временем смогут обосновать усулитский иджтихад." # en:65aae9eb
+ sufyani_subsidize_bazaar_caravan: "Поддержать базарные караваны" # en:b403b14d
+ sufyani_subsidize_bazaar_caravan_desc: "Налоговые льготы и охрана для великих караванов, идущих через Хорасан. Базарные купцы процветают; держава привыкает к доходам, добытым не остриём меча." # en:4894881c
+
+ # Shaykhī parliament issues
+ shaykhi_proclaim_jihad: "Объявить джихад" # en:b740fad2
+ shaykhi_proclaim_jihad_desc: "Дервишеский шейх восходит на минбар и провозглашает путь меча. Войне не нужен дипломатический предлог, когда враги Сокрытого имама повсюду." # en:da8236f0
+ shaykhi_purge_remaining_amirs: "Покончить с уцелевшими эмирами" # en:79a35b4c
+ shaykhi_purge_remaining_amirs_desc: "Изъятие оставшихся племенных и аристократических владений, изгнание или казнь их хозяев. Историческая практика сербедаров, доведённая до предела, — и все монгольские и тюркские соседи это запомнят." # en:048a023f
+ shaykhi_mobilize_dervish_corps: "Поднять корпус дервишей" # en:8140bf6f
+ shaykhi_mobilize_dervish_corps_desc: "Обители по всей державе отправляют в поле всех мужчин, способных носить оружие. Пять тысяч вооружённых дервишей — такова историческая цифра; долгая мобилизация способна её повторить." # en:625291cb
+ shaykhi_proclaim_imminent_mahdi: "Возвестить скорое возвращение имама" # en:37b2633e
+ shaykhi_proclaim_imminent_mahdi_desc: "Шейх объявляет знамения несомненными: имам вернётся, быть может, ещё в этом году. Накал благочестия взлетает; городской порядок рушится; суфьяни в ярости от нечестия назначенных сроков." # en:2817df26
+ shaykhi_excommunicate_compromisers: "Отлучить соглашателей" # en:d6e97285
+ shaykhi_excommunicate_compromisers_desc: "Названных поимённо нотаблей-суфьяни публично объявляют врагами дела имама и лишают религиозного достоинства. Прямой удар по соправителю — и несомненное доказательство того, какая партия владеет минбаром." # en:dce3c832
+
+ # Country modifier names (granted by parliament debates)
+ STATIC_MODIFIER_NAME_sufyani_codified_courts_mod: "Кодифицированные суды кади" # en:da661660
+ STATIC_MODIFIER_NAME_sufyani_curbed_dervishes_mod: "Обузданные дервишеские крайности" # en:0c279471
+ STATIC_MODIFIER_NAME_sufyani_amir_settlement_mod: "Мир с эмирами" # en:76c0b701
+ STATIC_MODIFIER_NAME_sufyani_endowed_madrasa_mod: "Учреждённое медресе" # en:83583743
+ STATIC_MODIFIER_NAME_sufyani_bazaar_subsidy_mod: "Поддержка базарных караванов" # en:0bdc1ce2
+ STATIC_MODIFIER_NAME_shaykhi_jihad_proclaimed_mod: "Джихад объявлен" # en:a108c576
+ STATIC_MODIFIER_NAME_shaykhi_amir_purge_mod: "Чистка эмиров" # en:dc092532
+ STATIC_MODIFIER_NAME_shaykhi_dervish_mobilization_mod: "Корпус дервишей поднят" # en:181161b3
+ STATIC_MODIFIER_NAME_shaykhi_mahdi_imminent_mod: "Возвещено скорое возвращение имама" # en:096044c3
+
+ # Estate stat labels
+ sufyani_notables_estate_satisfaction: "Довольство суфьяни" # en:ca4d0422
+ sufyani_notables_estate_power: "Власть суфьяни" # en:28c5dffc
+ shaykhi_dervishes_estate_satisfaction: "Довольство шейхитов" # en:2ac82f65
+ shaykhi_dervishes_estate_power: "Власть шейхитов" # en:d275088c
+
+ # Static modifier names (estate taxation)
+ STATIC_MODIFIER_NAME_sufyani_notables_estate_tax_impact: "Налоги для суфьяни" # en:41caad89
+ STATIC_MODIFIER_NAME_shaykhi_dervishes_estate_tax_impact: "Налоги для шейхитов" # en:6db58619
+
+ # Modifier type names — Sufyānī Notables
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_target_satisfaction: "Равновесное довольство суфьяни" # en:449d4c33
+ MODIFIER_TYPE_NAME_global_sufyani_notables_estate_power: "Общая власть суфьяни" # en:17ef4694
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_power: "Власть суфьяни" # en:28c5dffc
+ MODIFIER_TYPE_NAME_local_sufyani_notables_estate_power: "Местная власть суфьяни" # en:e08ef91a
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_levy_size: "Размер ополчения суфьяни" # en:2ff45a7d
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_can_participate_in_parliament: "Суфьяни заседают в государственном совете" # en:ab384632
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_agenda_impact: "Влияние суфьяни на требования" # en:2157b61c
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_in_cabinet: "Суфьяни разрешено занимать места в совете" # en:b137440d
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_leading_military: "Суфьяни разрешено командовать войсками" # en:f84383c5
+ MODIFIER_TYPE_NAME_monthly_sufyani_notables_estate_rebel_growth: "Ежемесячный прирост мятежников-суфьяни" # en:35d2baa0
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_max_tax: "Максимальный налог для суфьяни" # en:63e2d6e2
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_to_build_rgo: "Суфьяни разрешено строить добывающие предприятия" # en:fb601e8b
+ MODIFIER_TYPE_NAME_sufyani_notables_estate_allowed_to_build_roads: "Суфьяни разрешено строить дороги" # en:a886bb94
+
+ # Modifier type descriptions — Sufyānī Notables
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_target_satisfaction: "Точка равновесия, к которой стремится довольство суфьяни." # en:9f6fe798
+ MODIFIER_TYPE_DESC_global_sufyani_notables_estate_power: "Повышает политическое влияние нотаблей-суфьяни." # en:2136172e
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_power: "Местное влияние нотаблей-суфьяни." # en:dd8a4a42
+ MODIFIER_TYPE_DESC_local_sufyani_notables_estate_power: "Сила присутствия суфьяни в этом районе — его городские семьи, суды кади, вакфные владения." # en:5353ba06
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_levy_size: "Вклад нотаблей-суфьяни в армейские ополчения — городскую милицию в традиции ахдас." # en:57962ea7
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_can_participate_in_parliament: "Заседают ли нотабли-суфьяни в государственном совете и могут ли выносить на него свои требования." # en:af7991a4
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_agenda_impact: "Вес требований нотаблей-суфьяни, когда их отстаивают в государственном совете." # en:f37c1816
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_in_cabinet: "Могут ли нотабли-суфьяни занимать места в совете." # en:db5da304
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_leading_military: "Могут ли нотабли-суфьяни получать командование полевыми армиями содружества." # en:9adcb450
+ MODIFIER_TYPE_DESC_monthly_sufyani_notables_estate_rebel_growth: "Скорость, с которой недовольные нотабли-суфьяни порождают мятежников." # en:fd21313b
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_max_tax: "Предел налогов, которые можно взимать с нотаблей-суфьяни. Управление вакфами и откупные изъятия понемногу урезают это число." # en:e5e7e609
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_to_build_rgo: "Могут ли нотабли-суфьяни возводить добывающие постройки в своих владениях." # en:c889067f
+ MODIFIER_TYPE_DESC_sufyani_notables_estate_allowed_to_build_roads: "Могут ли нотабли-суфьяни прокладывать дороги в своих владениях." # en:01c50c30
+
+ # Modifier type names — Shaykhī Dervishes
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_target_satisfaction: "Равновесное довольство шейхитов" # en:007f983b
+ MODIFIER_TYPE_NAME_global_shaykhi_dervishes_estate_power: "Общая власть шейхитов" # en:a7c823c6
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_power: "Власть шейхитов" # en:d275088c
+ MODIFIER_TYPE_NAME_local_shaykhi_dervishes_estate_power: "Местная власть шейхитов" # en:676ded4c
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_levy_size: "Размер ополчения шейхитов" # en:d80dfec3
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_can_participate_in_parliament: "Шейхиты заседают в государственном совете" # en:3c43bd3c
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_agenda_impact: "Влияние шейхитов на требования" # en:447a89ed
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_in_cabinet: "Шейхитам разрешено занимать места в совете" # en:4f6b7d31
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_leading_military: "Шейхитам разрешено командовать войсками" # en:32d452c0
+ MODIFIER_TYPE_NAME_monthly_shaykhi_dervishes_estate_rebel_growth: "Ежемесячный прирост мятежников-шейхитов" # en:5d34f135
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_max_tax: "Максимальный налог для шейхитов" # en:2ba44af8
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_to_build_rgo: "Шейхитам разрешено строить добывающие предприятия" # en:50bc2102
+ MODIFIER_TYPE_NAME_shaykhi_dervishes_estate_allowed_to_build_roads: "Шейхитам разрешено строить дороги" # en:4762cf99
+
+ # Modifier type descriptions — Shaykhī Dervishes
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_target_satisfaction: "Точка равновесия, к которой стремится довольство шейхитов." # en:5c0fa9b7
+ MODIFIER_TYPE_DESC_global_shaykhi_dervishes_estate_power: "Повышает политическое влияние дервишей-шейхитов." # en:9a75cedf
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_power: "Местное влияние дервишей-шейхитов." # en:2bef1d07
+ MODIFIER_TYPE_DESC_local_shaykhi_dervishes_estate_power: "Сила присутствия шейхитов в этом районе — его ханаки, проповедники, вооружённые братья." # en:95f17cb7
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_levy_size: "Вклад дервишей-шейхитов в армейские ополчения: вооружённое братство — боевое ядро содружества." # en:d89bdad9
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_can_participate_in_parliament: "Заседают ли дервиши-шейхиты в государственном совете и могут ли выносить на него свои требования." # en:f012bfc7
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_agenda_impact: "Вес требований дервишей-шейхитов, когда их отстаивают в государственном совете." # en:7a26bc33
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_in_cabinet: "Могут ли дервиши-шейхиты занимать места в совете." # en:6f770d98
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_leading_military: "Могут ли шейхитские шейхи получать командование полевыми армиями содружества." # en:4a61f562
+ MODIFIER_TYPE_DESC_monthly_shaykhi_dervishes_estate_rebel_growth: "Скорость, с которой недовольные дервиши-шейхиты порождают мятежников." # en:7c19f6af
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_max_tax: "Предел налогов, которые можно взимать с дервишей-шейхитов. Обители владеют имуществом сообща, и оценщику мало что из него доступно." # en:518316eb
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_to_build_rgo: "Могут ли дервиши-шейхиты возводить добывающие постройки в своих владениях." # en:9a3a15f4
+ MODIFIER_TYPE_DESC_shaykhi_dervishes_estate_allowed_to_build_roads: "Могут ли дервиши-шейхиты прокладывать дороги в своих владениях." # en:38bca61a
+ 
+
+ MODIFIER_TYPE_NAME_a_dervish_corps_build_cost_modifier: "Стоимость набора корпуса дервишей" # en:222db5bb
+ MODIFIER_TYPE_DESC_a_dervish_corps_build_cost_modifier: "Стоимость набора корпуса дервишей: вооружённое братство — постоянное войско содружества." # en:eb8b2dbf
+ MODIFIER_TYPE_NAME_a_dervish_corps_maintenance_cost_modifier: "Стоимость содержания корпуса дервишей" # en:bdac2546
+ MODIFIER_TYPE_DESC_a_dervish_corps_maintenance_cost_modifier: "Текущие расходы на содержание корпуса дервишей: вооружённое братство — постоянное войско содружества." # en:8f0915b4
+ MODIFIER_TYPE_NAME_a_dervish_corps_reinforce_cost_modifier: "Затраты на пополнение корпуса дервишей" # en:97c9049e
+ MODIFIER_TYPE_DESC_a_dervish_corps_reinforce_cost_modifier: "Стоимость пополнения корпуса дервишей: вооружённое братство — постоянное войско содружества." # en:936b9443
+ # Auto modifiers (estate base values)
+ AUTO_MODIFIER_NAME_sufyani_base_values: "Исходное положение суфьяни" # en:a6a1f70c
+ AUTO_MODIFIER_DESC_sufyani_base_values: "Исходный уговор между содружеством и семьями нотаблей — нижняя граница, ниже которой их довольство само по себе не опускается." # en:04eb126a
+ AUTO_MODIFIER_NAME_shaykhi_base_values: "Исходное положение шейхитов" # en:506d6ab2
+ AUTO_MODIFIER_DESC_shaykhi_base_values: "Исходный уговор между содружеством и дервишеским орденом — нижняя граница, ниже которой их довольство само по себе не опускается." # en:ca50ed2a
+
+ # Buildings
+ dervish_khanaqah: "Дервишеская ханака" # en:4381b6ca
+ dervish_khanaqah_desc: "Обитель вооружённого братства — вербовочный двор, оружейная и дом наставления шейхитского ордена, в традиции сети, которую создал шейх Хасан Джури. Здесь собираются жалованные воины содружества; здесь доходы от конфискаций встречаются с обетом мученичества." # en:175cc5f6
+ dervish_khanaqah_maintenance: "Содержание ханаки" # en:a40fefe4
+
+ # Units
+ a_dervish_corps: "Корпус дервишей" # en:015b6fa0
+
+ # Heir selection
+ martyrs_dyarchic_election: "Двоевластное избрание" # en:885a61bd
+ martyrs_dyarchic_election_desc: "Престолонаследие содружества: совет избирает правителя из двух крыльев — [Concept('sufyani_notables_estate', 'нотаблей-суфьяни')|E] и [Concept('shaykhi_dervishes_estate', 'дервишей-шейхитов')|E]. Война возвышает дервишеского шейха; мир благоприятствует малику; каждая смена власти — испытание двоевластия. Двенадцать правителей за сорок пять лет — таков исторический итог, и немногие из них умерли в своей постели." # en:aab53233
+ HEIR_SELECTION_SHAYKHI_SWORD: "Обители взвешивают меч" # en:c6897a7a
+ HEIR_SELECTION_SUFYANI_LEDGER: "Нотабли взвешивают счётную книгу" # en:2d3fb4dd
+ HEIR_SELECTION_SHAYKHI_WAR: "Война требует шейха" # en:74b2970a
+ HEIR_SELECTION_SUFYANI_PEACE: "Мир требует малика" # en:fa1707e0
+
+ # Intro event (martyrs.1)
+ martyrs.1.title: "Головы, обещанные виселице" # en:3ab3c019
+ martyrs.1.desc: "В селении Баштин в Бейхаке монгольский сборщик податей в очередной раз потребовал своё — и на этот раз селяне убили его на месте. «Лучше видеть свои головы на виселице, — сар бе-дар, — чем покориться». Обет стал именем, имя стало государством.\n\nСодружество, выросшее из того убийства, не похоже ни на что другое в Эранзамине. Царя здесь нет: монету чеканят с именем Сокрытого имама, чей престол хранится до Его возвращения. Власть разделена — и оспаривается — между двумя крыльями: нотаблями-суфьяни, что держат города, суды и счётные книги, и дервишами-шейхитами из сети ханак Хасана Джури, присягнувшими ремесленниками и крестьянами, которые составляют войско и проповедуют скорый приход имама. Отнятые владения монгольских эмиров оплачивают жалованное войско, какого державе из трёх округов и держать-то не положено.\n\nВокруг Себзевара уже кружат волки: орда Туга-Тимура в Гургане именует себя наследницей Ильханата; Джаун-и Курбан держат Тус и Нишапур; куртский малик сидит в Герате. Каждый из них вешал людей за куда меньшее, чем то, чем стали мы.\n\nБратья собираются в Себзеваре. Виселица терпелива." # en:ba9819e0
+ martyrs.1.a: "Сокровища эмиров заплатят тем, кто их вешал. Созвать братьев!" # en:1c663516
+
+ # Conquest events (martyrs.2 Mashhad, martyrs.3 Nishapur)
+ martyrs.2.title: "Порог восьмого имама" # en:075d2edf
+ martyrs.2.desc: "Мешхед наш. Золотой купол над гробницей Али ар-Рида — восьмого имама, отравленного халифом, единственного из Двенадцати, кто покоится в иранской земле, — теперь стоит в стенах содружества.\n\nНикакое завоевание не значит для нас больше. Мы чеканим монету с именем его потомка, Сокрытого имама, чей престол храним; теперь мы храним и Порог его предка. Паломники пойдут через наши ворота, обеты будут приносить у нашей святыни, и каждый динар благочестивых приношений пройдёт через руки, которые назначим мы.\n\nИ здесь начинается спор. Нотабли видят вакф, которым надо управлять, — величайший вакф Хорасана, которому недостаёт лишь честных счётных книг. Братья видят доказательство своей миссии — дом самого имама под охраной тех, кто ждёт Его потомка. А кое-кто в совете шепчет о третьем пути: написать великому законоведу из Джабаль-Амиля, в далёкой Сирии, и попросить у него книгу законов, достойную Порога, — ведь государство, охраняющее гробницу имама, должно судить по праву имама, верно выведенному." # en:7f1602ea
+ martyrs.2.a: "Порогу нужны счётные книги, а не экстазы. Управлять им будут нотабли." # en:189d473b
+ martyrs.2.b: "Братья хранили обет — сохранят и гробницу." # en:2dff1b51
+ martyrs.2.c: "Написать Мухаммаду ибн Макки. Попросить у него закон." # en:eaaf3c0a
+ martyrs.3.title: "Старая метрополия" # en:a4358eca
+ martyrs.3.desc: "Нишапур открыл ворота. Монголы разорили его, и сама земля не раз сотрясала его до основания, но старая метрополия Хорасана — по-прежнему имя из имён: город Низам аль-Мулька и Аттара, медресе, судов кади и кварталов, которые помнят, что были средоточием мира.\n\nПрежде всего это город нотаблей. Уцелевшие знатные семьи вели свои книги при монголах, держали свои суды при Джаун-и Курбан и удержат их при ком угодно. Крыло суфьяни уже говорит о Нишапуре как о подобающем средоточии управления содружества.\n\nБратья помнят иное: эти самые семьи давали постой откупщикам орды и читали хутбу на имя каждого хана, который того требовал. В Нишапуре немало тех, кому есть за что ответить, — и владений, ради которых стоит с них спросить." # en:32e2541f
+ martyrs.3.a: "Посадить нотаблей на места. Старая столица научит нас управлять." # en:e87b2390
+ martyrs.3.b: "Созвать трибунал. Нишапурские пособники в долгу у виселицы." # en:f4546cf2
+
+ # Conquest static modifiers
+ STATIC_MODIFIER_NAME_martyrs_custodian_of_threshold: "Хранитель Порога" # en:eac644c3
+ STATIC_MODIFIER_DESC_martyrs_custodian_of_threshold: "Святыня восьмого имама в Мешхеде находится в пределах содружества: паломники, обеты и неизменное доказательство миссии." # en:873b8867
+ STATIC_MODIFIER_NAME_martyrs_nishapur_chancery: "Нишапурская канцелярия" # en:e457f983
+ STATIC_MODIFIER_DESC_martyrs_nishapur_chancery: "Старая метрополия управляет: её уцелевшие семьи ведут счётные книги содружества с навыками имперской столицы." # en:e2783ca7
+
+ # Maẓālim cases against the Sufyānī notables (parliament agendas)
+ pa_sufyani_case_grain_hoarding: "Дело: скупка хлеба" # en:8f231e0b
+ pa_sufyani_case_grain_hoarding_desc: "Знатные дома задёшево скупили урожай и держали амбары на замке, пока цена хлеба не выросла втрое." # en:80377d80
+ pa_sufyani_case_sheltered_amir_estates: "Дело: укрытые владения эмиров" # en:14f184cf
+ pa_sufyani_case_sheltered_amir_estates_desc: "Конфискованные монгольские земли тихо выкуплены через подставных лиц, а клиенты старого режима укрыты от трибуналов." # en:6a3b3ee5
+ pa_sufyani_case_bought_verdicts: "Дело: купленные приговоры в судах кади" # en:dee8c8d2
+ pa_sufyani_case_bought_verdicts_desc: "Судейские места занимают семьи нотаблей, и судьи помнят своих покровителей." # en:3b4722e3
+ pa_sufyani_case_waqf_embezzlement: "Дело: расхищение вакфов" # en:820c2514
+ pa_sufyani_case_waqf_embezzlement_desc: "Семейные вакфы платят содержание родне учредителей, а мечети и медресе стоят без ремонта." # en:ae7828ee
+ pa_sufyani_case_secret_correspondence: "Дело: тайная переписка с врагом" # en:bd12cc26
+ pa_sufyani_case_secret_correspondence_desc: "Письма под печатями нотаблей найдены в перемётных сумах всадников, скакавших во вражеский стан." # en:ca6c3608
+
+ # Maẓālim cases against the Shaykhī dervishes (parliament agendas)
+ pa_shaykhi_case_bazaar_extortion: "Дело: вымогательство на базаре" # en:8c2c6e37
+ pa_shaykhi_case_bazaar_extortion_desc: "Милостыня на войну имама, собранная от лавки к лавке с рукой на ноже." # en:666d32e2
+ pa_shaykhi_case_street_takfir: "Дело: убийства без суда" # en:71c1f809
+ pa_shaykhi_case_street_takfir_desc: "Людей объявляли лицемерами, и дервишеские ватаги вешали их прежде, чем хоть один кади услышал их имена." # en:0cbe4eb8
+ pa_shaykhi_case_commandeered_harvest: "Дело: отнятый урожай" # en:2dfb4423
+ pa_shaykhi_case_commandeered_harvest_desc: "Крестьян уводили с полей на джихадские учения в обителях, а хлеб тем временем гнил на корню." # en:f3d29251
+ pa_shaykhi_case_spoils_of_the_imam: "Дело: добыча во имя имама" # en:585d74e6
+ pa_shaykhi_case_spoils_of_the_imam_desc: "Лавки и дома обвинённых врагов дела захвачены как военная добыча — в стенах самого содружества." # en:3a298562
+ pa_shaykhi_case_shrine_desecration: "Дело: осквернённые святыни" # en:6a679859
+ pa_shaykhi_case_shrine_desecration_desc: "Гробницы соперничающих шейхов вскрыты, а законоведов травят на улицах как людей половинчатой веры." # en:41f5630e
+
+ # Revolutionary Zeal (the opening clock)
+ STATIC_MODIFIER_NAME_revolutionary_zeal: "Рвение обета" # en:dafa3796
+ STATIC_MODIFIER_DESC_revolutionary_zeal: "Поколение, принёсшее обет в Баштине, молодо, вооружено и уверено в своей правоте. Каждый вносит вклад в общее дело; замки на дверях не нужны. Вечно так продолжаться не может — у вас есть одно поколение." # en:2b43912c
+ AUTO_MODIFIER_NAME_zeal_defensive_surge: "Обет в осаде" # en:11a1b3e2
+ AUTO_MODIFIER_DESC_zeal_defensive_surge: "Они наконец пришли нас повесить. Каждый, кто принёс обет, помнит, против чего он был принесён: загнанное в угол содружество сражается, как в 1337 году." # en:57b4285c
+
+ # Devotion engine privileges — Shaykhī
+ shaykhi_saddled_horse_vigil: "Бдение у осёдланного коня" # en:31d7149a
+ shaykhi_saddled_horse_vigil_desc: "Каждый рассвет за ворота выводят осёдланного и взнузданного белого коня, чтобы явившийся имам ни часа не ждал своего скакуна. Город живёт на пороге последних времён." # en:a46cc550
+ shaykhi_martyrs_rolls: "Списки мучеников" # en:dd0fe4f3
+ shaykhi_martyrs_rolls_desc: "Обители ведут список павших и читают его вслух на бдениях. Каждая битва с ордой вписывает в него новые имена, и имена питают дело. Проигранная битва заполняет больше страниц, чем выигранная." # en:7984678f
+ shaykhi_common_table: "Общий стол" # en:a2196bd5
+ shaykhi_common_table_desc: "Малик ест то же, что братья, за тем же столом, в той же грубой шерсти. За столом слуг имама нет почётного места — и нотабли давятся каждой разделённой с ними лепёшкой." # en:44cd70c9
+
+ # Entrenchment privileges — Sufyānī
+ sufyani_chancery_of_the_vow: "Канцелярия обета" # en:9993179c
+ sufyani_chancery_of_the_vow_desc: "Нишапур научил нас управлять. Счётная книга теперь служит хранимому престолу: это канцелярия содружества, ведущая счета от имени отсутствующего государя." # en:141895e0
+ sufyani_fixed_tax_register: "Твёрдый налоговый реестр" # en:e4059179
+ sufyani_fixed_tax_register_desc: "Оклад твёрд, записан и оглашён на базаре. Ни один откупщик не вправе потребовать сверх него ни динара. Именно эту справедливость деревни запомнят за Себзеваром." # en:ab44245a
+ sufyani_collaborator_scribes: "Перья пособников" # en:d53e9018
+ sufyani_collaborator_scribes_desc: "Семьи, что вели счётные книги орды, теперь ведут наши. Канцелярия гудит чужим умением — а братья тихо спрашивают, за что же, собственно, сражались." # en:06713f4e
+
+ # Mission of the Liberated (building)
+ mission_of_the_liberated: "Миссия освобождённых" # en:1fa56140
+ mission_of_the_liberated_desc: "Дават в открытую: обитель, бесплатная кухня и проповедник для кварталов, освобождённых обетом. Низшие сословия идут первыми — поденщик услышит о правах имама раньше, чем нотабль." # en:d0f54214
+
+ # Charter of the Liberated (cabinet action)
+ charter_of_the_liberated: "Хартия освобождённых" # en:120d2797
+ charter_of_the_liberated_desc: "Провинция, что молится вместе с нами, — не завоевание, а возвращение домой. Совет выдаёт ей хартию, и земля входит в содружество так быстро, как не сумел бы ни один султанат." # en:afc537c1
+ charter_of_the_liberated_select_province: "Выдать хартию освобождённой провинции" # en:a40116ce
+ charter_of_the_liberated_no_provinces: "Нет ни одной вашей провинции, где большинство — шииты и которая ещё не интегрирована." # en:5092bc3b
+
+ # ʿĀshūrāʾ (martyrs.10)
+ martyrs.10.title: "Десятое мухаррама" # en:6615126e
+ martyrs.10.desc: "Барабаны начинают бить ещё до рассвета. Сегодня содружество оплакивает своего первого мученика и покровителя — Хусейна при Кербеле, томимого жаждой среди своих павших, — и, оплакивая его, объясняет само себе, что оно такое: вот что власть делает с домом имама, и вот почему престол пустует, хранимый до срока.\n\nВопрос, как и каждый год, в том, кому принадлежит этот день. Братья взяли бы улицы — шествие, цепи, имена павших, которые читают по спискам, пока скорбь не станет обетом. Нотабли устроили бы благопристойный маджлис — элегии под крышей, чинно закрытый базар, почтённые страсти без огня." # en:17d1299a
+ martyrs.10.a: "Улицы. Читать списки, пока скорбь не станет обетом." # en:4246bb8a
+ martyrs.10.b: "Маджлис. Скорбь, но в застёгнутом кафтане." # en:d0db481c
+
+ # Maẓālim verdict modifiers (parliament agendas)
+ STATIC_MODIFIER_NAME_sufyani_verdict_granaries_opened: "Амбары открыты" # en:11b72550
+ STATIC_MODIFIER_NAME_sufyani_verdict_confiscated_iqta: "Конфискации завершены" # en:6d5307d7
+ STATIC_MODIFIER_NAME_sufyani_verdict_clean_bench: "Честный суд" # en:b463b9d4
+ STATIC_MODIFIER_NAME_sufyani_verdict_waqf_audit: "Проверенные вакфы" # en:70a797b4
+ STATIC_MODIFIER_NAME_sufyani_verdict_treason_purge: "Процессы об измене" # en:fc880400
+ STATIC_MODIFIER_NAME_shaykhi_verdict_bazaar_peace: "Мир на базаре" # en:30cf8141
+ STATIC_MODIFIER_NAME_shaykhi_verdict_due_process: "Суд кади восстановлен в правах" # en:4e58ac22
+ STATIC_MODIFIER_NAME_shaykhi_verdict_fields_restored: "Возвращены на поля" # en:e0eea41e
+ STATIC_MODIFIER_NAME_shaykhi_verdict_property_assured: "Собственность ограждена" # en:9031dae8
+ STATIC_MODIFIER_NAME_shaykhi_verdict_ulama_reconciled: "Примирение с улемами" # en:84c82b00

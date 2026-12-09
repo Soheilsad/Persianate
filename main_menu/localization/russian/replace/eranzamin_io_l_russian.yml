@@ -1,0 +1,81 @@
+﻿l_russian:
+ # =====================================================================
+ # Erānzamīn IO panel — header, Overview cards, Notables tab, statuses.
+ # Panel: in_game/gui/panels/organization/eranzamin.gui
+ # Ledger: in_game/common/scripted_effects/12_eranzamin_io_effects.txt
+ # =====================================================================
+
+ # --- Header ---
+ ERANZAMIN_INTERREGNUM: "Междуцарствие — ильхана нет с 1335 года" # en:4789b065
+ ERANZAMIN_INTERREGNUM_TT: "Абу Саид умер в Карабахе в 1335 году, не оставив сына. Арпа-кеун удерживал престол пять месяцев; всякий хан после него был ханом какого-нибудь эмира. Пока одна сила не возьмёт державу и пять её престольных городов в собственные руки, у Эранзамина нет хозяина." # en:846c1fc4
+ ERANZAMIN_LEADING: "Впереди:" # en:c607e182
+ ERANZAMIN_LEADER_TT: "Независимый участник, стоящий ближе всех к престолу: больше всего месяцев на территориальном пороге (более 240 местностей — собственных и подданных, столица в регионе); при равенстве решает размер державы. Двадцать четыре месяца подряд открывают Вопрос о тюрках или Вопрос о таджиках." # en:dac55ce8
+
+ # --- IO variables (header strip) ---
+ eranzamin_notables: "Нотабли" # en:239b5c46
+ eranzamin_notables_desc: "Главы блоков федерации: делатели ханов, претенденты-Чингизиды и суверенные шахи, не подвластные никакому сюзерену." # en:35a1e77e
+ eranzamin_sovereigns: "Суверенные участники" # en:a02166b3
+ eranzamin_sovereigns_desc: "Участники, которые не являются подданными другой державы." # en:d4fd7bda
+ eranzamin_leader_months: "Консолидация лидера" # en:0b8f18c3
+ eranzamin_leader_months_desc: "Сколько месяцев ведущий претендент удерживает территориальный порог — из двадцати четырёх, после которых открывается Вопрос о тюрках или Вопрос о таджиках." # en:401b3a0e
+ ERANZAMIN_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+ ERANZAMIN_MONTHS_FORMAT: "$VAL|0$/24" # en:b00747e3
+
+ # --- Overview cards ---
+ ERANZAMIN_LEADER_CARD: "Ведущий претендент" # en:77c764f0
+ ERANZAMIN_CONSOLIDATION: "Консолидация" # en:81ff4118
+ ERANZAMIN_NOTABLES_LABEL: "нотабли" # en:4427b0b3
+ ERANZAMIN_SOVEREIGNS_LABEL: "суверенные участники" # en:eb21c109
+ ERANZAMIN_KEY_CITIES: "Пять престольных городов" # en:9126923d
+ ERANZAMIN_KEY_CITIES_TT: "Престолу нужны все пять в собственных руках державы: Тебриз, официальная столица ильханов; Багдад, старый престол халифов; Султания, город Улджейту; Исфахан; и Шираз, город поэтов. Город, которым владеет вассал, показан под флагом его сюзерена, но сюзерену он не засчитывается, пока не станет его собственным." # en:247cc810
+ ERANZAMIN_FOR_BLOC: "для" # en:43eef9a6
+ ERANZAMIN_KHANS_IN_CUSTODY: "Ханы под опекой" # en:c7d03360
+ ERANZAMIN_NO_KHANS: "Ни один Чингизид не находится под опекой." # en:1d745b8d
+
+ # --- Notables tab ---
+ ERANZAMIN_NOTABLES_TAB: "Нотабли" # en:239b5c46
+ ERANZAMIN_NOTABLES_TAB_TT: "Главы блоков федерации, каждый со своими подданными, присягнувшими наместничествами и союзными участниками, которые идут за ним." # en:495236bd
+ ERANZAMIN_NO_NOTABLES: "Пока ни один участник не возглавляет блок. Перечень составляется в начале каждого месяца." # en:d020ece3
+ ERANZAMIN_BASIS_KHAN_MAKER: "Держит хана" # en:4a4edb4f
+ ERANZAMIN_BASIS_CHINGGISID: "Из крови Чингиса" # en:2f246743
+ ERANZAMIN_BASIS_SHAH: "Правит от своего имени" # en:905ae121
+ ERANZAMIN_POWER_SHARE: "Доля державы" # en:528ccae3
+ ERANZAMIN_POWER_SHARE_TT: "Местности, которыми владеют этот глава и его подданные, как доля всех местностей, которыми владеют независимые участники федерации и их подданные. Союзники учитываются сами по себе, а не в доле главы." # en:e232ad64
+ ERANZAMIN_BLOC_LABEL: "Блок:" # en:da6584ce
+ ERANZAMIN_BLOC_ROLLS: "Списки блоков" # en:43200ec7
+ ERANZAMIN_BLOC_TT: "Подданные (уделы улуса, присягнувшие наместничества и вассалы — участники или нет), затем союзные участники, не возглавляющие собственного блока. Союзник двух глав записывается за более крупным." # en:1595ad2d
+ ERANZAMIN_UNALIGNED: "Вне блоков" # en:b96e4679
+ ERANZAMIN_UNALIGNED_TT: "Участники, не входящие ни в чей блок: наместники, выжидающие, кто победит, и державы, ещё не назвавшие основания своего притязания." # en:f91e9d05
+ ERANZAMIN_NONE: "Нет" # en:6eef6648
+
+ # --- Special statuses (Members tab groups) ---
+ eranzamin_khan_maker: "Делатель ханов" # en:44892aeb
+ eranzamin_khan_maker_plural: "Делатели ханов" # en:16667dc2
+ eranzamin_khan_maker_desc: "Правит от имени Чингизида, которого держит под опекой, — как Чобаниды правили через Сати-бек и Сулеймана, а Джалаириды через Джахан-Тимура. Ярлык по-прежнему выдаётся от имени хана; печать — в руке эмира." # en:1b6af262
+ eranzamin_chinggisid_claimant: "Претендент-Чингизид" # en:4181708f
+ eranzamin_chinggisid_claimant_plural: "Претенденты-Чингизиды" # en:5b24fe14
+ eranzamin_chinggisid_claimant_desc: "Царевич крови Чингисхана, отстаивающий собственное право на престол, как Туга-Тимур отстаивал своё из Хорасана." # en:c24a6d28
+ eranzamin_sovereign_shah: "Суверенный шах" # en:80e3b63b
+ eranzamin_sovereign_shah_plural: "Суверенные шахи" # en:604a405b
+ eranzamin_sovereign_shah_desc: "Правит от собственного имени, а не от заёмного чингизидского: по фарру иранской царственности, по газавату, по согласию войска или по уже подтверждённой короне." # en:4cff36e4
+ eranzamin_sworn_client: "Присягнувший клиент" # en:20a04092
+ eranzamin_sworn_client_plural: "Присягнувшие клиенты" # en:039b8c5d
+ eranzamin_sworn_client_desc: "Участник, связанный с сюзереном: наместничество, присягнувшее опекуну, удел улуса или вассал. Его земля и его голос засчитываются блоку сюзерена." # en:13f3ea33
+
+ # Engine-generated per-status modifier types (base pattern: ilkhan_claimant).
+ MODIFIER_TYPE_NAME_eranzamin_khan_maker_can_participate_in_parliament: "$eranzamin_khan_maker$: место в совете" # en:cbe1e189
+ MODIFIER_TYPE_DESC_eranzamin_khan_maker_can_participate_in_parliament: "В [parliament|e], который созывает [international_organization|e], группа «[ShowSpecialStatusName('eranzamin_khan_maker')]» может выдвигать [parliament_agendas|e]." # en:5311ca2a
+ MODIFIER_TYPE_NAME_eranzamin_khan_maker_agenda_impact: "$eranzamin_khan_maker$: вес требований" # en:d46cb5a2
+ MODIFIER_TYPE_DESC_eranzamin_khan_maker_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой «[ShowSpecialStatusName('eranzamin_khan_maker')]»." # en:b5277c70
+ MODIFIER_TYPE_NAME_eranzamin_chinggisid_claimant_can_participate_in_parliament: "$eranzamin_chinggisid_claimant$: место в совете" # en:c71f9867
+ MODIFIER_TYPE_DESC_eranzamin_chinggisid_claimant_can_participate_in_parliament: "В [parliament|e], который созывает [international_organization|e], группа «[ShowSpecialStatusName('eranzamin_chinggisid_claimant')]» может выдвигать [parliament_agendas|e]." # en:08579065
+ MODIFIER_TYPE_NAME_eranzamin_chinggisid_claimant_agenda_impact: "$eranzamin_chinggisid_claimant$: вес требований" # en:9a51be2b
+ MODIFIER_TYPE_DESC_eranzamin_chinggisid_claimant_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой «[ShowSpecialStatusName('eranzamin_chinggisid_claimant')]»." # en:f841213e
+ MODIFIER_TYPE_NAME_eranzamin_sovereign_shah_can_participate_in_parliament: "$eranzamin_sovereign_shah$: место в совете" # en:4a1158a0
+ MODIFIER_TYPE_DESC_eranzamin_sovereign_shah_can_participate_in_parliament: "В [parliament|e], который созывает [international_organization|e], группа «[ShowSpecialStatusName('eranzamin_sovereign_shah')]» может выдвигать [parliament_agendas|e]." # en:ba66468c
+ MODIFIER_TYPE_NAME_eranzamin_sovereign_shah_agenda_impact: "$eranzamin_sovereign_shah$: вес требований" # en:f84747ae
+ MODIFIER_TYPE_DESC_eranzamin_sovereign_shah_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой «[ShowSpecialStatusName('eranzamin_sovereign_shah')]»." # en:2675d393
+ MODIFIER_TYPE_NAME_eranzamin_sworn_client_can_participate_in_parliament: "$eranzamin_sworn_client$: место в совете" # en:18871803
+ MODIFIER_TYPE_DESC_eranzamin_sworn_client_can_participate_in_parliament: "В [parliament|e], который созывает [international_organization|e], группа «[ShowSpecialStatusName('eranzamin_sworn_client')]» может выдвигать [parliament_agendas|e]." # en:a708635f
+ MODIFIER_TYPE_NAME_eranzamin_sworn_client_agenda_impact: "$eranzamin_sworn_client$: вес требований" # en:d1f0bdb8
+ MODIFIER_TYPE_DESC_eranzamin_sworn_client_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой «[ShowSpecialStatusName('eranzamin_sworn_client')]»." # en:ed000091

@@ -1,0 +1,43 @@
+﻿l_russian:
+ diwan_statecraft: "Искусство управления" # en:f74104c2
+ diwan_statecraft_desc: "Порядок Дивана: обмер земли, письменный реестр и секретарь на жалованье. Его линия тянется от земельной оценки Хосрова Ануширвана через диваны Багдада к Низам аль-Мульку, чья «Книга о правлении» ставила Хосрова в образец царям, и дальше — к канцелярии ильханов.\n\nИскусство управления не распространяется само. Оно приходит в место лишь тогда, когда государство строит там свои ведомства или обмеряет его землю, а при завоевании сохраняется то, что уже внесено в реестр." # en:50a36145
+ STATIC_MODIFIER_NAME_diwan_statecraft_birth: "Колыбель института «$diwan_statecraft$»" # en:7cd22725
+ STATIC_MODIFIER_DESC_diwan_statecraft_birth: "Исфахан, где располагался визират Низам аль-Мулька, хранит древнейшие школы секретарей." # en:da24ca6a
+ statecraft_iqta_needs_survey_tt: "Институт «$diwan_statecraft$» присутствует здесь не менее чем на 50% (икта жалуют только на обмеренной земле)" # en:9d75fb56
+ statecraft_diwan_needs_presence_tt: "Институт «$diwan_statecraft$» присутствует здесь не менее чем на 50% (прежде чем строить ведомство, [province|e] должна быть обмерена)" # en:2c00409f
+
+ diwan_statecraft_advance: "Искусство управления" # en:f74104c2
+ diwan_statecraft_advance_desc: "Мы правим по реестру: что измерено, то можно обложить, а что записано, то можно взыскать." # en:4688d1af
+ statecraft_root_survey_boost_tt: "Кадастровые описи идут на 25% быстрее" # en:9a5e0ca9
+ siyaq_accounting: "Счёт сияк" # en:8e8fd997
+ siyaq_accounting_desc: "Собственные цифры и счётные книги секретарей не дают сословиям скрывать то, что они должны." # en:44f44bfb
+ revenue_survey: "Податная опись" # en:82adaeaa
+ revenue_survey_desc: "Оценка по обмеру, поле за полем и культура за культурой. Наши землемеры работают быстрее, а новые земли скорее входят в реестр." # en:30c2e795
+ statecraft_revenue_survey_boost_tt: "Кадастровые описи идут ещё на 20% быстрее" # en:ac313a0c
+ statecraft_barid: "Барид" # en:873c5d2f
+ statecraft_barid_desc: "Подставы гонцов везут приказы туда и донесения обратно, и рука столицы дотягивается дальше." # en:edd280b3
+ chancery_hand: "Почерк канцелярии" # en:c64859d6
+ chancery_hand_desc: "Назначения письменной грамотой, составленной по форме канцелярии, удешевляют замещение должностей." # en:4bf23d5f
+ office_of_the_vizier: "Ведомство визиря" # en:ac020857
+ office_of_the_vizier_desc: "Визирь с постоянной секретарской службой может вести ещё одно государственное ведомство." # en:195c029f
+
+ cadastral_survey: "Кадастровая опись" # en:6e1ede9f
+ cadastral_survey_desc: "Наш совет сосредоточивается на обмере и записи земли; предмет описи — выбранная [province|e]. Пока опись идёт, провинция получает присутствие института «$diwan_statecraft$», включая деревни, а её завоёванные земли интегрируются. Более толковый управитель описывает быстрее.\n\nМестная знать недовольна тем, что её владения обмеряют: каждый месяц её [pops|e] в провинции теряют довольство, причём сельская знать — вдвое больше городской. Министр с высоким навыком управления вызывает больше недовольства; министр-дипломат его смягчает.\n\nКогда провинция полностью описана и интегрирована, она получает статус «[core|e]» нашей державы, каким бы ни был её народ: держава — это то, что записано в реестре." # en:f013eb25
+ cadastral_survey_action: "Кадастровая опись: [SCOPE.sProvince('target').GetNameWithNoTooltip]" # en:288e742c
+ cadastral_survey_select_province: "Выбор: [province|e] для кадастровой описи" # en:2c1b81b4
+ cadastral_survey_active: "Идёт опись: [SCOPE.sProvince('target').GetNameWithHighlightOnly]" # en:333952af
+ cadastral_survey_action_progress: "Землемеры обмеряют провинцию [SCOPE.sProvince('target').GetNameWithNoTooltip] и вносят её в реестр. Каждый месяц [ShowInstitutionName('diwan_statecraft')] растёт во всех наших районах там, и опись завершается, когда везде достигнет 100. Откройте район, чтобы увидеть, далеко ли продвинулось дело." # en:ba40f8d2
+ cadastral_survey_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]" # en:66fe83ec
+ cadastral_survey_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]" # en:9c82578d
+ cadastral_survey_action_progress_tooltip: "[SCOPE.sProvince('target').GetInstitutionDetails]" # en:04fbd6fd
+ cadastral_survey_no_provinces: "$no_valid_provinces$" # en:817e1bda
+
+ MODIFIER_TYPE_NAME_local_cadastral_survey: "Внесено в реестр за месяц" # en:78078818
+ MODIFIER_TYPE_DESC_local_cadastral_survey: "Столько присутствия института «$diwan_statecraft$» (из 100) кадастровая опись ежемесячно добавляет; охват: этот [location|e]. Достижения искусства управления увеличивают эту величину." # en:675ab5fc
+ MODIFIER_TYPE_NAME_local_survey_noble_resentment: "Довольство знати в месяц (опись)" # en:94040199
+ MODIFIER_TYPE_DESC_local_survey_noble_resentment: "Столько довольства ежемесячно теряют знатные [pops|e], пока обмеряют их владения; охват: этот [location|e]. Знать в городах теряет вдвое меньше; министр с высоким навыком дипломатии смягчает потерю." # en:3f678dae
+ MODIFIER_TYPE_NAME_statecraft_surveys_running: "Идущие кадастровые описи" # en:9a860e1a
+ MODIFIER_TYPE_DESC_statecraft_surveys_running: "Сколько кадастровых описей ведёт наш совет." # en:228f8f69
+
+ nobles_estate_hindu_lords: "Индусские владетели" # en:97030877
+ nobles_estate_hereditary_lords: "Наследственные владетели" # en:4edb07d3

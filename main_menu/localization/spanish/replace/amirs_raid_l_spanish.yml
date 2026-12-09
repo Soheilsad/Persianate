@@ -1,0 +1,23 @@
+﻿l_spanish:
+ # The tümens' raids (generic_actions/amirs_raid_actions.txt)
+ ulus_lead_a_raid: "Dirigir una incursión" # en:b89a7d9b
+ ulus_lead_a_raid_desc: "Llevar el tümen al otro lado de la frontera en busca de lo que pueda arrearse o cargarse de vuelta: rebaños, plata, cautivos y un pago para que no volvamos. Declaramos la guerra de inmediato, y el reino contra el que cabalgamos tendrá durante cinco años un derecho para respondernos. La tierra sale cara en la paz y no es lo que se busca. Si vencemos, el botín vuelve con nosotros, nuestros hombres nos siguen con más ganas y durante un tiempo nuestra talla crece en el ulus." # en:42c60ef1
+ cb_tumen_raid: "La incursión del tümen" # en:d91d6e00
+ cb_tumen_raid_desc: "Un jefe del ulus ha llevado a sus jinetes al otro lado de la frontera en busca de rebaños, plata y cautivos." # en:9778c541
+ TUMEN_RAID_WAR_NAME: "$NUM$$ORDER$ incursión de $FIRSTNAME$ contra $SECONDNAME$" # en:7fbc92b0
+ ulus_raid_not_our_patron_tt: "Este reino no es nuestro patrón fuera del ulus" # en:6c1722b4
+ ulus_raid_ghaza_tt: "Son infieles: esto es una ghazā. Nuestros hombres de religión lo aprueban (#G +5%#! de satisfacción del clero)." # en:184bb26c
+ ulus_raid_no_pretext_tt: "Son de nuestra misma fe y no hemos alegado ningún motivo contra ellos. Perdemos #R 10#! de prestigio y #R 5%#! de satisfacción del clero.\n#italic Serían motivo que fueran nuestros rivales, que respaldaran a un emir del ulus o que estuvieran en guerra con la sede del ulus.#!" # en:fdafcbec
+ ulus_raid_pretext_tt: "Son de nuestra misma fe, pero tenemos un motivo contra ellos: cabalgar no nos cuesta nada." # en:92b40aec
+ ulus_raid_spoils_tt: "Si vencemos: un botín equivalente al doble de su base fiscal, y sus cautivos para pedir rescate o venderlos. Obtenemos #G 5#! de unidad de la horda, renombre y #G +2#! de peso en el ulus durante tres años.\nSi perdemos: perdemos #R 10#! de prestigio y #R 10#! de unidad de la horda." # en:d6a4406f
+ amirs_raid.1.title: "El botín" # en:35529362
+ amirs_raid.1.desc: "Los rebaños ya han cruzado el río y los caballos de carga avanzan despacio con lo que llevan. Tras ellos, bajo guardia, viene la gente: pastores que no corrieron lo bastante, artesanos arrancados de sus bancos de trabajo, la familia de un hombre que creyó que sus murallas aguantarían.\n\nSu propio señor pagará por recuperarlos. Los tratantes que han salido a nuestro encuentro pagarán más." # en:c35636f6
+ amirs_raid.1.desc_muslim: "Los rebaños ya han cruzado el río y los caballos de carga avanzan despacio con lo que llevan. Tras ellos, bajo guardia, viene la gente: pastores que no corrieron lo bastante, artesanos arrancados de sus bancos de trabajo, la familia de un hombre que creyó que sus murallas aguantarían.\n\nRezan las mismas oraciones que nosotros, y el cadí que cabalgó con nosotros ya ha dicho lo que manda la ley: un musulmán libre no se vende. Se rescata y vuelve con los suyos. Los tratantes que han salido a nuestro encuentro también lo han oído, y han subido su precio." # en:9bc05c8a
+ amirs_raid.1.a: "Avisad a su señor. Puede recuperarlos por un precio justo." # en:1210e0c9
+ amirs_raid.1.b: "Los tratantes pagan en moneda, y hoy mismo." # en:6c930b4e
+ amirs_raid_ransom_tt: "Obtenemos oro por valor del doble de su base fiscal, pagado por el reino que hemos saqueado." # en:60b36316
+ amirs_raid_sale_tt: "Obtenemos oro por valor del triple de su base fiscal. Si tanto nosotros como ellos somos musulmanes, perdemos #R 10#! de prestigio y #R 10%#! de satisfacción del clero." # en:120c8c0f
+ amirs_raid.2.title: "La incursión fracasa" # en:4fa5ba3f
+ amirs_raid.2.desc: "Nos esperaban, o fueron más rápidos de lo que nos dijeron, o los pasos estaban defendidos. El tümen ha vuelto a casa con menos caballos de los que se llevó, y los hombres que nos siguieron por el botín hacen ahora recuento de lo que les queda." # en:4e80f11b
+ amirs_raid.2.a: "El año que viene la hierba será la misma, y ellos también." # en:a4f2dfe7
+ amirs_raid_lost_tt: "Perdemos #R 10#! de prestigio y #R 10#! de unidad de la horda." # en:0dce59bf

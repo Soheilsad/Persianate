@@ -1,0 +1,62 @@
+﻿l_russian:
+ # ===== Erānzamīn persianate_sultanate titles =====
+ # Selected by in_game/common/customizable_localization/country_ranks.txt
+ # for any persianate_sultanate whose capital sits in the Iran-zamīn
+ # region (persia/khorasan/caucasus/anatolia regions + iraq_arabi/jazira
+ # areas). Each rank provides: base realm name, ruler (male/female), ADJ.
+
+ # ----- Empire rank -----
+ rank_empire_persianate_iranzamin: "Падишахство" # en:b13533cc
+ rank_empire_persianate_iranzamin_ruler_male: "Падишах" # en:102586ed
+ rank_empire_persianate_iranzamin_ruler_female: "Падишах-бану" # en:6966e725
+ rank_empire_persianate_iranzamin_ADJ: "падишахск" # en:b13533cc
+
+ # ----- Kingdom rank (Erānzamīn contender — succession unresolved) -----
+ # No one is Sulṭān until someone wins. Jalayirids, Chobanids, Injuids did
+ # not claim the title during the contest; they ruled as amirs in the name
+ # of puppet/absent Ilkhans. "Faction / Regent" makes that contest legible.
+ rank_kingdom_persianate_iranzamin_contender: "Фракция" # en:9d269517
+ rank_kingdom_persianate_iranzamin_contender_ruler_male: "Регент" # en:d8198e37
+ rank_kingdom_persianate_iranzamin_contender_ruler_female: "Регентша" # en:d8198e37
+ rank_kingdom_persianate_iranzamin_contender_ADJ: "претендентск" # en:9d269517
+ rank_tariqa_iranzamin: "Тарикат" # en:99946731
+ # ----- Kingdom rank (post-succession — a Sulṭān has emerged) -----
+ rank_kingdom_persianate_iranzamin: "Султанат" # en:53b728a9
+ rank_kingdom_persianate_iranzamin_ruler_male: "Султан" # en:f5d9eb58
+ rank_kingdom_persianate_iranzamin_ruler_female: "Султанша" # en:8360d525
+ rank_kingdom_persianate_iranzamin_ADJ: "султанск" # en:53b728a9
+
+ # ----- Duchy rank (Tāzīk-leaning) -----
+ rank_duchy_persianate_iranzamin_tazik: "Вилаят" # en:24babcd4
+ rank_duchy_persianate_iranzamin_tazik_ruler_male: "Вали" # en:bae216a3
+ rank_duchy_persianate_iranzamin_tazik_ruler_female: "Валия" # en:573cc18b
+ rank_duchy_persianate_iranzamin_tazik_ADJ: "вилаятск" # en:24babcd4
+
+ # ----- Duchy rank (Türk-leaning) -----
+ rank_duchy_persianate_iranzamin_turk: "Эмират" # en:5312bcb5
+ rank_duchy_persianate_iranzamin_turk_ruler_male: "Эмир" # en:ae55ece5
+ rank_duchy_persianate_iranzamin_turk_ruler_female: "Эмира" # en:0f4c4b18
+ rank_duchy_persianate_iranzamin_turk_ADJ: "эмиратск" # en:5312bcb5
+
+ # ----- County rank (Tāzīk-leaning) -----
+ rank_county_persianate_iranzamin_tazik: "Хукумат" # en:a1ef566a
+ rank_county_persianate_iranzamin_tazik_ruler_male: "Хаким" # en:658d6151
+ rank_county_persianate_iranzamin_tazik_ruler_female: "Хакима" # en:13c35f59
+ rank_county_persianate_iranzamin_tazik_ADJ: "хукуматск" # en:a1ef566a
+
+ # ----- County rank (Türk-leaning) -----
+ rank_county_persianate_iranzamin_turk: "Тумен" # en:31dcf9d5
+ rank_county_persianate_iranzamin_turk_ruler_male: "Тумен-баши" # en:d3a1ac62
+ rank_county_persianate_iranzamin_turk_ruler_female: "Тумен-баши" # en:d3a1ac62
+ rank_county_persianate_iranzamin_turk_ADJ: "туменск" # en:31dcf9d5
+ 
+ 
+ country_rank_sarbadars: "Содружество" # en:cb6e1828
+ country_rank_sarbadars_ruler_male: "Ходжа" # en:89d1b750
+ country_rank_sarbadars_ruler_female: " " # en:b858cb28
+ country_rank_sarbadars_ADJ: "сербедарск" # en:cb6e1828
+ rank_zaydi_theocracy: "Имамат" # en:36df1979
+ rank_zaydi_theocracy_ruler_male: "Имам" # en:ec71592d
+ rank_zaydi_theocracy_ruler_female: "Имама" # en:6c08f0a0
+ rank_zaydi_theocracy_ADJ: "зейдитск" # en:a0e8e638
+

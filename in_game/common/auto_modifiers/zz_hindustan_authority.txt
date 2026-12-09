@@ -16,3 +16,27 @@ hindustan_authority_standing = {
 	}
 	loyalty_to_overlord = 20
 }
+
+# A court whose word does not carry abroad does not carry it at home either
+# (author, 2026-12-08: "there should also be a punishment to having low
+# authority INTERNALLY"). Nothing at 50 or above; in full at 0. Reads the
+# mirror hindustan_monthly keeps on the seat (var:hind_seat_authority).
+hindustan_low_authority = {
+	potential_trigger = {
+		has_variable = hind_seat_authority
+		var:hind_seat_authority < 50
+	}
+	scales_with = {
+		value = 50
+		subtract = var:hind_seat_authority
+		divide = 50
+	}
+	# Author's numbers, 2026-12-08: the estates' equilibrium a quarter lower at 0,
+	# and what the court spends buys up to a quarter less (court and stability
+	# spending), in place of the flat legitimacy and prestige loss tried first.
+	amirs_estate_target_satisfaction = -0.25
+	diwan_estate_target_satisfaction = -0.25
+	court_spending_efficiency = -0.25
+	stability_cost_efficiency = -0.25
+	tax_income_efficiency = -0.15
+}

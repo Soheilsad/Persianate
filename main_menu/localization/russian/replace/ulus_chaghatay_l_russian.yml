@@ -1,0 +1,137 @@
+﻿l_russian:
+ # =====================================================================
+ # Ulus Chaghatay — the organisation, its standing, the qubchur, the
+ # four domains carved from the khan's share, and the panel.
+ # IO:     in_game/common/international_organizations/ulus_chaghatay.txt
+ # Panel:  in_game/gui/panels/organization/ulus_chaghatay.gui
+ # Ledger: in_game/common/scripted_effects/14_ulus_chaghatay_effects.txt
+ # =====================================================================
+
+ # --- The organisation ---
+ ulus_chaghatay: "Чагатайский улус" # en:3fe3c177
+ ulus_chaghatay_desc: "Люди и пастбища, которые Чингисхан отдал своему второму сыну, от Алтая до Амударьи. Хан держит двор в Алмалыке; под ним тумены владеют своими наследственными землями: барласы в Кеше, джалаиры в Ходженте, сулдузы в Балхе, караунасы в афганских землях, дуглаты в Кашгаре. Это не провинции и не чужие государи. Они выступают в поход, когда выступает хан, не воюют ни с ним, ни друг с другом и присылают ему копчур.\n\nПрестол хана возглавляет организацию. Ему не обязательно оставаться там, где он сейчас." # en:3f2646ad
+ ULUS_CHAGHATAY_KHAN: "Хан" # en:5f5ec26a
+ ULUS_CHAGHATAY_KHAN_MALE: "Хан" # en:5f5ec26a
+ ULUS_CHAGHATAY_KHAN_FEMALE: "Хатун" # en:fabfc359
+ io_opinion_ulus_chaghatay: "Из того же улуса" # en:16d125e2
+ io_trust_ulus_chaghatay: "Из того же улуса" # en:16d125e2
+ diplomatic_status_ulus_chaghatay_name: "Член Чагатайского улуса" # en:7acd60e7
+ diplomatic_status_ulus_chaghatay_tooltip: "Это государство принадлежит к Чагатайскому улусу: это либо престол самого хана, либо один из эмирских уделов, подчиняющихся ему." # en:785a0bc7
+ ulus_chaghatay_list_who_tt: "Хан и эмиры Чагатайского улуса:" # en:7cdf64e5
+
+ # --- Junior standing (Members tab group) ---
+ ulus_amir: "Эмир улуса" # en:87355c07
+ ulus_amir_plural: "Эмиры улуса" # en:3bbaad0c
+ ulus_amir_desc: "Глава тумена, владеющий наследственными землями внутри улуса. Он является на ханский призыв к войне, не может выступать против хана или другого эмира и присылает копчур. Его дом сам решает вопросы своего наследования." # en:ceb11c7a
+ MODIFIER_TYPE_NAME_ulus_amir_can_participate_in_parliament: "$ulus_amir$ в парламенте" # en:bfa48988
+ MODIFIER_TYPE_DESC_ulus_amir_can_participate_in_parliament: "Позволяет группе [ShowSpecialStatusName('ulus_amir')] предлагать [parliament_agendas|e] в [parliament|e] [international_organization|e]." # en:8648e943
+ MODIFIER_TYPE_NAME_ulus_amir_agenda_impact: "Влияние на повестку: $ulus_amir$" # en:5c87ff0f
+ MODIFIER_TYPE_DESC_ulus_amir_agenda_impact: "Изменяет поддержку [parliament_agendas|e], которые предлагает группа [ShowSpecialStatusName('ulus_amir')]." # en:8f86a55b
+
+ # --- The qubchur ---
+ ulus_chaghatay_qubchur: "Копчур для хана" # en:b3291c11
+ ulus_chaghatay_qubchur_desc: "Доля хана: одна сотая дохода каждого эмира, отсылаемая к престолу улуса. Это лёгкий сбор. По-настоящему хан получает от своих эмиров их всадников." # en:5fa8a413
+ ULUS_CHAGHATAY_QUBCHUR_PAYMENT_MULTIPLIER: "5% от [monthly_income_trade_and_tax|e] эмиров" # en:afc44938
+ ulus_chaghatay_qubchur_price: "Копчур" # en:9fea25c1
+ MODIFIER_TYPE_NAME_ulus_chaghatay_qubchur_price_cost_modifier: "$ulus_chaghatay_qubchur_price$" # en:76d54503
+ MODIFIER_TYPE_DESC_ulus_chaghatay_qubchur_price_cost_modifier: "Влияет на [cost|e] копчура, который эмиры организации [GetInternationalOrganization('ulus_chaghatay').GetName] отсылают хану." # en:750289d5
+
+ # --- IO variables (header strip) ---
+ ulus_amir_count: "Эмиры" # en:6d2bdac9
+ ulus_amir_count_desc: "Младшие члены улуса: все члены, кроме престола хана." # en:f8dfb505
+ ulus_beg_power: "Вес беков" # en:8ade4b76
+ ulus_beg_power_desc: "Сила сословия знати (беков) в собственном государстве хана. Когда престол в следующий раз опустеет, беки смогут поднять своего хана, если у них не меньше половины всей силы и не меньше чем вдвое больше, чем у короны." # en:2601c1c3
+ ulus_amir_ratio: "Великие эмиры против хана" # en:9c3a6734
+ ulus_amir_ratio_desc: "Совокупный вес трёх величайших эмиров против веса самого хана. Вес государства на 40% складывается из его военной силы, на 30% — из налоговой базы, на 20% — из способностей правителя, а остальное — престиж; пустые земли не идут в счёт. Около 1,00 хан им ровня; на черте, показанной на панели, они могут поднять своего хана." # en:5bf2ccb0
+ ULUS_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+ ULUS_PERCENT_FORMAT: "$VAL|0$%" # en:84fb066c
+ ULUS_RATIO_FORMAT: "$VAL|2$" # en:a263d30c
+
+ # --- The four domains carved from the khan's share ---
+ FGN: "Ферганский улус" # en:bd726915
+ FGN_ADJ: "Ферганский" # en:4fcfeb29
+ CAC: "Чачский улус" # en:4c87f202
+ CAC_ADJ: "Чачский" # en:11f8bf5d
+ ISQ: "Иссык-Кульский улус" # en:44ad7368
+ ISQ_ADJ: "Иссык-Кульский" # en:d010085d
+ DZG: "Илийский улус" # en:a80fdbd8
+ DZG_ADJ: "Илийский" # en:9c97917c
+
+ # --- The beglerbeg's regency (government_reforms/08_ulus_chaghatay_reforms.txt) ---
+ beglerbeg_regency: "Регентство беклербека" # en:a062823e
+ beglerbeg_regency_desc: "Хан сидит на белой кошме, а бек командует ордой. Каждый ярлык выходит под ханской печатью, и каждый тумен собирается на смотр от имени хана, потому что от имени бека он не собрался бы: человек без крови Чингиса не может быть ханом, поэтому бек держит хана при себе. Так Казаган правил улусом при двух ханах, а Мамай и Едигей — домом Джучи." # en:32da1f1b
+
+ # --- Panel: Overview cards (gui/panels/organization/ulus_chaghatay.gui) ---
+ ULUS_KHAN_CARD: "Хан" # en:df511564
+ ULUS_KHAN_CARD_TT: "Престол улуса и человек, который его занимает. Наследник — тот, кого сегодня называет закон наследования самого престола; позволят ли ему эмиры занять престол — другой вопрос." # en:a1b12be6
+ ULUS_HEIR_LABEL: "Наследник:" # en:cb9fbc37
+ ULUS_NO_HEIR: "Готового наследника нет." # en:63875c46
+ ULUS_SUCCESSION_CARD: "Наследование" # en:5cab42d3
+ ULUS_BEG_BAR: "Сила беков" # en:4a4918d5
+ ULUS_BEG_BAR_TT: "Беки — это сословие знати в собственном государстве хана, то самое сословие, которое кормят места даруг. Правило состоит из двух частей, и обе должны выполняться, когда престол опустеет: у беков не меньше показанной доли силы (половина или на треть меньше после правления хана-ребёнка) #Y и#! не меньше чем вдвое больше силы, чем у короны. Во второй строке показана сила короны и её удвоенное значение." # en:4a43c259
+ ULUS_AMIR_BAR: "Три величайших эмира против хана" # en:d38ab270
+ ULUS_AMIR_BAR_TT: "Три эмира с наибольшим весом (они перечислены ниже) и их общий вес против веса самого хана. Если престол опустеет, когда итог на черте или выше, они поднимут своего хана. Это три самых весомых государства; эмиры, которые вероятнее всего возьмут хана к себе, ранжированы отдельно, ниже." # en:61f7ad1f
+ ULUS_IF_KHAN_DIED: "Положение в улусе" # en:df2eb8ad
+ ULUS_KINGMAKER_TT: "Хан и три эмира, у которых лучше всего шансы взять хана под свою опеку, в порядке #Y очков ханотворца#!. Этот список — для сведения: наследование решают две шкалы выше, а строка под списком говорит, к чему они ведут сегодня. Очки складываются так: доля веса государства во всём весе эмиров × 400, плюс военный навык правителя × 0,5, плюс его административный навык × 0,2, плюс слава, добытая им в выигранных битвах и осадах во время регентства (не больше 60). Эмир получает 25 за жену из рода Чингиса; хан получает 50 за то, что сам принадлежит к роду." # en:3b581c5b
+ ULUS_NO_KINGMAKERS: "Список составляется в начале каждого месяца." # en:f96faad4
+ ULUS_AMIRS_CARD: "Эмиры" # en:fc0b3342
+ ULUS_AMIRS_CARD_TT: "Все эмиры улуса, начиная с самого весомого: вес каждого (из 100 на весь улус, включая хана) и его доля в общем весе эмиров." # en:d4616ef7
+ ULUS_NO_AMIRS: "У хана нет эмиров." # en:7080f51a
+
+ ULUS_CROWN_ROW: "Сила короны" # en:0a1b9860
+ ULUS_KHAN_WEIGHT: "Вес хана" # en:898a7fd6
+ ULUS_KHAN_WEIGHT_TT: "Собственное государство хана на тех же весах, на которых взвешивают всех членов улуса. [military_strength|e], налоговая база, способности правителя и престиж каждого члена берутся как его доля от общего итога по всему улусу, включая хана: войско даёт до 40, налоговая база — до 30, правитель — до 20, престиж — до 10. Вес всех членов вместе составляет 100. Сверх того идут тумены, связанные обетом с домом, часть веса его друзей за пределами улуса и на время всё, что куплено раздачей даров." # en:c0c686e6
+ ULUS_WEIGHT_MIL: "сила" # en:57a4e7ca
+ ULUS_WEIGHT_TAX: "налоги" # en:e8e27c0a
+ ULUS_WEIGHT_PRE: "престиж" # en:a38f067f
+ ULUS_WEIGHT_RUL: "правитель" # en:5f55d09a
+ ULUS_GREATEST_AMIR_TT: "Одно из трёх самых весомых эмирских государств и его вес (из 100 на весь улус). Три веса складываются для шкалы выше." # en:cc981d5e
+ ULUS_AGAINST: "против" # en:b51c31d9
+ ULUS_SCORE_HEADER: "вес" # en:afe04441
+ ULUS_SEAT_ROW_TT: "Собственный престол хана, оценённый так же, как его эмиры." # en:09bb3af3
+ ULUS_HEIR_HOLDS: "Если бы хан умер сегодня, ему наследовал бы его наследник." # en:1b1e2845
+ ULUS_AMIRS_WOULD_RISE: "Если бы хан умер сегодня, эмиры подняли бы своего хана." # en:ea315565
+ ULUS_OUTCOME_TT: "Решают две шкалы выше, а не список: сила беков в собственном государстве хана и три величайших эмира против хана. Для регентства достаточно, чтобы любая из них дошла до черты." # en:4e294544
+ # DEBUG decisions (common/decisions/zz_persianate_debug_decisions.txt) — remove with them
+ persianate_debug_begin_regency.title: "ОТЛАДКА: эмиры поднимают хана" # en:068f5575
+ persianate_debug_begin_regency.desc: "Средство для тестирования. Немедленно начинает Регентство эмиров в Чагатайском улусе, как если бы хан умер, когда беки перевесили черту." # en:719ef8ed
+ persianate_debug_begin_regency.a: "Начать регентство." # en:96f407dc
+ persianate_debug_advance_regency.title: "ОТЛАДКА: продвинуть регентство" # en:322b2c7b
+ persianate_debug_advance_regency.desc: "Средство для тестирования. Добавляет 100 к прогрессу Регентства эмиров — достаточно для следующего этапа при следующем ежемесячном такте." # en:0b8ce9e5
+ persianate_debug_advance_regency.a: "Вперёд." # en:a07f1985
+ persianate_debug_take_regency.title: "ОТЛАДКА: взять хана" # en:93ccbc11
+ persianate_debug_take_regency.desc: "Средство для тестирования. Ваше государство становится регентом Чагатайского улуса: хан, реформа и руководство переходят к вам." # en:05579bb1
+ persianate_debug_take_regency.a: "Хан едет к моему двору." # en:4f95d010
+ persianate_debug_sahib_qiran.title: "ОТЛАДКА: час сахибкирана" # en:6a87c9c0
+ persianate_debug_sahib_qiran.desc: "Средство для тестирования. Переводит регентство на четвёртый этап, даёт регенту жену из рода и засчитывает недостаток легитимности как восполненный в течение пяти лет. Событие сахибкирана придёт к регенту при следующем ежемесячном такте. Нужен живой хан под опекой регента." # en:0359c480
+ persianate_debug_sahib_qiran.a: "Сахибкиран — владыка счастливого сочетания светил." # en:b4d8a5f2
+ persianate_debug_bulqaq.title: "ОТЛАДКА: булгак" # en:3c02ce1f
+ persianate_debug_bulqaq.desc: "Средство для тестирования. Сводит восполнение недостатка легитимности к нулю и засчитывает его как пустое в течение трёх лет. Событие булгака придёт к регенту при следующем ежемесячном такте." # en:aa0d9cb7
+ persianate_debug_bulqaq.a: "Пусть всё рушится." # en:b58aa0be
+ persianate_debug_bar_met.title: "ОТЛАДКА: беки перевешивают престол (переключатель)" # en:72efcbd9
+ persianate_debug_bar_met.desc: "Средство для тестирования. Считает условие регентства выполненным, что бы ни показывали обе шкалы, пока это решение не будет принято снова. Пока оно включено, любой эмир может воспользоваться действием «Восстать против хана», а смерть хана начинает регентство. Строка на панели под положением в улусе меняется вместе с ним." # en:301ab2f6
+ persianate_debug_bar_met.a: "Переключить." # en:78d91286
+ persianate_debug_cadet_flight.title: "ОТЛАДКА: вождь бежит" # en:c7cff3b3
+ persianate_debug_cadet_flight.desc: "Средство для тестирования. Вызывает событие, в котором наш вождь может бежать от захватчика, а родич — покориться вместо него, без войны и без этапа регентства, которые обычно для этого нужны. Выберите, кто будет захватчиком." # en:ab0922b0
+ persianate_debug_cadet_flight.a: "Захватчик — государство, возглавляющее улус." # en:4e607fd3
+ persianate_debug_cadet_flight.b: "Захватчик — сосед извне улуса." # en:687adf64
+ persianate_debug_cadet_coup.title: "ОТЛАДКА: переворот родича" # en:178f9ad5
+ persianate_debug_cadet_coup.desc: "Средство для тестирования. Делает одного из родичей нашего дома куда лучшим воином, чем вождь (+40 к военному навыку), и вызывает событие, в котором он может захватить тумен." # en:bb2d0d5f
+ persianate_debug_cadet_coup.a: "Пусть попробует." # en:5ac3cc9e
+ persianate_debug_cadet_needs_kinsman_tt: "При нашем дворе есть взрослый мужчина из династии нашего правителя, не сам правитель" # en:3d374bb1
+ ULUS_KEEPING_LABEL: "Под опекой державы" # en:c468316e
+ ULUS_REGENT_HEIR_LABEL: "Наследник регента:" # en:421bca82
+ ULUS_KHAN_AGE_LABEL: "возраст" # en:5dc56b9a
+ ULUS_PLEDGES_CARD: "Обеты" # en:df6512f7
+ ULUS_PLEDGES_CARD_TT: "Каждый дом, который обетом отдал свой тумен, и кому он его отдал: весь его вес засчитывается тому дому (или хану), а сам он выбывает из расчёта на ханский престол. Обет не имеет срока. Он действует, пока его не возьмут назад, пока дом, которому он дан, не покинет улус или не займёт престол или пока не будет подавлено восстание, которое этот дом возглавляет. Дома с покровителем за пределами улуса тоже перечислены." # en:3226406c
+ ULUS_NO_PLEDGES: "Ни один тумен не связан обетом." # en:97483b35
+ ULUS_PLEDGED_TO: "обет дан державе" # en:7fb19f84
+ ULUS_PLEDGED_TO_KHAN: "обет дан хану" # en:046cdc63
+ ULUS_PATRON_ROW: "покровитель: [Country.MakeScope.GetVariable('ulus_outside_backer').GetCountry.GetName]" # en:f91069f1
+ ULUS_WEIGHT_BREAKDOWN: "#T [Country.GetName]: вес [Country.MakeScope.GetVariable('ulus_weight_eff').GetValue|1]#!\nВойско: [Country.MakeScope.GetVariable('ulus_p_mil').GetValue|1] из 40\nНалоговая база: [Country.MakeScope.GetVariable('ulus_p_tax').GetValue|1] из 30\nСпособности правителя: [Country.MakeScope.GetVariable('ulus_p_rul').GetValue|1] из 20\nПрестиж: [Country.MakeScope.GetVariable('ulus_p_pre').GetValue|1] из 10\nТумены и подданные за его спиной: +[Country.MakeScope.GetVariable('ulus_p_back').GetValue|1]\nДрузья за пределами улуса: +[Country.MakeScope.GetVariable('ulus_p_out').GetValue|1]\nВременные прибавки (раздача даров, удачный набег): +[Country.MakeScope.GetVariable('ulus_p_boost').GetValue|1]\nСобственный вес, отданный другому дому: −[Country.MakeScope.GetVariable('ulus_p_lent').GetValue|1]\n#italic Каждая часть — это доля этого дома во всём улусе. Друг извне засчитывается в четверть своего веса (покровитель — в 15%), не больше 15 от каждого, а все вместе — не больше 10.#!" # en:654ab409
+ ULUS_SCORE_BREAKDOWN: "#T [Country.GetName]: очки ханотворца [Country.MakeScope.GetVariable('ulus_kingmaker_score').GetValue|0]#!\nДоля в весе эмиров × 400: [Country.MakeScope.GetVariable('ulus_s_share').GetValue|0]\nВоенный навык правителя × 0,5: [Country.MakeScope.GetVariable('ulus_s_mil').GetValue|0]\nАдминистративный навык правителя × 0,2: [Country.MakeScope.GetVariable('ulus_s_adm').GetValue|0]\nЖена из рода Чингиса: [Country.MakeScope.GetVariable('ulus_s_wife').GetValue|0]\nПокровитель из рода за пределами улуса: [Country.MakeScope.GetVariable('ulus_s_patron').GetValue|0]\nСлава: [Country.MakeScope.GetVariable('ulus_s_renown').GetValue|0]\nСам из рода (только престол хана): [Country.MakeScope.GetVariable('ulus_s_line').GetValue|0]" # en:9e4ef1f8
+ ULUS_STANDING_ROW_TT: "$ULUS_SCORE_BREAKDOWN$\n\n$ULUS_WEIGHT_BREAKDOWN$" # en:2f4ce367
+ ULUS_GREATEST_ROW_TT: "$ULUS_WEIGHT_BREAKDOWN$" # en:1e8adc4d
+ ULUS_AMIR_ROW_TT: "$ULUS_WEIGHT_BREAKDOWN$\n\n$ULUS_SCORE_BREAKDOWN$\n\n$ULUS_DECREE_HOUSE_LINE$" # en:7b53b863
+ ULUS_KEEPER_WEIGHT: "Вес опекуна хана" # en:d675e192
+ ULUS_ROW_LENT_WEIGHT: "([Country.MakeScope.GetVariable('ulus_weight').GetValue|1])" # en:410d519b

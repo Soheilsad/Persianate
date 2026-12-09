@@ -1,0 +1,49 @@
+﻿l_braz_por:
+
+ # ============================================================
+ # THE IMAM'S ARMY AND ACTIONS (08_yemeni_units.txt,
+ # 00000_yemeni_levies.txt, zaydi_jihad.txt, zaydi_imamate_actions.txt)
+ # ============================================================
+
+ # --- units ---
+ a_yemeni_qabili: "Montanheses Qabili" # en:25fc1bc8
+ a_yemeni_qabili_desc: "O homem de tribo armado dos Hashid, dos Bakil e dos Khawlan: um lavrador de terraços com lança, espada, escudo e jambiya, que combate a partir de aldeias-fortaleza nas cristas. Quase invencível em seu próprio terreno, de pouca serventia na planície da Tihama. Todo poder das terras baixas dominou a costa e perdeu as montanhas para homens como estes." # en:e2e887f2
+ a_yemeni_tribal_horse: "Cavalaria Tribal do Jawf" # en:44c42f27
+ a_yemeni_tribal_horse_desc: "A pouca cavalaria que as terras altas conseguiam reunir: os séquitos das casas de sayyids e as tribos de cavalos e camelos do Jawf e de Najran, na orla do deserto." # en:ff7b2f93
+ levy_yemeni_qabili: "Conscritos Qabili" # en:bb250e5f
+ levy_yemeni_tribal_horse: "Conscritos da Cavalaria Tribal" # en:c51a153e
+
+ # --- casus belli ---
+ cb_imam_jihad: "A Jihad do Imã" # en:19bdfddc
+ cb_imam_jihad_desc: "A daʿwa do Imã voltada para fora: o levante pela espada contra o governo injusto, contra os de outra fé e contra um rival que reivindica o imamato." # en:33b02d4a
+
+ # --- actions ---
+ imam_declares_jihad: "Declarar a Jihad do Imã" # en:0a4b9f4f
+ imam_declares_jihad_desc: "Chamar os que juraram à espada contra um vizinho de outra fé, ou contra um Imã vivo rival. Concede o casus belli Jihad do Imã por dez anos." # en:1e0351c2
+ imam_jihad_target: "Contra quem?" # en:9674a478
+ imam_jihad_no_targets: "Nenhum vizinho pode ser alvo da jihad do Imã." # en:72a42e1a
+ imam_jihad_price: "A Jihad do Imã" # en:19bdfddc
+ swear_bayah: "Jurar Bayʿa a um Imã" # en:b6aabf84
+ swear_bayah_desc: "Prestar o juramento de fidelidade a um Imã vivo: atender ao seu chamado às armas, pagar-lhe o zakat e submeter-se à sua justiça. Um Estado comprometido com um Imã oculto precisa antes redefinir o seu xiismo." # en:e193ff71
+ swear_bayah_choose_imam: "A qual Imã?" # en:0ffd38ec
+ swear_bayah_no_imamates: "Não há nenhum Imã vivo a quem jurar." # en:c3a2ce6c
+ swear_bayah_price: "O Juramento" # en:87839f94
+
+ # --- AI reasons ---
+ WE_ARE_ZAYDI_ALREADY: "Já detemos o imamato zaidita" # en:ff714260
+ WE_ARE_GREATER_THAN_THE_IMAM: "Somos maiores que o Imã" # en:fbb75ad1
+
+ # --- the Rasulid auxiliaries ---
+ a_tihama_arab_horse: "Cavalaria Árabe da Tihama" # en:2fae774b
+ a_tihama_arab_horse_desc: "A cavalaria tribal da planície costeira e de Abyan, paga com saque e veloz, a massa de todo exército de campanha rasúlida em torno de seu pequeno núcleo de mamelucos. Senhores do terreno plano; perdidos numa crista." # en:38e945a0
+ a_tihama_arab_foot: "Infantaria Árabe da Tihama" # en:1843bf58
+ a_tihama_arab_foot_desc: "Os infantes tribais dos uádis, recrutados por seus shaykhs por uma estação e um quinhão. Tomaram as cidades das terras baixas para os sultões e nunca conquistaram uma montanha." # en:e924ff3b
+ levy_tihama_arab_horse: "Conscritos da Cavalaria Árabe da Tihama" # en:64f8821e
+ levy_tihama_arab_foot: "Conscritos da Infantaria Árabe da Tihama" # en:86b84fca
+
+ # --- 2026-09-15 additions ---
+ name_hamza: "Hamza" # en:995f5ea6
+ swear_bayah_converts_tt: "A bayʿa a um Imã vivo é a própria confissão de fé: #bold tornamo-nos zaiditas#!, e nossos compromissos com um Imã oculto caducam." # en:96005116
+ proclaim_imams_house_has_son_tt: "O Imã tem um filho vivo" # en:00745136
+ OUR_STRENGTH_AGAINST_THE_IMAM: "Nossa força comparada à do Imã" # en:431c21f3
+ WE_HOLD_A_HIDDEN_IMAM: "Estamos comprometidos com um Imã oculto" # en:98430287

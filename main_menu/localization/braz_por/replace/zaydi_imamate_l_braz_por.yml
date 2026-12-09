@@ -1,0 +1,71 @@
+﻿l_braz_por:
+
+ # ============================================================
+ # THE ZAYDI IMAMATE — tag, IO, tenets, reform, succession
+ # (docs/design/yemen_setup_plan.md §8, shia_imamates_plan.md)
+ # ============================================================
+
+ # --- tag ---
+ ZYD: "Imamato Zaidita" # en:3ae44f99
+ ZYD_ADJ: "Zaidita" # en:a0e8e638
+
+ # --- dynasties, names ---
+ al_hamza_dynasty: "Al Hamza" # en:8487b0e0
+ al_mutahhar_dynasty: "Al al-Mutahhar" # en:6a2c5b7c
+ name_mutahhar: "al-Mutahhar" # en:c3a9d30f
+ name_al_muayyad: "al-Muayyad billah" # en:32b7fe23
+ name_al_wathiq: "al-Wathiq billah" # en:395fbf19
+
+ # --- the organization ---
+ imamate_living: "Imamato Zaidita" # en:3ae44f99
+ imamate_living_desc: "A comunidade de um Imã vivo. Um descendente qualificado de Ali e Fátima se levantou e foi reconhecido pela bayʿa das tribos e dos sayyids; os que lhe juraram fidelidade atendem ao seu chamado às armas e lhe pagam o zakat, e ele lhes deve justiça e a espada contra os injustos." # en:6374a509
+ IMAMATE_LIVING_SEAT_NAME: "Imamato de [ROOT.GetVariable('seat').GetLocation.GetNameWithNoTooltip]" # en:7b69dd33
+ ZAYDI_IMAM_MALE: "Imã" # en:ec71592d
+ ZAYDI_IMAM_FEMALE: "Imã" # en:ec71592d
+ recently_left_imamate_tt: "Retiramos nossa bayʿa deste Imã há pouco tempo demais para jurá-la de novo." # en:1e55b58c
+ not_already_imam_tt: "Não somos nós mesmos o Imã de um imamato." # en:5be3a8fd
+ not_committed_to_a_hidden_imam_tt: "Não estamos comprometidos com um Imã oculto — um Estado duodecimano ou ismaelita não pode jurar bayʿa a um Imã vivo sem antes redefinir o seu xiismo." # en:64a2c9c4
+ IS_SUBJECT_OF_THE_IMAM: "Detemos nosso país pela bayʿa ao Imã" # en:d41c0612
+ IS_LEADER_OF_AN_IMAMATE: "Somos o Imã" # en:aee953d6
+
+ # --- zakat ---
+ zaydi_zakat: "Zakat ao Imã" # en:ef36f9fd
+ zaydi_zakat_desc: "A segunda metade da bayʿa: os que juraram pagam ao Imã a quadragésima parte canônica de sua renda. Uma tribo que a retém, por esse mesmo ato, retirou o seu juramento." # en:94d74c61
+ ZAYDI_ZAKAT_PAYMENT_MULTIPLIER: "Zakat sobre a renda dos que juraram" # en:166b58ba
+ zaydi_zakat_price: "Zakat" # en:6936e230
+ zaydi_tenet_price: "A decisão do Imã" # en:2a7eb4d1
+ zaydi_tenet_price_heavy: "A decisão do Imã, contra a corrente" # en:c76a3311
+ zaydi_tenet_price_schism: "A decisão do Imã, contra a doutrina" # en:eee13fe5
+
+ # --- tenets ---
+ nass_tenet: "Como se Faz um Imã" # en:ab0ed9af
+ nass_tenet_desc: "Como um homem se torna Imã: pela designação de seu predecessor, pelo reconhecimento de sua qualificação pelos eruditos, ou somente pela espada." # en:30467c97
+ nass_explicit: "Designação Explícita" # en:95278d33
+ nass_explicit_desc: "O Imã nomeia seu sucessor, e a comunidade lhe deve obediência. É a posição jafarita, que os zaiditas rejeitaram por muito tempo porque faz do imamato uma posse." # en:fc1d7967
+ nass_implicit: "Reconhecimento do Qualificado" # en:6994eec4
+ nass_implicit_desc: "Todo hasanida ou husaynida que seja douto, justo e valente, que chame o povo para si e seja reconhecido pelos eruditos, é Imã. A norma hadawita." # en:6f5f64ce
+ khuruj_only: "Somente a Espada" # en:f686f4c1
+ khuruj_only_desc: "É Imã quem se levanta e se mantém. O saber pode vir depois; a coragem e as tribos vêm primeiro." # en:24d34295
+ imamate_succession_tenet: "Quem Pode Ser Imã" # en:3bc31549
+ imamate_succession_tenet_desc: "Se o imamato está aberto a todo sayyid qualificado ou se fixou em uma só casa." # en:b2b4307e
+ imamate_open_to_sayyids: "Aberto aos Sayyids" # en:82820173
+ imamate_open_to_sayyids_desc: "Todo descendente qualificado de Ali e Fátima pode reivindicar o imamato. Pretendentes rivais são o preço." # en:dc6dd7f1
+ dynastic_imamate: "A Casa do Imã" # en:ccad8a93
+ dynastic_imamate_desc: "O imamato passa dentro de uma só família. Os juristas chamam isso de traição à doutrina; a família chama de ordem." # en:dd5b0fcd
+ companions_tenet: "Os Companheiros" # en:687de5e9
+ companions_tenet_desc: "O que a comunidade diz dos primeiros califas." # en:41880e4b
+ tafdil_without_sabb: "Preferência sem Maldição" # en:90d78ba9
+ tafdil_without_sabb_desc: "Ali era o mais excelente, e o imamato do menos excelente é válido, ainda que inferior. A posição zaidita predominante, e a razão pela qual zaiditas e sunitas podiam viver na mesma cidade." # en:b8f58c45
+ sabb_of_companions: "Maldição dos Companheiros" # en:f549a695
+ sabb_of_companions_desc: "Os primeiros califas usurparam o direito de Ali e são amaldiçoados do alto do mimbar. Zelo pela comunidade, e guerra com todo vizinho sunita." # en:3fe056ef
+ full_acceptance: "Aceitação dos Companheiros" # en:cfa475f5
+ full_acceptance_desc: "O imamato dos companheiros é aceito sem reservas. O caminho rumo à Suna, trilhado pelos juristas reformistas." # en:f41c104c
+
+ # --- reform ---
+ zaydi_imamate: "O Imamato Zaidita" # en:be9ca6db
+ zaydi_imamate_desc: "Um sayyid qualificado governa como Imã pela bayʿa das tribos e das casas de sayyids. Sem capital fixa, sem chancelaria, sem iqta: os agentes do Imã recolhem o zakat ao seu tesouro, seus cádis julgam, e as hijras, os enclaves protegidos dos eruditos, são as escolas do norte. Seu exército são os Hashid e Bakil sob seus shaykhs." # en:ac3fb00d
+
+ # --- succession ---
+ zaydi_imamate_elective: "Levante do Sayyid Qualificado" # en:b22e364d
+ zaydi_imamate_elective_desc: "O imamato é eletivo, e os eleitores são a própria doutrina: um hasanida ou husaynida, versado na lei, valente em campo, reconhecido pelos eruditos. O sangue pesa mais, mas um jurista brilhante supera um príncipe obtuso, e um menino não é desqualificado por ser menino." # en:d5d98ffc
+ HEIR_SELECTION_ZAYDI_SAYYID_DESC: "Do sangue de Ali e Fátima" # en:918bfff5

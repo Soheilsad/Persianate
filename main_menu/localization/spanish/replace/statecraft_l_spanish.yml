@@ -1,0 +1,43 @@
+﻿l_spanish:
+ diwan_statecraft: "Arte de Gobernar" # en:f74104c2
+ diwan_statecraft_desc: "El orden del Diván: el catastro medido, el registro escrito y el secretario asalariado. Su linaje va desde la tasación de la tierra de Cosroes Anushirván, a través del Diván de Bagdad, hasta Nizam al-Mulk, cuyo Libro del Arte de Gobernar presentaba a Cosroes como modelo de rey, y de ahí a la cancillería de los ilkanes.\n\nEl Arte de Gobernar no se propaga por sí solo. Solo llega a un lugar cuando un estado construye allí sus oficinas o catastra sus tierras, y la conquista conserva lo que ya está registrado." # en:50a36145
+ STATIC_MODIFIER_NAME_diwan_statecraft_birth: "Cuna del $diwan_statecraft$" # en:7cd22725
+ STATIC_MODIFIER_DESC_diwan_statecraft_birth: "Isfahán, sede del visirato de Nizam al-Mulk, conserva las escuelas de secretarios más antiguas." # en:da24ca6a
+ statecraft_iqta_needs_survey_tt: "El $diwan_statecraft$ tiene aquí una presencia de al menos el 50% (un iqtāʿ solo se concede en tierra catastrada)" # en:9d75fb56
+ statecraft_diwan_needs_presence_tt: "El $diwan_statecraft$ tiene aquí una presencia de al menos el 50% (una [province|e] se catastra antes de construir su oficina)" # en:2c00409f
+
+ diwan_statecraft_advance: "Arte de Gobernar" # en:f74104c2
+ diwan_statecraft_advance_desc: "Gobernamos por el registro: lo que se mide puede gravarse, y lo que se escribe puede hacerse cumplir." # en:4688d1af
+ statecraft_root_survey_boost_tt: "Los catastros avanzan un 25% más rápido" # en:9a5e0ca9
+ siyaq_accounting: "Contabilidad siyāq" # en:8e8fd997
+ siyaq_accounting_desc: "Los numerales y libros de cuentas propios de los secretarios hacen más difícil que un estamento oculte lo que debe." # en:44f44bfb
+ revenue_survey: "El catastro fiscal" # en:82adaeaa
+ revenue_survey_desc: "Tasación medida, campo por campo y cultivo por cultivo. Nuestros agrimensores trabajan más rápido, y las tierras recién tomadas entran antes en el registro." # en:30c2e795
+ statecraft_revenue_survey_boost_tt: "Los catastros avanzan otro 20% más rápido" # en:ac313a0c
+ statecraft_barid: "El barīd" # en:873c5d2f
+ statecraft_barid_desc: "Relevos de jinetes llevan las órdenes y traen los informes, de modo que el alcance de la capital llega más lejos." # en:edd280b3
+ chancery_hand: "La letra de cancillería" # en:c64859d6
+ chancery_hand_desc: "Los nombramientos por patente escrita, en el estilo formal de la cancillería, abaratan cubrir un cargo." # en:4bf23d5f
+ office_of_the_vizier: "El cargo de visir" # en:ac020857
+ office_of_the_vizier_desc: "Un visir con una secretaría permanente puede dirigir un departamento de Estado más." # en:195c029f
+
+ cadastral_survey: "Catastro" # en:6e1ede9f
+ cadastral_survey_desc: "Centra nuestro gabinete en medir y registrar la tierra de la [province|e] seleccionada. Mientras dura, la provincia gana presencia del $diwan_statecraft$, aldeas incluidas, y sus tierras conquistadas se integran. Un administrador más hábil catastra más deprisa.\n\nLa nobleza local se resiente de que midan sus tenencias: cada mes sus [pops|e] de la provincia pierden satisfacción, y los nobles rurales el doble que los de las ciudades. Un ministro con gran habilidad administrativa provoca más resentimiento; uno diplomático lo suaviza.\n\nUna vez que una provincia está catastrada e integrada por completo, se convierte en [core|e] de nuestro reino, sea cual sea su gente: el reino es lo que contiene el registro." # en:f013eb25
+ cadastral_survey_action: "Catastrar [SCOPE.sProvince('target').GetNameWithNoTooltip]" # en:288e742c
+ cadastral_survey_select_province: "Seleccionar la [province|e] que catastrar" # en:2c1b81b4
+ cadastral_survey_active: "Catastrando [SCOPE.sProvince('target').GetNameWithHighlightOnly]" # en:333952af
+ cadastral_survey_action_progress: "Los agrimensores están midiendo [SCOPE.sProvince('target').GetNameWithNoTooltip] y asentándola en el registro. Cada mes, [ShowInstitutionName('diwan_statecraft')] aumenta en todas nuestras ubicaciones de allí, y el catastro termina cuando todas llegan a 100. Abre una ubicación para ver cuánto ha avanzado." # en:ba40f8d2
+ cadastral_survey_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]" # en:66fe83ec
+ cadastral_survey_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]" # en:9c82578d
+ cadastral_survey_action_progress_tooltip: "[SCOPE.sProvince('target').GetInstitutionDetails]" # en:04fbd6fd
+ cadastral_survey_no_provinces: "$no_valid_provinces$" # en:817e1bda
+
+ MODIFIER_TYPE_NAME_local_cadastral_survey: "Arte de Gobernar registrado al mes" # en:78078818
+ MODIFIER_TYPE_DESC_local_cadastral_survey: "El catastro añade cada mes esta presencia del $diwan_statecraft$ a la [location|e] (sobre 100). Los avances del Arte de Gobernar la aumentan aún más." # en:675ab5fc
+ MODIFIER_TYPE_NAME_local_survey_noble_resentment: "Satisfacción noble al mes (catastro)" # en:94040199
+ MODIFIER_TYPE_DESC_local_survey_noble_resentment: "Cada mes, las [pops|e] nobles de esta [location|e] pierden esta satisfacción mientras se miden sus tenencias. Los nobles de pueblos y ciudades pierden la mitad; un ministro con gran habilidad diplomática lo suaviza." # en:3f678dae
+ MODIFIER_TYPE_NAME_statecraft_surveys_running: "Catastros en curso" # en:9a860e1a
+ MODIFIER_TYPE_DESC_statecraft_surveys_running: "Cuántos catastros está llevando a cabo nuestro gabinete." # en:228f8f69
+
+ nobles_estate_hindu_lords: "De los señores hindúes" # en:97030877
+ nobles_estate_hereditary_lords: "De los señores hereditarios" # en:4edb07d3

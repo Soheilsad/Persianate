@@ -1,0 +1,68 @@
+﻿l_spanish:
+ # War horses (goods/03_war_horses.txt, building_types/0017_studs.txt)
+ war_horses: "Caballos de guerra" # en:f95edefd
+ war_horses_desc: "El caballo sobre el que se combate: el corcel del caballero, el árabe del emir y el caballo de la estepa. Se cría, se alimenta y se adiestra para ello, y cuesta varias veces lo que un caballo de silla. Unos pocos distritos son famosos por ellos, las tribus pastoras los crían en pastos abiertos, y una yeguada en tierras secas y abiertas puede criarlos a partir de animales comprados. Todo soldado montado necesita uno, tanto si cobra una paga como si lo han llamado a filas." # en:146a426b
+ horses_desc: "El caballo corriente: el animal que se monta para ir al mercado, que lleva la carga y que tira del carro. No es el caballo que lleva a un hombre a la batalla, que es otro animal con otro precio. La nobleza los tiene, los caravasares y las yeguadas los necesitan, y son las yeguas de las que se crían los caballos de guerra." # en:301b2f22
+ MODIFIER_TYPE_NAME_ban_exports_of_war_horses: "Prohibir exportaciones de $war_horses$" # en:82254467
+ MODIFIER_TYPE_DESC_ban_exports_of_war_horses: "Bloquea la [export|e] de [ShowGoodsName('war_horses')] de todos los [markets|e] que posee un [country|e]." # en:f101518a
+ MODIFIER_TYPE_NAME_ban_imports_of_war_horses: "Prohibir importaciones de $war_horses$" # en:b2a50914
+ MODIFIER_TYPE_DESC_ban_imports_of_war_horses: "Bloquea la [import|e] de [ShowGoodsName('war_horses')] a todos los [markets|e] que posee un [country|e]." # en:1e1cc3fd
+ MODIFIER_TYPE_NAME_local_war_horses_output_modifier: "Producción local de $war_horses$" # en:1b494bd5
+ MODIFIER_TYPE_DESC_local_war_horses_output_modifier: "Modifica la [output|e] de [ShowGoodsName('war_horses')] en esta [location|e]." # en:9a38ed0c
+ MODIFIER_TYPE_NAME_global_war_horses_output_modifier: "Producción de $war_horses$" # en:ebe803ab
+ MODIFIER_TYPE_DESC_global_war_horses_output_modifier: "Modifica la [output|e] de [ShowGoodsName('war_horses')] en todo el [country|e]." # en:d47c214e
+ MODIFIER_TYPE_NAME_global_war_horses_pop_demand: "Demanda nacional de [ShowGoodsNameWithNoTooltip('war_horses')]" # en:b2caa18f
+ MODIFIER_TYPE_DESC_global_war_horses_pop_demand: "Modifica las [pop_needs|e] de la [raw_material|e] [ShowGoodsName('war_horses')]." # en:ac892456
+ MODIFIER_TYPE_NAME_can_extract_war_horses: "Posibilidad de criar caballos de guerra" # en:0d137179
+ MODIFIER_TYPE_DESC_can_extract_war_horses: "Permite la extracción de [ShowGoodsName('war_horses')] al autorizar una [rgo|e] en una [location|e]." # en:69f3787b
+ MODIFIER_TYPE_NAME_war_horses_impacts_inflation: "Impacto de los caballos de guerra en la inflación" # en:9127b121
+ MODIFIER_TYPE_DESC_war_horses_impacts_inflation: "Determina cómo afecta a la [inflation|e] en el [country|e] la producción de [ShowGoodsName('war_horses')]." # en:84297f98
+ MODIFIER_TYPE_NAME_war_horses_used_for_minting: "Caballos de guerra para acuñar moneda" # en:4f699217
+ MODIFIER_TYPE_DESC_war_horses_used_for_minting: "Determina si se usan [ShowGoodsName('war_horses')] para acuñar moneda en el [country|e]." # en:d12c4aa5
+ MODIFIER_TYPE_NAME_local_war_horses_establishment_speed: "Velocidad de consolidación de $war_horses$ local" # en:65771376
+ MODIFIER_TYPE_DESC_local_war_horses_establishment_speed: "Velocidad a la que los [buildings|e] recién construidos que producen [ShowGoodsName('war_horses')] en esta [location|e] alcanzan su producción máxima." # en:03e69448
+ MODIFIER_TYPE_NAME_global_war_horses_establishment_speed: "Velocidad de consolidación de $war_horses$" # en:85619a60
+ MODIFIER_TYPE_DESC_global_war_horses_establishment_speed: "Velocidad a la que los [buildings|e] recién construidos que producen [ShowGoodsName('war_horses')] en todo el [country|e] alcanzan su producción máxima." # en:577f79b5
+ # Studs
+ horse_breeders_desc: "Yeguas, un semental o dos y forraje para todo el invierno. Un criadero de caballos cría caballos corrientes para montar, cargar y tirar, y puede levantarse en cualquier lugar al que ya lleguen caballos por el mercado. Si crece mucho, con el tiempo puede convertir todo su distrito en tierra de caballos." # en:53799544
+ war_horse_stud: "Yeguada de corceles" # en:485bcb14
+ war_horse_stud_desc: "Una yeguada que cría para la guerra. Necesita buenas yeguas, forraje y, sobre todo, sementales probados, que hay que comprar antes de que nazca el primer potro, así que solo puede levantarse donde ya lleguen caballos de guerra por el mercado. También necesita la tierra adecuada: terreno seco y abierto que no sea escarpado, o alguna de las tierras mediterráneas famosas por sus caballos. En Arabia puede levantarse en el desierto. Puede pasar a criar caballos corrientes cuando los corceles no salgan rentables." # en:9b2484f8
+ war_horse_stud_maintenance: "Criar para la guerra" # en:393acba5
+ war_horse_stud_ordinary: "Criar caballos corrientes" # en:e92261f7
+ war_horse_stud_construction: "Construir yeguadas de corceles" # en:b3c4e474
+ # Graduation events
+ stud_events.1.title: "Tierra de caballos" # en:edaceafe
+ stud_events.1.desc: "Los criaderos de [SCOPE.sLocation('stud_location').GetName] han desbordado sus cercas. Las yeguas pastan en lo que antes era tierra de labor y prado comunal, las ferias son conocidas por sus caballos antes que por cualquier otra cosa, y la gente que trabajaba la tierra trabaja ahora sobre todo para los criadores. Podría dedicarse todo el distrito a ello." # en:5c06feba
+ stud_events.1.a: "Que sea tierra de caballos." # en:2964c678
+ stud_events.1.b: "La tierra se queda como está." # en:d026091e
+ stud_events.2.title: "Fama de corceles" # en:8c6f431f
+ stud_events.2.desc: "Los compradores llegan ahora a [SCOPE.sLocation('stud_location').GetName] pidiendo una sola cosa. Años de escoger sementales y quedarse con las mejores yeguas han dado una estirpe que carga con un hombre acorazado sin espantarse, y los criadores quieren dedicar todo el distrito a ella. Pocos países llegan tan lejos." # en:e29e2d9b
+ stud_events.2.a: "Criad para la guerra." # en:0d53ce3d
+ stud_events.2.b: "La tierra se queda como está." # en:d026091e
+ stud_events_declined_tt: "No se volverá a ofrecer el cambio a esta [location|e]." # en:9835bffa
+ # Levies
+ LEVY_REQUIREMENT_WAR_HORSES: "Solo las [pops|e] de un [market|e] con al menos una unidad de [ShowGoodsName('war_horses')] a la venta pueden reclutarse como [SUBUNITDEFINITION.GetName]." # en:85ddd161
+ levy_noble_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_teulu_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_order_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_plated_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_order_knights_2_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_cavaliers_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_late_cavaliers_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_provincial_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_gendarmerie_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_zenati_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_naiba_contingents_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_mailed_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_frontier_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_reformed_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_nomadic_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_turkoman_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_qizilbash_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_iranic_tribal_retinue_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_steppe_horde_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tumen_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tribal_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_yemeni_tribal_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tihama_arab_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd

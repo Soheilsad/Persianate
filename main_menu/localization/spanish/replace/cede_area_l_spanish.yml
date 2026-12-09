@@ -1,0 +1,18 @@
+﻿l_spanish:
+
+ # --- Cede an Area ---
+ cede_area: "Ceder una zona" # en:978a5ffb
+ cede_area_concept: "[area|e]" # en:79f3dce0
+ cede_area_act: "$cede_area$" # en:ed253858
+ cede_area_desc: "Entregar de una sola vez una [area|e] entera nuestra a uno de nuestros súbditos, en lugar de provincia a provincia." # en:efb922dc
+ cede_area_specific: "Ceder una zona a [SCOPE.sCountry('recipient').GetName]" # en:57446557
+ cede_area_desc_specific: "Entregar íntegra una [area|e] nuestra a [SCOPE.sCountry('recipient').GetName]. Todo lo que poseemos en ella pasa a sus manos; lo que otros posean allí no se toca." # en:aef3d86d
+ cede_area_past: "[target_area.GetName] ha sido cedida a [SCOPE.sCountry('recipient').GetName]" # en:4b91b6a9
+ cede_area_act_past: "El gobierno de [SCOPE.sCountry('actor').GetName] ha cedido [target_area.GetName] a [SCOPE.sCountry('recipient').GetName]." # en:f7fea4a6
+
+ # --- Selection stage ---
+ select_an_area_to_cede: "Selecciona una [area|e] para ceder" # en:0fc4a684
+ cede_area_no_areas: "@trigger_no! Ninguna [area|e] nuestra limita con ellos ni se encuentra en su territorio nuclear." # en:decac67f
+
+ # --- Tooltip ---
+ cede_area_effect_tt: "Cada localización que poseemos en esta [area|e] pasa a [SCOPE.sCountry('recipient').GetName]. No se conceden [cores|e]: serán dueños de la tierra, pero no por ello se convertirá en su patria." # en:bdbc3d02

@@ -1,0 +1,37 @@
+﻿l_russian:
+ lords_confirm_our_holdings: "Подтвердить владения владетелей" # en:bf184581
+ lords_confirm_our_holdings_desc: "Наследственные владетели просят двор письменно подтвердить, что держит каждый из них, чтобы никакой новый держатель пожалования не мог этого оспорить. Если решение пройдёт, они получат 10% довольства, а их довольство на десять лет установится на 5% выше; пока это действует, наш максимальный контроль снижается на 2%." # en:c711cfac
+ lords_remit_the_assessment: "Простить подать" # en:aadf9613
+ lords_remit_the_assessment_desc: "Урожай был плох, и владетели просят простить им подать этого года. Если решение пройдёт, мы единожды лишимся дохода за один месяц, а они получат 10% довольства, и их довольство на пять лет установится на 5% выше." # en:81dd351e
+ STATIC_MODIFIER_NAME_grant_house_dispossessed_surveyed: "Дом лишён владений" # en:bdc8bb8f
+ STATIC_MODIFIER_DESC_grant_house_dispossessed_surveyed: "Старый дом был здесь изгнан со своего места. Земля значилась в реестре, так что спорить было почти не о чем." # en:185516e8
+ STATIC_MODIFIER_NAME_grant_temple_resumed_surveyed: "Земля бога отобрана" # en:3c79ddc1
+ STATIC_MODIFIER_DESC_grant_temple_resumed_surveyed: "Земля, отданная храму, была здесь отобрана обратно. Она значилась в реестре." # en:6723ed36
+ STATIC_MODIFIER_NAME_grant_holding_resumed_surveyed: "Держание отобрано" # en:3ca6c5bd
+ STATIC_MODIFIER_DESC_grant_holding_resumed_surveyed: "Держание наяки здесь было отобрано короной. Земля значилась в реестре." # en:a761338e
+ STATIC_MODIFIER_NAME_grant_chief_put_down_surveyed: "Вождь низложен" # en:14092b2c
+ STATIC_MODIFIER_DESC_grant_chief_put_down_surveyed: "Индусский вождь, державший этот край, был смещён. Земля значилась в реестре." # en:a0a6f6c4
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_surveyed: "Храм снесён" # en:32c5a866
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_surveyed: "Храм, стоявший здесь под защитой, был снесён. Его земли значились в реестре." # en:ad584c60
+ STATIC_MODIFIER_NAME_grant_chief_put_down_by_judgment: "Вождь смещён по приговору" # en:5d81abfa
+ STATIC_MODIFIER_DESC_grant_chief_put_down_by_judgment: "Мазалим рассмотрел дело против вождя, державшего этот край, и сместил его." # en:02a3bb5a
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_by_judgment: "Храм упразднён по приговору" # en:b0c5fdd0
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_by_judgment: "Мазалим установил, что здешний храм нарушил условия, на которых стоял." # en:d6108ad4
+ STATIC_MODIFIER_NAME_lords_holdings_confirmed: "Владения владетелей подтверждены" # en:fe4a928d
+ STATIC_MODIFIER_DESC_lords_holdings_confirmed: "Двор письменно подтвердил, что держит каждый наследственный владетель." # en:d0a64493
+ STATIC_MODIFIER_NAME_lords_assessment_remitted: "Подать прощена" # en:463ac1a7
+ STATIC_MODIFIER_DESC_lords_assessment_remitted: "Двор простил владетелям подать за год." # en:dd752aba
+ pa_lords_case_assessment_withheld: "Дело: удержанная подать" # en:c0ff58d9
+ pa_lords_case_assessment_withheld_desc: "Вожди каждый год ссылаются на неурожай, и сборщики привозят треть того, что записано в реестре." # en:85b8b9be
+ pa_lords_case_fugitives_sheltered: "Дело: укрытые беглецы" # en:052319f9
+ pa_lords_case_fugitives_sheltered_desc: "Люди, грабившие на царской дороге, и крестьяне, бежавшие из икта, открыто живут в деревнях одного из вождей." # en:e7baa23f
+ pa_lords_case_fort_without_leave: "Дело: крепость без дозволения" # en:1430a001
+ pa_lords_case_fort_without_leave_desc: "Один из вождей обнёс свой холм каменной стеной и запас зерна на год, ни у кого не спросив." # en:2f4b9ec0
+ pa_lords_case_boundary_taken: "Дело: передвинутая межа" # en:7ae70088
+ pa_lords_case_boundary_taken_desc: "Люди вождей пашут поля, которые по реестру принадлежат коронным деревням и пожалованию эмира." # en:f9630e21
+ pa_lords_case_road_tolls: "Дело: поборы на дороге" # en:b82442e8
+ pa_lords_case_road_tolls_desc: "Верёвка через брод, а рядом человек вождя, который берёт с каждого проходящего каравана." # en:c68d4ef1
+ reckoning_with_the_chiefs: "Указ: счёт с вождями" # en:ac581d7d
+ reckoning_with_the_chiefs_desc: "Двор одну за другой истребует грамоты индусских вождей и спрашивает каждого, по какому праву он держит землю. Тех, чей ответ не убедит, смещают по приговору. Если указ пройдёт, каждая Резиденция индусского вождя с вероятностью один к четырём будет упразднена — каждый раз по законной цене в 2% довольства владетелей и с пятилетней отметкой на её районе, — а владетели дополнительно теряют 10%." # en:058209b8
+ amirs_assign_the_chiefs_lands: "Раздать земли вождей" # en:a2c420c7
+ amirs_assign_the_chiefs_lands_desc: "Эмиры указывают на добрую землю, которую держит неверный, выходящий на смотр, когда ему вздумается, и спрашивают, почему она не отдана воину в пожалование. Если решение пройдёт, одна Резиденция индусского вождя будет упразднена по приговору, а её округ, где это возможно, будет роздан в икта. Эмиры получают 5% довольства, а индусские владетели теряют 10%." # en:48902924

@@ -2,9 +2,6 @@
 
 > *The khan's seat is the organisation's leader. It need not stay where it is.*
 
-!!! warning "New in 1.4 — largely untested in play"
-    The organisation, its roster, the qubchur and the panel load and run. Pledges, risings, raids, client kings and the broken-tümen event were built in November 2026 and have had only spot tests; their balance and the AI's handling of them are unverified. See [Known issues](../reference/known-issues.md).
-
 In 1337 the Chagatai khanate was one *ulus* made of many hereditary followings. The Barlas around Kesh, the Jalayir at Khujand, the Suldus at Balkh, the Qara'unas in the Afghan lands and the Dughlats at Kashgar each held a domain with its own house and its own horsemen. They were *tümens* of one people under one khan, and a strong khan such as Kebek or Tarmashirin could command them and move them about; a weak one ruled what his amirs let him rule. Six khans sat at Almaliq in the twelve years after 1334.
 
 In 1346 the amir Qazaghan of the Qara'unas did not wait for a khan to die. He rose, killed Qazan Khan in battle, raised a khan of his own choosing at his own camp and governed the western ulus in that man's name. It was out of that generation of regents that Temür of the Barlas came (the account followed here is Beatrice Manz's, *The Rise and Rule of Tamerlane*). Ordinary vassalage describes none of this, so the mod makes the khanate an **international organisation** whose leader is a country: the realm that holds the khan. This page covers the ulus while a khan leads it, and how an amir comes to take him. What follows is on [The Amirs' Regency](amirs-regency.md) and [The Ṣāḥib-qirān](sahib-qiran.md); every price and threshold is collected in [Ulus and regency numbers](../reference/ulus-and-regency-numbers.md).

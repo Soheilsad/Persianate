@@ -176,7 +176,17 @@ amirs_open_muster_rolls = {
 	potential = {
 		government_type = government_type:persianate_sultanate
 	}
-	allow = { }
+	# Not while the lords still sit in their seats (author, 2026-12-08). Opening
+	# the rolls takes every non-Muslim noble into the amīrs and empties the
+	# Hindu Lords' estate, so it cannot be the first move of a court like Delhi,
+	# whose countryside is held by them. The seats go first: no Rāja's Seat and
+	# no Seat of a Hindu Chief left anywhere in the realm.
+	allow = {
+		custom_tooltip = {
+			text = open_muster_rolls_no_seats_tt
+			no_lords_seats_in_realm = yes
+		}
+	}
 	can_revoke = { }
 
 	# The corps opens to any creed: non-Muslim military men enter the

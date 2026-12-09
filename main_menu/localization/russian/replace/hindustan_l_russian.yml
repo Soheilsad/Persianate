@@ -1,0 +1,479 @@
+﻿l_russian:
+
+ # The organisation
+ hindustan: "Индостан" # en:069be2ae
+ hindustan_desc: "Держава делийских султанов: один трон, чьего владельца поминают в хутбе и чеканят на монете, а под ним — провинции в руках назначенных наместников и рааи, которые сохраняют свои земли за дань. Трон пережил все дома, что на нём сидели. Кто возьмёт Дели, может занять и престол, а с ним — наместников и зависимых царей.\n\nНаместник год за годом пускает корни в своей провинции: он собирает больше людей, лучше ими командует и всё меньше нуждается в дворе. Власть султана — то, что двор тратит, чтобы отозвать его, изменить законы или взять провинцию в свои руки." # en:2b727d60
+ HINDUSTAN_SULTAN: "Султан" # en:f5d9eb58
+ HINDUSTAN_SULTAN_MALE: "Султан" # en:f5d9eb58
+ HINDUSTAN_SULTAN_FEMALE: "Султанша" # en:f5d9eb58
+ hindustan_governor: "Наместник Индостана" # en:e0d2ef47
+ hindustan_governor_plural: "Наместники Индостана" # en:20dd134a
+ hindustan_governor_desc: "Наместник, держащий одну из провинций султана по назначению. Он отсылает долю своих доходов и людей, сражается в войнах султана, а всё, что он завоюет за пределами своей провинции, отходит двору. Этот статус имеет каждый подданный престола вида «$governorate$»." # en:30346fc4
+ hindustan_samanta: "Зависимый царь" # en:ad3d3353
+ hindustan_samanta_plural: "Зависимые цари" # en:612cd00e
+ hindustan_samanta_desc: "Раай, сохраняющий свою страну и свою веру и платящий за это дань султану. Этот статус имеет каждый сааманта престола." # en:7ca41977
+ hindustan_governor_count: "Наместники" # en:aa85305c
+ hindustan_governor_count_desc: "Наместничества престола." # en:af955f38
+ hindustan_rooted_count: "Укоренившиеся наместники" # en:040f0599
+ hindustan_rooted_count_desc: "Наместники, чьи корни достигли 60 или больше. Укоренившийся наместник с лояльностью ниже 50 откажется подчиниться отзыву и отложится." # en:5d9c8b97
+ hindustan_samanta_count: "Зависимые цари" # en:612cd00e
+ hindustan_samanta_count_desc: "Сааманты престола." # en:a39521f6
+ HINDUSTAN_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+
+ # A governor's roots
+ AUTO_MODIFIER_NAME_governor_roots_standing: "Корни наместника" # en:cf203dbd
+ AUTO_MODIFIER_DESC_governor_roots_standing: "Человек, только что присланный от двора, верен и слаб: войска и нотабли провинции ещё не его. Каждый месяц, пока он занимает должность, его корни растут на 0,5 и примерно за семнадцать лет достигают 100.\n\nПри корнях 0: лояльность +20, ополчение -20%, боевой дух -7%, дисциплина -3%.\nПри корнях 40: без эффекта.\nПри корнях 100: лояльность -30, ополчение +30%, боевой дух +10%, дисциплина +5%.\n\nПри новом назначении отсчёт снова начинается с 0." # en:18096b4d
+ STATIC_MODIFIER_NAME_governorate_confirmed_house: "Утверждён на месте отца" # en:0b4f432a
+ STATIC_MODIFIER_DESC_governorate_confirmed_house: "Двор позволил сыну сохранить провинцию, которой управлял его отец." # en:6bb54f57
+ STATIC_MODIFIER_NAME_governorate_court_resumes: "Двор забирает провинции" # en:6b51e6c7
+ STATIC_MODIFIER_DESC_governorate_court_resumes: "После смерти наместника двор взял его провинцию в свои руки. Другие наместники извлекли урок." # en:39c379b0
+ STATIC_MODIFIER_NAME_hindustan_new_seat: "Новый хозяин в Дели" # en:c132bcb2
+ STATIC_MODIFIER_DESC_hindustan_new_seat: "Делийский трон сменил владельца. Те, кто служил старому султану, ждут, чего будет стоить новый." # en:adf6e1d9
+
+ # Laws
+ hindustan_law_price: "Указ султана" # en:fc89104d
+ hindustan_governors_law: "Держание наместничеств" # en:8ffe53be
+ hindustan_governors_law_desc: "На каком праве наместник держит свою провинцию: по грамоте двора, с отзывом или заменой после его смерти, или как наследие своего дома." # en:e01a521b
+ governors_appointed: "Наместники по назначению" # en:f2bb68f7
+ governors_appointed_desc: "Наместник держит провинцию по грамоте султана. Когда он умирает, двор выбирает заново: человека от двора, принца, сына покойного — или провинция возвращается короне. Действующего наместника можно отозвать.\n\nПринятие стоит 40 единиц власти султана." # en:fc6c46e7
+ governors_hereditary: "Наследственные наместники" # en:53766c46
+ governors_hereditary_desc: "Сын наследует отцу. После смерти наместника ни одна провинция не возвращается короне, ни одного наместника нельзя отозвать, а его дом сохраняет корни из поколения в поколение. Наместники гораздо лояльнее, но отсылают на четверть меньше. Власть султана теряет 0,10 в месяц. Это тот мир, который купил Фируз-шах.\n\nПринятие стоит 20 единиц власти султана, возврат — 40." # en:25f5d2d7
+ hindustan_princes_law: "Принцы дома" # en:68e37c34
+ hindustan_princes_law_desc: "Могут ли сыновья и родичи султана управлять провинциями." # en:50be54c2
+ princes_in_the_provinces: "Принцы управляют провинциями" # en:9de5efa1
+ princes_in_the_provinces_desc: "Принца дома можно послать управлять провинцией. Когда действует закон «Султанское престолонаследие», доходы его провинции, её люди и его корни в ней засчитываются ему, когда трон освобождается.\n\nПринятие стоит 20 единиц власти султана." # en:bd2a975b
+ princes_at_court: "Принцы при дворе" # en:91607ee0
+ princes_at_court_desc: "Ни один принц дома не держит провинции. Наследование решают способности, слово султана и командование войском. Наместники, над которыми не поставлен принц, чуть лояльнее.\n\nПринятие стоит 20 единиц власти султана." # en:14368de3
+ hindustan_share_law: "Доля двора" # en:64ed801b
+ hindustan_share_law_desc: "Какую часть доходов и людей провинции наместник отсылает двору." # en:8040830e
+ court_share_light: "Лёгкая доля" # en:71d2ab85
+ court_share_light_desc: "Наместники отсылают на четверть меньше и за это лояльнее (+10).\n\nПринятие стоит 25 единиц власти султана." # en:c1f4a5c9
+ court_share_customary: "Обычная доля" # en:4367fdd4
+ court_share_customary_desc: "Наместники отсылают столько, сколько предписывает грамота о назначении.\n\nПринятие стоит 10 единиц власти султана." # en:a20ac8c4
+ court_share_heavy: "Тяжёлая доля" # en:842cbd75
+ court_share_heavy_desc: "Наместники отсылают на четверть больше и возмущаются этим (лояльность -15).\n\nПринятие стоит 20 единиц власти султана." # en:66eb3fdd
+ hindustan_samanta_law: "Зависимые цари" # en:5ae23384
+ hindustan_samanta_law_desc: "Чего двор требует от рааев, держащих под ним собственные земли." # en:5363f5da
+ samantas_tribute_only: "Только дань" # en:77b636d3
+ samantas_tribute_only_desc: "Раай платит дань, и его оставляют в покое.\n\nПринятие стоит 10 единиц власти султана." # en:ee9f1d1f
+ samantas_attend_court: "Сыновья при дворе" # en:1aa02838
+ samantas_attend_court_desc: "Раай посылает сына жить при дворе и платит половину дани. Зависимые цари лояльнее (+15), а их присутствие придаёт двору веса.\n\nПринятие стоит 25 единиц власти султана." # en:34002c57
+
+ # A governor dies
+ governorate.3.title: "Умер наместник провинции [target_country.GetName]" # en:2288c845
+ governorate.3.desc: "Наместник провинции [target_country.GetName] мёртв, и его домочадцы, не дожидаясь нашего слова, поставили на его место человека по имени [target_character.GetName]. Провинция держалась по нашей грамоте, а грамота умерла вместе с ним. Решать, кто будет там править, — дело двора." # en:b1f2fe89
+ governorate.3.a: "Провинция никогда не принадлежала его семье, чтобы её завещать. Пошлите человека от двора." # en:2f5664f4
+ governorate.3.b: "Пусть [target_prince.GetName] учится там править." # en:0c5e46aa
+ governorate.3.c: "Сын знает провинцию. Пусть оставит её за собой." # en:ece30dc4
+ governorate.3.d: "Наместник там не нужен. Корона удержит её сама." # en:2a8849b3
+ governorate_3_new_man_tt: "Провинцию [target_country.GetName] получает новый наместник культуры и веры нашего двора. Его корни начинаются с 0. Этого ждут эмиры и Диван." # en:a9f891a9
+ governorate_3_prince_tt: "[target_prince.GetName], самый способный из взрослых принцев нашего дома, не имеющих трона (по сумме административных, дипломатических и военных способностей), становится наместником провинции [target_country.GetName]. Его корни начинаются с 0. Он остаётся в линии наследования, и, когда действует закон «Султанское престолонаследие», провинция будет засчитываться ему." # en:45b0d3f6
+ governorate_3_son_tt: "[target_character.GetName] сохраняет провинцию [target_country.GetName]. Он наследует корни отца за вычетом 20 и утверждается на своём месте на десять лет (лояльность +15)." # en:cadfe739
+ governorate.4.title: "Наместник отвергает вызов" # en:d1b522c2
+ governorate.4.desc: "Наш приказ дошёл до провинции [target_country.GetName], но [target_character.GetName] не явился. За ним стоят войска провинции, и он видел, что бывает с теми, кто откликается на вызов. Он по-прежнему читает хутбу с нашим именем и вместе с доходами присылает свои извинения." # en:d040f2ac
+ governorate.4.a: "Тогда его доставят." # en:68ecb6f1
+ governorate_4_cb_tt: "Держава [target_country.GetName] перестаёт быть нашим подданным, и на десять лет мы получаем против неё повод к войне «Привести наместника к повиновению». Мнение каждой стороны о другой падает на 200." # en:732b597c
+
+ # Post to a Governorate
+
+ # The seat changes hands
+ hindustan.1.title: "Делийский трон" # en:92c47fb7
+ hindustan.1.desc: "Дели наш. Дворец, казначейские реестры и пятничный минбар остались без хозяина. Дом за домом сидел здесь, и каждый отнимал престол у предыдущего. Наместники в своих провинциях и рааи в своих крепостях ждут, чьё имя будет прочитано." # en:00523fc3
+ hindustan.1.a: "Наше. Пусть его читают с каждого минбара Индостана." # en:cd2c873f
+ hindustan.1.b: "Мы пришли за добычей. Пусть трон покрывается пылью." # en:e53a1b01
+ hindustan_1_take_seat_tt: "Мы становимся престолом организации «$hindustan$». Все наместничества и зависимые цари державы [target_country.GetName] переходят к нам с лояльностью -15 на десять лет. Затем мы сможем образовать Индостан, когда будем владеть половиной Южной Азии." # en:83c90a0b
+
+ # The succession
+ sultanic_succession: "Султанское престолонаследие" # en:4547a6c2
+ sultanic_succession_desc: "Султан называет сына, которому благоволит, а эмиры взвешивают это против того, за кем стоят провинция и войско.\n\nКаждый мужчина султанского дома, находящийся при его дворе или управляющий одной из его провинций, входит в линию наследования, и наследником становится тот, у кого наибольший счёт. Близость крови этого не решает. Его счёт складывается так:\n• три его способности\n• +200, если султан назвал его наследником\n• +1 за каждый год возраста\n• +50, если он родной сын султана\n• до +90 за налоговую базу его провинции (полностью, когда она составляет четверть собственной базы султана)\n• до +40 за военную силу его провинции (полностью при четверти собственной силы султана)\n• до +40 за его корни в провинции\n• до +100 за долю войск султана под его командованием (полностью при половине)\n• -150, пока он не достиг совершеннолетия\n\nКогда наследует наместник, его провинция возвращается короне." # en:9151e07f
+ HEIR_SELECTION_PROVINCE_TAX_DESC: "• Налоговая база провинции, которой он управляет (до 90)" # en:2ac69083
+ HEIR_SELECTION_PROVINCE_MEN_DESC: "• Военная сила провинции, которой он управляет (до 40)" # en:164ce45b
+ HEIR_SELECTION_PROVINCE_ROOTS_DESC: "• Его корни в провинции, которой он управляет (до 40)" # en:0f2118a6
+ HEIR_SELECTION_ARMY_COMMAND_DESC: "• Доля войск султана под его командованием (до 100)" # en:bbc061f0
+
+ # Status modifier types (main_menu/common/modifier_type_definitions/09_hindustan_modifier_types.txt)
+ MODIFIER_TYPE_NAME_hindustan_governor_can_participate_in_parliament: "$hindustan_governor$ в парламенте" # en:8831aed3
+ MODIFIER_TYPE_DESC_hindustan_governor_can_participate_in_parliament: "Позволяет группе [ShowSpecialStatusName('hindustan_governor')] выдвигать [parliament_agendas|e] в органе [parliament|e] организации [international_organization|e]." # en:e7ef99b4
+ MODIFIER_TYPE_NAME_hindustan_governor_agenda_impact: "Влияние требований: $hindustan_governor$" # en:59f186f7
+ MODIFIER_TYPE_DESC_hindustan_governor_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой [ShowSpecialStatusName('hindustan_governor')]." # en:f0ec52cb
+ MODIFIER_TYPE_NAME_hindustan_samanta_can_participate_in_parliament: "$hindustan_samanta$ в парламенте" # en:2d90e46b
+ MODIFIER_TYPE_DESC_hindustan_samanta_can_participate_in_parliament: "Позволяет группе [ShowSpecialStatusName('hindustan_samanta')] выдвигать [parliament_agendas|e] в органе [parliament|e] организации [international_organization|e]." # en:58801563
+ MODIFIER_TYPE_NAME_hindustan_samanta_agenda_impact: "Влияние требований: $hindustan_samanta$" # en:231e406c
+ MODIFIER_TYPE_DESC_hindustan_samanta_agenda_impact: "Изменяет поддержку, которую получают [parliament_agendas|e], выдвинутые группой [ShowSpecialStatusName('hindustan_samanta')]." # en:e08dc8e0
+
+ # The panel (in_game/gui/panels/organization/hindustan.gui)
+ HIND_SULTAN_CARD: "Султан" # en:dda57c07
+ HIND_SULTAN_CARD_TT: "Престол Индостана, человек на его троне и его наследник." # en:72da7ab4
+ HIND_HEIR_LABEL: "Наследник:" # en:cb9fbc37
+ HIND_HEIR_TT: "Когда действует закон «$sultanic_succession$», провинция принца и войска под его командованием засчитываются наравне с его способностями и словом султана. Во всплывающей подсказке самого наследника перечислены все составляющие его счёта." # en:745c625b
+ HIND_NO_HEIR: "У султана нет наследника." # en:1d9ab690
+ HIND_GOVERNORS_CARD: "Наместники" # en:510412bb
+ HIND_GOVERNORS_CARD_TT: "Все наместничества престола. Корни — от 0 (новый человек, верный и слабый) до 100 (сам себе хозяин, сильный и беспокойный). Лояльность — его верность престолу, из 100. Последний столбец показывает, что он сделает, если его отзовут сегодня: подчинится, попросит условий (корни 60 или больше, лояльность 50 или больше) или откажется (корни 60 или больше, лояльность ниже 50)." # en:0e0245d7
+ HIND_COL_PROVINCE: "Провинция" # en:f5e19223
+ HIND_COL_GOVERNOR: "Наместник" # en:156cca7b
+ HIND_COL_ROOTS: "Корни" # en:4d78ec7d
+ HIND_COL_LOYALTY: "Лояльность" # en:e2b312e0
+ HIND_NO_GOVERNORS: "У султана нет наместников." # en:7f0eee2a
+ HIND_GOVERNOR_ROW_TT: "#T [Country.GetName]#!\nНаместник: [Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]\nКорни: [Country.MakeScope.GetVariable('governor_roots').GetValue|0] из 100\nЛояльность: [Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0] из 100\n\nНаместник с корнями 60 или больше и лояльностью ниже 50 откажется подчиниться отзыву и отложится." # en:58ad62ce
+ HIND_SAMANTAS_CARD: "Зависимые цари" # en:5ae23384
+ HIND_SAMANTAS_CARD_TT: "Рааи, которые держат собственные земли под престолом за дань; у каждого указана лояльность из 100." # en:95ce514e
+ HIND_NO_SAMANTAS: "У султана нет зависимых царей." # en:155398a0
+ HIND_SAMANTA_ROW_TT: "#T [Country.GetName]#!\nПравитель: [Country.GetGovernment.GetRulerOrRegent.GetShortNameWithNoTooltip]\nЛояльность: [Country.MakeScope.GetVariable('hind_d_loyalty').GetValue|0] из 100" # en:2223e9ea
+ hindustan_authority: "Власть султана" # en:27e115fd
+ hindustan_authority_desc: "Насколько далеко простирается слово султана в его провинциях, от 0 до 100. Её тратят, чтобы изменить закон, отозвать наместника или взять провинцию в свои руки, и она повышает или понижает лояльность каждого наместника и зависимого царя вплоть до 20." # en:424be6ee
+ HIND_AUTHORITY_LABEL: "Власть султана" # en:27e115fd
+ HIND_AUTHORITY_TT: "#T Власть султана#!\nНасколько далеко простирается слово султана в его провинциях, от 0 до 100.\n\n#T Сейчас#!\n• Лояльность каждого наместника и зависимого царя [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_loyalty').GetValue|1+=]\n• Удовлетворённость эмиров и Дивана устанавливается на уровне [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_sat').GetValue|1+=]%\n• Расходы на двор и стабильность дают [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_sat').GetValue|1+=]%\n• Сбор налогов [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_now_tax').GetValue|1+=]%\n\n#T В этом месяце#!\n• Наместники, сидящие за пределами края вокруг столицы [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_base').GetValue|3+=] (по 0,0125; только должности в десять владений и больше, занимаемые десять лет)\n• Легитимность султана [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_legit').GetValue|2+=] (ничего при 50, до 0,20 в любую сторону)\n• Наместники, которые отказались бы подчиниться отзыву или явились бы только на условиях [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_refusing').GetValue|2+=] (по 0,15; 0,25 за того, у кого четверть нашей силы)\n• Такие наместники с лояльностью 60 или больше [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_loyal').GetValue|2+=] (по 0,03)\n• Утверждённые реформы [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_reforms').GetValue|2+=] (по 0,03)\n• Наследственные наместничества [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_hereditary').GetValue|2+=]\n• Разорённые земли [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_ruin').GetValue|2+=] (0,01 за каждое наше владение с процветанием ниже нуля, вдвое меньше — во владениях наместника)\n• Долг [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_debt').GetValue|2+=] (0,10, когда мы должны годовой доход, не больше 0,30)\n• Регент на троне [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_regency').GetValue|2+=]\n• Эмиры или Диван довольны меньше чем наполовину [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_estates').GetValue|2+=] (до 0,25 за каждое сословие, при нулевой удовлетворённости)\n• Диван получает меньше половины жалованья [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_auth_unpaid').GetValue|2+=]\n• Всего [InternationalOrganizationsView.GetInternationalOrganization.MakeScope.GetVariable('hindustan_authority_monthly').GetValue|2+=]\n\n#T Она также меняется, когда#!\n• изменён закон или утверждена реформа\n• наместник вызван ко двору (-10), отказался явиться (ещё -10), помилован (-15) или оставлен на своём посту (-5)\n• провинция взята в руки двора после смерти наместника (-25)\n• выиграна война (+2,5; +0,5 за каждое взятое владение; +0,25 за каждое владение правителя, ставшего нашим подданным)\n• мы объявляем дефолт по долгам (-30)\n• султан проигрывает битву, которой командует лично (-5 за великую битву, -2 за меньшую)\n• зависимый царь уходит от нас (-5)\n• разбит отложившийся наместник (+1,25 за каждую его провинцию, но не меньше +10)\n• подавлены мятежники (+3), наш городок становится городом (+1,5)\n• новое наместничество держит две или больше провинций за пределами региона Индостан (по +2,5)\n• наместник присылает ключи от своих завоеваний (+5) или оставляет их себе (-5)\n• потребована присяга (-5) и отвергнута (-10) или принята (+0,25 за владение)\n\nЛояльность каждого наместника и зависимого царя следует за ней: -20 при 0, ничего при 50, +20 при 100.\n\nНиже 50 она ложится бременем и на сам двор, в полную силу при 0: удовлетворённость эмиров и Дивана устанавливается на 25% ниже, расходы на двор и стабильность дают на 25% меньше, а налоги собираются на 15% хуже." # en:af68d4a8
+ AUTO_MODIFIER_NAME_hindustan_authority_standing: "Власть султана" # en:41d14cfe
+ AUTO_MODIFIER_DESC_hindustan_authority_standing: "Лояльность следует за властью султана: -20 при 0, ничего при 50, +20 при 100." # en:26be786c
+ HIND_COL_RECALL: "При отзыве" # en:46e3f6d3
+ HIND_RECALL_REFUSES: "#N Откажется#!" # en:c73470e9
+ HIND_RECALL_OBEYS: "Подчинится" # en:3f3a0e68
+ hindustan_law_needs_authority_20_tt: "Власть султана не ниже 20" # en:263547fd
+ hindustan_law_needs_authority_25_tt: "Власть султана не ниже 25" # en:d353b891
+ hindustan_law_needs_authority_40_tt: "Власть султана не ниже 40" # en:78d0079d
+ hindustan_law_costs_authority_10_tt: "Власть султана #N -10#!" # en:158dd073
+ hindustan_law_costs_authority_20_tt: "Власть султана #N -20#!" # en:80d4a709
+ hindustan_law_costs_authority_25_tt: "Власть султана #N -25#!" # en:e5ead949
+ hindustan_law_costs_authority_40_tt: "Власть султана #N -40#!" # en:c45353e8
+ hindustan_recall_governor: "Отозвать наместника" # en:d8ebcd66
+ hindustan_recall_governor_desc: "Вызвать наместника ко двору и назначить ему преемника: одного из наших людей или, если никто не выбран, нового человека от двора.\n\nНаместник отвечает сам за себя. Укоренившийся (корни 60 или больше) и нелояльный (лояльность ниже 50) откажется. Укоренившийся, но лояльный попросит условий. Любой другой явится." # en:9a9ae0d2
+ hindustan_recall_choose_province: "Какого наместника отозвать?" # en:8cd7d613
+ hindustan_recall_no_province: "@trigger_no! У нас нет наместничеств." # en:e04b97e8
+ hindustan_recall_choose_man: "Кого послать на его место?" # en:1daa2cd0
+ hindustan_recall_no_man: "@trigger_no! При нашем дворе нет человека, годного для этого; найдётся новый." # en:2f8cd55f
+ hindustan_recall_not_hereditary_tt: "Наместничества не наследственные" # en:d0b01503
+ hindustan_recall_needs_authority_tt: "Власть султана не ниже 10" # en:ddac9d64
+ hindustan_recall_recent_tt: "За последние пять лет туда не посылали нового наместника" # en:794ffd35
+ hindustan_recall_at_war_tt: "Наместничество не ведёт войны" # en:620a464a
+ hindustan_recall_cost_tt: "Власть султана #N -10#! (ничего, если утверждено «Назначение на срок»)." # en:8d6bc7bb
+ hindustan_recall_refuses_tt: "#N Этот наместник ОТКАЖЕТСЯ.#! Он укоренился (корни 60 или больше) и нелоялен (лояльность ниже 50) или уже открыто неповинуется. Он останется в своей провинции, и тогда нам придётся помиловать его, пойти на него походом или оставить всё как есть." # en:ad73b32a
+ hindustan_recall_obeys_tt: "Этот наместник явится или, если его корни 60 или больше, попросит условий." # en:5439dd8e
+ governorate_3_annex_cost_tt: "Власть султана #N -25#! (нужно 25). Максимальный контроль во всех владениях провинции -10 на пять лет." # en:aed0580f
+ hindustan_formable_seat_tt: "Организация «$hindustan$» больше не существует, или мы её престол" # en:0628d4c3
+ diplomatic_status_hindustan_name: "Член Индостана" # en:d1360a1d
+ diplomatic_status_hindustan_tooltip: "Эта держава принадлежит Индостану: это собственный престол султана, одно из его наместничеств или зависимый царь." # en:18a90c46
+ hindustan_list_who_tt: "Султан, его наместники и зависимые цари:" # en:4c61b462
+ hindustan_debug_kill_governor.title: "ОТЛАДКА: умирает наместник" # en:4f295f2e
+ hindustan_debug_kill_governor.desc: "Для тестирования. Наместник одного из наших наместничеств сегодня умирает." # en:f47f8fb1
+ hindustan_debug_kill_governor.a: "Пусть умрёт." # en:b759e637
+ hindustan_debug_roots.title: "ОТЛАДКА: наместники пускают корни" # en:7ca2ce13
+ hindustan_debug_roots.desc: "Для тестирования. Каждый наш наместник получает 40 корней." # en:be668345
+ hindustan_debug_roots.a: "Добавить 40 корней." # en:b40ab9bb
+ hindustan_debug_authority.title: "ОТЛАДКА: власть султана +25" # en:8face6a8
+ hindustan_debug_authority.desc: "Для тестирования. Повышает власть султана на 25." # en:add2c0ce
+ hindustan_debug_authority.a: "Добавить 25." # en:356b8ab8
+ hindustan_debug_authority_down.title: "ОТЛАДКА: власть султана -25" # en:b0adef5f
+ hindustan_debug_authority_down.desc: "Для тестирования. Понижает власть султана на 25." # en:1546b54d
+ hindustan_debug_authority_down.a: "Отнять 25." # en:b4baeef3
+ hindustan_debug_governor_cbs.title: "ОТЛАДКА: наместники получают поводы к войне" # en:725153c0
+ hindustan_debug_governor_cbs.desc: "Для тестирования. Каждый наш наместник получает повод к завоевательной войне против одного соседа, который нам не принадлежит." # en:3d0afd9e
+ hindustan_debug_governor_cbs.a: "Раздать." # en:a018a94a
+ hindustan_debug_my_cb.title: "ОТЛАДКА: повод к войне для этого наместника" # en:2a5e1c27
+ hindustan_debug_my_cb.desc: "Для тестирования. Мы получаем повод к завоевательной войне против каждого соседа, который не принадлежит нашему сюзерену." # en:7527b0db
+ hindustan_debug_my_cb.a: "Дать." # en:27bcc131
+ hindustan_debug_my_loyalty.title: "ОТЛАДКА: этот наместник становится нелоялен" # en:03818a3f
+ hindustan_debug_my_loyalty.desc: "Для тестирования. Наша лояльность двору падает на 40 на пять лет, а наши корни поднимаются до 70." # en:2d21569a
+ hindustan_debug_my_loyalty.a: "Быть посему." # en:32391932
+ STATIC_MODIFIER_NAME_hindustan_debug_disloyal: "ОТЛАДКА: нелоялен" # en:1deb4e9e
+ STATIC_MODIFIER_DESC_hindustan_debug_disloyal: "Для тестирования." # en:62cd77b8
+ name_makhduma_jahan: "Махдума-йи Джахан" # en:194798da
+ name_mubarak_khan: "Мубарак-хан" # en:1dd450b1
+ name_khudavandzada: "Худавандзада" # en:85046d09
+ name_davar_malik: "Давар-малик" # en:28d925d4
+ governorate.3.e: "Среди пришельцев из Хорасана и Ирака найдутся люди получше наших." # en:0bf83c14
+ governorate_3_foreigner_tt: "Провинцию [target_country.GetName] с корнями 0 получает нотабль из западных исламских земель (хорасанец, перс, араб или тюрк). В Индостане у него нет никого, кроме султана, поэтому его лояльность +10 на десять лет." # en:1f725958
+ governorate.3.f: "Индус, знающий страну, послужит нам лучше тюрка, который её не знает." # en:be685ba8
+ governorate_3_hindu_tt: "Провинцию [target_country.GetName] с корнями 0 получает индус из этой провинции.\n\nПока у нас служат наместники-индусы, один даёт индусской знати и зиммиям +10% удовлетворённости, а индусской знати ещё и +50% влияния; двое — +12,5% и +75%; трое и более — +15% и +100%. Эмиры теряют вдвое меньше удовлетворённости, чем получает индусская знать.\n\nКаждый другой наместник получает лояльность -10 на десять лет." # en:8577f584
+ STATIC_MODIFIER_NAME_governorate_sultans_creature: "Человек султана" # en:3e509592
+ STATIC_MODIFIER_DESC_governorate_sultans_creature: "Чужак, поставленный над провинцией, у которого в этой стране нет никого, кроме пославшего его султана." # en:a6912e6f
+ STATIC_MODIFIER_NAME_governorate_hindu_colleague: "Индус среди наместников" # en:1c12e420
+ STATIC_MODIFIER_DESC_governorate_hindu_colleague: "Двор отдал провинцию индусу. Другие наместники сочли это оскорблением." # en:46718b16
+ STATIC_MODIFIER_NAME_governorate_taken_in_hand: "Взята в руки короны" # en:186d3245
+ STATIC_MODIFIER_DESC_governorate_taken_in_hand: "Провинция разом лишилась наместника и его двора. Чиновники короны ещё только осваиваются." # en:96ae0316
+ STATIC_MODIFIER_NAME_court_hindu_governors_1: "Наместник-индус на службе" # en:82e97eef
+ STATIC_MODIFIER_DESC_court_hindu_governors_1: "Одной из наших провинций управляет индус." # en:583e2967
+ STATIC_MODIFIER_NAME_court_hindu_governors_2: "Два наместника-индуса на службе" # en:e5b0ea1d
+ STATIC_MODIFIER_DESC_court_hindu_governors_2: "Двумя нашими провинциями управляют индусы." # en:13f18ab9
+ STATIC_MODIFIER_NAME_court_hindu_governors_3: "Наместники-индусы на службе" # en:4e2d32f3
+ STATIC_MODIFIER_DESC_court_hindu_governors_3: "Тремя или более нашими провинциями управляют индусы." # en:86abd599
+ governor_refused_summons: "Отверг вызов" # en:1425a6d9
+ HEIR_SELECTION_CHILD_DESC: "• Не достиг совершеннолетия (-150)" # en:a559e9c4
+ HEIR_SELECTION_SULTANS_SON_DESC: "• Сын султана (+50)" # en:4e48e198
+ MODIFIER_TYPE_NAME_hindustan_law_price_cost_modifier: "Цена указа султана" # en:fda5198f
+ MODIFIER_TYPE_DESC_hindustan_law_price_cost_modifier: "Изменяет цену смены закона Индостана." # en:f91481e1
+ io_opinion_hindustan: "Собрат по Индостану" # en:dd52a08a
+ governorate.10.title: "Вызов ко двору" # en:22c8fb4a
+ governorate.10.desc: "Пришёл приказ султана. Нам велено передать провинцию другому и явиться ко двору. Иных, кто откликался на такой вызов, осыпали почестями и отправляли в провинции побогаче. Иных больше не видели. Наши офицеры ждут, что мы сделаем." # en:49ca060b
+ governorate.10.a: "Султан повелевает — мы повинуемся." # en:ac5d5eb8
+ governorate.10.b: "Граница не может обойтись без нас. Пошлите нашего сына и наши дары и просите позволения остаться." # en:2d20eb69
+ governorate.10.c: "Мы не подставим шею под этот меч." # en:21e0fc52
+ governorate_10_come_tt: "Мы передаём провинцию. Двор из собственной казны выплачивает нам наш доход за шесть месяцев — на дорогу и на домочадцев. Наш преемник начинает с корнями 15. Что султан сделает с нами при дворе — решать ему." # en:504dd89a
+ governorate_10_terms_tt: "Мы посылаем в дар наш доход за три месяца и сына, который будет жить при дворе. Султан может согласиться и оставить нас в провинции на пять лет или настоять на своём. Просить можно лишь раз в пять лет." # en:cf24dce7
+ governorate_10_refuse_tt: "Мы остаёмся в открытом неповиновении с лояльностью -30, пока дело не решится, а наши корни вырастают на 10. Власть султана падает на 10. Султан должен помиловать нас, пойти на нас походом или оставить всё как есть." # en:7b7410b9
+ governorate.11.title: "Наместник является ко двору" # en:707575d5
+ governorate.11.desc: "[target_character.GetName], недавний наместник провинции [target_country.GetName], передал свою провинцию и явился, как ему было велено. Он стоит в зале приёмов, за ним — его сыновья, и каждый наместник Индостана услышит, что с ним будет дальше." # en:a2cfa78e
+ governorate.11.a: "Хилат и место у трона. Пусть все видят, что послушание вознаграждается." # en:041574fa
+ governorate.11.b: "Ему дозволено удалиться в свой дом." # en:c07a4843
+ governorate.11.c: "На жалованье наместника так не богатеют. Забрать всё обратно." # en:b2c99b78
+ governorate_11_honour_tt: "Мы тратим наш доход за три месяца на его халаты, дом и содержание. Каждый наместник получает лояльность +5 на пять лет. Могущественный и прославленный эмир отныне навсегда остаётся при дворе, и каждый такой человек даёт эмирам и Дивану на четверть больше влияния. Власть султана +3, если не утверждено «Назначение на срок»." # en:b54a26be
+ governorate_11_strip_tt: "Мы забираем годовой доход его провинции, и живым он из дворца не выходит. Власть султана +5, если не утверждено «Назначение на срок». Каждый наместник получает лояльность -10 на десять лет, и каждый вспомнит об этом, когда придёт его собственный вызов." # en:fa1982cd
+ governorate.12.title: "Наместник просит позволения остаться" # en:5774b561
+ governorate.12.desc: "[target_character.GetName] из провинции [target_country.GetName] не явился. Вместо него прибыли сын, караван с дарами и письмо: на границе неспокойно, доходы собраны лишь наполовину, и никто другой не знает этой страны. Он умоляет оставить его там, где он есть." # en:c514f8a1
+ governorate.12.a: "Сына и дары оставить. Пусть остаётся." # en:ffe08608
+ governorate.12.b: "Ему было велено явиться, а не писать." # en:1632cac4
+ governorate_12_accept_tt: "Власть султана -5. Он сохраняет провинцию, и его нельзя отозвать пять лет. Его лояльность +10 на пять лет." # en:7870a42b
+ governorate_12_insist_tt: "Теперь он должен либо явиться, либо отказаться." # en:c85f7a8a
+ governorate.13.title: "Двор настаивает" # en:93412e05
+ governorate.13.desc: "Наши дары приняли, сына оставили при дворе, а в ответ пришёл тот же приказ, что и прежде, только короче." # en:003dcf23
+ governorate.4.b: "Напишите, что он прощён и утверждён." # en:5a715eaa
+ governorate.4.c: "Пусть сидит. Есть беды и поближе." # en:1a123fe8
+ governorate_4_pardon_tt: "Власть султана -15. Его неповиновение прекращается, и его нельзя отозвать пять лет." # en:aaf0ced8
+ governorate_4_ignore_tt: "Он остаётся в неповиновении с лояльностью -30, и пока это длится, власть султана теряет 0,05 в месяц. Позже мы можем снова его отозвать, помиловать или пойти на него походом." # en:da712242
+ STATIC_MODIFIER_NAME_governorate_in_defiance: "В неповиновении двору" # en:b96eb9b0
+ STATIC_MODIFIER_DESC_governorate_in_defiance: "Этот наместник отверг вызов и сидит в своей провинции." # en:9982eaef
+ STATIC_MODIFIER_NAME_governorate_pleaded_the_frontier: "Оставлен на посту" # en:b54a7ada
+ STATIC_MODIFIER_DESC_governorate_pleaded_the_frontier: "Двор принял просьбу этого наместника остаться." # en:f6eb470b
+ STATIC_MODIFIER_NAME_governorate_men_who_came: "Что бывает с теми, кто является" # en:6bf2d983
+ STATIC_MODIFIER_DESC_governorate_men_who_came: "Наместника, откликнувшегося на вызов, лишили всего и убили." # en:43f93c0b
+ STATIC_MODIFIER_NAME_governorate_honoured_at_court: "Послушание вознаграждено" # en:dfdb5edd
+ STATIC_MODIFIER_DESC_governorate_honoured_at_court: "Наместника, откликнувшегося на вызов, почтили при дворе." # en:95fe9b2b
+ governor_decision_rooted_tt: "Наши корни в провинции 60 или больше" # en:3b8c508b
+ governor_khutba_opening_tt: "Двор не может ответить: мы уже бросили ему вызов, или власть султана ниже 30, или двор ведёт войну и его военная усталость превышает четверть предела, или наша собственная военная сила больше, чем у двора, или она составляет не меньше половины силы двора, пока двор проигрывает войну (его военный счёт ниже -25 или ниже 0 в войне, идущей больше трёх лет)" # en:21846b6f
+ governor_khutba_disloyal_tt: "Наша лояльность двору ниже 50" # en:3e2202b4
+ governor_read_khutba.title: "Читать хутбу с нашим именем" # en:92bb0cd4
+ governor_read_khutba.desc: "Пятничная проповедь называет имя правителя, а монета несёт его имя. Здесь и то и другое всё ещё носит имя султана, который далеко и которому хватает своих забот. Провинция, её войска и её доходы и так наши. Велеть читать с минбара наше собственное имя — значит сказать это вслух." # en:efb951e9
+ governor_read_khutba.a: "Пусть прочтут в пятницу, а в субботу начнут чеканить на монетном дворе." # en:43096aa2
+ governor_read_khutba_effect_tt: "Мы перестаём быть наместником и правим как султан в собственном праве, в ранге королевства. Двор теряет 10 единиц власти султана и должен решить, наказать нас или стерпеть." # en:80967f59
+ governor_claim_throne.title: "Притязать на трон" # en:a1612440
+ governor_claim_throne.desc: "Делийский трон не раз доставался наместнику с самым сильным войском и самой короткой дорогой. Прежде чем выступить, мы можем кое-что пообещать другим наместникам, и те, кто встанет на нашу сторону, потребуют от нас исполнения." # en:87c1b89b
+ governor_claim_throne.a: "Скажите им, что их сыновья сохранят их провинции." # en:a032ce38
+ governor_claim_throne.b: "Скажите им, что двор будет брать меньшую долю." # en:43e4ae16
+ governor_claim_throne.c: "Мы ничего не обещаем. Войско — вот обещание." # en:8d5edae9
+ governor_claim_near_or_prince_tt: "Мы граничим с землями, которыми султан владеет сам, или наш наместник — принц султанского дома" # en:12eba543
+ governor_claim_strength_tt: "Наша военная сила составляет не меньше 40% силы султана" # en:7ef39e28
+ governor_claim_pledge_hereditary_tt: "Мы обещаем закон «Наследственные наместники». Если мы займём трон, у нас будет два года, чтобы его принять. Сдержим слово — власть султана +10 и лояльность каждого наместника +10. Нарушим — власть султана -30 и лояльность каждого наместника -30 на десять лет. Наместники вдвое охотнее встают на нашу сторону." # en:05913f98
+ governor_claim_pledge_share_tt: "Мы обещаем закон «Лёгкая доля». Если мы займём трон, у нас будет два года, чтобы его принять. Сдержим слово — власть султана +10 и лояльность каждого наместника +10. Нарушим — власть султана -30 и лояльность каждого наместника -30 на десять лет. Наместники вдвое охотнее встают на нашу сторону." # en:6c4ec0ba
+ governor_claim_no_pledge_tt: "Мы ничего не обещаем и ничего не будем должны, если победим." # en:f9f94ab6
+ governor_claim_throne_effect_tt: "Мы покидаем двор и начинаем войну за столицу султана. Каждый другой наместник решает, встать ли на нашу сторону; те, кто встанет, становятся нашими союзниками, а в случае победы — нашими наместниками. Независимых соседей двора просят о помощи. Если мы отнимем столицу у престола Индостана, трон наш." # en:eedbab70
+ governorate.20.title: "Наместник объявляет себя султаном" # en:99d9572d
+ governorate.20.desc: "В пятницу в провинции [target_country.GetName] хутбу прочли на имя [target_character.GetName], а тамошний монетный двор чеканит монету с его именем. Письма он не прислал. Оно и не требовалось." # en:017fe3f4
+ governorate.20.a: "Он ответит за это головой." # en:e512ca24
+ governorate.20.b: "У нас есть беды поближе. Пусть играет в царя." # en:1d7163c1
+ governorate_20_punish_tt: "На десять лет мы получаем против державы [target_country.GetName] повод к войне «Привести наместника к повиновению». Мнение каждой стороны о другой падает на 200." # en:cca94bdd
+ governorate_20_ignore_tt: "Власть султана падает ещё на 15. Корни каждого оставшегося наместника вырастают на 5, а его лояльность падает на 10 на десять лет." # en:fa4c1312
+ governorate.21.title: "Наместник притязает на трон" # en:2e20812c
+ governorate.21.desc: "[target_character.GetName] из провинции [target_country.GetName] покинул её со всем своим войском и идёт на столицу. В письмах другим наместникам он называет трон своим. Некоторые из них нам ещё не ответили." # en:d72d4efd
+ governorate.21.a: "Созвать войско." # en:87b88b12
+ governorate_21_war_tt: "Мы воюем за свою столицу. Если она падёт перед ним, падёт и трон." # en:68a17873
+ governorate.22.title: "Претендент просит нашей поддержки" # en:ebcd9a08
+ governorate.22.desc: "[target_character.GetName] из провинции [target_country.GetName] заявил притязания на трон и идёт на столицу. Его гонец стоит в нашем зале с письмом и обещанием и хочет получить ответ до отъезда." # en:61990981
+ governorate.22.a: "Мы с ним." # en:fef33c7f
+ governorate.22.b: "Мы держим нашу провинцию для султана." # en:dd9ef80c
+ governorate_22_back_tt: "Мы покидаем двор и становимся союзником претендента. Если он займёт трон, мы снова станем его наместником, и он будет должен нам то, что обещал." # en:0bcd4113
+ governorate_22_loyal_tt: "Наша лояльность +15 на десять лет." # en:b8639b18
+ governorate.23.title: "Претендент на Дели просит нашей помощи" # en:c31b8f5f
+ governorate.23.desc: "[target_character.GetName], ещё недавно наместник державы [governorate_court.GetName], заявил притязания на её трон и просит нас встать на его сторону против двора." # en:6c0a5bb7
+ governorate.23.a: "Его враг — наш враг. Мы поможем." # en:1da0447b
+ governorate.23.b: "Пусть грызутся без нас." # en:6b26e6da
+ governorate_23_help_tt: "Мы становимся союзником претендента." # en:b3c9d8b5
+ hindustan.3.title: "Обещание сдержано" # en:65217b6d
+ hindustan.3.desc: "То, что было обещано в походе, стало законом. Наместники, перешедшие к нам, сделали это под наше слово, и слово сдержано." # en:01e92640
+ hindustan.3.a: "Слово султана должно чего-то стоить." # en:9ccc70ed
+ hindustan_3_tt: "Власть султана +10. Каждый наместник получает лояльность +10 на десять лет." # en:4a398f01
+ hindustan.4.title: "Обещание нарушено" # en:76ef8f0e
+ hindustan.4.desc: "Два года на троне, а закон, обещанный наместникам в походе, так и не принят. Они перестали спрашивать. Они начали писать друг другу." # en:f30f6781
+ hindustan.4.a: "Привыкнут." # en:b4c9cbbf
+ hindustan_4_tt: "Власть султана -30. Каждый наместник получает лояльность -30 на десять лет." # en:60929c52
+ STATIC_MODIFIER_NAME_governorate_khutba_in_own_name: "Хутба с собственным именем" # en:3f3f2cec
+ STATIC_MODIFIER_DESC_governorate_khutba_in_own_name: "Этот правитель был наместником и велел читать с минбара собственное имя." # en:a0d0d231
+ STATIC_MODIFIER_NAME_governorate_a_governor_made_himself_sultan: "Наместник объявил себя султаном" # en:6e7d55a4
+ STATIC_MODIFIER_DESC_governorate_a_governor_made_himself_sultan: "Один из наместников двора объявил себя султаном и не был наказан." # en:c1bb1653
+ STATIC_MODIFIER_NAME_governorate_stood_by_the_sultan: "Верен султану" # en:06f81614
+ STATIC_MODIFIER_DESC_governorate_stood_by_the_sultan: "Этот наместник отверг письмо претендента." # en:ebfd4f77
+ STATIC_MODIFIER_NAME_hindustan_pledge_broken: "Нарушенное слово султана" # en:3b0639de
+ STATIC_MODIFIER_DESC_hindustan_pledge_broken: "Султан занял трон, пообещав кое-что наместникам, и не сдержал обещания." # en:f8822ed4
+ STATIC_MODIFIER_NAME_hindustan_pledge_kept: "Слово султана" # en:753cc9f4
+ STATIC_MODIFIER_DESC_hindustan_pledge_kept: "Султан сдержал обещание, данное наместникам в походе." # en:2166d6eb
+ hindustan_debug_summon_me.title: "ОТЛАДКА: двор вызывает нас" # en:bd8619fb
+ hindustan_debug_summon_me.desc: "Для тестирования. Немедленно посылает этому наместнику вызов ко двору." # en:f0131550
+ hindustan_debug_summon_me.a: "Послать." # en:28f53cea
+ hindustan_debug_seat_heir.title: "ОТЛАДКА: назначить наследника с наибольшим счётом" # en:8fe5ed4d
+ hindustan_debug_seat_heir.desc: "Для тестирования. Назначает наследником члена дома с наибольшим счётом, если игра назвала кого-то другого." # en:0c070f3f
+ hindustan_debug_seat_heir.a: "Назначить." # en:c80ceae6
+ hindustan_law_needs_authority_45_tt: "Власть султана не ниже 45" # en:1fb07d61
+ hindustan_law_needs_authority_50_tt: "Власть султана не ниже 50" # en:6c91f2de
+ hindustan_law_needs_authority_55_tt: "Власть султана не ниже 55" # en:5e88e327
+ hindustan_law_needs_authority_65_tt: "Власть султана не ниже 65" # en:548652c3
+ hindustan_law_needs_authority_80_tt: "Власть султана не ниже 80" # en:cbb7312c
+ hindustan_law_costs_authority_15_tt: "Власть султана #N -15#!" # en:08ef70f1
+ hindustan_law_costs_authority_30_tt: "Власть султана #N -30#!" # en:96ebb03f
+ hindustan_reform_newswriters: "Осведомители в провинциях" # en:ab5ec00a
+ hindustan_reform_newswriters_desc: "Осведомитель в каждой провинции, назначенный двором и докладывающий только ему.\n\n#T После утверждения#!\nНаместнику возвращается четверть лояльности, которую он теряет из-за корней.\n\n#T Для утверждения#!\n• Власть султана 60 или больше\n• Не меньше половины наместников лояльны (50 или больше) и готовы явиться при отзыве\n• Стоит 35 единиц власти султана" # en:46554908
+ newswriters_not_yet: "Без осведомителей" # en:fcbfa89a
+ newswriters_not_yet_desc: "Двор знает о своих провинциях то, что наместники соизволят ему сообщить." # en:b4bc682c
+ newswriters_established: "Осведомители назначены" # en:b2e69b97
+ newswriters_established_desc: "В каждой провинции сидит осведомитель и пишет двору с каждой почтой. У наместника, за которым следят, меньше простора для своеволия: ему возвращается четверть лояльности, которую он теряет из-за корней.\n\nПервая из шести реформ. Стоит 35 единиц власти султана; нужно 60." # en:4eb78cc1
+ hindustan_reform_needs_newswriters_tt: "Утверждена реформа «Осведомители в провинциях»" # en:c7f1e837
+ hindustan_reform_muster_roll: "Смотровая роспись" # en:7abeaa8e
+ hindustan_reform_muster_roll_desc: "Каждая лошадь заклеймена, и каждый всадник описан в росписи, чтобы людей, которых наместнику платят за содержание, можно было пересчитать.\n\n#T После утверждения#!\nНаместники отсылают двору в полтора раза больше.\n\n#T Для утверждения#!\n• Власть султана 65 или больше\n• Не меньше 60% наместников лояльны (50 или больше) и готовы явиться при отзыве\n• Утверждена реформа «Осведомители в провинциях»\n• Стоит 40 единиц власти султана" # en:82ca356c
+ muster_roll_not_yet: "Без смотровой росписи" # en:22f87587
+ muster_roll_not_yet_desc: "У наместника столько войска, сколько он говорит." # en:0ba85272
+ muster_roll_established: "Смотровая роспись ведётся" # en:5bb51205
+ muster_roll_established_desc: "Лошадей клеймят, людей описывают, и проверяющие двора их пересчитывают. Наместники отсылают двору в полтора раза больше.\n\nВторая из шести реформ. Стоит 40 единиц власти султана; нужно 65 и осведомители." # en:3fc8a527
+ hindustan_reform_needs_muster_roll_tt: "Утверждена реформа «Смотровая роспись»" # en:e739fedd
+ hindustan_reform_provincial_diwans: "Провинциальные Диваны" # en:38a06732
+ hindustan_reform_provincial_diwans_desc: "Рядом с каждым наместником — податной чиновник, который ведёт счета провинции и отвечает перед двором, а не перед наместником.\n\n#T После утверждения#!\nНаместники отсылают двору в полтора раза больше, и возвращается ещё четверть лояльности, теряемой из-за корней.\n\n#T Для утверждения#!\n• Власть султана 70 или больше\n• Не меньше 70% наместников лояльны (50 или больше) и готовы явиться при отзыве\n• Утверждена реформа «Смотровая роспись»\n• Стоит 45 единиц власти султана" # en:047f3150
+ provincial_diwans_not_yet: "Без провинциальных Диванов" # en:6370a7cc
+ provincial_diwans_not_yet_desc: "Наместник сам собирает доходы и сам ведёт им счёт." # en:27202106
+ provincial_diwans_established: "Провинциальные Диваны учреждены" # en:063eddc5
+ provincial_diwans_established_desc: "Меч и кошелёк провинции в разных руках. Наместники отсылают в полтора раза больше, и возвращается ещё четверть лояльности, теряемой из-за корней.\n\nТретья из шести реформ. Стоит 45 единиц власти султана; нужно 70 и смотровая роспись." # en:9a687dee
+ hindustan_reform_needs_provincial_diwans_tt: "Утверждена реформа «Провинциальные Диваны»" # en:b9331d33
+ hindustan_reform_fixed_terms: "Назначение на срок" # en:913eceba
+ hindustan_reform_fixed_terms_desc: "Наместничество держат определённое число лет, а затем, как само собой разумеется, сдают.\n\n#T После утверждения#!\nВызов ко двору не стоит власти, отказывается от него только наместник, уже находящийся в неповиновении, преемник начинает с корнями 30, и возвращается ещё четверть лояльности, теряемой из-за корней.\n\n#T Для утверждения#!\n• Власть султана 75 или больше\n• Не меньше 80% наместников лояльны (50 или больше) и готовы явиться при отзыве\n• Утверждена реформа «Провинциальные Диваны»\n• Стоит 45 единиц власти султана" # en:a59ad79c
+ fixed_terms_not_yet: "Должность по усмотрению" # en:fef2b6db
+ fixed_terms_not_yet_desc: "Наместник держит провинцию, пока его не отзовут, а отзыв — целое событие." # en:bc0e3f19
+ fixed_terms_established: "Сроки установлены" # en:af59807c
+ fixed_terms_established_desc: "Вызов ко двору — обычное завершение срока, а не угроза. Он не стоит власти, отказывается от него только наместник, уже находящийся в неповиновении, а преемник начинает с корнями 30. Возвращается ещё четверть лояльности, теряемой из-за корней.\n\nЧетвёртая из шести реформ. Стоит 45 единиц власти султана; нужно 75 и провинциальные Диваны." # en:bf06f246
+ hindustan_reform_needs_fixed_terms_tt: "Утверждена реформа «Назначение на срок»" # en:ec253343
+ hindustan_reform_treasury_salaries: "Жалованье из казны" # en:44a19f4a
+ hindustan_reform_treasury_salaries_desc: "Наместники получают жалованье от двора, а не из того, что сумеют собрать в своих провинциях.\n\n#T После утверждения#!\nКорни больше не стоят наместнику лояльности. Наместники отсылают на 15% меньше и немного лояльнее.\n\n#T Для утверждения#!\n• Власть султана 85 или больше\n• Не меньше 90% наместников лояльны (50 или больше) и готовы явиться при отзыве\n• Утверждена реформа «Назначение на срок»\n• Стоит 50 единиц власти султана" # en:7bd0a64d
+ treasury_salaries_not_yet: "Содержание от провинции" # en:7e1560de
+ treasury_salaries_not_yet_desc: "Наместник живёт за счёт своей провинции, и чем дольше он её держит, тем больше она становится его." # en:910ad5f9
+ treasury_salaries_established: "Жалованье платит казна" # en:faf96300
+ treasury_salaries_established_desc: "Жалованье наместника идёт от двора, какой бы провинцией он ни управлял. Корни больше не стоят лояльности: укоренившийся наместник — просто сильный наместник. Наместники отсылают на 15% меньше и немного лояльнее.\n\nПятая из шести реформ. Стоит 50 единиц власти султана; нужно 85 и назначение на срок." # en:bcc5bcb9
+ hindustan_reform_needs_treasury_salaries_tt: "Утверждена реформа «Жалованье из казны»" # en:760e4522
+ hindustan_reform_one_coin: "Одна монета, одна хутба" # en:174e9b5f
+ hindustan_reform_one_coin_desc: "Во всех монетных дворах чеканится только монета султана, и со всех минбаров читается только его имя.\n\n#T После утверждения#!\nЛояльность наместников +10, и пока власть султана 30 или больше, ни один наместник не может читать хутбу с собственным именем.\n\n#T Для утверждения#!\n• Власть султана 100\n• Все наместники лояльны (50 или больше) и готовы явиться при отзыве\n• Утверждена реформа «Жалованье из казны»\n• Стоит 60 единиц власти султана" # en:2be4b126
+ one_coin_not_yet: "Много монетных дворов" # en:94091431
+ one_coin_not_yet_desc: "Провинциальные монетные дворы чеканят то, что велят их наместники." # en:f992ab92
+ one_coin_established: "Одна монета, одна хутба" # en:174e9b5f
+ one_coin_established_desc: "Все монетные дворы Индостана чеканят монету султана. Лояльность наместников +10, и пока власть султана 30 или больше, ни один наместник не может читать хутбу с собственным именем.\n\nПоследняя из шести реформ. Стоит 60 единиц власти султана; нужно 100 и жалованье из казны." # en:af37c860
+ hindustan_reform_needs_one_coin_tt: "Утверждена реформа «Одна монета, одна хутба»" # en:2c6453da
+ governor_khutba_one_coin_tt: "Двор не утвердил реформу «Одна монета, одна хутба», или власть султана ниже 30" # en:1e3e1c47
+ AUTO_MODIFIER_NAME_governor_roots_relief: "Реформы двора" # en:ae6726c3
+ AUTO_MODIFIER_DESC_governor_roots_relief: "Реформы Индостана возвращают часть лояльности, которую наместник теряет из-за корней: по четверти за осведомителей, провинциальные Диваны и назначение на срок, и всю целиком, когда жалованье платит казна." # en:3ba7c60e
+ hindustan_law_needs_authority_60_tt: "Власть султана не ниже 60" # en:0c7bd07e
+ hindustan_law_needs_authority_70_tt: "Власть султана не ниже 70" # en:1ec4f829
+ hindustan_law_needs_authority_75_tt: "Власть султана не ниже 75" # en:c338f3ae
+ hindustan_law_needs_authority_85_tt: "Власть султана не ниже 85" # en:65ea72f4
+ hindustan_law_needs_authority_100_tt: "Власть султана не ниже 100" # en:de11b417
+ hindustan_law_costs_authority_35_tt: "Власть султана #N -35#!" # en:b6e7dc49
+ hindustan_law_costs_authority_45_tt: "Власть султана #N -45#!" # en:bf8f0cb6
+ hindustan_law_costs_authority_50_tt: "Власть султана #N -50#!" # en:c6c6a8a9
+ hindustan_law_costs_authority_60_tt: "Власть султана #N -60#!" # en:dec25487
+ hindustan.11.title: "Мятежники усмирены" # en:7c01aa29
+ hindustan.11.desc: "Восстание окончено. Его вожаки мертвы или бежали, а провинции, следившие, куда всё повернётся, увидели." # en:d1e8983e
+ hindustan.11.a: "Выставить головы у ворот." # en:b073ba15
+ hindustan_11_tt: "Власть султана +3." # en:e4cc22a8
+ hindustan.12.title: "Победа в войне" # en:72fad865
+ hindustan.12.desc: "Война окончена, и войско султана взяло верх. Победа — самый ясный довод, какой может привести трон, и его слышат в каждой провинции." # en:5b65ad41
+ hindustan.12.a: "Пусть о победе возвестят с минбаров." # en:8dd57e5a
+ hindustan_12_tt: "Власть султана +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_victory_gain').GetValue|1]: 2,5 за победу, 0,5 за каждое владение, полученное по миру, и 0,25 за каждое владение правителя, ставшего по итогам войны нашим подданным." # en:d5c88de0
+ hindustan.13.title: "Наместник приведён к повиновению" # en:57f311a7
+ hindustan.13.desc: "Держава [target_country.GetName] бросила вызов двору, и двор пошёл на неё и победил. Ни один наместник Индостана не пропустит этот урок." # en:6c09b6c2
+ hindustan.13.a: "Разослать весть всем наместникам." # en:ecf5bc52
+ hindustan_13_tt: "Власть султана +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_heel_gain').GetValue|1]: 1,25 за каждую его провинцию, но не меньше 10." # en:163deda8
+ hindustan.14.title: "Новый город" # en:60175489
+ hindustan.14.desc: "Под нашей властью поселение [target_location.GetName] выросло в город: стены, пятничная мечеть, рынок, притягивающий всю округу. Султана узнают по городам, которые он оставляет." # en:b7a39066
+ hindustan.14.a: "Пусть процветает во имя наше." # en:4ac6d57c
+ hindustan_14_tt: "Власть султана +1,5." # en:a7647611
+ hindustan.15.title: "Наместничество за пределами Индостана" # en:80239e0b
+ hindustan.15.desc: "Новый наместник держит от нашего имени провинцию [target_country.GetName], в стране, которая прежде никогда не подчинялась Дели. Грамота султана теперь простирается дальше, чем прежде." # en:ace6157f
+ hindustan.15.a: "В пятницу там прочтут его имя." # en:de7cd820
+ hindustan_15_tt: "Власть султана +[ROOT.GetCountry.MakeScope.GetVariable('hindustan_new_provinces_gain').GetValue|1]: 2,5 за каждую провинцию наместничества за пределами региона Индостан." # en:a1ecea5e
+ hindustan.11.b: "Больше не показывать мне донесения об усмирённых мятежниках." # en:ce3cc607
+ hindustan.12.b: "Больше не показывать мне донесения о выигранных войнах." # en:5e8bce27
+ hindustan.13.b: "Больше не показывать мне донесения о наместниках, приведённых к повиновению." # en:9695507e
+ hindustan.14.b: "Больше не показывать мне донесения о новых городах." # en:18d139c7
+ hindustan.15.b: "Больше не показывать мне донесения о новых наместничествах." # en:14e340a5
+ hindustan_report.c: "Больше не показывать мне ни одного из этих донесений." # en:8292df2b
+ hindustan_reform_obedient_50_tt: "Не меньше 50% наместников лояльны (50 или больше) и явились бы при отзыве" # en:ba35eecd
+ hindustan_reform_obedient_60_tt: "Не меньше 60% наместников лояльны (50 или больше) и явились бы при отзыве" # en:fb5241f4
+ hindustan_reform_obedient_70_tt: "Не меньше 70% наместников лояльны (50 или больше) и явились бы при отзыве" # en:5d84582d
+ hindustan_reform_obedient_80_tt: "Не меньше 80% наместников лояльны (50 или больше) и явились бы при отзыве" # en:852d1d3d
+ hindustan_reform_obedient_90_tt: "Не меньше 90% наместников лояльны (50 или больше) и явились бы при отзыве" # en:cba74618
+ hindustan_reform_obedient_100_tt: "Все наместники лояльны (50 или больше) и явились бы при отзыве" # en:68f6cd86
+ HIND_RECALL_TERMS: "Просит условий" # en:2f0b77e8
+ AUTO_MODIFIER_NAME_court_amirs_of_repute: "Могущественные прославленные эмиры при дворе" # en:4e529428
+ AUTO_MODIFIER_DESC_court_amirs_of_repute: "Наместники, явившиеся по зову и получившие место у трона. Каждый навсегда даёт эмирам и Дивану на четверть больше влияния." # en:3ec8fe36
+ governorate.14.title: "Султан прощает" # en:73bdbbc7
+ governorate.14.desc: "От двора державы [governorate_court.GetName] пришло письмо за личной печатью султана. Наш отказ прощён, а провинция за нами утверждена. О вызове не сказано ни слова." # en:a01a7edd
+ governorate.14.a: "Тогда и здесь о нём говорить больше незачем." # en:b99f3903
+ governorate_14_tt: "Наше неповиновение окончено, и нас нельзя отозвать пять лет." # en:e9db7f11
+ governorate.15.title: "Султан выступает" # en:5c4baa27
+ governorate.15.desc: "Держава [governorate_court.GetName] объявила нас мятежником. Наша грамота отозвана, а войско, которым мы должны были командовать, созывают против нас." # en:1b56f02c
+ governorate.15.a: "Мы знали, что значит отказ." # en:6235bc8e
+ governorate_15_tt: "Мы больше не наместник. Двор на десять лет получает против нас повод к войне, и мнение каждой стороны о другой упало на 100." # en:f1c4e2ed
+ governorate.16.title: "Двор молчит" # en:8f67580f
+ governorate.16.desc: "Мы отвергли вызов, и от двора державы [governorate_court.GetName] не пришло ничего: ни прощения, ни войска. У двора беды поближе — или он хочет, чтобы мы так думали." # en:0ec344a5
+ governorate.16.a: "Тогда ждём и не спускаем глаз с ворот." # en:4588dbac
+ governorate_16_tt: "Мы остаёмся в неповиновении с лояльностью -30. Позже двор может снова вызвать нас, помиловать или пойти на нас походом. Теперь мы можем читать хутбу с собственным именем." # en:b527b36c
+ hindustan_demand_fealty: "Потребовать присяги" # en:6dc82bf8
+ hindustan_demand_fealty_desc: "Призвать индусского правителя субконтинента держать свою землю от нас в качестве зависимого царя.\n\nЕсли он согласится, он станет нашим саамантой, а власть султана вырастет на четверть пункта за каждое его владение. Если откажется, мы получим повод к войне за его подчинение и потеряем 10 единиц власти за оскорбление. Правитель, у которого не меньше половины нашей военной силы, всегда отказывается.\n\nСтоит 5 единиц власти султана. Раз в пять лет." # en:5384b295
+ hindustan_demand_fealty_choose: "К какому правителю обратиться?" # en:87865fb1
+ hindustan_demand_fealty_none: "@trigger_no! На субконтиненте нет независимого индусского правителя, к которому можно обратиться." # en:b8a6049a
+ hindustan_demand_fealty_needs_authority_tt: "Власть султана не ниже 5" # en:56563986
+ hindustan_demand_fealty_cooldown_tt: "За последние пять лет мы не требовали присяги" # en:8c6e6e24
+ hindustan_demand_fealty_effect_tt: "Власть султана #N -5#!. Правитель должен либо согласиться и стать нашим зависимым царём, либо отказаться и дать нам повод к войне за его подчинение (что будет стоить нам ещё 10 единиц власти)." # en:907a9f7f
+ hindustan_name_holy_war: "Назвать цель священной войны" # en:3e4f707f
+ hindustan_name_holy_war_desc: "Велеть провозгласить с минбаров войну против немусульманского правителя субконтинента. На десять лет мы получаем повод к войне за провинцию его столицы.\n\nСтоит 5 единиц власти султана. Раз в пять лет." # en:9fe020c1
+ hindustan_name_holy_war_choose: "Против какого правителя?" # en:ceec1edb
+ hindustan_name_holy_war_none: "@trigger_no! На субконтиненте нет немусульманского правителя, которого можно назвать." # en:aaf4d5c0
+ hindustan_name_holy_war_needs_authority_tt: "Власть султана не ниже 5" # en:56563986
+ hindustan_name_holy_war_cooldown_tt: "За последние пять лет мы не называли цели" # en:afc37883
+ hindustan_name_holy_war_effect_tt: "Власть султана #N -5#!. Мы получаем повод к войне «Претензии на провинцию» за провинцию его столицы." # en:1528ae60
+ hindustan.20.title: "Султан требует присяги" # en:213c400b
+ hindustan.20.desc: "Посол державы [governorate_court.GetName] стоит в нашем зале с халатом, знаменем и письмом. Нам надлежит держать собственную страну как дар султана, платить дань и являться по зову. Что последует за отказом, он не говорит. Ему и не нужно." # en:10b7fb83
+ hindustan.20.a: "Раз мы не можем удержать нашу землю против него, будем держать её от него." # en:80619795
+ hindustan.20.b: "Наши отцы ни от кого не держали эту землю." # en:775e3735
+ hindustan_20_accept_tt: "Мы становимся зависимым царём державы [governorate_court.GetName]: сохраняем свою землю и свою веру и платим дань." # en:e99cf896
+ hindustan_20_refuse_tt: "Держава [governorate_court.GetName] получает повод к войне за наше подчинение, действующий десять лет." # en:3093fcff
+ hindustan.21.title: "Держава [target_country.GetName] преклоняет колено" # en:b4c962cc
+ hindustan.21.desc: "Правитель державы [target_country.GetName] принял халат и знамя и держит свою страну от нас. Ни одно войско не выступило." # en:ac69535c
+ hindustan.21.a: "Внесите его дань в реестр." # en:e8b3a447
+ hindustan_21_tt: "Власть султана вырастает на четверть пункта за каждое его владение." # en:c45b3719
+ hindustan.22.title: "Держава [target_country.GetName] отказывает" # en:40cd91bb
+ hindustan.22.desc: "Наш посол вернулся от правителя державы [target_country.GetName] с так и не развёрнутым халатом. Отказ был публичным, и его повторят при каждом дворе, который следит за нами." # en:f723a044
+ hindustan.22.a: "Значит, он выбрал другой путь." # en:83f85fd7
+ hindustan_22_tt: "Власть султана #N -10#!. На десять лет мы получаем против державы [target_country.GetName] повод к войне «Подчинение»." # en:e8a1e98c
+ hindustan_debug_legitimacy.title: "ОТЛАДКА: легитимность +25" # en:141d08d1
+ hindustan_debug_legitimacy.desc: "Для тестирования. Добавляет 25 легитимности." # en:5776c4b4
+ hindustan_debug_legitimacy.a: "Добавить 25." # en:356b8ab8
+ hindustan_debug_stability.title: "ОТЛАДКА: стабильность +25" # en:741cc7c2
+ hindustan_debug_stability.desc: "Для тестирования. Добавляет 25 стабильности." # en:fb2e0b57
+ hindustan_debug_stability.a: "Добавить 25." # en:356b8ab8
+ hindustan_debug_hindu_cbs.title: "ОТЛАДКА: поводы к войне против индусских соседей" # en:876cdcf1
+ hindustan_debug_hindu_cbs.desc: "Для тестирования. Даёт нам повод к завоеванию и повод к подчинению против каждого индусского соседа." # en:d7371eb2
+ hindustan_debug_hindu_cbs.a: "Раздать." # en:a018a94a
+ hindustan_debug_new_city.title: "ОТЛАДКА: новый город" # en:399be0d3
+ hindustan_debug_new_city.desc: "Для тестирования. Показывает донесение о новом городе для одного из наших городов." # en:0f48bc7a
+ hindustan_debug_new_city.a: "Показать." # en:6862ae4d
+ cb_rebel_governor: "Привести наместника к повиновению" # en:ce334237
+ cb_rebel_governor_desc: "Он держал провинцию по нашей грамоте и сбросил её. Заставить его снова отвечать перед двором дёшево, а забрать его землю себе — дорого." # en:0b1e1509
+ war_goal_hindustan_recall_wargoal: "Заставить его снова отвечать перед двором." # en:0e3d07c0
+ war_goal_hindustan_recall_wargoal_desc: "Взять его столицу. Снова сделать его наместником стоит восьмую часть обычной цены; прямой захват его земли стоит в полтора раза дороже обычного." # en:e846dfa0
+ HINDUSTAN_RECALL_WAR_NAME: "$FIRSTNAME$ая война за отзыв наместничества $SECONDNAME$" # en:e54c7cb9
+ hindustan.30.title: "Потерянная провинция" # en:5908d3e1
+ hindustan.30.desc: "Два года назад наместник Мабара, дальнего южного побережья с центром в Мадурае, начал чеканить монету со своим именем и назвался султаном. Он держал этот край по грамоте двора. Султан двинулся на юг, чтобы привести его к покорности, но болезнь сломила войско в пути, прежде чем оно подошло близко. С тех пор ничего не сделано. Этот человек по-прежнему правит в Мадурае, дорога к нему тянется через весь Декан, и каждый наместник Индостана знает, что один из них сбросил власть двора и не понёс ответа." # en:dc5ea09b
+ hindustan.30.a: "Он держит его по нашей грамоте — или не держит вовсе." # en:e5b0f10f
+ hindustan.30.b: "Юг далеко, а дел хватает и поближе." # en:6d76ec1e
+ hindustan_30_cb_tt: "В течение пятнадцати лет мы можем начать войну, чтобы вернуть Мабар. Снова сделать его наместничеством стоит восьмую часть обычной цены, а прямой захват его земли — в полтора раза дороже обычного. Провинция, возвращённая как наместничество, повышает власть султана, как и любое новое наместничество." # en:20840f45
+ hindustan_30_let_go_tt: "Власть султана единожды падает на 5. Наместники увидели, что провинцию можно потерять — и ничего не последует." # en:311e3e90
+ hindustan.31.title: "Провинции снова подчиняются Дели" # en:7be0077a
+ hindustan.31.desc: "Уже давно нет султана Индостана — только правители, державшие тот или иной город. Теперь Дели наш, и наместник держит провинцию по нашей грамоте и ничьей больше. Так всё начиналось и прежде: двор в Дели, наместники, разосланные из него, и зависимые цари, платившие за свой покой. Старые реестры можно открыть и старые формы применить вновь, если мы решим притязать на то, что некогда значил этот город." # en:73e9b792
+ hindustan.31.a: "Пусть хутба назовёт султана Индостана." # en:0de651c2
+ hindustan.31.b: "Мы правим тем, что держим. Имя ни к чему." # en:096ff812
+ hindustan_31_found_tt: "Организация Индостан основана заново, и мы — её престол. В неё включены наши наместники и зависимые цари. Её законы — законы старого двора без единой реформы, а власть султана начинается с 25." # en:b1bb2d9a
+ hindustan_31_decline_tt: "Ничего не меняется. Этот вопрос не поднимется ещё десять лет." # en:249aa0f0
+ AUTO_MODIFIER_NAME_hindustan_low_authority: "Слово султана не имеет веса" # en:30f3615f
+ AUTO_MODIFIER_DESC_hindustan_low_authority: "Двору, которому не повинуются собственные наместники, не повинуются и дома. Растёт по мере падения власти султана ниже 50 и в полную силу ощущается при 0." # en:1b7cbdfc
+ governorate_20_lost_tt: "Его хутба уже стоила нам 10 единиц власти султана, и он больше не наш наместник" # en:c3ffd75f
+ governorate_21_lost_tt: "Его притязание уже стоило нам 10 единиц власти султана, и он больше не наш наместник" # en:d579eb21
+ cb_fealty_refused: "Отказ в присяге" # en:33c5ba5b
+ cb_fealty_refused_desc: "Мы потребовали от них присяги, а они отослали наших послов домой. Мы идём войной, чтобы сделать их нашим вассалом." # en:b18c4630
+ war_goal_hindustan_fealty_wargoal: "Заставить их отвечать перед престолом." # en:80958b33
+ war_goal_hindustan_fealty_wargoal_desc: "Взять их столицу. Их подчинение стоит четверть обычной цены, а война вызывает четверть обычной враждебности." # en:53dadf96
+ HINDUSTAN_FEALTY_WAR_NAME: "$FIRSTNAME$ая война за присягу" # en:7ec70558
+ governorate_2_authority_tt: "Ключи, присланные ко двору, повысили власть султана на 5" # en:2d76f168
+ governorate_6_authority_tt: "То, что он оставил себе завоёванное, стоило нам 5 единиц власти султана" # en:54c26192
+ hindustan_22_authority_tt: "Отказ стоил нам 10 единиц власти султана. На десять лет мы получаем против них повод к войне «Отказ в присяге»" # en:6a0d6e0c

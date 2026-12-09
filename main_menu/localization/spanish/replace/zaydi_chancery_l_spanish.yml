@@ -1,0 +1,30 @@
+﻿l_spanish:
+
+ # ============================================================
+ # THE IMAMATE'S ROAD TO A SULTANATE (zaydi_chancery_events.txt,
+ # zaydi_chancery_actions.txt, 07_zaydi_reforms.txt)
+ # ============================================================
+
+ # --- stage one: the event ---
+ zaydi_chancery.1.t: "El Diván de las tierras bajas" # en:fe000363
+ zaydi_chancery.1.d: "La ciudad ha caído y sus registros con ella: los padrones fiscales de los uadis, los catastros del rawk, el Diván del ejército con sus listas de titulares de iqtāʿ, y los escribas que los llevaban, que no se han movido de sus mesas. Preguntan, con cortesía, a quién sirven ahora.\n\nEl imanato nunca ha tenido hombres así. Los agentes del imán recaudan el azaque, sus cadíes juzgan, las hijras enseñan; las tribus combaten y no pagan impuestos. Conservar a estos escribas es gobernar las tierras bajas como las gobernaban los sultanes, y las casas de sayyid del norte ya saben lo que eso significa." # en:f22c9d47
+ zaydi_chancery.1.a: "Que los escribas sirvan al imán. Asumid el Diván." # en:e0895db3
+ zaydi_chancery_transform_now_tt: "El imanato ya sostiene el principio de la Casa del Imán: #bold el imanato zaydí se convierte ahora en un Sultanato Persianizado#!, con la Cancillería rasúlida y la Casa del Imán." # en:1162740c
+ zaydi_chancery_holds_diwan_tt: "El imán #bold tiene el Diván#!. Cuando el imanato adopte el principio de la Casa del Imán, podrá #bold Proclamar la Casa del Imán#!." # en:72cd763d
+ zaydi_chancery.1.b: "El imán gobierna por el Libro y la espada. Dispersadlos y tomad lo que haya en el tesoro." # en:51834718
+
+ # --- the reforms ---
+ sultanized_imamate: "La Casa del Imán" # en:ccad8a93
+ sultanized_imamate_desc: "El imanato se ha vuelto hereditario y el Estado, un sultanato con un imán a la cabeza. Los juramentados siguen acudiendo a su llamada y pagándole el azaque; su ejército sigue siendo Hashid y Bakil; pero los juristas tienen su agravio, y lo recordarán durante una generación. El Estado qasimí después de al-Mutawakkil Ismail." # en:080504cc
+
+ # --- stage two: the action ---
+ proclaim_imams_house: "Proclamar la Casa del Imán" # en:a191bba9
+ proclaim_imams_house_desc: "Hacer hereditario el imanato y convertir el Estado en un sultanato. Requiere un Diván capturado, un heredero y un imanato que ya haya adoptado el principio de la Casa del Imán." # en:ee13f9b1
+ proclaim_imams_house_dynastic_tenet_tt: "Nuestro imanato sostiene el principio #bold La Casa del Imán#!" # en:1502b908
+ proclaim_imams_house_effect_tt: "El imanato zaydí se convierte en un #bold Sultanato Persianizado#! con la #bold Cancillería rasúlida#! y #bold La Casa del Imán#!, la sucesión pasa al hijo favorito y los juristas cargan con #bold el agravio del imanato sultanizado#! durante 25 años." # en:10b8b33a
+ THE_IMAM_IS_OLD: "El imán es anciano y tiene un hijo" # en:8bba0c0f
+ proclaim_imams_house_price: "La Casa del Imán" # en:ccad8a93
+
+ # --- the modifier ---
+ STATIC_MODIFIER_NAME_sultanized_imamate_grievance: "El agravio de los juristas" # en:a967ed66
+ STATIC_MODIFIER_DESC_sultanized_imamate_grievance: "El imanato se convirtió en una posesión. Los sabios que eligieron imanes durante cuatro siglos no lo han olvidado." # en:dab33901

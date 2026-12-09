@@ -111,6 +111,9 @@ governorate = {
 	# qualifies (Indian Muslim states). The Dispensation carries the
 	# chancery flag, so the dīwān and amīr estates follow from it.
 	on_enable = {
+		# A post made in play (on_enable does not run for the 1337 setup's ties) earns
+		# the court no authority for ten years (scripted_triggers/30, governor_counts_for_authority).
+		set_variable = { name = governorate_newly_made years = 10 }
 		# Hindustan: a governorate of its seat is a member (author's test,
 		# 2026-12-02: governorates made in play did not join through the
 		# organisation's monthly sweep).

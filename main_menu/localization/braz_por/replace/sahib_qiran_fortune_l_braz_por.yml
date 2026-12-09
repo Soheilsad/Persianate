@@ -1,0 +1,110 @@
+﻿l_braz_por:
+ # The Ṣāḥib-qirān's fortune (in_game/common/scripted_effects/18_sahib_qiran_fortune_effects.txt)
+
+ # Panel (gui/panels/situation/rise_of_timur.gui)
+ SQ_FORTUNE_LABEL: "Fortuna do Sāhib-qirān" # en:7ce6e36e
+ SQ_FORTUNE_TT: "#T Fortuna (dawlat)#!\nEle não é khan. O que prende os emires a ele é a fortuna que todos veem nele, numa escala de 0 a 100.\n\nEla se esvazia todo mês: na metade da velocidade enquanto ele está em guerra, no dobro depois que ele passa mais de três anos em paz.\nÉ preenchida por grandes batalhas vencidas (+4), cercos vencidos (+2), guerras vencidas (+10) e pela divisão do saque (+10). Uma guerra perdida custa 15.\n\nCom 60 ou mais, os emires o seguem de bom grado. Abaixo de 30, começam a olhar para outro lado. Se ela ficar vazia por dois anos, os emires que lhe juraram fidelidade quando ele tomou o ulus seguem o seu próprio caminho.\n\nA fortuna é do homem. Seu herdeiro começa em 25, seja o que for que tenha restado." # en:8ff710fc
+ SQ_FORTUNE_HIGH: "Sua estrela está em alta: os emires o seguem." # en:0327e904
+ SQ_FORTUNE_MIDDLE: "Os emires esperam para ver o que a próxima campanha trará." # en:1e6915dd
+ SQ_FORTUNE_LOW: "Sua fortuna está minguando: os emires olham para outro lado." # en:d7e9c726
+
+ # Action (generic_actions/sahib_qiran_actions.txt)
+ sq_distribute_plunder: "Dividir o Saque" # en:f84e1bdb
+ sq_distribute_plunder_desc: "Dar o banquete e dividir o que foi tomado entre os emires e os tümens, cada um conforme a sua posição. A renda de um ano aumenta a fortuna do Sāhib-qirān." # en:39b84fcd
+ sq_distribute_plunder_tt: "A fortuna do Sāhib-qirān aumenta em #G 10#!. Nossos súditos se lembram do presente por três anos." # en:76126673
+
+ # Band modifiers
+ STATIC_MODIFIER_NAME_sq_name_goes_before_him_mod: "Seu Nome o Precede" # en:40962b06
+ STATIC_MODIFIER_DESC_sq_name_goes_before_him_mod: "Cortes que se aliariam contra qualquer outro conquistador mandam a este enviados, cada uma por conta própria." # en:3bba93dd
+ STATIC_MODIFIER_NAME_sq_fortune_high_mod: "Fortuna do Sāhib-qirān" # en:7ce6e36e
+ STATIC_MODIFIER_DESC_sq_fortune_high_mod: "Ele continua vencendo e continua dando. Os emires o seguem." # en:8ddbc170
+ STATIC_MODIFIER_NAME_sq_fortune_low_mod: "Uma Fortuna que Míngua" # en:9b18f3ed
+ STATIC_MODIFIER_DESC_sq_fortune_low_mod: "Nenhuma vitória e nada repartido. Os emires que seguiam a sua fortuna começaram a duvidar dela." # en:e8e11874
+
+ # Events (events/sahib_qiran_events.txt)
+ sahib_qiran.1.title: "Os Filhos e os Emires" # en:5e5710aa
+ sahib_qiran.1.desc: "O homem que fez este reino está morto, e aquilo com que o fez morreu com ele. Os emires não juraram fidelidade a uma casa. Juraram a uma fortuna: a um homem que vencera todos os anos de que se lembravam e que repartia o que tomava. Seu herdeiro ocupa o seu lugar, com o nome do pai e nenhuma das vitórias do pai.\n\nOs irmãos e os sobrinhos têm governos e exércitos próprios. Os emires que comandavam os tümens observam para ver qual deles vale a pena seguir. Nada do que se devia ao pai é devido ao filho até que ele o conquiste em campo." # en:d30ed1e8
+ sahib_qiran.1.a: "Então vou conquistá-lo como ele conquistou." # en:83aa0732
+ sahib_qiran_succession_tt: "A fortuna do Sāhib-qirān recomeça em #R 25#! para o novo governante. É preenchida como antes: por vitórias e pela divisão do saque." # en:071acde5
+ sahib_qiran.2.title: "Os Emires Partem" # en:bc7917d5
+ sahib_qiran.2.desc: "Há dois anos não houve campanha digna do nome, nem divisão de despojos, porque não houve despojos. Os emires que deram seu juramento quando o ulus foi tomado o deram a um homem cuja fortuna era evidente para todos. Ela já não é evidente para ninguém.\n\nEles não se rebelaram. Levaram seus tümens de volta às próprias pastagens e pararam de atender à convocação, o que dá no mesmo." # en:23b49988
+ sahib_qiran.2.a: "Vão atender à próxima, ou serão obrigados." # en:5852ecd6
+ sahib_qiran_reckoning_tt: "Todo emir que se tornou nosso súdito quando o ulus foi tomado se liberta.\nPerdemos #R 25#! de prestígio e #R 25#! de união de horda." # en:a337f194
+
+ # Ruler style (in_game/common/customizable_localization/country_ranks.txt)
+ rank_gurkan_horde: "Horda" # en:cf9229c9
+ rank_gurkan_horde_ruler_suffix_male: "Güregen" # en:162ea369
+ rank_gurkan_horde_ruler_suffix_female: "Khatun" # en:fabfc359
+ rank_gurkan_horde_mirza: "Horda" # en:cf9229c9
+ rank_gurkan_horde_mirza_ruler_suffix_male: "Mirza" # en:852a4a80
+ rank_gurkan_horde_mirza_ruler_suffix_female: "Begum" # en:b6a2c1da
+
+ # The situation is named after whoever became the Ṣāḥib-qirān, not after
+ # Temür: base's key was "Rise of $name_timur$". tim_founding_father is set
+ # on TIM at release (scripted_effects/16_sahib_qiran_effects.txt); base's
+ # own event text reads it the same way. The situation's first event takes
+ # its title from this key.
+ rise_of_timur: "A Ascensão de [GetCountry('TIM').MakeScope.GetVariable('tim_founding_father').GetCharacter.GetFirstNameWithNoTooltip]" # en:37e69a43
+ STATIC_MODIFIER_NAME_rot_timur_scare: "Pavor do Sāhib-qirān" # en:14fd29c6
+
+ # Subject type (subject_types/sworn_amir.txt)
+ sworn_amir: "Emir Juramentado" # en:211a912b
+ sworn_amir_desc: "Um emir que jurou fidelidade ao Sāhib-qirān quando o ulus se tornou o reino de um só homem. Mantém o seu tümen e as suas pastagens, cavalga quando é chamado e lhe envia homens. É um seguidor, não um governador: não ocupa nada da nossa capacidade diplomática e não pode ser absorvido durante uma geração. Nada o prende além da nossa fortuna. Enquanto ela estiver em alta, ele é leal; quando ela baixar, a lealdade dele baixa junto, e se ela se esvaziar, ele vai embora." # en:1507efe4
+ sworn_amir_pays: "O Emir Juramentado cavalga pelo Sāhib-qirān" # en:b2b27b46
+ sworn_amir_turn_on_him_tt: "Um emir juramentado só se volta contra o Sāhib-qirān quando sua lealdade se esgota." # en:787afa4a
+
+ # Outcomes of the situation (common/situations/rise_of_timur.txt)
+ rise_of_timur_empire_forged: "A Conjunção Se Mantém" # en:4346004e
+ rise_of_timur_conquests_stall: "Os Emires Partem" # en:bc7917d5
+ rise_of_timur_conquests_stall_desc: "A fortuna de [GetCountry('TIM').MakeScope.GetVariable('tim_founding_father').GetCharacter.GetName] ficou vazia por tempo demais, e os emires que lhe juraram fidelidade se foram. O bônus de campanha expira e as reivindicações de conquista pendentes caducam." # en:4b0752fd
+ rise_of_timur_sons_divide: "Os Filhos se Dividem" # en:7e03bdf4
+ rise_of_timur_sons_divide_desc: "O homem que fez o reino está morto e seu herdeiro não encontrou uma fortuna própria. O bônus de campanha expira e as reivindicações de conquista pendentes caducam." # en:d4ba6f8e
+ sq_conjunction_holds_tt: "O país [GetCountry('TIM').GetNameWithNoTooltip] cumpriu duas ambições de conquista declaradas (detendo, com seus súditos, seis em cada dez locais de cada região), ainda possui a sede de onde partiu o seu domínio, e sua fortuna não está baixa" # en:18243588
+ sq_amirs_rode_away_tt: "A fortuna do Sāhib-qirān está vazia há dois anos e seus emires juramentados foram embora" # en:fdbf1991
+ sq_sons_divide_tt: "O fundador está morto e a fortuna de um herdeiro ficou baixa por cinco anos seguidos, ou o reino não tem nem governante nem herdeiro" # en:fd6c2e9f
+ sahib_qiran.3.title: "A Conjunção Se Mantém" # en:4346004e
+ sahib_qiran.3.desc: "Duas vezes ele nomeou uma terra diante dos emires, e duas vezes entrou nela a cavalo e ficou. As cidades que fecharam os portões os abriram, os emires que cavalgavam pelo saque agora cavalgam porque não há outro lugar para onde cavalgar, e os secretários da sua corte começaram a escrever sobre esta casa como se ela sempre tivesse estado ali.\n\nFoi feita pela fortuna de um só homem. Não precisará ser feita de novo a partir do nada." # en:d196eb4a
+ sahib_qiran.3.a: "Que escrevam assim." # en:9d4b0411
+ sahib_qiran_conjunction_tt: "A situação termina. A fortuna do Sāhib-qirān continua, mas daqui em diante cada herdeiro começa em #G 50#! em vez de 25." # en:493a1906
+ sahib_qiran.4.title: "Uma Ambição Cumprida" # en:8d1d7adc
+ sahib_qiran.4.desc: "Ele nomeou esta terra diante dos emires quando ela ainda era de outros. A maior parte dela agora responde a ele ou aos que respondem a ele, e os homens que duvidaram da empreitada estão contando a sua parte nela." # en:2f0ea3a5
+ sahib_qiran.4.a: "Nomeiem a próxima." # en:40e0c0da
+ sahib_qiran_ambition_tt: "A fortuna do Sāhib-qirān aumenta em #G 15#!. Duas ambições cumpridas, com a nossa primeira sede ainda em nosso poder, e #Y A Conjunção Se Mantém#!." # en:93a87e3b
+
+ # Divide the Plunder: the subjects' loyalty (static modifier)
+ STATIC_MODIFIER_NAME_sq_plunder_divided_mod: "O Saque Repartido" # en:64c588fa
+ STATIC_MODIFIER_DESC_sq_plunder_divided_mod: "Os emires receberam a sua parte e, por algum tempo, lembram-se de quem a deu." # en:67fa0685
+
+ # The army is lost (sq_army_is_lost)
+ sahib_qiran.5.title: "O Exército Está Perdido" # en:ffff2a27
+ sahib_qiran.5.desc: "Havia uma hoste que não fora vencida na memória dos homens que nela cavalgavam, e ela foi vencida. Os cavaleiros que voltaram voltaram um a um, sem os seus capitães, e não quiseram dizer o que tinham visto.\n\nOs emires não juraram fidelidade a um reino. Juraram a um homem que vencia. Quando a notícia chegou às pastagens, eles já tinham começado a contar o que cada um poderia segurar sozinho, e além da fronteira outros também estão contando." # en:04b6ecc9
+ sahib_qiran.5.a: "Então somos o que éramos antes da conjunção: uma casa entre muitas." # en:10daa28f
+ sahib_qiran_army_lost_tt: "Os emires que nos juraram fidelidade #R vão embora#!. Perdemos #R 25#! de prestígio e #R 25#! de união de horda.\nNós e eles somos agora #R os órfãos de um ulus desfeito#!: todo vizinho de fora tem uma reivindicação sobre cada um de nós por 25 anos, e quem vier a deter metade das antigas pastagens poderá dispor dos chagatais como bem entender." # en:a31c7158
+ sahib_qiran.6.title: "Esmagamos o Exército Deles" # en:4db91e43
+ sahib_qiran.6.desc: "A hoste do Sāhib-qirān está dispersa, e os tümens que o seguiam voltam para casa, cada um por sua própria estrada. Não têm khan que os chame de volta e, depois disto, nenhum capitão a quem dariam ouvidos. Suas pastagens e suas famílias estão onde sempre estiveram." # en:b8f968c6
+ sahib_qiran.6.a: "O que uma fortuna construiu, um único dia desfez." # en:bb87900a
+ sahib_qiran_army_broken_tt: "Ganhamos um casus belli #Y Romper os Tümens#! contra ele e contra todo emir que lhe era juramentado, por 25 anos. Quem vier a deter metade das antigas pastagens do ulus decide o que será dos chagatais." # en:44d34b0c
+
+ # The embassy (sq_send_embassy)
+ sahib_qiran.7.title: "Uma Embaixada do Sāhib-qirān" # en:b3659fff
+ sahib_qiran.7.desc: "Chegaram enviados de [sq_courting_realm.GetName] com cavalos, falcões, peças de seda tomadas das cidades de outros homens, e cartas em que o seu senhor chama o nosso de irmão. Ele fez guerra a quase todos ao seu alcance. Propõe, com grande cortesia, não fazê-la a nós." # en:c4822e1c
+ sahib_qiran.7.a: "Receber os presentes e retribuir a cortesia." # en:fc2f85ad
+ sahib_qiran.7.b: "Mandar os enviados de volta com os seus cavalos." # en:eaa64a45
+ sahib_qiran_embassy_accept_tt: "Ficamos com os presentes, e cada corte passa a pensar melhor da outra (#G +50#!, diminuindo ao longo de dez anos)." # en:c1a2737a
+ STATIC_MODIFIER_NAME_ulus_largesse_given_mod: "Largueza Lembrada" # en:fb427f15
+ STATIC_MODIFIER_DESC_ulus_largesse_given_mod: "Os mantos e a prata foram distribuídos, e por algum tempo os que nos respondem respondem com mais prontidão." # en:98be0007
+ CANCEL_sworn_amirTITLE: "Liberar um Emir Juramentado" # en:b33d5030
+ CANCEL_sworn_amir_DESC: "Liberar [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetName] do seu juramento." # en:a3461ccc
+ CANCEL_sworn_amir_NEWDESC: "Desejamos liberar [COUNTRY.GetName] do seu juramento?" # en:cf7f8760
+ CANCEL_sworn_amir_FLAVOR: "Escolha um [country|e] para liberar do seu juramento de [ShowSubjectTypeName('sworn_amir')]" # en:f5b14e27
+ CANCEL_sworn_amir_TOOLTIP_HEADER: "Liberar [TARGET_COUNTRY.GetName] do seu juramento" # en:b365bb54
+ CANCEL_sworn_amir_TOOLTIP_HEADER_NO_TARGET: "Liberar um [country|e] do seu juramento" # en:be94aea1
+ CANCEL_sworn_amir_CATEGORY: "CATEGORY_SUBJECT_ACTIONS" # en:4ed616c7
+ CANCEL_sworn_amir_REQDESC: "$MONARCHTITLE$" # en:bca22ce8
+ # Base's opening event and situation text describe a man who founds a horde
+ # "with a handful of loyal soldiers" to "surpass the fallen Caliphates" and
+ # restore the Great Mongol Horde, and style him by his country's ruler
+ # title. None of that is this mod's Sāhib-qirān (author, 2026-11-15).
+ rise_of_timur.1.desc: "[GetCountry('TIM').MakeScope.GetVariable('tim_founding_father').GetCharacter.GetFirstNameWithNoTooltip] nunca foi elevado sobre o feltro branco e nunca pediu para ser. Manteve em seu acampamento um khan da linhagem de Gêngis Khan, deu aos emires mais do que tirou deles e casou-se com a casa a que servia. Os begs do ulus agora seguem a ele, e não ao príncipe em sua tenda, e têm um nome para um homem assim favorecido pelas estrelas: Sāhib-qirān, Senhor da Conjunção.\n\nEle governa como güregen, genro da linhagem, e o khan continua reinando. O que mantém unidos os seus seguidores é a vitória e o saque, e ambos precisam ser buscados além do ulus. Enquanto a sua fortuna se mantiver, os emires cavalgarão para onde ele apontar. Quando ela falhar, eles se lembrarão de que ele é um deles." # en:b118e5fa
+ rise_of_timur.1.a: "Os emires querem saque. Nós o encontraremos." # en:a89bd9bf
+ rise_of_timur_desc: "[GetCountry('TIM').MakeScope.GetVariable('tim_founding_father').GetCharacter.GetFirstNameWithNoTooltip] não ocupa trono algum por direito. Manteve um khan, encheu as mãos dos emires e casou-se com a linhagem de Gêngis Khan, e o ulus o seguiu. Seus seguidores duram enquanto durar a sua #Y fortuna#!: ela é alimentada por batalhas e cercos vencidos, por guerras vencidas e pelo saque repartido, e se esvazia em cada mês de paz.\n\nEle precisa encontrar terras ricas o bastante para valer a pena tomá-las e fracas o bastante para serem tomadas, e cumprir o que diz que vai conquistar. Se conseguir, sua casa fica com o que ele construiu. Se não, os emires voltam para casa." # en:45d364a1

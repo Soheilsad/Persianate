@@ -194,8 +194,6 @@ Attitudes matter because the cost of accepting or tolerating a culture depends o
 
 ## Starting accepted and tolerated cultures
 
-The starting lists are new in 1.4 and have not yet been verified in play; what follows is how they are designed to come out.
-
 In the base game each country's accepted and tolerated cultures are a hand-written list, often inherited from a different map. In the mod, on the first day of the campaign, each of the 83 realms the mod touches — every member of [the Erānzamīn organisation](eranzamin-organisation.md), the Kurdish emirates, Yemen, the Chagatai khan and his carved domains, Egypt and Delhi — has its lists set by one rule:
 
 - only cultures holding **2% or more** of the realm's people are considered (the protected communities above are the exception);

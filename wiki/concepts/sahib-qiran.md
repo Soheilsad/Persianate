@@ -2,9 +2,6 @@
 
 > *The khan reigns. I conquer. Let no one confuse the two.*
 
-!!! warning "New — largely untested in play"
-    The ending, the released state and the fortune have been run with debug tools and corrected after several short tests. No campaign has yet reached this point by play. See [Known issues](../reference/known-issues.md).
-
 At Balkh in April 1370 Temür of the Barlas took the citadel, had his rival Ḥusayn killed, married Ḥusayn's Chinggisid wife Saray Mulk, set Soyurghatmish on the felt and received the oath of the amirs of the ulus one by one. He never took the title of khan. He ruled for thirty-five years as *amīr* and *güregen*, son-in-law of the line, and his panegyrists called him *Ṣāḥib-qirān*, Lord of the Auspicious Conjunction, as they had called great conquerors before him.
 
 What held the amirs to him was not descent and not an office. It was his *dawlat*: the fortune a man is seen to have while he keeps winning and keeps giving. He campaigned almost every year and emptied his treasury on his followers after each campaign. The fortune was his and not his house's, and at his death in 1405 his sons and grandsons fought for four years over a realm none of them had made.

@@ -2,9 +2,6 @@
 
 > *The pen writes the land onto the register; the sword takes it off again.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The **Unaudited Iqṭāʿ** and **Tuyul** tiers, the waqf endowments' yearly reassessment and the qanāt pair were built or rebuilt for 1.4 and their numbers are a first draft. The **Kāshī Guild** currently has inputs but no output defined (see below).
-
 ## What it represents
 
 A Persianate state in 1337 is held together by two kinds of paper. One is the chancery's own: the *dīwān* with its registers, audits and provincial branches, the institution every dynasty from the Buyids to the Ilkhans inherited and none could rule without. The other is the paper by which the chancery gives land away: the *iqṭāʿ*, a registered assignment of a district's revenue to an *amīr* in return for his cavalry, and the *waqf*, a pious endowment that puts property beyond the reach of tax collector and confiscation alike. Both began as instruments of the state and both tended, over generations, to become the private property of the people they were issued to. Underneath all of it lies the water: the *qanāt*, the underground channel that makes the plateau farmable and that has to be dug out again after every war.

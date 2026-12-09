@@ -391,6 +391,12 @@ hindustan.17 = {
 		scope:target_country = {
 			is_subject_of = root
 			is_subject_type = governorate
+			# not a governor who broke away and was brought back (2026-12-08: Gaur,
+			# recalled by war, was reported as "a governorate beyond Hindustan" for +42.5)
+			NOR = {
+				has_variable = governor_brought_back
+				has_variable = broke_from_court
+			}
 		}
 	}
 	immediate = {
@@ -503,7 +509,7 @@ hindustan.20 = {
 			scope:governorate_court = {
 				add_casus_belli = {
 					target = scope:target_country
-					type = casus_belli:cb_subjugation
+					type = casus_belli:cb_fealty_refused
 					years = 10
 				}
 				hindustan_seat_authority = { BY = -10 }
@@ -556,6 +562,7 @@ hindustan.22 = {
 	}
 	option = {
 		name = hindustan.22.a
+		custom_tooltip = hindustan_22_authority_tt
 		custom_tooltip = hindustan_22_tt
 	}
 }

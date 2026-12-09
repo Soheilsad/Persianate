@@ -2,9 +2,6 @@
 
 > *The khan reigns. We shall see to the rest.*
 
-!!! warning "New — untested in play"
-    This is the newest system in the mod. It loads; it has not been played. Every number on this page is a first setting, shared with the Amirs' Regency. See [Known issues](../reference/known-issues.md).
-
 When Berdibek Khan was killed in 1359 the line of Batu ran out, and the Rus chronicles call the twenty years that followed the *Great Trouble*. The man who mattered through most of it was Mamai, a commander married into the khan's house and not a Chinggisid. He could not be khan, so he kept one: a succession of princes was raised at his camp, coin was struck in their names, and the orders carried his seal. In 1378 Tokhtamysh, a prince of the line with a share of his own in the left wing, declared himself khan, and by 1380 he had beaten Mamai and joined his share to the khanate. A generation later Edigü held the same office for twenty years, and the khanate that came out the other side was no longer one realm.
 
 The Jochid *ulus* was not an organisation of tümens. It was one realm, and the rivals of a beg who ruled it were its own princes. So this is a separate disaster from [the Amirs' Regency](amirs-regency.md) of Ulus Chaghatay. The two share an idea and their numbers, but here the khan does not pass from house to house: a rival raises himself and fights for the throne.

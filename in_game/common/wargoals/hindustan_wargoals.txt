@@ -11,10 +11,28 @@ hindustan_recall_wargoal = {
 	attacker = {
 		conquer_cost = 1.5
 		subjugate_cost = 0.125
+		# 2026-12-08 (author): 87% less antagonism. The neighbours see a court
+		# disciplining its own governor, not a conquest.
+		antagonism = 0.13
 	}
 
 	defender = {
 	}
 
+	ticking_war_score = 0.5
+}
+
+# Fealty demanded and refused (events/hindustan_events.txt, hindustan.20). It
+# was base's cb_subjugation, at full antagonism (author, 2026-12-08: too much).
+# Same goal and the same price for subjugation; a quarter of the antagonism.
+hindustan_fealty_wargoal = {
+	type = take_capital
+	war_name = "HINDUSTAN_FEALTY_WAR_NAME"
+	attacker = {
+		subjugate_cost = 0.25
+		antagonism = 0.25
+	}
+	defender = {
+	}
 	ticking_war_score = 0.5
 }

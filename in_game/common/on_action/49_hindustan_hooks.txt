@@ -52,6 +52,18 @@ hindustan_start = {
 		c:GJR ?= { set_variable = { name = governor_roots value = 20 } }
 		c:MLW ?= { set_variable = { name = governor_roots value = 20 } }
 		c:BHR ?= { set_variable = { name = governor_roots value = 20 } }
+		c:NGX ?= { set_variable = { name = governor_roots value = 20 } }
+		# The governors of 1337 are old posts: they count towards the court's authority from
+		# the first day (scripted_triggers/30, governor_counts_for_authority).
+		c:SGN ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:GAU ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:STN ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:IFR ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:DEC ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:GJR ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:MLW ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:BHR ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
+		c:NGX ?= { set_variable = governorate_of_1337 remove_variable = governorate_newly_made }
 		# A governor's seat has a working chancery and assigned revenue
 		# (author, 2026-12-04: the governors of 1337 had no amirs to speak
 		# of, so none came near the strength a claimant needs). Statecraft
@@ -266,6 +278,25 @@ hindustan_war_won = {
 				}
 			}
 			scope:loser = { remove_variable = broke_from_court }
+			# He is an old post come back, not a new governorate: no "beyond Hindustan"
+			# report for him (hindustan.17), and he counts towards authority at once.
+			scope:loser = {
+				set_variable = { name = governor_brought_back years = 2 }
+				set_variable = governorate_of_1337
+			}
+			# The reward: 1.25 a province he holds, 10 at least.
+			set_variable = { name = hindustan_heel_gain value = 0 }
+			scope:loser = {
+				every_owned_location = {
+					limit = { province_definition = { NOT = { has_variable = hindustan_counting } } }
+					province_definition = { set_variable = { name = hindustan_counting days = 1 } }
+					root = { change_variable = { name = hindustan_heel_gain add = 1.25 } }
+				}
+			}
+			if = {
+				limit = { var:hindustan_heel_gain < 10 }
+				set_variable = { name = hindustan_heel_gain value = 10 }
+			}
 			if = {
 				limit = {
 					NOR = {
@@ -405,6 +436,60 @@ hindustan_refounding_pulse = {
 		# asked once; the event's options clear or keep this
 		set_variable = { name = hindustan_refounding_declined years = 10 }
 		trigger_event_non_silently = hindustan.31
+	}
+}
+
+# --- MORE THAT COSTS THE SEAT ITS AUTHORITY (author, 2026-12-08) -----------
+# A default: the court that cannot pay is not obeyed. root = the country.
+on_bankruptcy = {
+	on_actions = {
+		hindustan_seat_defaults
+	}
+}
+
+hindustan_seat_defaults = {
+	trigger = {
+		exists = international_organization:hindustan
+		is_leader_of_international_organization = international_organization:hindustan
+	}
+	effect = {
+		hindustan_seat_authority = { BY = -30 }
+	}
+}
+
+# A battle lost with the sultan himself in command: 5 for a great battle, 2
+# for a lesser one. scope:actor = the losing army.
+on_great_battle_lost = {
+	on_actions = {
+		hindustan_sultan_beaten_great
+	}
+}
+
+on_battle_lost = {
+	on_actions = {
+		hindustan_sultan_beaten
+	}
+}
+
+hindustan_sultan_beaten_great = {
+	trigger = {
+		exists = international_organization:hindustan
+		scope:actor.leader ?= { is_ruler = yes }
+		scope:actor.owner ?= { is_leader_of_international_organization = international_organization:hindustan }
+	}
+	effect = {
+		scope:actor.owner = { hindustan_seat_authority = { BY = -5 } }
+	}
+}
+
+hindustan_sultan_beaten = {
+	trigger = {
+		exists = international_organization:hindustan
+		scope:actor.leader ?= { is_ruler = yes }
+		scope:actor.owner ?= { is_leader_of_international_organization = international_organization:hindustan }
+	}
+	effect = {
+		scope:actor.owner = { hindustan_seat_authority = { BY = -2 } }
 	}
 }
 

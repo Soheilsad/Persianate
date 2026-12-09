@@ -11,6 +11,10 @@ amirs_estate_events.1 = {
 		country_has_estate = estate_type:amirs_estate
 		"estate_power(estate_type:amirs_estate)" >= 0.25
 		NOT = { has_estate_privilege = estate_privilege:amir_al_umara } # Can use vanilla privilege or clone
+		# The privilege's own gates, which a granted privilege skips: the
+		# Muster office (paid dīwān, 08_amir_persianate_additions.txt).
+		government_type = government_type:persianate_sultanate
+		has_bureaucracy_of_type = bureaucracy_type:diwan_arz_bureaucracy
 	}
 
 	illustration_tags = {

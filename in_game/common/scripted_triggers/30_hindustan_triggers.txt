@@ -146,3 +146,30 @@ can_found_hindustan_again = {
 	any_subject = { is_subject_type = governorate }
 }
 
+# In the scope of a governorate. A major governor: a quarter of the court's
+# military strength or more. His refusal costs the court more (0.25 a month).
+governor_is_major = {
+	exists = overlord
+	military_strength >= {
+		value = overlord.military_strength
+		multiply = 0.25
+	}
+}
+
+# In the scope of a governorate: does he count towards the court's monthly
+# authority (the far-province and loyal-governor terms)? Not a post of fewer
+# than ten locations, and not one made in the last ten years (author,
+# 2026-12-08: carving new governorates out of land the court already held
+# raised authority for nothing; ten one-district governors took it to 100).
+governor_counts_for_authority = {
+	# 2026-12-08, from the author's screenshot (November 1338): every governor of
+	# 1337 read as not counting, and the far-province gain showed 0.000. The
+	# count is now taken location by location, and the governors of 1337 are
+	# marked by tag at the start (on_action/49_hindustan_hooks.txt) so that the
+	# ten-year rule can never catch them, whenever the engine runs on_enable.
+	any_owned_location = { count > 9 }
+	OR = {
+		has_variable = governorate_of_1337
+		NOT = { has_variable = governorate_newly_made }
+	}
+}

@@ -1,0 +1,285 @@
+﻿l_braz_por:
+
+ # =========================================================================
+ # Shia rework — aspects (doctrine), establishment schools (network).
+ # Branch = Imamate aspect axis; madhhab = sharia_law policy layer;
+ # school = the establishment running religious institutions.
+ # =========================================================================
+
+ # --- Imamate axis ---
+ imamate_ithna_ashari: "Os Doze Imãs" # en:995b0de4
+ imamate_ithna_ashari_desc: "O imamato passou por doze sucessores designados do Profeta, e o último — Muhammad al-Mahdi — vive, oculto, até que Deus permita seu retorno. A comunidade espera; como ela espera é a questão que define o Estado." # en:eafc4d97
+ imamate_ismaili: "O Imamato Ismaelita" # en:467a522f
+ imamate_ismaili_desc: "O imamato passou por Ismāʿīl b. Jaʿfar e continua numa linhagem viva — manifesta ou oculta — cuja palavra é o sentido interior das escrituras. Onde o imã está presente, a lei tem um intérprete vivo; onde ele está oculto, fala sua daʿwa." # en:6bf09afa
+ imamate_zaydi: "O Imamato Zaidita" # en:be9ca6db
+ imamate_zaydi_desc: "Não há imã oculto nem espera: o imamato pertence a qualquer descendente qualificado de Ali e Fátima que se levante pela espada (khurūj) e governe com justiça. Ativista por construção, racionalista no direito — o imamato da lâmina desembainhada e da aula aberta." # en:d811c1e9
+ imamate_none_hint: "Um reino pode não ter imamato estabelecido algum — leal aos alidas, impregnado de sufismo, confessionalmente ambíguo. A maior parte do mundo pós-mongol vive assim." # en:86be3c7a
+
+ # --- Occultation politics (Twelver) ---
+ intizar_quietism: "A Espera Quietista" # en:e0e45a77
+ intizar_quietism_desc: "O Imã Oculto voltará no tempo de Deus, não no nosso. Até lá, a comunidade não chama atenção, paga seus impostos e estuda — a posição dos grandes eruditos de Hila. Estabilidade, ao preço do alcance." # en:5638f846
+ niyaba_amma: "O Vicariato Geral" # en:0e0c854d
+ niyaba_amma_desc: "Na ausência do imã, agentes qualificados — sobretudo os juristas — agem em Seu nome: recolhem Seus tributos, julgam por Sua lei, cunham Sua moeda. O Estado se torna o fiduciário de um soberano ausente. Essa foi a pretensão constitucional dos sarbadares, e é uma escada pela qual os juristas vão subir." # en:0c8fcd0f
+ messianism: "A Manifestação" # en:2b0bcd83
+ messianism_desc: "A espera acabou: o próprio governante é o Prometido — ou Seu recipiente visível —, com uma genealogia de sayyid produzida sob encomenda. Nada mobiliza como o fim dos tempos, e nada sobrevive a ele com dignidade: pretendentes rivais são imperdoáveis, os sóbrios ficam horrorizados, e um dia o Mahdi vai morrer." # en:bf17ba60
+
+ # --- The Zaydi road ---
+ qiyam_bil_sayf: "Qiyām bi'l-Sayf" # en:b850b3ac
+ qiyam_bil_sayf_desc: "O levante pela espada — não uma tática, mas a própria constituição do imamato: o imã é qualquer sayyid qualificado que se levante contra o governo injusto, e o pretendente que fica em casa perde o título. É por isso que os zaiditas nunca aprenderam a dissimular, e nunca pararam de se levantar." # en:da2d4aa9
+
+ # --- Authority of the jurist (Twelver) ---
+ usulism: "O Racionalismo Uṣūlī" # en:aab98d33
+ usulism_desc: "Juristas qualificados derivam a lei pelo raciocínio independente (ijtihād), e o mujtahid vivo obriga os fiéis. A escola de Hila — e o alicerce sobre o qual um dia se poderá erguer uma hierocracia." # en:c30ec8a8
+ akhbarism: "O Tradicionismo Akhbārī" # en:3507019c
+ akhbarism_desc: "Os relatos transmitidos dos imãs bastam; nenhum jurista vivo pode reivindicar autoridade obrigatória. Mais calmo, mais barato, e põe um teto na hierarquia clerical antes que ela comece." # en:3f316875
+
+ # --- Posture toward the majority ---
+ taqiyya: "Taqiyya" # en:0df5174a
+ taqiyya_desc: "A dissimulação prudente não é covardia, mas doutrina: a comunidade se preserva no meio da maioria pela discrição. Convivência, redes silenciosas e uma fé que sobrevive por não ser vista." # en:9203ee8c
+ tabarra: "Tabarra" # en:f828cbbf
+ tabarra_desc: "A dissociação pública e ritual dos usurpadores do imamato — os três primeiros califas amaldiçoados do mimbar por pregoeiros profissionais. A confissão é pregada na porta: pressão de conversão em casa, fúria permanente no exterior." # en:07ba8dfc
+
+ # --- Establishment schools (new) ---
+ hilla_hawza_school: "A Ḥawza de Hila" # en:21caede2
+ hilla_hawza_school_desc: "A rede jurídica dos herdeiros de ʿAllāma al-Ḥillī — a ḥawza: círculos de ensino, cadeias de ijāza e jurisprudência racional, levadas depois por Jabal Amil e Najaf. O establishment padrão de qualquer reino duodecimano estabelecido." # en:cbbbee12
+ shaykhiyya_school: "A Shaykhiyya" # en:9161d9be
+ shaykhiyya_school_desc: "A rede militante de khānaqāhs do Shaykh Khalīfa e do Shaykh Hasan Juri — armada, mahdista, organizada entre artesãos e aldeões. O establishment da comunidade sarbadar: o mimbar e o exército são uma só instituição." # en:8b9cc540
+ kubrawi_school: "A Kubrawiyya" # en:ee850c2b
+ kubrawi_school_desc: "A grande ordem de Khorasan da linhagem de Najm ud-Dīn Kubrā, a cavalo sobre a fronteira entre sunitas e xiitas e derivando ao longo da época em direção aos alidas. Erudita, respeitável, presente em toda parte — e mãe de filhos mais estranhos." # en:69104a40
+ nurbakhshi_school: "A Nurbakhshiyya" # en:2a257f71
+ nurbakhshi_school_desc: "A dissidência de Muḥammad Nūrbakhsh dentro da Kubrawiyya — uma ordem sufi que leva um xiismo explicitamente messiânico por entre as confissões, cujo fundador foi proclamado Mahdi por seu próprio círculo em 1423." # en:26bc2d38
+ nimatullahi_school: "A Nimatullahiyya" # en:9f14d18e
+ nimatullahi_school_desc: "A ordem do Shah Niʿmatullāh Walī: quietista, próspera, cortesã — a face respeitável do sufismo persa, à vontade de qualquer lado da linha entre sunitas e xiitas." # en:ea523643
+
+ # --- Kept base schools, re-read as networks ---
+ zaidi_school: "A Zaydiyya" # en:4e14f9fe
+ zaidi_school_desc: "A rede zaidita do imamato e dos eruditos: a ʿitra e seus juristas, das terras altas do Cáspio ao Iêmen — um establishment erudito organizado em torno da possibilidade sempre presente de um levante." # en:a7960fae
+ nizari_school: "A Daʿwa Nizārī" # en:7a50bd67
+ nizari_school_desc: "A rede missionária dos imãs nizārīs depois de Alamut — dāʿīs, lealdades ocultas e um imã que vive em satr, muitas vezes no hábito de um pīr sufi." # en:0d4d98a1
+ mustali_school: "A Daʿwa Ṭayyibī" # en:b98a7e8e
+ mustali_school_desc: "A hierarquia missionária ṭayyibī — o dāʿī muṭlaq que administra a comunidade em nome de um imã oculto, com seu centro de gravidade no Iêmen e no Guzerate." # en:d62efc8b
+
+ # --- The Sarbadar Phenomenon (situation + preachers) ---
+ sarbadar_phenomenon: "O Fenômeno Sarbadar" # en:75d594fd
+ sarbadar_phenomenon_desc: "Os homens de Bashtin enforcaram um coletor de impostos, juraram suas cabeças à forca — e a coisa não ficou em Bayhaq. A rede do Shaykh Hasan Juri foi feita para isso: células secretas entre os artesãos, irmãos juramentados nas casas de luta, pregadores que vão de bazar em bazar com a notícia de que a causa do Imã Oculto tem um Estado, um exército e nenhum rei. Onde quer que se erga uma comunidade da forca, sua mensagem viaja — e todo bairro com uma zōrkhāna é palha seca." # en:97279e52
+ sarbadar_preachers: "Pregadores Sarbadares" # en:c2aa26c5
+ sarbadar_preachers_desc: "Uma célula secreta da rede do Shaykh Hasan Juri: um pregador dervixe, um círculo de artesãos juramentados e a notícia de Sabzevar de que a causa do imã tem um Estado e nenhum rei. O bairro escuta o shaykh antes do governador. Esmagar a célula é possível — em público, a alto custo, e o bazar vai lembrar." # en:4c6d5279
+ sarbadar_preachers_present_tt: "Uma célula de pregadores sarbadares está ativa nesta localidade." # en:f1458859
+ PRICE_remove_sarbadar_preachers: "Esmagar a Célula" # en:a810d70b
+
+ # --- Shaykh-lineage dynasties + name parts (05_characters_overrides) ---
+ mazdaqani_dynasty: "Mazdaqānī" # en:f429505d
+ barlas_dynasty: "Barlas" # en:459cff53
+ baliyani_dynasty: "Balyānī" # en:00366149
+ jilani_dynasty: "Jīlānī" # en:e19bb157
+ samasi_dynasty: "Sammāsī" # en:5bcbc6e9
+ yasavi_ata_dynasty: "Ātāʾī" # en:fbd1087b
+ rifai_dynasty: "Rifāʿī" # en:90e5684a
+ name_safi: "Safī" # en:6b85d1d3
+ name_sadr: "Sadr" # en:2680742f
+ name_muhyi: "Muhyī" # en:518e3007
+ name_izz: "ʿIzz" # en:9a5fbab0
+ name_ata: "Ātā" # en:1fe807f6
+
+ # --- The tariqa order tags (12_tariqa_orders.txt) ---
+ KBW: "Kubrawiyya" # en:bc6dec26
+ KBW_ADJ: "kubrawī" # en:b624d15d
+ KZR: "Kazaruniyya" # en:2e57bb22
+ KZR_ADJ: "kazaruni" # en:02e62423
+ QAD: "Qadiriyya" # en:a9184116
+ QAD_ADJ: "qadiri" # en:fb07b834
+ KWJ: "Khwajagan" # en:de6625c0
+ KWJ_ADJ: "khwajagani" # en:7fba652a
+ YSV: "Yasawiyya" # en:c2e9c45a
+ YSV_ADJ: "yasawī" # en:bd7822f5
+ RIF: "Rifaiyya" # en:a69d032b
+ RIF_ADJ: "rifai" # en:97f826cb
+
+ # --- Modifier types (boolean unlocks; MODIFIER_TYPE_NAME_ prefix) ---
+ MODIFIER_TYPE_NAME_allows_tariqa_buildings: "Pode Fundar Conventos da Tariqa" # en:a7bf0509
+ MODIFIER_TYPE_NAME_allows_tariqa_tribal_devotions: "Pode Erguer Círculos de Devoção Tribais" # en:23cc905e
+ MODIFIER_TYPE_NAME_allows_tariqa_rural_zawiyas: "Pode Erguer Zauias Rurais" # en:8d171539
+ MODIFIER_TYPE_NAME_allows_tariqa_urban_waqfs: "Pode Dotar Waqfs Urbanos" # en:022c5b1d
+
+ # --- Tariqa orders (building-countries) ---
+ tariqa_order: "Ordem Tariqa" # en:c9ccd3cf
+ tariqa_order_desc: "Esta entidade política não é um reino, mas uma ordem: a casa de um shaykh, sua sé-santuário e uma teia de conventos plantados nas cidades de outros príncipes. Seus khalīfas levam a lealdade através de todas as fronteiras; sua riqueza é a reverência; seu poder é o alcance. Os príncipes acolhem seus conventos de bom grado — por enquanto." # en:7d216376
+ tariqa_khanaqah: "Convento da Tariqa" # en:ded277ad
+ tariqa_khanaqah_desc: "Um convento da ordem numa cidade estrangeira — dervixes residentes, uma cozinha, um ou dois túmulos e um khalīfa que responde à sé-santuário, não ao governador. O alcance da ordem se mede em conventos; seja o que for que a ordem se torne, os conventos se tornam com ela." # en:6f62a8c1
+ tariqa_khanaqah_maintenance: "Manutenção do Convento" # en:57fe8991
+ grand_tariqa_khanaqah: "Grande Khānaqāh" # en:3d18341d
+ grand_tariqa_khanaqah_desc: "O grande convento da ordem na capital de um patrono — dotado pelo próprio trono, que é retribuído em baraka: a bênção permanente do shaykh sobre a dinastia, lida do mimbar toda sexta-feira. A casa mais rica de toda a rede." # en:c5e50129
+
+ # --- The three bases (reforms) ---
+ tariqa_tribal_base: "A Base Tribal" # en:d9fa23a7
+ tariqa_tribal_base_desc: "A ordem envia seus khalīfas às confederações pastoris: círculos de devoção entre os acampamentos, dhikr junto aos poços, casamentos e arbitragens que prendem os oymaqs ao pīr. Ainda sem espadas — mas este é o caminho que termina, se terminar em algum lugar, num exército de barretes vermelhos." # en:8baff1f4
+ tariqa_popular_base: "A Base Popular" # en:9c9ffdb6
+ tariqa_popular_base_desc: "A ordem se enraíza nas aldeias: a zauia como santuário, celeiro de último recurso e tribunal de disputas. Os camponeses a amam — e uma rede que os camponeses amam é uma rede que nenhum senhor de terras pode atacar com segurança. Perguntem a Kiyā Afrāsiyāb do Mazandarão, que atacou tarde demais." # en:03db1c98
+ tariqa_urban_base: "A Base Urbana" # en:680ca15d
+ tariqa_urban_base_desc: "A ordem vai à corte: madraças dotadas, letrados, copistas e dinheiro. Nenhuma espada — o desfecho deste caminho não é um levante, mas uma conversão: o próprio trono, conquistado por dentro." # en:13fd3779
+
+ # --- Chapter buildings (the respectable tier: unarmed, Islamizing) ---
+ tariqa_tribal_devotions: "Círculo de Devoção Tribal" # en:53fdbf30
+ tariqa_tribal_devotions_desc: "O círculo do khalīfa entre as tendas pastoris: dhikr, luta, casamentos e a arbitragem silenciosa das rixas entre clãs. Os homens que se reúnem aqui têm espadas, como todo homem de tribo — mas ninguém lhes pediu que as usassem. Ainda." # en:295cd624
+ tariqa_tribal_devotions_maintenance: "Manutenção do Círculo de Devoção" # en:109e0515
+ tariqa_rural_zawiya: "Zauia Rural" # en:9fa6fbf2
+ tariqa_rural_zawiya_desc: "O convento da aldeia: um santuário, uma cozinha que nunca fecha, um shaykh que resolve disputas de que o cádi nunca ouve falar. A lealdade do campo flui em silêncio para a ordem — e para longe de todos os outros." # en:e36b77fa
+ tariqa_rural_zawiya_maintenance: "Manutenção da Zauia" # en:70f9d74d
+ tariqa_urban_waqf: "Waqf Dotado" # en:f5758df2
+ tariqa_urban_waqf_desc: "A doação pia da ordem numa grande cidade — madraça, scriptorium e rendas. Produz eruditos, poemas e dinheiro, e seus amigos se sentam a cada ano mais perto do trono anfitrião." # en:13e56366
+ tariqa_urban_waqf_maintenance: "Manutenção do Waqf" # en:962c058e
+
+ # --- The radical lodge (post-declaration) ---
+ radical_khanaqah: "Khānaqāh dos Ghulāt" # en:b1cc9181
+ radical_khanaqah_desc: "O convento depois que a recitação mudou: a mesma cozinha, o mesmo túmulo, e um bairro que agora recita abertamente pelo murshid contra todos os mimbares da cidade. Converte, e depressa, e o anfitrião sabe exatamente o que ele é." # en:6c862130
+ radical_khanaqah_maintenance: "Manutenção do Convento dos Ghulāt" # en:51a9824f
+
+ # --- The militant tier (Two Pirs completion: ten times the men) ---
+ qizilbash_lodge: "Convento Qizilbash" # en:99e04624
+ qizilbash_lodge_desc: "O círculo de devoção com o tāj na cabeça: oymaq por oymaq, os discípulos são passados em revista, armados e juramentados ao murshid até a morte. O censo destes conventos é o próprio khurūj — uma coluna de espadas por convento quando o pīr proclamar." # en:14a54e06
+ qizilbash_lodge_maintenance: "Manutenção Qizilbash" # en:cf0919e1
+ dervish_takiya: "Takiya Dervixe" # en:2f4156ba
+ dervish_takiya_desc: "A zauia militarizada: o celeiro agora também é arsenal, e os dervixes errantes que se hospedam ali são homens juramentados entre uma guerra e outra. A aldeia alimentada pela ordem lutará pela ordem." # en:49435bfb
+ dervish_takiya_maintenance: "Manutenção da Takiya" # en:982fd752
+ futuwwa_brotherhood: "Irmandade da Futuwwa" # en:3d5b679e
+ futuwwa_brotherhood_desc: "O dinheiro do waqf compra os rapazes do bairro: a futuwwa juramentada ao murshid, a zōrkhāna como pátio de exercícios, as guildas como regimentos à espera. A milícia mais rica da cidade — e a mais lida." # en:d1659ba8
+ futuwwa_brotherhood_maintenance: "Manutenção da Irmandade" # en:10b78a39
+
+ # --- ilkhanate_flavor.1 option H (the order's answer) ---
+ ilkhanate_flavor.1.h: "Não reivindicamos trono algum. Todo homem que o fizer precisará da nossa bênção — e bênçãos não são de graça." # en:3de4243e
+
+ # --- The Two Pirs (disaster + tariqa.1) ---
+ two_pirs: "Os Dois Pīrs" # en:30c1a54e
+ two_pirs_desc: "O tapete de oração está em disputa: o establishment quietista do santuário detém os conventos e os livros de contas, mas um pretendente militante detém os rapazes dos círculos exteriores, que não se juraram a uma ordem para que ela continuasse respeitável. Se a recitação mudar, não termina aí — COMEÇA aí: a passagem para fora da sunna são anos de genealogias forjadas, bairros semeados e conventos desvelados, pagos mês a mês com a própria reputação da ordem. Junayd ou Jaʿfar; a manifestação ou os livros de rendas." # en:68d43c45
+ two_pirs_census_tt: "A ordem tem pelo menos cinco capítulos de sua base (círculos de devoção, zauias ou waqfs) — uma rede grande o bastante para valer a disputa." # en:a4ab6c2f
+ two_pirs_can_end_tt: "A sucessão está resolvida: a passagem concluída, o quietista mantido ou a ordem assentada em terras próprias." # en:34215742
+ two_pirs_chapters_tt: "Vinte capítulos da base da ordem estão de pé pelas terras." # en:3e19c238
+ two_pirs_area_share_tt: "Pelo menos 15% da área mais ampla da sé-santuário recita conosco." # en:0089635a
+ two_pirs_aspects_tt: "A confissão foi reivindicada: os Doze Imãs e a Manifestação, ou o Imamato Zaidita e Qiyām bi'l-Sayf." # en:fc5ccbbd
+ TWO_PIRS_CHAPTERS_TRACK: "O Censo dos Capítulos" # en:d7c76a38
+ TWO_PIRS_PROVINCE_TRACK: "A Província da Sé-Santuário Recita" # en:4baa4b97
+ TWO_PIRS_AREA_TRACK: "A Área Mais Ampla Recita" # en:08c861c6
+ TWO_PIRS_CHAPTERS_TT: "Capítulos da base da ordem — círculos de devoção, zauias ou waqfs — de pé em qualquer lugar do mundo.\n\nDez capítulos permitem Reivindicar a Era; vinte são necessários para concluir a passagem. Erga mais com Enviar os Khalīfas, ou construa-os manualmente." # en:6f97272b
+ TWO_PIRS_PROVINCE_TT: "“Recita conosco”: a parcela da população da província da sé-santuário que é xiita — o povo da própria terra natal da ordem, conquistado para a confissão.\n\nMetade da província precisa recitar antes que se possa Reivindicar a Era (o ponto intermediário). Aumente-a com Plantar a Semente e desvelando conventos (Proclamar o Mistério) — conventos desvelados convertem muito mais rápido." # en:18d4b59e
+ TWO_PIRS_AREA_TT: "A parcela da área mais ampla da sé-santuário — toda a região ao redor, não só a província natal — que é xiita.\n\nQuinze por cento precisam recitar para que a passagem se conclua. A penetração profunda em casa vem primeiro (a província, para o ponto intermediário); a amplitude vem depois." # en:02e02971
+ tariqa.1.title: "Os Dois Pīrs" # en:30c1a54e
+ tariqa.1.desc: "A sucessão do velho pīr está em disputa. No pátio interno do santuário senta-se o homem do establishment: erudito, dono de terras, querido dos príncipes que nos dotam — e certo de que uma ordem que desembainha espadas perderá tudo o que três gerações construíram. Na casa de hóspedes senta-se o pretendente: jovem, ardente, de volta dos conventos exteriores, onde os devotos já o chamam de Guia Perfeito — e certo de que uma ordem que só cobra rendas já morreu.\n\nOs conventos esperam para saber que nome recitar. Os príncipes que acolhem nossas casas também esperam — e a paciência deles faz parte da herança." # en:92a78005
+ tariqa.1.a: "Os rapazes têm razão. Que a recitação mude." # en:f64972bb
+ tariqa.1.b: "A ordem é obra de gerações. O pretendente que vá arder em outro lugar." # en:7f5f0749
+ tariqa.1.c: "Chega de redes. Peçam terras, e sejamos uma coisa pequena e real." # en:56796be8
+ tariqa_radicalizing_process_tt: "A passagem começa, não termina: a ordem agora é xiita, mas o ramo não foi reivindicado, a genealogia não foi forjada, a rede ainda está velada — e a legitimidade da ordem sangra todo mês até que a manifestação se complete. O painel do desastre guarda a escada: capítulos, sementes, o nasab, a reivindicação intermediária, o par de aspectos." # en:c36b4ca4
+ STATIC_MODIFIER_NAME_tariqa_militant_zeal: "Zelo Militante" # en:b35696fa
+ STATIC_MODIFIER_DESC_tariqa_militant_zeal: "O pretendente militante detém o tapete de oração: a ordem é agora um movimento vestido com as roupas de uma ordem — temido lá fora, em chamas por dentro." # en:6b216e50
+ STATIC_MODIFIER_NAME_tariqa_militant_exile: "A Ferida do Exílio" # en:1889ebfa
+ STATIC_MODIFIER_DESC_tariqa_militant_exile: "A ala militante partiu a cavalo com seus rapazes. A ordem é respeitável, e menor." # en:9bd08c24
+ STATIC_MODIFIER_NAME_sayyid_nasab_mod: "Casa do Profeta" # en:8f3748fe
+ STATIC_MODIFIER_DESC_sayyid_nasab_mod: "A genealogia está em circulação: na recitação de cada convento, a linhagem do murshid agora remonta a Ali e Fátima. Os copistas foram pagos; os discípulos acreditam; a reivindicação está autorizada." # en:830ad633
+ STATIC_MODIFIER_NAME_tariqa_proofs_mod: "As Provas se Multiplicam" # en:178ae320
+ STATIC_MODIFIER_DESC_tariqa_proofs_mod: "Metade da província da sé-santuário recita, dez capítulos estão de pé e as estradas levam o nome do murshid mais longe a cada mês. O que a passagem custa em reputação, as provas agora pagam em parte." # en:bc886efb
+
+ # --- Two Pirs completion (tariqa.2) + banners (tariqa.3) ---
+ tariqa.2.title: "A Manifestação" # en:2b0bcd83
+ tariqa.2.desc: "Está feito. Vinte capítulos estão de pé, a terra da sé-santuário recita, a genealogia é aceita por todos os que importam e posta em dúvida só em particular, e a reivindicação foi feita às claras sem que ninguém pudesse respondê-la. A ordem que existia há uma década — respeitável, dotada, bem-vinda na corte — se foi. Em seu lugar está algo para o qual nenhum príncipe tem nome ainda: uma confissão com uma rede, um tesouro e um censo de homens juramentados que cresce a cada sexta-feira.\n\nOs khalīfas fazem uma só pergunta, de todos os conventos ao mesmo tempo: agora?" # en:8f263756
+ tariqa.2.a: "Agora os círculos viram tropas. Afiem tudo — e esperem a NOSSA hora." # en:7082c98f
+ tariqa.2.b: "A hora é esta. Cada convento, cada província, cada espada: levantem-se." # en:9534377c
+ tariqa_militant_unlock_tt: "O nível militante é desbloqueado: cada capítulo da base passa à sua versão armada — dez vezes mais homens juramentados — e os últimos conventos velados passam a recitar abertamente. O khurūj, o levante ou a corte: os desfechos estão abertos, no seu ritmo." # en:45d41ba4
+ tariqa_rise_now_tt: "O levante, hoje: a província de cada convento militante passa para a ordem, que surge como Estado com colunas juramentadas reunidas na sé-santuário — e com metade do cofre de guerra que um khurūj preparado teria juntado." # en:e57dca42
+ STATIC_MODIFIER_NAME_tariqa_manifest_mod: "A Ordem Manifesta" # en:182de01f
+ STATIC_MODIFIER_DESC_tariqa_manifest_mod: "Uma confissão com censo: devotos juramentados se apresentam onde um príncipe só teria arrendatários resmungando." # en:e9a009f1
+ tariqa.3.title: "Os Estandartes Buscam um Pīr" # en:7a470627
+ tariqa.3.desc: "Notícias dos conventos: um levante. Homens xiitas em armas expulsaram seu governador e proclamaram — e, tendo proclamado, olharam em volta em busca de alguém digno da proclamação. Escolheram a nós. Seus cavaleiros estão à porta da sé-santuário com uma oferta que é também uma pergunta: assumam o comando dos estandartes, ou vejam-nos morrer.\n\nOs khalīfas estão divididos. Se os aceitarmos, a guerra deles passa a ser nossa — contra um Estado que talvez não estejamos prontos para enfrentar. Se recusarmos, os xiitas morrerão sozinhos enquanto os homens do murshid olham das janelas do convento — e cada bairro que recita por nós vai lembrar o que escolhemos." # en:4f6193a5
+ tariqa.3.a: "Os estandartes são nossos. A guerra deles é nossa. Deus nos basta." # en:eba0ca3a
+ tariqa.3.b: "Ainda não. As provas não estão completas — e os mártires podem esperar." # en:54d9d402
+ tariqa_banners_war_tt: "As terras e os homens dos rebeldes passam para a ordem, que surge como Estado — herdando a guerra do levante, pronta ou não." # en:597074e8
+
+ # --- Endgame actions ---
+ proclaim_khuruj: "Proclamar o Khurūj" # en:b5152829
+ proclaim_khuruj_desc: "O levante. A sé-santuário se declara pelo pīr, os conventos qizilbash enviam a ela sua cavalaria juramentada, e a ordem vai a campo como um exército contra toda a sua vizinhança. Será um reino quando tomar uma grande cidade, e não antes." # en:314aebd0
+ rise_against_patron: "Levantar-se contra o Patrono" # en:8ad6185b
+ rise_against_patron_desc: "O patrono atacou as zauias — tarde demais. As aldeias se levantam com seus conventos, e a ordem herda o que o patrono não conseguiu segurar. Perguntem a Kiyā Afrāsiyāb como isso termina." # en:d83d1cd3
+ rise_against_patron_select: "Escolher o patrono" # en:27eec13e
+ rise_against_patron_no_target: "Nenhum reino abriga zauias nossas em número suficiente para nos levantarmos contra ele." # en:10066052
+ capture_the_court: "Capturar a Corte" # en:c7b28625
+ capture_the_court_desc: "Nenhuma espada: as doações pias, os poetas e os homens do murshid postos perto do príncipe — até que o próprio príncipe recite. O trono se converte; a ordem se torna sua igreja." # en:283a79fb
+ capture_the_court_select: "Escolher a corte" # en:ff6a3651
+ capture_the_court_no_target: "Nenhuma corte abriga doações pias nossas em número suficiente para estar madura." # en:6759efac
+ PRICE_capture_the_court: "O Preço da Alma de um Trono" # en:88542644
+
+ # --- Network actions ---
+ dispatch_dervish_preacher: "Enviar um Pregador" # en:d0ddf6b2
+ dispatch_dervish_preacher_desc: "Mandar um dos irmãos juramentados pelas estradas das caravanas para plantar uma célula numa cidade escolhida. A rede só responde ao mimbar: a ala Shaykhī precisa deter poder real para comandá-la — e cada pregador enviado ao exterior é um homem da ala que sai de casa. Espalhe a revolução e você a esvazia." # en:1e6a6e77
+ dispatch_preacher_select_city: "Escolher a cidade" # en:dd40c89d
+ dispatch_preacher_no_cities: "Nenhuma cidade estrangeira adequada — a célula precisa de um bairro muçulmano e de um mimbar sem dono." # en:12561791
+ patronize_tariqa_order: "Patrocinar uma Ordem" # en:3bde38ca
+ patronize_tariqa_order_desc: "Dotar a ordem cujo convento fica em sua cidade. O ouro flui para a sé-santuário; a bênção do shaykh, lida do mimbar, flui de volta — e nesta era de tronos sem dono, uma bênção vale mais que uma guarnição." # en:4452a945
+ patronize_order_select: "Escolher a ordem" # en:996f2eaa
+ patronize_order_no_orders: "Nenhuma ordem mantém um convento em nosso reino." # en:df211508
+ PRICE_patronize_tariqa_order: "Doação Pia" # en:aabadc11
+ patronize_offer_tt: "A oferta segue para a sé-santuário. A ordem responderá — e uma ordem que odeia este trono pode responder em público." # en:c70bbd60
+ tariqa.4.title: "A Doação do Patrono" # en:bca63d1c
+ tariqa.4.desc: "Um trono mandou à sé-santuário escrituras de doação, uma bolsa que manteria o langar aceso por seis anos e uma petição embrulhada no presente — que a bênção do shaykh sobre esta dinastia seja lida do mimbar, toda sexta-feira, em cada bairro onde o nome da ordem tem peso.\n\nOs khalīfas sabem exatamente o que é isto. Foi assim que a ordem enriqueceu, e é assim que toda ordem enriquece: reverência num sentido, legitimidade no outro. A única pergunta que um pīr faz diante de um presente assim é se esta mão em particular é uma que a ordem pode se dar ao luxo de ser vista beijando." # en:b0db332d
+ tariqa.4.a: "A bênção está dada. Que os mimbares pronunciem seu nome com benevolência." # en:044fc638
+ tariqa.4.b: "Devolvam a bolsa. Digam a cada convento por quê." # en:b27e65dd
+
+ # --- The rebel fork (tariqa.5, D.3) ---
+ tariqa.5.title: "Em Nome de Quem se Cunha a Moeda" # en:a42ff044
+ tariqa.5.desc: "O governador está morto ou fugiu, a guarnição mudou de grito de guerra, e os homens que fizeram isso estão na casa da moeda fazendo a única pergunta que um levante não pode adiar. Um Estado precisa cunhar moeda, e a moeda leva um nome.\n\nOs artesãos e os irmãos juramentados conhecem a resposta de Sabzevar: rei nenhum — a moeda cunhada para o Imã Oculto, o Estado mantido em confiança por Seus delegados, uma comunidade com uma forca onde deveria estar o trono. E os dervixes descidos das colinas conhecem a outra resposta, mais velha que qualquer um de nós e mais nova que o amanhã: que a espera ACABOU, que o homem que nos conduziu era ele mesmo conduzido, e que a era tem um Senhor que neste momento limpa sua espada.\n\nO gravador de cunhos está esperando." # en:bb0b777a
+ tariqa.5.a: "Nenhum nome além do do Imã. Que haja uma comunidade, e que ela mantenha uma forca." # en:cb9075d0
+ tariqa.5.b: "A espera acabou. Cunhem o nome dele; a era lhe pertence." # en:3ea1fc54
+
+ # --- The radicalization ladder (Two Pirs disaster actions) ---
+ send_forth_the_khalifas: "Enviar os Khalīfas" # en:877667b3
+ send_forth_the_khalifas_desc: "Um khalīfa pelas estradas com cartas, homens e uma doação pia: ergue um novo capítulo da base num bairro escolhido. Vinte capítulos concluem a passagem; dez permitem a reivindicação intermediária." # en:2acbb147
+ khalifas_select_location: "Escolher o bairro" # en:efcf37ff
+ khalifas_no_locations: "Nenhum bairro adequado — o capítulo precisa de muçulmanos e de um pátio sem dono." # en:34b4ba09
+ PRICE_send_forth_the_khalifas: "A Bolsa do Khalīfa" # en:c621ca49
+ plant_the_seed: "Plantar a Semente" # en:e33167b5
+ plant_the_seed_desc: "O trabalho do dāʿī: uma casa segura, um casamento, três famílias convertidas num bairro escolhido. Pouco — mas se acumula: a província da sé-santuário precisa recitar antes que a era possa ser reivindicada." # en:fb0d3450
+ seed_select_location: "Escolher o bairro" # en:efcf37ff
+ seed_no_locations: "Nenhum bairro ao alcance tem muçulmanos que ainda não recitem." # en:998a508b
+ PRICE_plant_the_seed: "A Bolsa do Dāʿī" # en:d5a18783
+ proclaim_the_mystery: "Proclamar o Mistério" # en:addadaac
+ proclaim_the_mystery_desc: "Desvelar um convento antes da hora: o khānaqāh do bairro abandona a taqiyya e recita abertamente pelo murshid. Converte mais rápido — e cada desvelamento gasta a respeitabilidade da ordem." # en:acbfebd3
+ mystery_select_location: "Escolher o convento" # en:895022ef
+ mystery_no_locations: "Não resta nenhum convento velado para desvelar." # en:7e41c146
+ spread_sayyid_genealogy: "Difundir a Genealogia de Sayyid" # en:2d7014d3
+ spread_sayyid_genealogy_desc: "Encomendar o nasab: genealogistas pagos, copistas postos a trabalhar e a linhagem redigida — do murshid a Mūsā al-Kāẓim e a Ali — posta em circulação em todos os conventos de uma vez. Sem ela, nenhuma reivindicação ao imamato é autorizada. Com ela, a ordem é uma casa do Profeta, e sempre foi." # en:2c2ec3aa
+ PRICE_spread_sayyid_genealogy: "A Conta dos Copistas" # en:5de3aa8c
+ sayyid_genealogy_tt: "A genealogia está estabelecida: a ordem agora pode reivindicar a Manifestação (caminho duodecimano) ou Qiyām bi'l-Sayf (caminho zaidita) no painel de aspectos religiosos." # en:c947c4ac
+ claim_of_the_age: "Reivindicar a Era" # en:601609ea
+ claim_of_the_age_desc: "Dez capítulos estão de pé e metade da província da sé-santuário recita: que a reivindicação seja feita do mimbar. A sangria da passagem cai pela metade, as conversões se aceleram — e os levantes da região agora sabem que nome proclamar." # en:ca912b23
+ claim_of_the_age_chapters_tt: "Pelo menos dez capítulos da base da ordem estão de pé." # en:30c419f8
+ claim_of_the_age_province_tt: "Pelo menos metade da província da sé-santuário recita conosco." # en:01975fb9
+ known_murshid_tt: "A ordem é um murshid conhecido na região: os levantes xiitas da região agora oferecerão seus estandartes ao pīr (uma decisão, não um presente — a guerra deles vem junto)." # en:90e6fc88
+
+ # --- Sufyani takeover (martyrs.4) + modifiers ---
+ martyrs.4.title: "Os Notáveis Tomam o Conselho" # en:1ddaae05
+ martyrs.4.desc: "Os livros de contas sobreviveram aos êxtases. Ano após ano, os melhores dos irmãos partiram pelas estradas — para Nixapur, para Rayy, para cidades mais distantes cujos bairros agora ouvem nossos pregadores — e ano após ano a sala do conselho se encheu de homens que fazem contas, dotam madraças e estremecem diante da palavra “iminente”. Agora os notáveis Sufyānī ocupam todos os cargos que importam, e perguntam, com educação e por escrito, se um Estado precisa ser para sempre um voto.\n\nOs dervixes que restam são velhos, ou jovens e não juramentados. O cavalo branco ainda é selado à porta duas vezes por dia. A cada ano, menos homens param para olhá-lo." # en:0085e33b
+ martyrs.4.a: "O voto foi cumprido enquanto homens puderam cumpri-lo. Que haja um sultanato." # en:f4a6f804
+ martyrs.4.b: "Selem o cavalo. Chamem os irmãos de volta. O conselho vai lembrar o que somos." # en:a5d129b5
+ STATIC_MODIFIER_NAME_preachers_dispatched_mod: "Pregadores Enviados ao Exterior" # en:6c838978
+ STATIC_MODIFIER_DESC_preachers_dispatched_mod: "Os melhores homens da rede estão plantando células nas cidades de outros príncipes — e, portanto, não estão em casa, guardando o lugar da ala no conselho." # en:324a3e02
+ STATIC_MODIFIER_NAME_shaykhi_last_purge_mod: "O Último Expurgo" # en:39c41b8a
+ STATIC_MODIFIER_DESC_shaykhi_last_purge_mod: "O voto renovado com sangue: uma ala dervixe esvaziada, sustentada pelo terror, pela devoção e pela memória da forca." # en:b254a8e6
+ sarbadar_phenomenon_alert: "O Fenômeno Sarbadar se Espalha" # en:a9274623
+ sarbadar_phenomenon.1.title: "A Notícia de Bashtin" # en:4c9288f3
+ sarbadar_phenomenon.1.desc: "Em Bayhaq, em Khorasan, os homens de uma aldeia chamada Bashtin mataram o coletor de impostos mongol e juraram — “preferimos ver nossas cabeças na forca a nos submeter” — e a coisa não terminou aí. Ergue-se agora em Sabzevar um Estado sem rei, com moeda cunhada em nome do Imã Oculto e um exército de dervixes juramentados.\n\nIsso seria problema de Khorasan, não fossem as estradas. Os irmãos da rede do Shaykh Hasan Juri já se movem por elas — pregadores que chegam com as caravanas, encontram as casas de luta e as irmandades de ofício e deixam para trás círculos juramentados que não respondem a governador algum. Os mercadores repetem a história em cada bazar entre Tabriz e Samarcanda.\n\nOnde os bairros estão inquietos e a futuwwa é forte, a notícia encontrará palha seca." # en:0a32dca4
+ sarbadar_phenomenon.1.a: "Vigiem as casas de luta." # en:45f9bbf4
+
+ # ███ DEBUG KIT — remove with zz_debug_two_pirs.txt before release ███
+ debug_tp_seed_network: "DEBUG: Semear a Rede" # en:4fd00987
+ debug_tp_seed_network_desc: "FERRAMENTA DE TESTE. Planta capítulos da base em toda a região da capital (superando os limiares de 5 e de 20 capítulos), repõe ouro, legitimidade e estabilidade e garante que os Dois Pīrs surjam na próxima rolagem mensal. Depois declare pelo ṭarīqa.1." # en:740cdd2d
+ debug_tp_turn_recitation: "DEBUG: Virar a Recitação" # en:dfe20af3
+ debug_tp_turn_recitation_desc: "FERRAMENTA DE TESTE. Converte a província da sé-santuário para cerca de 60% xiita e a área mais ampla para cerca de 30% — as parcelas do ponto intermediário (50% da província) e da conclusão (15% da área) passam ambas. Reivindique o ponto intermediário com a ação real." # en:89ea76f6
+ debug_tp_license_claims: "DEBUG: Autorizar as Reivindicações" # en:a540beb0
+ debug_tp_license_claims_desc: "FERRAMENTA DE TESTE. Estabelece a genealogia de sayyid e repõe legitimidade, estabilidade e ouro para que o par de aspectos e os preços restantes da escada possam ser pagos. Reivindique os aspectos no painel de religião; depois a passagem pode se concluir." # en:16341970
+
+ # The khurūj in arms (tariqa.2.b rework, reforms, coronation)
+ tariqa_khuruj_muster_tt: "A cada #bold cinco#! conventos sublevados, reúnem-se #bold dois regimentos#! do exército de devotos na sé-santuário. A ordem se torna um #bold exército#! — sem terras, em guerra com toda a sua vizinhança — e não voltará a ser um Estado assentado até tomar uma grande cidade e coroar seu pīr." # en:9308e263
+ khuruj_rising_reform: "O Khurūj" # en:e052f0c0
+ khuruj_rising_reform_desc: "O levante em armas. A ordem transbordou dos conventos para o campo de batalha: um exército de devotos juramentados que comem pouco, marcham longe e creem que a própria era luta ao seu lado. Toda cidade onde os irmãos já pregaram guarda pão para a coluna. Não pode durar — um levante não é um Estado, e cada mês sem coroa sangra a reivindicação —, mas, enquanto dura, nada em Ērānzamīn carrega como ele." # en:fc97898e
+ crowned_murshid_reform: "O Murshid Coroado" # en:cd61bd69
+ crowned_murshid_reform_desc: "O pīr, coroado. O discípulo deve obediência ao mestre; o mestre deve a Verdade ao discípulo; e o mestre agora ocupa um trono, de modo que o exército é uma irmandade e o reino é uma ordem em escala ampliada. Só se sustenta enquanto a própria era lê o mundo de forma mística — se os juristas reconquistarem as escolas, a coroa perde o Caminho e fica apenas com o trono." # en:be15bb48
+ tariqa.6.title: "A Khutba dos Doze" # en:1501a9fa
+ tariqa.6.desc: "A cidade abriu suas portas e os murīds a enchem como água enchendo uma cisterna — bazares fechados, guarnição em fuga, as grandes famílias esperando atrás de suas portas para saber o que as conquistou.\n\nNa sexta-feira, o jovem pīr cavalga até a mesquita congregacional. Sobe ao mimbar de uma metrópole que ouviu a khutba ser lida em nome de califas, de sultões, de ilcãs — e a faz ler em nome dos Doze Imãs. Ao salão lotado e silencioso diz apenas isto: que a recitação mudou, e quem fizer objeção que olhe para a espada.\n\nNinguém faz objeção. Lá fora, os murīds choram e disparam suas flechas para o céu. O que entrou na cidade foi uma ordem. O que desce do mimbar é um rei." # en:2259e640
+ tariqa.6.a: "O voto agora tem um trono. Deus salve o Murshid." # en:f5242b2f

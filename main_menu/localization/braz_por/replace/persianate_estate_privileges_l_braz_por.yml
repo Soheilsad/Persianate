@@ -1,0 +1,105 @@
+﻿l_braz_por:
+ # =========================================================
+ # BURGHERS — Persianate additions (05_persianate_burghers.txt)
+ # =========================================================
+ asnaf_futuwwa_compact: "Pacto Asnāf–Futuwwa" # en:f5edb9e3
+ asnaf_futuwwa_compact_desc: "As corporações do bazar (asnāf) ficam formalmente ligadas aos conventos da futuwwa que governam as irmandades cavaleirescas dos artesãos. A produção floresce sob a disciplina das corporações, mas esses mesmos conventos carregam as correntes místicas que atravessam toda cidade persianizada." # en:59c06b7b
+
+ ayyar_militia_recognition: "Reconhecimento das Milícias ʿAyyār" # en:92cf1413
+ ayyar_militia_recognition_desc: "Os bandos urbanos dos ʿayyārūn recebem licença como guardas cívicos. Vigiam as muralhas a baixo custo e se apresentam em grande número, mas sua lealdade é ao bairro, ao convento e ao bazar — não ao trono." # en:6eba7640
+
+ caravan_capitulation_charter: "Carta de Capitulações das Caravanas" # en:528ff64b
+ caravan_capitulation_charter_desc: "Os mercadores de caravana de longa distância das casas karīmī e tabrīzī recebem capitulações formais da chancelaria: proteção na estrada, pedágios previsíveis, contratos reconhecidos. A Rota da Seda aprende a pagar por nosso intermédio." # en:de44d3e2
+
+ malik_al_tujjar: "Malik ut-Tujjār" # en:086202b5
+ malik_al_tujjar_desc: "O Estado nomeia um Malik ut-Tujjār — Rei dos Mercadores — para chefiar o bazar como oficial do reino com carta régia. As casas mercantis fazem seu capital passar por ele e, por meio dele, pela política da corte. Poucos cargos se tornam perigosos tão depressa." # en:248c3f5b
+
+ # =========================================================
+ # CLERGY — Persianate additions (06_persianate_clergy.txt)
+ # =========================================================
+ naqib_al_ashraf: "Naqīb ul-Ashrāf" # en:2df8e8a2
+ naqib_al_ashraf_desc: "O Naqīb ul-Ashrāf — registrador dos descendentes do Profeta — é formalmente reconhecido. As linhagens de sayyids recebem isenção fiscal e precedência judicial. A dinastia toma emprestada a legitimidade dessa linhagem e paga pelo privilégio com a receita clerical a que renuncia." # en:2bf3fec6
+
+ sufi_tariqa_patronage: "Patronato das Tariqas Sufis" # en:91cac474
+ sufi_tariqa_patronage_desc: "As khānaqāhs das ordens Suhrawardiyya, Kubrawiyya e Khalwatiyya recebem doações pias e proteção. Os conventos se tornam uma rede de recrutamento por todo o reino, aprofundando o solo cultural e inclinando o país para as correntes místicas — as mesmas correntes que, levadas longe demais, acabaram por produzir a Safavīya." # en:3c2120e6
+
+ madrasa_endowment: "Doação Pia às Madraças" # en:8ae25817
+ madrasa_endowment_desc: "Grandes madraças — herdeiras da Nizāmiyya e da Mustansiriyya — são fundadas e mantidas pelo tesouro público. O fluxo de juristas letrados abastece tanto os tribunais dos cádis quanto a chancelaria, formando os quadros de que depende um Estado persianizado." # en:d9fd6fba
+
+ hajj_caravan_patronage: "Patronato da Caravana do Hajj" # en:012c9e5f
+ hajj_caravan_patronage_desc: "O Estado assume o custo da caravana de peregrinos aos Haramayn — provisões, escolta, subsídio. Os devotos reconhecem a autoridade do trono sobre a estrada para Meca; o tesouro, por sua vez, reconhece o custo." # en:c60bbe0b
+
+ mazalim_sanction: "Sanção do Mazālim" # en:29f0a18e
+ mazalim_sanction_desc: "O tribunal de mazālim do soberano — a jurisdição paralela pela qual o governante ouve queixas acima e à margem dos cádis — é formalmente sancionado. O controle se aguça, o conselho de ministros se aguça, os ulemás resmungam por serem contornados." # en:7462e8e5
+
+ # =========================================================
+ # PEASANTS — Persianate additions (07_persianate_peasants.txt)
+ # =========================================================
+ qanat_maintenance_compact: "Pacto de Manutenção dos Qanats" # en:e94ec0e6
+ qanat_maintenance_compact_desc: "As aldeias assumem a responsabilidade formal pela conservação dos qanats que irrigam seus campos — os canais subterrâneos que transformam terra árida em pequenas propriedades produtivas. Onde a água corre, a colheita cresce." # en:dbd29bb8
+
+ iqta_cultivator_protections: "Proteção dos Lavradores da Iqta" # en:84942a6f
+ iqta_cultivator_protections_desc: "A chancelaria impõe limites ao que o detentor de uma iqta pode extrair dos lavradores de sua concessão. Os arrendatários ganham abrigo contra a extração excessiva, os emires perdem sua mão livre e a autoridade do Estado penetra mais fundo na aldeia." # en:8e98a6d2
+
+ # =========================================================
+ # AMIRS — base privilege (02_amir_privileges.txt)
+ # =========================================================
+ amirs_iqta_grant: "Concessão de Iqta" # en:e64a143b
+ amirs_iqta_grant_desc: "A iqta clássica — uma concessão de receita sobre a terra, condicionada ao serviço e teoricamente revogável, de origem buída e sistematizada sob os seljúcidas. O emir tira seu pagamento da colheita, deve ao trono seus cavaleiros e só detém a concessão enquanto o trono o tolerar. A moldura básica do pacto persianizado entre a terra e o exército." # en:c09d9bd7
+
+ # =========================================================
+ # AMIRS — Persianate additions (08_amir_persianate_additions.txt)
+ # =========================================================
+ soyurghal_grants: "Concessões de Soyurghal" # en:4afb7548
+ soyurghal_grants_desc: "Concessões hereditárias de terra e receita com imunidade à auditoria da chancelaria. O instrumento clássico das ordens timúrida tardia, Aq Qoyunlu e safávida inicial — o detentor embolsa os impostos, e o Divã não consegue segui-lo campo adentro." # en:5f8f9cd1
+
+ amir_al_umara: "Amīr ul-Umarā" # en:afc086fc
+ amir_al_umara_desc: "O emir mais antigo é reconhecido como chefe de todos os comandantes militares — uma sobrevivência buída, reaproveitada pelos atabegs seljúcidas, pelos noyans ilcânidas e pelos emires timúridas. O comando se concentra num único grande senhor; a cavalaria se aguça, a chancelaria perde o controle sobre o acampamento." # en:502be295
+
+ yarligh_tarkhan: "Yarligh-Tarkhan" # en:5f1e4775
+ yarligh_tarkhan_desc: "Yarlighs de tarkhan — patentes da chancelaria mongol que conferem imunidade pessoal e fiscal. Os ilkhans as distribuíram com prodigalidade, e os timúridas e os Aq Qoyunlu mantiveram a prática. O Estado se exclui do fluxo de receitas, uma casa de cada vez." # en:b969e9fc
+
+ universal_tarkhan: "Tarkhan Universal" # en:138edb85
+ universal_tarkhan_desc: "O princípio do tarkhan estendido a uma classe inteira. Não mais o yarligh concedido casa a casa, mas a ficção permanente — Aq Qoyunlu, safávida inicial — de que a casta dos emires, como corpo, está fora do alcance do avaliador. O khan qizilbash não apresenta patente alguma quando o homem do muhtasib chega a cavalo; ele ri, e o homem do muhtasib vai embora. A aristocracia de cavalaria sai inteiramente da base fiscal. A receita que o reino ainda recolhe, recolhe dos camponeses, dos burgueses e da sua própria chancelaria — e a chancelaria não perdoa o arranjo." # en:24664ee7
+
+ quriltai_convocation: "Convocação do Kurultai" # en:19aac074
+ quriltai_convocation_desc: "Os emires mais antigos se reúnem à maneira mongol — a assembleia que aclamava khans e perdurou como instrumento legitimador da sucessão ilcânida, chagataida e timúrida. Legitimidade e conscritos fluem da assembleia para cima; o projeto centralizador desacelera." # en:67492e06
+
+ amirs_umara_at_the_diwan: "Umarā no Divã" # en:c1e51242
+ amirs_umara_at_the_diwan_desc: "Emires turcos são admitidos formalmente na chancelaria e no conselho de ministros — sentados para julgar registros, receitas e nomeações ao lado dos homens da pena. Nizam al-Mulk advertiu no Siyasatnama que, quando a espada toma a pena, os negócios do reino se arruínam; os Aq Qoyunlu e os Qara Qoyunlu o ignoraram, e o Divã de Herate no fim da era timúrida deslizou pelo mesmo caminho sob a pressão dos umarā. O espelho do Comando Tazik das Armas — e os homens do Divã o odeiam com a mesma amargura com que Togha Temür odiava um tazik na sela." # en:96ac310b
+
+ amirs_tribal_urf_jurisdiction: "Jurisdição Tribal do ʿUrf" # en:b93e09e6
+ amirs_tribal_urf_jurisdiction_desc: "As terras tribais são retiradas do tribunal de mazālim e dos tribunais dos cádis. O emir julga o seu próprio ulus pelo ʿurf e pelo ʿādat — em turco, töre — e a uniformidade jurídica da chancelaria termina nas muralhas da cidade. Mutuamente exclusivo com a Codificação do Qānūn do Divã: um reino pode ter uma ordem jurídica, não duas." # en:377b1e05
+
+ # =========================================================
+ # DIWAN — Persianate additions (09_diwan_persianate_additions.txt)
+ # =========================================================
+ sahib_diwan_plenipotentiary: "Sāhib-Divã Plenipotenciário" # en:913d126f
+ sahib_diwan_plenipotentiary_desc: "O ministro-chefe é investido de autoridade executiva delegada sobre o reino. Os irmãos Juvaini sob Hulegu e Abaqa, Rashid al-Din sob Ghazan e Öljaitü — a chancelaria dirige o Estado, o trono o legitima e os emires resmungam." # en:5a71d820
+
+ mustawfi_al_mamalik: "Mustawfī ul-Mamālik" # en:d3a43401
+ mustawfi_al_mamalik_desc: "O contador-chefe do reino — Hamdallāh Mustawfī de Qazvin, sob os últimos ilkhans, é o praticante epônimo. O cargo mantém os registros, audita as províncias e rastreia cada dinar com a obsessão característica da chancelaria." # en:8bcb9036
+
+ persianate_mint_administration: "Administração Persianizada da Casa da Moeda" # en:14221275
+ persianate_mint_administration_desc: "Cunhagem em monopólio do Estado, à maneira da reforma de Rashid al-Din de 1297. É a chancelaria, e não o bazar, que fixa o padrão da prata e a emissão da moeda. Os burgueses perdem a cunhagem como prerrogativa de estamento; o tesouro fica com a senhoriagem." # en:6f091653
+
+ mongol_persian_documentary_synthesis: "Síntese Documental Mongol-Persa" # en:cc1f7a38
+ mongol_persian_documentary_synthesis_desc: "A síntese de Juvaini e de Rashid al-Din — as formas mongóis do yarligh e o estilo persa de chancelaria do inshāʾ fundidos numa única cultura documental. O Jāmiʿ al-Tawārīkh é o monumento; o produto cotidiano é uma chancelaria capaz de escrever a qualquer um, na estepe ou no bazar, e ser entendida." # en:a469b058
+
+ diwan_mavajib_cash_pay: "Soldo Mawājib em Moeda" # en:f4aacd2b
+ diwan_mavajib_cash_pay_desc: "A cavalaria é paga em moeda pelo tesouro central — mawājib, sacados por letras de hawāla sobre a receita provincial a partir do Divã-i istīfā. O modelo sassânida-abássida que sustentou os corpos de ghulams e, com o tempo, os kapıkulu otomanos. O soldo em moeda mantém o campo nas mãos do Estado em vez de cedê-lo a cavaleiros pagos com terras. Mutuamente exclusivo com o Tuyul Hereditário dos emires: um reino financia o seu exército de um jeito ou de outro." # en:05a483ce
+
+ diwan_barid_intelligence: "Divã ul-Barīd" # en:25311d7a
+ diwan_barid_intelligence_desc: "O serviço de correio e informações da chancelaria — de origem sassânida e abássida, revivido como o yam mongol e o chapar safávida. O sāhib ul-Barīd presta contas ao trono por cima das elites provinciais, comprando controle pela vigilância e não pelo cadastro. Mutuamente exclusivo com a Isenção de Auditoria dos emires." # en:6e02da2b
+
+ diwan_musadara_confiscation: "Direito de Musādara" # en:4b0dbb8a
+ diwan_musadara_confiscation_desc: "A chancelaria tem licença para recolher ao tesouro os bens de funcionários mortos, desonrados ou caídos em desgraça. Nizam al-Mulk denunciou a prática como corrosiva — receita e controle imediatos ao custo de nenhum funcionário jamais voltar a melhorar a terra que detém. A resposta do Divã ao soyurghal: o Estado nega de vez a hereditariedade." # en:0cda6ba3
+
+ mulk_protection_charter: "Carta de Proteção do Mulk" # en:7756ab28
+ mulk_protection_charter_desc: "A chancelaria renuncia formalmente à prerrogativa da musādara e codifica a inviolabilidade do mulk como lei positiva. A instituição que Nizam al-Mulk apontou como a principal inimiga da prosperidade duradoura no reino persianizado — enfim retirada dos livros. Todo reformista do fim da era safávida e da era cajar quis se livrar dela; a Revolução Constitucional de 1906 finalmente a eliminou por lei em Ērān. Contrária ao DNA político de um sultanato persianizado do século XIV — disponível apenas a partir da Era da Reforma. Traz ganhos notáveis de prosperidade e desenvolvimento (o dividendo de longo prazo que a chancelaria sempre soube estar ao alcance) e uma perda constante da legitimidade do trono (o shah que não pode confiscar mal é um shah). Mutuamente exclusivo com o Direito de Musādara." # en:1fcb6140
+
+ diwan_tazik_command_of_arms: "Comando Tazik das Armas" # en:69b28903
+ diwan_tazik_command_of_arms_desc: "A chancelaria tem licença para pôr seus próprios homens à frente dos exércitos de campanha — a afronta que Togha Temür lançou, famosamente, contra o kártida Muʿizz ud-Dīn Ḥusayn: que tem um tazik a ver com comandar cavaleiros? Nizam al-Mulk fora em campanha, Rashid al-Din combatera os chagataidas na fronteira ilcânida, e agora o trono reconhece por escrito aquilo diante do qual a aristocracia militar turco-mongol vem rangendo os dentes há uma geração. Os emires o odeiam na mesma medida." # en:78af7ba3
+
+ diwan_qanun_codification: "Codificação do Qānūn" # en:f38be105
+ diwan_qanun_codification_desc: "A lei dinástico-sultânica é codificada num qānūn-nāma, administrado pela pena da chancelaria persa — herança da yasa gengiscânida passada pelas formas persas, o mesmo instrumento que os otomanos e os mogóis mais tarde aperfeiçoariam. O cádi se vê superado. Mutuamente exclusivo com a Jurisdição Tribal do ʿUrf." # en:4a8e865a

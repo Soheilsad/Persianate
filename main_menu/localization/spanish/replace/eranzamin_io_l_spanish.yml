@@ -1,0 +1,81 @@
+﻿l_spanish:
+ # =====================================================================
+ # Erānzamīn IO panel — header, Overview cards, Notables tab, statuses.
+ # Panel: in_game/gui/panels/organization/eranzamin.gui
+ # Ledger: in_game/common/scripted_effects/12_eranzamin_io_effects.txt
+ # =====================================================================
+
+ # --- Header ---
+ ERANZAMIN_INTERREGNUM: "Interregno: sin ilkan desde 1335" # en:4789b065
+ ERANZAMIN_INTERREGNUM_TT: "Abu Said murió en Qarabagh en 1335 sin dejar hijo varón. Arpa Ke'ün ocupó el trono cinco meses; todos los khanes posteriores han sido el khan de algún emir. Hasta que un solo poder tenga el reino y sus cinco sedes en sus propias manos, Ērānzamīn no tiene amo." # en:846c1fc4
+ ERANZAMIN_LEADING: "En cabeza:" # en:c607e182
+ ERANZAMIN_LEADER_TT: "El miembro independiente más cercano al trono: el que más meses ha superado el umbral territorial (más de 240 ubicaciones propias y de sus súbditos, con la capital en la región); en caso de empate, decide el tamaño del reino. Veinticuatro meses ininterrumpidos abren La Cuestión del Turco o La Cuestión del Tazik." # en:dac55ce8
+
+ # --- IO variables (header strip) ---
+ eranzamin_notables: "Notables" # en:239b5c46
+ eranzamin_notables_desc: "Los jefes de los bloques de la federación: hacedores de khanes, pretendientes gengiskánidas y shahs soberanos que no responden ante ningún señor." # en:35a1e77e
+ eranzamin_sovereigns: "Miembros soberanos" # en:a02166b3
+ eranzamin_sovereigns_desc: "Miembros que no son súbditos de otra potencia." # en:d4fd7bda
+ eranzamin_leader_months: "Consolidación del líder" # en:0b8f18c3
+ eranzamin_leader_months_desc: "Meses que el principal aspirante ha superado el umbral territorial, frente a los veinticuatro que abren la Cuestión de la consolidación." # en:401b3a0e
+ ERANZAMIN_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+ ERANZAMIN_MONTHS_FORMAT: "$VAL|0$/24" # en:b00747e3
+
+ # --- Overview cards ---
+ ERANZAMIN_LEADER_CARD: "El principal aspirante" # en:77c764f0
+ ERANZAMIN_CONSOLIDATION: "Consolidación" # en:81ff4118
+ ERANZAMIN_NOTABLES_LABEL: "notables" # en:4427b0b3
+ ERANZAMIN_SOVEREIGNS_LABEL: "miembros soberanos" # en:eb21c109
+ ERANZAMIN_KEY_CITIES: "Las cinco sedes" # en:9126923d
+ ERANZAMIN_KEY_CITIES_TT: "El trono necesita las cinco en manos del propio reino: Tabriz, la capital oficial ilkánida; Bagdad, la antigua sede califal; Soltaniyeh, la ciudad de Öljeitü; Isfahán; y Shiraz, la ciudad de los poetas. Una sede en poder de un vasallo se muestra con la bandera de su señor, pero no cuenta para este hasta que sea suya." # en:247cc810
+ ERANZAMIN_FOR_BLOC: "para" # en:43eef9a6
+ ERANZAMIN_KHANS_IN_CUSTODY: "Khanes en custodia" # en:c7d03360
+ ERANZAMIN_NO_KHANS: "Ningún gengiskánida está bajo custodia." # en:1d745b8d
+
+ # --- Notables tab ---
+ ERANZAMIN_NOTABLES_TAB: "Notables" # en:239b5c46
+ ERANZAMIN_NOTABLES_TAB_TT: "Los jefes de los bloques de la federación, cada uno con los súbditos, las gobernaciones juramentadas y los miembros aliados que lo siguen." # en:495236bd
+ ERANZAMIN_NO_NOTABLES: "Ningún miembro encabeza todavía un bloque. El registro se elabora a comienzos de cada mes." # en:d020ece3
+ ERANZAMIN_BASIS_KHAN_MAKER: "Tiene un khan" # en:4a4edb4f
+ ERANZAMIN_BASIS_CHINGGISID: "De la sangre de Gengis" # en:2f246743
+ ERANZAMIN_BASIS_SHAH: "Gobierna en su propio nombre" # en:905ae121
+ ERANZAMIN_POWER_SHARE: "Parte del reino" # en:528ccae3
+ ERANZAMIN_POWER_SHARE_TT: "Ubicaciones en poder de este jefe y de sus súbditos, como parte de todas las ubicaciones en poder de los miembros independientes de la federación y de sus súbditos. Los aliados cuentan por derecho propio, no dentro de la parte del jefe." # en:e232ad64
+ ERANZAMIN_BLOC_LABEL: "Bloque:" # en:da6584ce
+ ERANZAMIN_BLOC_ROLLS: "Listas de los bloques" # en:43200ec7
+ ERANZAMIN_BLOC_TT: "Súbditos (partes del ulus, gobernaciones juramentadas y vasallos, sean miembros o no) y, después, los miembros aliados que no encabezan un bloque propio. Un aliado de dos jefes figura con el mayor." # en:1595ad2d
+ ERANZAMIN_UNALIGNED: "Sin alinear" # en:b96e4679
+ ERANZAMIN_UNALIGNED_TT: "Miembros que no están en el bloque de ningún jefe: gobernadores que esperan a ver quién gana y potencias que aún no han declarado el fundamento de su pretensión." # en:f91e9d05
+ ERANZAMIN_NONE: "Ninguno" # en:6eef6648
+
+ # --- Special statuses (Members tab groups) ---
+ eranzamin_khan_maker: "Hacedor de khanes" # en:44892aeb
+ eranzamin_khan_maker_plural: "Hacedores de khanes" # en:16667dc2
+ eranzamin_khan_maker_desc: "Gobierna en nombre de un gengiskánida al que tiene bajo custodia, como los chupánidas gobernaron a través de Sati Beg y Sulaymān y los jalayaríes a través de Jahān Timur. El yarligh se sigue expidiendo en nombre del khan; el sello está en la mano del emir." # en:1b6af262
+ eranzamin_chinggisid_claimant: "Pretendiente gengiskánida" # en:4181708f
+ eranzamin_chinggisid_claimant_plural: "Pretendientes gengiskánidas" # en:5b24fe14
+ eranzamin_chinggisid_claimant_desc: "Un príncipe de la sangre de Gengis Kan que hace valer su propio derecho al trono, como Togha Temür hizo valer el suyo desde Jorasán." # en:c24a6d28
+ eranzamin_sovereign_shah: "Shah soberano" # en:80e3b63b
+ eranzamin_sovereign_shah_plural: "Shahs soberanos" # en:604a405b
+ eranzamin_sovereign_shah_desc: "Gobierna en su propio nombre y no en uno gengiskánida prestado: por el farr de la realeza iraní, por la ghazā, por el asentimiento del ejército o por una corona ya reivindicada." # en:4cff36e4
+ eranzamin_sworn_client: "Cliente juramentado" # en:20a04092
+ eranzamin_sworn_client_plural: "Clientes juramentados" # en:039b8c5d
+ eranzamin_sworn_client_desc: "Un miembro ligado a un señor: una gobernación que juró lealtad a un custodio, una parte del ulus o un vasallo. Su tierra y su voz cuentan para el bloque de su señor." # en:13f3ea33
+
+ # Engine-generated per-status modifier types (base pattern: ilkhan_claimant).
+ MODIFIER_TYPE_NAME_eranzamin_khan_maker_can_participate_in_parliament: "$eranzamin_khan_maker$ en el Parlamento" # en:cbe1e189
+ MODIFIER_TYPE_DESC_eranzamin_khan_maker_can_participate_in_parliament: "Permite al grupo [ShowSpecialStatusName('eranzamin_khan_maker')] proponer [parliament_agendas|e] en el [parliament|e] de una [international_organization|e]." # en:5311ca2a
+ MODIFIER_TYPE_NAME_eranzamin_khan_maker_agenda_impact: "Impacto de las agendas de $eranzamin_khan_maker$" # en:d46cb5a2
+ MODIFIER_TYPE_DESC_eranzamin_khan_maker_agenda_impact: "Modifica el apoyo que tienen las [parliament_agendas|e] que propone el grupo [ShowSpecialStatusName('eranzamin_khan_maker')]." # en:b5277c70
+ MODIFIER_TYPE_NAME_eranzamin_chinggisid_claimant_can_participate_in_parliament: "$eranzamin_chinggisid_claimant$ en el Parlamento" # en:c71f9867
+ MODIFIER_TYPE_DESC_eranzamin_chinggisid_claimant_can_participate_in_parliament: "Permite al grupo [ShowSpecialStatusName('eranzamin_chinggisid_claimant')] proponer [parliament_agendas|e] en el [parliament|e] de una [international_organization|e]." # en:08579065
+ MODIFIER_TYPE_NAME_eranzamin_chinggisid_claimant_agenda_impact: "Impacto de las agendas de $eranzamin_chinggisid_claimant$" # en:9a51be2b
+ MODIFIER_TYPE_DESC_eranzamin_chinggisid_claimant_agenda_impact: "Modifica el apoyo que tienen las [parliament_agendas|e] que propone el grupo [ShowSpecialStatusName('eranzamin_chinggisid_claimant')]." # en:f841213e
+ MODIFIER_TYPE_NAME_eranzamin_sovereign_shah_can_participate_in_parliament: "$eranzamin_sovereign_shah$ en el Parlamento" # en:4a1158a0
+ MODIFIER_TYPE_DESC_eranzamin_sovereign_shah_can_participate_in_parliament: "Permite al grupo [ShowSpecialStatusName('eranzamin_sovereign_shah')] proponer [parliament_agendas|e] en el [parliament|e] de una [international_organization|e]." # en:ba66468c
+ MODIFIER_TYPE_NAME_eranzamin_sovereign_shah_agenda_impact: "Impacto de las agendas de $eranzamin_sovereign_shah$" # en:f84747ae
+ MODIFIER_TYPE_DESC_eranzamin_sovereign_shah_agenda_impact: "Modifica el apoyo que tienen las [parliament_agendas|e] que propone el grupo [ShowSpecialStatusName('eranzamin_sovereign_shah')]." # en:2675d393
+ MODIFIER_TYPE_NAME_eranzamin_sworn_client_can_participate_in_parliament: "$eranzamin_sworn_client$ en el Parlamento" # en:18871803
+ MODIFIER_TYPE_DESC_eranzamin_sworn_client_can_participate_in_parliament: "Permite al grupo [ShowSpecialStatusName('eranzamin_sworn_client')] proponer [parliament_agendas|e] en el [parliament|e] de una [international_organization|e]." # en:a708635f
+ MODIFIER_TYPE_NAME_eranzamin_sworn_client_agenda_impact: "Impacto de las agendas de $eranzamin_sworn_client$" # en:d1f0bdb8
+ MODIFIER_TYPE_DESC_eranzamin_sworn_client_agenda_impact: "Modifica el apoyo que tienen las [parliament_agendas|e] que propone el grupo [ShowSpecialStatusName('eranzamin_sworn_client')]." # en:ed000091

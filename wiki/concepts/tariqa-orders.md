@@ -2,9 +2,6 @@
 
 > *The lodges are waiting to hear whose name to recite.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The orders load and the Two Pirs has been exercised with a debug kit, but the endgames (the khurūj and its coronation, Rise Against the Patron, Capture the Court) and the rebel-banner events have not been played through to the end in a 1.4 campaign. One in-game tooltip on the Manifestation event still describes an older version of the rising (provinces coming over, half a war chest); this page describes what the event actually does.
-
 ## What it represents
 
 By 1337 the Sufi orders were among the most durable institutions between the Nile and the Jaxartes. A *ṭarīqa* was a chain of teaching from master to disciple, a shrine, an endowment, and a web of lodges whose deputies (*khalīfas*) answered to the shaykh at the shrine rather than to any governor. Princes endowed them because a shaykh's blessing was worth having when thrones had no settled owner. This world was not divided into "Sunni" and "Shia" as later centuries would understand the words. Reverence for ʿAlī and the Prophet's house ran through Sunni orders as a matter of course; the Kubrawiyya, the Ṣafaviyya at Ardabīl and others stood in a confessional middle ground that modern historians call ʿAlid loyalism. Explicit Shiism, messianic or juristic, grew out of that ground in particular places over generations: the Ṣafavī order was a respectable Sunni house under Ṣadr al-Dīn in 1337 and a militant Shia movement under Junayd and Ḥaydar a century later. The mod therefore starts every order Sunni and makes the change of confession a long, costly and optional passage, not a starting trait.

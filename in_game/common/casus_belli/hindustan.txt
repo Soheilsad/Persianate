@@ -11,3 +11,14 @@ cb_rebel_governor = {
 
 	war_goal_type = hindustan_recall_wargoal
 }
+
+# The seat of Hindustan demanded fealty and was refused (hindustan.20).
+cb_fealty_refused = {
+	create_visible = {
+		always = no
+	}
+	ai_subjugation_desire = 1000
+	ai_cede_location_desire = -1000
+
+	war_goal_type = hindustan_fealty_wargoal
+}

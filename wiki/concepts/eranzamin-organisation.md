@@ -2,9 +2,6 @@
 
 > *Interregnum — no Īlkhān since 1335.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The organisation's panel (the header, the Overview cards, the Notables tab and the role groups on the Members tab) was rebuilt for 1.4 and has not been checked through a full campaign. The rules below are what the mod sets up; the exact look of the panel, and whether every card fills in correctly every month, is still in testing.
-
 After Abū Saʿīd no Ilkhan commanded general recognition, but nobody concluded from this that the realm had ceased to exist. The successor houses went on striking coin on the Ilkhanid standard, staffing the same *dīwān*, and fighting one another for the same four or five cities, on three distinct bases of claim. The **khan-maker** was an amir who held a Chinggisid in custody and ruled in his name, as Ḥasan-i Kūchak the Chobanid ruled through Sati Beg and then Sulaymān, and Ḥasan-i Buzurg the Jalayirid through Muḥammad and Jahān Temür: the *yarlıq* still issued in the khan's name, and the amir held the seal. The **Chinggisid claimant** was a prince of the blood pressing his own right, as Ṭoghā Temür pressed his from Khurasan. The **sovereign shah** had stopped borrowing a Chinggisid name and ruled in his own. Everyone else was a governor, a client, or waiting.
 
 The organisation is the game's roll of that contest. It is a flat federation — it has no leader, no parliament and no votes — and it does two jobs: it marks who is inside the quarrel, and its panel keeps the ledger of who is winning it. The quarrel itself, with its rules and its victory, is [the Succession of Erānzamīn](eranzamin-situation.md).
@@ -144,9 +141,6 @@ For the ledger they are alike: the client's land and its voice count for its ove
 An overlord at peace who wants to rearrange a bloc's map can use **Cede an Area** on any subject: every location he holds in one area — one that borders the subject or lies in its home area, and never his own capital's — passes to the subject in a single act. No cores are granted with it.
 
 ## Renouncing the Īlkhān
-
-!!! warning "New — not yet verified in play"
-    Added on 2026-12-04.
 
 Georgia, Armenia and the other non-Muslim realms owed the Īlkhān tribute and troops. When there is no single Īlkhān to owe them to, they may stop paying, as George V of Georgia did in the 1330s.
 

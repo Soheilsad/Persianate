@@ -1,0 +1,23 @@
+﻿l_braz_por:
+ # The tümens' raids (generic_actions/amirs_raid_actions.txt)
+ ulus_lead_a_raid: "Liderar uma Incursão" # en:b89a7d9b
+ ulus_lead_a_raid_desc: "Levar o tümen através da fronteira atrás do que se puder tocar ou carregar para casa: rebanhos, prata, cativos, e um pagamento para não voltarmos. Declaramos guerra de imediato, e o reino contra o qual cavalgamos terá por cinco anos um pretexto para nos responder. Terras custam caro na paz e não são o objetivo. Se vencermos, o butim volta conosco, nossos homens nos seguem com mais vontade e, por um tempo, ganhamos estatura no ulus." # en:42c60ef1
+ cb_tumen_raid: "A Incursão do Tümen" # en:d91d6e00
+ cb_tumen_raid_desc: "Um chefe do ulus levou seus cavaleiros além da fronteira atrás de rebanhos, prata e cativos." # en:9778c541
+ TUMEN_RAID_WAR_NAME: "$NUM$$ORDER$ Incursão $FIRSTNAME$ contra $SECONDNAME$" # en:7fbc92b0
+ ulus_raid_not_our_patron_tt: "Este reino não é nosso patrono fora do ulus" # en:6c1722b4
+ ulus_raid_ghaza_tt: "São infiéis: isto é ghazā. Nossos homens de religião aprovam (#G +5%#! de satisfação do clero)." # en:184bb26c
+ ulus_raid_no_pretext_tt: "São da nossa própria fé e não apontamos nenhuma causa contra eles. Perdemos #R 10#! de prestígio e #R 5%#! de satisfação do clero.\n#italic Uma causa seria eles serem nossos rivais, apoiarem um emir do ulus ou estarem em guerra com a sede do ulus.#!" # en:fdafcbec
+ ulus_raid_pretext_tt: "São da nossa própria fé, mas temos uma causa contra eles: cavalgar não nos custa nada." # en:92b40aec
+ ulus_raid_spoils_tt: "Se vencermos: butim no valor do dobro de sua base fiscal, e seus cativos para resgatar ou vender. Ganhamos #G 5#! de união da horda, renome e #G +2#! de peso no ulus por três anos.\nSe perdermos: #R 10#! de prestígio e #R 10#! de união da horda." # en:d6a4406f
+ amirs_raid.1.title: "O Butim" # en:35529362
+ amirs_raid.1.desc: "Os rebanhos já atravessaram o rio, e os cavalos de carga vão lentos com o que levam. Atrás deles, sob guarda, vem a gente: pastores que não correram rápido o bastante, artesãos arrancados de suas bancadas, a casa de um homem que achou que suas muralhas resistiriam.\n\nO senhor deles pagará para tê-los de volta. Os mercadores que vieram ao nosso encontro pagarão mais." # en:c35636f6
+ amirs_raid.1.desc_muslim: "Os rebanhos já atravessaram o rio, e os cavalos de carga vão lentos com o que levam. Atrás deles, sob guarda, vem a gente: pastores que não correram rápido o bastante, artesãos arrancados de suas bancadas, a casa de um homem que achou que suas muralhas resistiriam.\n\nEles fazem as mesmas orações que nós, e o cádi que cavalgou conosco já disse o que diz a lei: um muçulmano livre não se vende. Ele é resgatado pelos seus. Os mercadores que vieram ao nosso encontro também ouviram, e subiram o preço." # en:9bc05c8a
+ amirs_raid.1.a: "Mandem dizer ao senhor deles. Pode tê-los por um preço justo." # en:1210e0c9
+ amirs_raid.1.b: "Os mercadores pagam em moeda, hoje." # en:6c930b4e
+ amirs_raid_ransom_tt: "Ganhamos ouro no valor do dobro de sua base fiscal, pago pelo reino que saqueamos." # en:60b36316
+ amirs_raid_sale_tt: "Ganhamos ouro no valor do triplo de sua base fiscal. Se nós e eles formos muçulmanos, perdemos #R 10#! de prestígio e #R 10%#! de satisfação do clero." # en:120c8c0f
+ amirs_raid.2.title: "A Incursão Fracassa" # en:4fa5ba3f
+ amirs_raid.2.desc: "Estavam à nossa espera, ou foram mais rápidos do que nos disseram, ou os desfiladeiros estavam guardados. O tümen voltou para casa com menos cavalos do que levou, e os homens que nos seguiram pelo butim estão contando, em vez disso, o que lhes restou." # en:4e80f11b
+ amirs_raid.2.a: "No ano que vem o capim será o mesmo, e eles também." # en:a4f2dfe7
+ amirs_raid_lost_tt: "Perdemos #R 10#! de prestígio e #R 10#! de união da horda." # en:0dce59bf

@@ -1,0 +1,50 @@
+﻿l_braz_por:
+ mazalim_events.1.title: "O Reino Silencioso" # en:d2ac488f
+ mazalim_events.1.desc: "Há meses você pede a [traitor_vizier.GetFullName] que prepare o exército para a temporada de campanhas e reúna os fundos necessários para as obras do Estado. A cada vez, o Grão-Vizir volta de mãos vazias e com o rosto pesaroso. “Os camponeses fugiram”, diz [traitor_vizier.GetSheHe]. “A terra é pobre, a colheita falhou e o povo está rebelde. Não há ouro no tesouro nem homens para os recrutamentos.”\n\nVocê olha para fora do palácio. A cidade parece tranquila. Tranquila demais. Os “homens famosos” — os mercadores ricos e os notáveis — não estão em parte alguma. O Vizir garante que faz tudo o que pode para manter a ordem nestes tempos sombrios, mas uma inquietação se instala em seu coração." # en:7551f46e
+ mazalim_events.1.a: "Para onde foi toda essa gente?" # en:b272a7d2
+ mazalim_events.2.title: "O Pastor e o Cão" # en:6af87266
+ mazalim_events.2.desc: "Perturbado com o estado do reino, você sai a cavalo para o deserto, para caçar e clarear as ideias. A léguas da capital, no calor do dia, você encontra um pastor solitário sentado junto a uma tenda. Ali perto, pendurado numa árvore seca, está um grande cão pastor, morto, balançando ao vento.\n\nVocê pergunta ao homem: “Por que enforcar o seu único protetor?”\n\nO pastor responde: “Este cão era o meu amin, o meu homem de confiança. Eu o alimentava e o deixava dormir junto ao meu fogo. Mas notei que meu rebanho diminuía dia após dia. Certa tarde, fiquei olhando do alto do morro e vi um lobo se aproximar. Meu cão não latiu. Foi até o lobo, e os dois brincaram juntos. O lobo levou uma ovelha, e o cão voltou a dormir. Ele tinha feito um pacto: segurança para si, em troca do meu sustento.”\n\nA compreensão o atinge como um raio. Os súditos são o rebanho. O Vizir é o cão." # en:39d64b1a
+ mazalim_events.2.a: "Preciso voltar à capital imediatamente." # en:48ae6dbc
+ mazalim_events.3.title: "Os Portões do Inferno" # en:5bcaa0ff
+ mazalim_events.3.desc: "Você volta à capital não com pompa, mas em segredo. Passa por cima do Divã e vai direto às prisões do Estado. Manda abrir os portões e exige ver os “criminosos” que [traitor_vizier.GetFullName] trancafiou.\n\nÉ uma casa de horrores. Um homem grita: “Eu tinha um belo jardim, e o Vizir o quis. Quando recusei, ele me acusou de traição.” Outro diz: “Sou um mercador que se recusou a pagar o imposto particular do Vizir.” Um terceiro: “Sou um auditor que encontrou o ouro desaparecido.”\n\nNão há pobreza na terra. A riqueza foi simplesmente roubada por aquele a quem você confiou sua guarda. O silêncio do reino é o silêncio do medo." # en:75507986
+ mazalim_events.3.a: "Isto acaba hoje. Convoquem o povo!" # en:5d2162f9
+ mazalim_events.3.b: "A teia é densa demais... não consigo cortá-la." # en:8baf5680
+ mazalim_events.4.title: "A Execução dos Sete Dias" # en:4025d9eb
+ mazalim_events.4.desc: "Durante sete dias, os arautos proclamaram os crimes de [traitor_vizier.GetFullName]. O povo se reuniu na praça para ver o “cão” levado à justiça. O Vizir está acorrentado, cercado pelos “lobos” — os oficiais e escribas corruptos que se alimentaram do povo.\n\nA espada está em sua mão. Mas até onde você vai cortar? Expurgar toda a podridão deixaria a administração do Estado e o exército aleijados por anos. Poupar alguns seria sacrificar a justiça em nome da estabilidade. O povo observa, esperando para ver se você é de fato a Sombra de Deus." # en:57cd0179
+ mazalim_events.4.a: "Todos eles. Toda mão que tocou nisso." # en:869b7c7c
+ mazalim_events.4.b: "A culpa é dos escribas. Poupem os soldados." # en:f217dffe
+ mazalim_events.4.c: "A culpa é dos soldados. Poupem os escribas." # en:964a5a44
+ mazalim_call_tooltip: "Isto abrirá uma Sessão de Mazālim especial, na qual todas as queixas pendentes serão ouvidas." # en:240bb18c
+ shepherds_reward_mod: "A Recompensa do Pastor" # en:007d83fd
+ reign_of_justice: "Reinado do Rei Justo" # en:92342cb6
+ hunting_trip: "Governante em Viagem" # en:27744aa1
+ ignored_corruption: "Sombra da Corrupção" # en:e3bb58f9
+ STATIC_MODIFIER_NAME_reign_of_justice: "Reinado do Rei Justo" # en:92342cb6
+ STATIC_MODIFIER_DESC_reign_of_justice: "O povo celebra a Execução dos Sete Dias, sabendo que a justiça foi feita e os opressores foram punidos." # en:23706f4d
+ STATIC_MODIFIER_NAME_shepherds_reward_mod: "A Recompensa do Pastor" # en:007d83fd
+ STATIC_MODIFIER_DESC_shepherds_reward_mod: "Esta aldeia recebeu isenção de impostos em honra do sábio pastor que revelou a traição do Vizir." # en:4e1d2409
+ STATIC_MODIFIER_NAME_hunting_trip: "Governante em Viagem" # en:27744aa1
+ STATIC_MODIFIER_DESC_hunting_trip: "O Shah está longe da capital, caçando e refletindo sobre o estado do reino." # en:b026b957
+ STATIC_MODIFIER_NAME_ignored_corruption: "Sombra da Corrupção" # en:e3bb58f9
+ STATIC_MODIFIER_DESC_ignored_corruption: "O povo sabe que o Shah fez vista grossa à injustiça, e a fé no trono foi abalada." # en:4004274c
+
+ # --- Muṣādara: the king's right of confiscation, exercised in the maẓālim ---
+ enact_musadara: "Musādara" # en:a5cbac4a
+ enact_musadara_desc: "Pronunciar um confisco no tribunal das queixas. Toma para o tesouro a maior parte dos cofres de um estamento, ao custo de capital político e da boa vontade desse estamento. Voltado contra o Divã — o alvo habitual, protegido do imposto aberto, mas nunca da mão do rei —, traz o risco ilcânida: o vizir pode pagar com a cabeça. Uma vez a cada cinco anos." # en:eee4eef7
+ enact_musadara_select_estate: "Confiscar a riqueza de qual estamento?" # en:032bd248
+
+ # --- The desperation muṣādara (musadara.1) ---
+ musadara.1.title: "O Tesouro Se Esgota" # en:8360aeff
+ musadara.1.desc: "Os registros são uma muralha de vermelho. Empréstimo após empréstimo foi assinado, e ainda assim os cofres do Divã, as casas do bazar e as grandes doações pias gemem sob um ouro que nunca chega ao tesouro. O Grão-Vizir aconselha paciência; os capitães aconselham outra coisa. Resta um caminho que não precisa da licença de nenhum credor — a mão do próprio rei pousada sobre a riqueza de seus servidores. E os doutores da lei o chamarão de justiça, se a pergunta lhes for feita do jeito certo." # en:2e744aa1
+ musadara.1.a: "Declarem maṣlaḥa — o que tomamos foi para o bem do reino." # en:cf803bb4
+ musadara.1.b: "O Círculo da Justiça precisa de um pouco de graxa." # en:b746d2e9
+ musadara.1.c: "Não! Pois o confisco é o mal que destrói o reino." # en:e0642341
+
+ STATIC_MODIFIER_NAME_recent_musadara: "Musādara Recente" # en:d27769bd
+ STATIC_MODIFIER_DESC_recent_musadara: "A coroa pôs as mãos, há pouco tempo, na riqueza de suas elites. Elas se lembram, e a ordem produtiva se fecha em si mesma — exatamente o frio do qual o waqf foi criado para fugir." # en:4d0ad20c
+ STATIC_MODIFIER_NAME_recent_musadara_severe: "O Grande Confisco" # en:66d96e19
+ STATIC_MODIFIER_DESC_recent_musadara_severe: "A coroa despojou suas elites até os ossos numa única estação desesperada. A lembrança é amarga e longa, e todo cofre do reino se fecha com estrondo." # en:ba3b0f41
+ STATIC_MODIFIER_NAME_burghers_waqf_damage: "As Doações Pias do Bazar" # en:70e7eec4
+ STATIC_MODIFIER_DESC_burghers_waqf_damage: "Os bazares e os caravançarais congelados em doação pia inalienável: os burgueses enriquecem enquanto a base tributária urbana e o crédito do reino recuam por trás da mão-morta. Aumenta conforme a parcela do comércio do reino que está sob waqf." # en:fa9df8f3
+ STATIC_MODIFIER_NAME_clergy_waqf_damage: "As Doações Pias do Clero" # en:f7a31046
+ STATIC_MODIFIER_DESC_clergy_waqf_damage: "Doações pias de madraças, santuários e aldeias nas próprias mãos dos ulemás, protegidas tanto do imposto quanto do crédito. Aumenta conforme a parcela da riqueza do reino que o estabelecimento religioso trancou." # en:3d4bef5d

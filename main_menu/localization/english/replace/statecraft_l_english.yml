@@ -26,7 +26,7 @@
  cadastral_survey_action: "Survey [SCOPE.sProvince('target').GetNameWithNoTooltip]"
  cadastral_survey_select_province: "Select the [province|e] to survey"
  cadastral_survey_active: "Surveying [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
- cadastral_survey_action_progress: "[SCOPE.sProvince('target').GetInstitutionProgress]"
+ cadastral_survey_action_progress: "The surveyors are measuring [SCOPE.sProvince('target').GetNameWithNoTooltip] and writing it into the register. Each month [ShowInstitutionName('diwan_statecraft')] rises in every location of ours there, and the survey ends when all of them stand at 100. Open a location to see how far it has come."
  cadastral_survey_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]"
  cadastral_survey_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]"
  cadastral_survey_action_progress_tooltip: "[SCOPE.sProvince('target').GetInstitutionDetails]"

@@ -1,0 +1,17 @@
+﻿l_braz_por:
+ # ============================================================
+ # Ghazi buildings — recruitment lodge and house of strength
+ # See in_game/common/building_types/0011_ghazi_buildings.txt
+ # ============================================================
+
+ # ----- The mutaṭawwiʿa lodge -----
+ mutatawwia: "Convento dos Mutaṭawwiʿa" # en:2f70ab10
+ mutatawwia_desc: "O convento de recrutamento do guerreiro santo voluntário — os al-mutaṭawwiʿūn, “os que se apresentam” para a fronteira. Um híbrido de ribat, mesquita e convento, onde pregadores inflamam a determinação, os shaykhs do ribat alimentam e vestem o voluntário, e o chamado do muezim marca o revezamento dos murabitun que vivem no convento por uma estação antes de partir a cavalo. Os ribats do Khorasan, da Transoxiana, das marcas do Cáucaso, os thughūr da Anatólia — as instituições que transformaram o desemprego piedoso numa revista de fronteira.\n\nEste é o edifício por trás do livro de recrutamento da reforma dar al-jihad: o lugar onde o livro é mantido, os quadros que o mantêm, o revezamento permanente que dá à revista um núcleo fixo. O clero aqui não é contemplativo; são recrutadores, intendentes e pregadores de campo de batalha. Seu poder na localidade cresce na mesma medida — clérigos armados são clérigos poderosos." # en:b3b4242b
+ mutatawwia_maintenance: "Convento de Recrutamento" # en:1266196c
+ mutatawwia_maintenance_desc: "A rotina diária do convento: papel para o rol da revista e para a correspondência do shaykh com os conventos vizinhos, livros de hadith sobre a jihad e os manuais de futuwwa em que o pregador se apoia, estandartes e mantos regulamentares de tecido fino para a turma em revezamento, e o armeiro de onde os voluntários que chegam se armam antes da cavalgada da estação." # en:0f345bd5
+
+ # ----- The zurkhāna -----
+ zurkhanah: "Zōrkhāna" # en:ae4b22e3
+ zurkhanah_desc: "A “casa da força” — o fosso de luta, o piso de treino, a irmandade. Ginásios persas ligados pelo juramento da futuwwa e pelo código da javānmardī: o pahlavān no centro do gowd, o murshid no sardam batendo o zarb e recitando o Shahnameh, a turma movendo os mils e o kabādeh em uníssono. A forma institucional dos ʿayyārān — a tradição de milícia urbana que se ergueu com os sarbadares de Sabzevar, que armou os bazaris de Tabriz contra o coletor arrendatário de impostos e que mais tarde forneceu à ordem safávida seus quadros qizilbash.\n\nUma instituição de bairro: todo bazar de alguma importância tem uma zōrkhāna, e o pahlavān é um homem conhecido pelo nome do muhtasib, dos ulemás e do emir. O juramento da futuwwa medeia as disputas do bairro antes que cheguem ao cádi, e a prosperidade do bazar está ligada à do ginásio que bebe de suas rendas." # en:a709a4dd
+ zurkhanah_maintenance: "Casa da Força" # en:6b7e8aff
+ zurkhanah_maintenance_desc: "Um estabelecimento modesto: tecido fino para o tunbān do pahlavān e para o manto do murshid, os mils de madeira e o kabādeh de ferro que equipam o piso de treino, e os bancos do sardam de onde a turma é julgada." # en:4b67daa6

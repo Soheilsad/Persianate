@@ -1,0 +1,156 @@
+﻿l_spanish:
+ # =========================================================
+ # SHATTERED RUM — situation rename + Anatolian legitimacy arc
+ # =========================================================
+ rise_of_the_ottomans: "Rum destrozado" # en:b73c845e
+ rise_of_the_ottomans_desc: "La casa selyúcida desapareció en 1308, y los ilkanes que mantenían en orden su cadáver dejaron de responder hace dos años. Lo que queda es una tierra de marcas. Los begs dominan sus valles por la espada, los gazis saquean la menguante costa romana y en Konya la jutba se lee sobre un trono vacío.\n\nTodos los beylicatos de [ShowRegionName('anatolia_region')] corren la misma carrera de alardes, impuestos y sometimiento, pero aquí las espadas por sí solas nunca han coronado a nadie. Desde Köse Dağ, todo soberano de esta tierra ha necesitado un título que lo respalde: el diploma del ilkan, el manto del califa o el nombre selyúcida. Los begs de la frontera buscan el suyo en la ghazā, combatiendo hasta que El Cairo confirme el título. Los señores del interior miran a Konya, donde la vieja capital, la vieja moneda y los viejos registros esperan una mano lo bastante fuerte para recogerlos.\n\nQuien no encuentre ese título acabará como vasallo de alguien, y las tiendas no lo llorarán." # en:6f02505e
+ 
+ # ----- reforms -----
+ seljuk_claimant: "Pretendiente de la Herencia Selyúcida" # en:bae32c62
+ seljuk_claimant_desc: "En 1277, Karamanoğlu Mehmed Beg entró a caballo en Konya, alzó a un pretendiente sobre la ciudad y decretó que su Diván hablaría en turco. La ciudad lo expulsó antes de un año, y la lección se ha estudiado desde entonces en todas las marcas: tomar Konya es fácil. Conservar lo que Konya significa exige la moneda, los caminos y los registros de un sultanato que funcione. Quien se declare por la herencia será medido con el propio Kaikubad, y todos los begs de Anatolia rezarán por verlo fracasar." # en:e8d080cf
+ sultanate_of_rum: "Sultanato de Rum" # en:d1224ced
+ sultanate_of_rum_desc: "La moneda lleva tu nombre y los bazares la aceptan. Las caravanas circulan bajo tu protección, el Diván lleva sus registros en Konya como en tiempos de Kaikubad, y los begs que juraron verte fracasar se han arrodillado en su lugar. Las tumbas de la colina de la ciudadela vuelven a tener guardián. Lo que dejó la casa selyúcida, tu casa lo ha recogido." # en:2b06e004
+ 
+ # ----- disaster -----
+ seljuk_inheritance: "La Herencia Selyúcida" # en:221b7f5b
+ seljuk_inheritance_desc: "Se ha pronunciado la reclamación de Konya, y toda Anatolia observa ahora si se sostiene. Un sultanato es moneda en la que confían los bazares, caminos en los que confían las caravanas y registros llevados por una cancillería que responde ante un solo hombre. Hasta que todo eso exista, la reclamación es una bravata, y cada mes de bravata se paga." # en:8be4bc24
+ rum_inheritance_not_completed_tt: "La Herencia Selyúcida aún no ha seguido su curso" # en:5a4530da
+ rum_inheritance_not_fired_tt: "La Herencia Selyúcida aún no ha comenzado" # en:a32d368c
+ rum_inheritance_end_vindicated_tt: "#G Reivindicada#!: completa los #Y 4#! pasos del programa (Proclamar la custodia de la Antigua Capital, Acuñar moneda en nuestro nombre, Restaurar el Diván, Reabrir el camino real), mantén la [legitimacy|e] en #Y 60+#! durante un total de #Y 36 meses#! y domina Anatolia (#Y 60+#! [locations|e] con tu capital en Anatolia, O #Y 3+#! [subjects|e]). Recompensa: la reforma Sultanato de Rum y el rango de reino." # en:143f279e
+ rum_inheritance_end_broken_tt: "#R Quebrada#!: tu [legitimacy|e] cae a #R 5#! o menos. La reclamación queda anulada y tu dinastía NUNCA podrá volver a declararla." # en:c047d29f
+ rum_inheritance_end_abandoned_tt: "Abandonada: ya no tienes la reforma Pretendiente de la Herencia Selyúcida" # en:266f958e
+ 
+ # ----- disaster actions -----
+ rum_strike_the_sikka: "Acuñar moneda en nuestro nombre" # en:86c838ae
+ rum_strike_the_sikka_desc: "Retira los dírhams ilkánidas y acuña moneda en tu propio nombre en Konya, con el patrón de peso del viejo sultanato. Todos los cambistas de Anatolia leerán la inscripción antes que cualquier otra cosa." # en:cf22b339
+ rum_reopen_trunk_road: "Reabrir el camino real" # en:1b239018
+ rum_reopen_trunk_road_desc: "Pon guarnición en los grandes caravasares entre Konya y Sivas, los Sultán Han que Kaikubad levantó a una jornada de distancia uno de otro. Los mercaderes pagaban de buena gana a los viejos sultanes, porque a la caravana robada en el camino real se le resarcía desde el tesoro." # en:1eeddd0c
+ rum_restore_the_diwan: "Restaurar el Diván de Rum" # en:c6b50b88
+ rum_restore_the_diwan_desc: "Llama de nuevo a los escribas y reabre los registros a la manera persa de la vieja cancillería. Requiere tener en pie un #Y Diván regional#! y #Y dos Divanes locales#!; cuesta #R -30#! de [legitimacy|e], #R -5#! de [stability|e] y los ingresos de un año. Si tu corte ya mantiene una cancillería persa, a los escribas les bastan nuevas órdenes: #R -10#! de [legitimacy|e] y los ingresos del año, nada más. Los begs saben perfectamente lo que un registro significa para ellos." # en:10ff50a7
+ 
+ # ----- situation actions (ghazi road) -----
+ endow_chancery_of_rum: "Dotar una cancillería" # en:d2c62f8f
+ endow_chancery_of_rum_desc: "La espada ha conquistado más de lo que la tienda puede gobernar. Contrata a los escribas, compra los registros y paga el precio completo de un aparato construido a toda prisa: #R los ingresos de tres años#!, #R -40#! de [legitimacy|e], #R -20#! de [stability|e], con un #Y Diván regional#! ya en pie." # en:cc1195f0
+ petition_caliph_for_rum: "Pedir Rum al califa" # en:114a4937
+ petition_caliph_for_rum_desc: "Envía una embajada al califa abasí de El Cairo con regalos dignos de una investidura, y pide el título que la frontera ya te concede en sus cantares: sultán de Rum. Los secretarios del califa querrán ver una cancillería detrás de la petición antes de cortar el manto." # en:cadfd3c1
+ rum_petition_strongest_tt: "Debes ser la potencia más fuerte de Rum destrozado" # en:9153ccf7
+ rum_two_doors_tt: "Tienes una reclamación consumada sobre Rum: la Herencia Selyúcida reivindicada o la investidura del califa" # en:c2ea6055
+ 
+ # ----- static modifiers -----
+ STATIC_MODIFIER_NAME_rum_sikka_struck_mod: "La moneda de Konya" # en:989c3b0a
+ STATIC_MODIFIER_DESC_rum_sikka_struck_mod: "Moneda acuñada en nombre del propio soberano en la Antigua Capital. La sikka y la jutba son los dos antiguos derechos de un soberano, y uno de ellos viaja ahora en cada bolsa." # en:53bacd51
+ STATIC_MODIFIER_NAME_rum_trunk_road_mod: "El camino real reabierto" # en:83984455
+ STATIC_MODIFIER_DESC_rum_trunk_road_mod: "Los caravasares entre Konya y Sivas tienen guarnición y las caravanas pagan sus peajes a nuestras puertas." # en:0ce5a6af
+ STATIC_MODIFIER_NAME_rum_diwan_restored_mod: "El Diván de Rum" # en:ac748ff4
+ STATIC_MODIFIER_DESC_rum_diwan_restored_mod: "La cancillería lleva los registros como los llevaban los sultanes, y lo que se pone por escrito puede gravarse." # en:3c388dc1
+ STATIC_MODIFIER_NAME_rum_old_capital_mod: "La Antigua Capital" # en:680a9270
+ STATIC_MODIFIER_DESC_rum_old_capital_mod: "Konya está en nuestras manos: la ciudadela, la Mezquita de Alaeddin, las tumbas de ocho sultanes. Si se pierde la ciudad, la reclamación queda desnuda hasta que se recupere." # en:5038904c
+ STATIC_MODIFIER_NAME_rum_program_relief_mod: "La reclamación avanza" # en:ac8762ce
+ STATIC_MODIFIER_DESC_rum_program_relief_mod: "Otra prueba de custodia se ha completado, y durante un tiempo los escépticos encuentran menos oídos." # en:e8963bc7
+ STATIC_MODIFIER_NAME_rum_conquest_glory: "Gloria de las armas del pretendiente" # en:01d8f554
+ STATIC_MODIFIER_DESC_rum_conquest_glory: "Una guerra ganada bajo la reclamación. Las victorias convencen a Anatolia más deprisa que cualquier jurista." # en:3a60c321
+ STATIC_MODIFIER_NAME_rum_defeat_shame: "Vergüenza de las armas del pretendiente" # en:2b1190d1
+ STATIC_MODIFIER_DESC_rum_defeat_shame: "Una guerra perdida bajo la reclamación. A estas alturas ya se ha enterado cada tienda de Anatolia." # en:8ec902f5
+ 
+ # ----- events -----
+ rum.1.title: "La jutba de Konya" # en:d5c035f5
+ rum.1.desc: "En la Mezquita de Alaeddin, en la colina de la ciudadela, el jatib hace una pausa donde corresponde el nombre de un sultán. Desde 1308 esa pausa se llenó con el nombre del ilkan, y después con silencio. Hoy lee el nuestro.\n\nEntre los fieles hay cadíes que recuerdan la vieja cancillería, mercaderes que recuerdan los caminos seguros y al menos tres hombres que cabalgarán esta noche para contar a sus begs lo que se ha dicho. Nuestros padres recibieron sus privilegios de los gobernadores del ilkan, y acabamos de declarar muerto todo ese orden. Hasta que acuñemos moneda, guardemos los caminos y llevemos registros, somos un beylicato que ha dicho una palabra muy grande." # en:fadc0c17
+ rum.1.a: "La palabra está dicha. Ahora la haremos verdad." # en:6f0eddb7
+ rum.10.title: "La moneda acuñada" # en:3c70af75
+ rum.10.desc: "Los primeros dírhams salen de los cuños de Konya con nuestro nombre y el peso del viejo sultanato. Los cambistas del bazar los cotejan con la moneda ilkánida, se encogen de hombros y los aceptan a la par. Ese encogimiento de hombros vale más que cualquier ceremonia. Desde hoy, cada bolsa que cruza Anatolia lleva dentro nuestra reclamación." # en:58f45c36
+ rum.10.a: "Que pase de mano en mano." # en:47c504bb
+ rum.11.title: "El camino resiste" # en:51a94f93
+ rum.11.desc: "Una caravana salida de Tabriz ha llegado a Konya por el camino real, ha dormido en los Sultán Han bajo nuestras guarniciones, ha pagado nuestros peajes y no ha perdido nada por el camino. Los mercaderes ya lo cuentan en tres bazares. Los viejos sultanes construyeron su trono justamente sobre esto: un camino donde el peaje salía más barato que el robo." # en:564727f7
+ rum.11.a: "Más seguro bajo una sola mano." # en:da360bab
+ rum.12.title: "El Diván de Rum" # en:ac748ff4
+ rum.12.desc: "La cancillería queda constituida, y escribas formados a la manera persa toman la custodia de los registros: los padrones fiscales, las concesiones de tierras, las listas de alarde que los begs han guardado en sus propias casas desde que cayó el sultanato. Una posesión medida y puesta por escrito puede ser convocada, gravada y reasignada. Los begs lo entendieron antes que nosotros, y por eso los registros tenían que llegar pronto." # en:47066ecb
+ rum.12.a: "Lo que está escrito puede gobernarse." # en:0d39d293
+ rum.13.title: "La Antigua Capital" # en:680a9270
+ rum.13.desc: "Konya es nuestra. La ciudadela, la Mezquita de Alaeddin, las tumbas de los ocho sultanes cuya herencia reclamamos: todo está bajo nuestra guarnición, y la jutba de la colina lleva ahora nuestro nombre.\n\nEn 1277, los Karamanoğlu tuvieron esta ciudad una temporada y la perdieron, y aún se cuenta la historia. La primera prueba de custodia es la posesión. La segunda, conservarla." # en:c4c1b92e
+ rum.13.a: "La sede es nuestra. Ahora, el trabajo." # en:f74afbae
+ rum.14.title: "La Antigua Capital, perdida" # en:4d13ac58
+ rum.14.desc: "Konya se nos ha escapado de las manos, y con ella la primera prueba de todo lo que reclamábamos. Los begs se cuentan la noticia junto a las hogueras de sus tiendas, los cadíes guardan un silencio prudente y la moneda que acuñamos allí circula acompañada de una sonrisa burlona.\n\nLa reclamación sobrevive. Quedará desnuda hasta que la ciudad vuelva a ser nuestra." # en:ce9493d3
+ rum.14.a: "Recuperadla. Nada más puede reparar esto." # en:37f8f392
+ rum.20.title: "La herencia demostrada" # en:d902a8ed
+ rum.20.desc: "La moneda circula, el camino resiste, el Diván lleva los registros, y los begs que juraron que nos romperíamos se han arrodillado, unos a punta de espada y otros al ver arrodillarse a los demás. En la Mezquita de Alaeddin el jatib lee el nombre de un sultán de Rum, y esta vez nadie en Anatolia se ríe.\n\nLo que dejó la casa selyúcida, nuestra casa lo ha recogido." # en:3bad7043
+ rum.20.a: "El Sultanato de Rum vive de nuevo, y es nuestro." # en:fd4806b3
+ rum.21.title: "La reclamación se quiebra" # en:f9c3d619
+ rum.21.desc: "Se acabó, y ha acabado con nosotros. La palabra que dijimos en la Mezquita de Alaeddin no pudo hacerse verdad. En algún punto entre la moneda, los caminos, los registros y la obediencia, el aparato falló, y toda Anatolia lo vio fallar.\n\nLos begs contarán esta historia a sus hijos: la casa que alargó la mano hacia la corona de Kaikubad y la dejó caer. Nadie de nuestro nombre volverá a pronunciar esa jutba." # en:7a0a3efc
+ rum.21.a: "Quisimos llegar demasiado lejos. Se recordará." # en:215da0f1
+ rum.2.title: "Las marcas sin señor" # en:aad4e0b7
+ rum.2.desc: "Los correos ya no llegan. La cancillería del ilkan, que confirmaba a nuestros padres en sus marcas y cobraba su diezmo de nuestras incursiones, ha dejado de existir. Cada beg de Anatolia tiene hoy exactamente lo que su espada sostiene.\n\nLos begs de la frontera dicen que la respuesta está escrita en la propia frontera: impulsar la ghazā y dejar que El Cairo confirme lo que la espada ya ha demostrado. Las viejas familias de cadíes del interior dicen que Anatolia ya fue un sultanato, que los registros y los caminos recuerdan Konya y que quien recoja esa herencia recoge una corona. Los más viejos de las tiendas dicen lo que han dicho siempre: el beg que alarga la mano más allá de su marca pierde también la marca." # en:ded3e6c1
+ rum.2.a: "La frontera es nuestro título. Adelante con la ghazā." # en:fcfdad80
+ rum.2.b: "La herencia de la casa selyúcida aguarda en Konya. La reclamamos." # en:676fe984
+ rum.2.c: "Nuestros padres fueron begs. Sus tiendas nos bastan." # en:3388e6e4
+ RUM_INHERITANCE_PROGRAM_TRACK: "Las cuatro pruebas" # en:267c21e9
+ # ----- base start events, reframed (the .1 desc is shared by .2) -----
+ rise_of_the_ottomans.1.title: "La más fuerte de las marcas" # en:4cff4a31
+ rise_of_the_ottomans.1.desc: "El orden del ilkan ha muerto y Rum yace sin señor, una tierra de marcas donde cada beg tiene lo que su espada sostiene. Ninguna corona se alza sobre Anatolia. La cuestión de quién forjará una está abierta, y cada lista de alarde y cada registro fiscal es un argumento en esa disputa.\n\nHoy la más fuerte de las marcas es [target_country.GetName], bajo [target_character.GetName]. Hoy. Los begs llevan su propia cuenta, y la cuenta cambia con cada temporada de campaña.\n\nLa fuerza decide a quién se teme. Nunca ha decidido aún quién es sultán. La casa que quiera algo más que una marca tendrá que encontrar un título que la tierra acepte, y la tierra ya ha visto fracasar otros títulos." # en:e5d95030
+ rise_of_the_ottomans.1.a: "Un beg no es un sultán. Alguien debería recordárselo." # en:a46e4a79
+ rise_of_the_ottomans.2.title: "Primacía entre las marcas" # en:4405b21c
+ rise_of_the_ottomans.2.a: "Hoy, la primacía. La corona, cuando la hayamos merecido." # en:6bda2c94
+ RUM_INHERITANCE_HIGH_TRACK: "Hacia la reivindicación" # en:0b09f4fb
+ # Base string uses Country.GetTownsAndCities, a data promote removed in
+ # 1.2.0 (it throws "FetchData failed" whenever the end conditions render).
+ # Overridden without the dead promote.
+ strongest_beylik_has_over_75_locations: "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetName] posee al menos 500 [locations|e] (actualmente: [SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetOwnedLocationCount]) y 50 [towns_or_cities|e]." # en:f0e67e49
+ # ----- panel track tooltips (plain language) -----
+ RUM_INHERITANCE_PROGRAM_TRACK_TT: "#T Las cuatro pruebas de custodia#!\nCompleta las cuatro para poder optar a la victoria. Cada una es un botón de este panel. El precio en [legitimacy|e] sube con cada paso, y cada paso se recupera con el tiempo:\n#Y 1.#! #b Proclamar la custodia de la Antigua Capital#! (#R -10#! de [legitimacy|e]): requiere poseer #Y Konya#!. Si más tarde pierdes Konya, este paso queda #R revocado#! hasta que la recuperes y vuelvas a proclamarlo.\n#Y 2.#! #b Acuñar moneda en nuestro nombre#! (#R -20#!): acuña moneda en tu propio nombre. Requiere el paso 1.\n#Y 3.#! #b Restaurar el Diván de Rum#! (#R -30#!, #R -5#! de [stability|e], los ingresos de un año): funda tu cancillería al estilo persa. Requiere el paso 2, además de un #Y Diván regional#! y #Y dos Divanes locales#! construidos en tus tierras.\n#Y 4.#! #b Reabrir el camino real#! (#R -40#!): requiere el paso 3 y poseer #Y Konya#! y #Y Sivas#!." # en:44594052
+ RUM_INHERITANCE_HIGH_TRACK_TT: "#T Cuánto tiempo te ha creído el reino#!\nCuenta cada mes en que tu [legitimacy|e] está en #Y 60 o más#! (en total, no consecutivos). Con #Y 36 meses#! se cumple este requisito de victoria.\n\nTu reclamación desangra [legitimacy|e] cada mes. Estar #b en guerra#! compensa la sangría, y #b ganar guerras#!, #b ganar batallas#! y #b tomar tierras#! suman más. Cada paso completado del programa añade además una recuperación permanente." # en:a397410b
+ # ----- proclamation action -----
+ rum_proclaim_old_capital: "Proclamar la custodia de la Antigua Capital" # en:e11e81a6
+ rum_proclaim_old_capital_desc: "Preséntate en la Mezquita de Alaeddin de Konya y haz que la jutba te nombre guardián de la sede de la casa selyúcida. Requiere poseer Konya y cuesta [legitimacy|e] al pronunciarse. Desbloquea la acción Emplazar a la obediencia contra los demás beylicatos." # en:3acd47a8
+ # ----- summons action + CB -----
+ rum_summon_to_obedience: "Emplazar a la obediencia" # en:7ca9ff28
+ rum_summon_to_obedience_desc: "El guardián de la Antigua Capital exige la obediencia de una marca vecina y obtiene el derecho a tomarla por la espada si se niega. Cuesta #R 5#! de [legitimacy|e]; concede un [casus_belli|e] de conquista limitado a Anatolia." # en:0d4557d6
+ rum_summon_select_country: "¿Qué marca emplazar?" # en:e782805e
+ rum_summon_no_countries: "No se puede emplazar a ningún beylicato vecino." # en:e5401e1b
+ cb_rum_custody: "Custodia de Rum" # en:1b8f97d5
+ cb_rum_custody_desc: "Esta marca fue emplazada a la obediencia por el guardián de la Antigua Capital y se negó. La reclamación de Konya lleva consigo la espada, dentro de Anatolia y en ningún otro lugar." # en:b1ed77c1
+ RUM_CUSTODY_WAR_NAME: "$NUM$$ORDER$ emplazamiento $FIRSTNAME$ de $SECONDNAME$" # en:d5f61b4a
+ # ----- hook notifications (rum.30-36) -----
+ rum.30.title: "Victoria bajo la reclamación" # en:0428ba3e
+ rum.30.desc: "El campo es nuestro, y Anatolia estaba mirando. Los cadíes lo mencionarán después de la oración del viernes, y los begs que dudaban de nosotros pasarán la velada volviendo a contar sus jinetes." # en:56dfdd48
+ rum.30.a: "Que se cuente en los bazares." # en:8cd121a3
+ rum.30.b: "No volver a mostrarme avisos de batallas ganadas." # en:58920970
+ rum.30.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.31.title: "Derrota bajo la reclamación" # en:b54c50de
+ rum.31.desc: "El campo se ha perdido, y Anatolia también lo estaba mirando. Esta noche, cada escéptico de cada tienda tiene su argumento servido en bandeja." # en:f2a44c2e
+ rum.31.a: "Responderemos a esto en el campo de batalla." # en:8b3b4619
+ rum.31.b: "No volver a mostrarme avisos de batallas perdidas." # en:2f6be002
+ rum.31.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.32.title: "Una guerra ganada bajo la reclamación" # en:9f763514
+ rum.32.desc: "La guerra está ganada y las condiciones son nuestras. El pretendiente de Konya defendió lo que reclamaba y tomó lo que se le debía, y ningún jurista de Anatolia puede discutir un tratado. Durante una temporada, los escépticos se muerden la lengua." # en:3c5a1dc6
+ rum.32.a: "Que la jutba lo mencione." # en:64310769
+ rum.32.b: "No volver a mostrarme avisos de guerras ganadas." # en:c6c21669
+ rum.32.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.33.title: "Una guerra perdida bajo la reclamación" # en:0b261052
+ rum.33.desc: "La guerra está perdida. Un guardián que no sabe defender su propia reclamación guarda muy poco, y esa frase se pronuncia esta noche en cada bazar del camino real." # en:26a886d2
+ rum.33.a: "Aguantar. Reconstruir." # en:7ae8c1ea
+ rum.33.b: "No volver a mostrarme avisos de guerras perdidas." # en:12b0b52b
+ rum.33.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.34.title: "Se ha perdido la sede misma" # en:d04ab64e
+ rum.34.desc: "Nuestra propia capital ha caído en manos del enemigo. Los begs ya no susurran sus dudas en sus tiendas. Las dicen en voz alta, a nuestra costa y en verso." # en:2a203ede
+ rum.34.a: "No estamos acabados." # en:7b749e85
+ rum.34.b: "No volver a mostrarme avisos de capitales perdidas." # en:9b9db050
+ rum.34.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.35.title: "Terreno perdido bajo la reclamación" # en:c5be05d6
+ rum.35.desc: "Una provincia se nos ha escapado de las manos, y la tierra lleva la cuenta. Las pérdidas pequeñas son argumentos pequeños, y los escépticos los coleccionan como los avaros coleccionan calderilla." # en:5bb45930
+ rum.35.a: "Se recuperará." # en:96cb3146
+ rum.35.b: "No volver a mostrarme avisos de provincias perdidas." # en:6b94d7a6
+ rum.35.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ rum.36.title: "Terreno ganado bajo la reclamación" # en:3d1d2194
+ rum.36.desc: "Una provincia ha pasado a nuestra mano, y la tierra también lleva esa cuenta. El viejo sultanato se armó exactamente así la primera vez: la obediencia de un valle tras otro." # en:f95b672c
+ rum.36.a: "Un valle más obedece." # en:d0cbeb82
+ rum.36.b: "No volver a mostrarme avisos de provincias ganadas." # en:f7f0b823
+ rum.36.c: "No volver a mostrarme ninguno de estos avisos." # en:70202a63
+ # ----- program v2: requirement tooltips, integrate action, mandate bleed -----
+ rum_diwan_buildings_tt: "Has construido un #Y Diván regional#! y al menos #Y dos Divanes locales#!" # en:a94055fb
+ rum_chancery_building_tt: "Has construido un #Y Diván regional#!" # en:ffc9dabf
+ rum_consolidate_the_conquest: "Consolidar la conquista" # en:9f056ec9
+ rum_consolidate_the_conquest_desc: "Integra por completo, de un solo golpe, una provincia anatolia conquistada: los cadíes nombrados, los registros abiertos, los hijos de los begs llevados a la corte como huéspedes. Eso sí, mover cadíes de un lado a otro afectará a nuestra propia estabilidad y legitimidad." # en:8ff6409a
+ rum_consolidate_select_province: "¿Qué provincia consolidar?" # en:1152b273
+ rum_consolidate_no_provinces: "No hay ninguna provincia anatolia conquistada que consolidar." # en:82ef4480
+ AUTO_MODIFIER_NAME_rum_march_without_mandate: "Marca sin mandato" # en:df2bf658
+ AUTO_MODIFIER_DESC_rum_march_without_mandate: "El ilkan que confirmaba a esta casa en su marca ha desaparecido, y la casa no ha reclamado nada en su lugar: ni ghazā ni Konya. Cada mes sin respuesta, los juramentos de los begs valen un poco menos. Adopta el Sultanato gazi o declara la reclamación selyúcida para detener la sangría." # en:f6ce26ca
+ strongest_beylik_holds_anatolia_tt: "El beylicato más fuerte es independiente, está en paz y posee (con sus súbditos) al menos siete décimas partes de Anatolia" # en:7944417a

@@ -1,0 +1,50 @@
+﻿l_spanish:
+ mazalim_events.1.title: "El reino silencioso" # en:d2ac488f
+ mazalim_events.1.desc: "Durante meses has pedido a [traitor_vizier.GetFullName] que prepare el ejército para la temporada de campaña y reúna los fondos que necesitan las obras del Estado. Cada vez, el gran visir vuelve con las manos vacías y el rostro afligido, y cada vez [traitor_vizier.GetSheHe] repite lo mismo: «Los campesinos han huido. La tierra es pobre, la cosecha se ha perdido y el pueblo anda rebelde. No hay oro en el tesoro ni hombres para las levas».\n\nMiras desde el palacio. La ciudad parece tranquila. Demasiado tranquila. Los «hombres de nombre», los mercaderes ricos y los notables, no se ven por ninguna parte. El visir te asegura que hace cuanto puede por mantener el orden en estos tiempos sombríos, pero una inquietud se instala en tu corazón." # en:7551f46e
+ mazalim_events.1.a: "¿Adónde se ha ido toda la gente?" # en:b272a7d2
+ mazalim_events.2.title: "El pastor y el perro" # en:6af87266
+ mazalim_events.2.desc: "Inquieto por el estado del reino, sales a cazar al desierto para despejar la mente. A muchas millas de la capital, en pleno calor del día, encuentras a un pastor solitario sentado junto a una tienda. Cerca, colgado de un árbol seco, hay un gran perro pastor, muerto y meciéndose al viento.\n\nLe preguntas al hombre: «¿Por qué ahorcas a tu único protector?».\n\nEl pastor responde: «Este perro era mi amin, mi hombre de confianza. Le daba de comer y le dejaba dormir junto a mi fuego. Pero vi que mi rebaño menguaba día tras día. Una tarde me quedé mirando desde la colina y vi acercarse a un lobo. Mi perro no ladró. Fue hacia el lobo y se pusieron a jugar juntos. El lobo se llevó una oveja y el perro volvió a dormir. Había hecho un pacto: su seguridad a cambio de mi sustento».\n\nLa revelación te alcanza como un rayo. Los súbditos son el rebaño. El visir es el perro." # en:39d64b1a
+ mazalim_events.2.a: "Debo volver a la capital de inmediato." # en:48ae6dbc
+ mazalim_events.3.title: "Las puertas del infierno" # en:5bcaa0ff
+ mazalim_events.3.desc: "Regresas a la capital no con pompa, sino en secreto. Pasas por alto el Diván y vas directamente a las prisiones del Estado. Ordenas abrir las puertas y exiges ver a los «criminales» que [traitor_vizier.GetFullName] ha encerrado.\n\nEs una casa de los horrores. Un hombre grita: «Tenía un hermoso jardín y el visir lo quería. Cuando me negué, me acusó de traición». Otro dice: «Soy un mercader que se negó a pagar el impuesto privado del visir». Un tercero: «Soy un auditor que encontró el oro que faltaba».\n\nNo hay pobreza en la tierra. La riqueza simplemente la ha robado aquel en quien confiabas para guardarla. El silencio del reino es el silencio del miedo." # en:75507986
+ mazalim_events.3.a: "Esto termina hoy. ¡Convocad al pueblo!" # en:5d2162f9
+ mazalim_events.3.b: "La red es demasiado espesa... No puedo cortarla." # en:8baf5680
+ mazalim_events.4.title: "La ejecución de los siete días" # en:4025d9eb
+ mazalim_events.4.desc: "Durante siete días, los heraldos han pregonado los crímenes de [traitor_vizier.GetFullName]. El pueblo se ha reunido en la plaza para ver al «perro» ante la justicia. El visir está encadenado, rodeado de los «lobos»: los oficiales y escribas corruptos que se alimentaban del pueblo.\n\nLa espada está en tu mano. Pero ¿hasta dónde cortarás? Purgar toda la podredumbre dejaría la administración del Estado y el ejército lisiados durante años. Perdonar a algunos sería sacrificar la justicia a la estabilidad. El pueblo observa, esperando ver si de verdad eres la Sombra de Dios." # en:57cd0179
+ mazalim_events.4.a: "A todos. A cada mano que lo tocó." # en:869b7c7c
+ mazalim_events.4.b: "La culpa es de los escribas. Perdonad a los soldados." # en:f217dffe
+ mazalim_events.4.c: "La culpa es de los soldados. Perdonad a los escribas." # en:964a5a44
+ mazalim_call_tooltip: "Esto abrirá una sesión especial del mazālim en la que se oirán todos los agravios pendientes." # en:240bb18c
+ shepherds_reward_mod: "La recompensa del pastor" # en:007d83fd
+ reign_of_justice: "Reinado del rey justo" # en:92342cb6
+ hunting_trip: "El soberano de viaje" # en:27744aa1
+ ignored_corruption: "Sombra de corrupción" # en:e3bb58f9
+ STATIC_MODIFIER_NAME_reign_of_justice: "Reinado del rey justo" # en:92342cb6
+ STATIC_MODIFIER_DESC_reign_of_justice: "El pueblo celebra la ejecución de los siete días, sabiendo que se ha hecho justicia y que los opresores han sido castigados." # en:23706f4d
+ STATIC_MODIFIER_NAME_shepherds_reward_mod: "La recompensa del pastor" # en:007d83fd
+ STATIC_MODIFIER_DESC_shepherds_reward_mod: "Esta aldea ha quedado exenta de impuestos en honor del sabio pastor que reveló la traición del visir." # en:4e1d2409
+ STATIC_MODIFIER_NAME_hunting_trip: "El soberano de viaje" # en:27744aa1
+ STATIC_MODIFIER_DESC_hunting_trip: "El shah está lejos de la capital, cazando y meditando sobre el estado del reino." # en:b026b957
+ STATIC_MODIFIER_NAME_ignored_corruption: "Sombra de corrupción" # en:e3bb58f9
+ STATIC_MODIFIER_DESC_ignored_corruption: "El pueblo sabe que el shah hizo la vista gorda ante la injusticia, y la fe en el trono se ha resentido." # en:4004274c
+
+ # --- Muṣādara: the king's right of confiscation, exercised in the maẓālim ---
+ enact_musadara: "Musādara" # en:a5cbac4a
+ enact_musadara_desc: "Dicta una confiscación en el tribunal de agravios. Lleva al tesoro la mayor parte de las arcas de un estamento a costa de capital político y de la buena voluntad del estamento. Si se dirige contra el Diván, el blanco habitual, protegido de los impuestos ordinarios pero nunca de la mano del rey, conlleva el riesgo ilkánida: el visir puede pagarlo con la cabeza. Una vez cada cinco años." # en:eee4eef7
+ enact_musadara_select_estate: "¿Qué estamento verá confiscada su riqueza?" # en:032bd248
+
+ # --- The desperation muṣādara (musadara.1) ---
+ musadara.1.title: "El tesoro se agota" # en:8360aeff
+ musadara.1.desc: "Los registros son un muro de números rojos. Se ha firmado préstamo tras préstamo, y aun así las arcas del Diván, las casas del bazar y las grandes fundaciones pías rebosan de un oro que nunca llega al tesoro. El gran visir aconseja paciencia; los capitanes aconsejan otra cosa. Queda un camino que no necesita el permiso de ningún prestamista: la mano del propio rey puesta sobre la riqueza de sus servidores. Y los doctores de la ley lo llamarán justicia, si se les pregunta como es debido." # en:2e744aa1
+ musadara.1.a: "Que se declare la maṣlaḥa: lo que hemos tomado fue por el bien del reino." # en:cf803bb4
+ musadara.1.b: "Al Círculo de la Justicia hay que engrasarlo." # en:b746d2e9
+ musadara.1.c: "¡No! Pues la confiscación es el mal que destruye el reino." # en:e0642341
+
+ STATIC_MODIFIER_NAME_recent_musadara: "Musādara reciente" # en:d27769bd
+ STATIC_MODIFIER_DESC_recent_musadara: "La corona ha puesto recientemente la mano sobre la riqueza de sus élites. Ellas no lo olvidan, y el orden productivo se repliega sobre sí mismo: el mismo escalofrío del que se creó el waqf para huir." # en:4d0ad20c
+ STATIC_MODIFIER_NAME_recent_musadara_severe: "La gran confiscación" # en:66d96e19
+ STATIC_MODIFIER_DESC_recent_musadara_severe: "La corona ha despojado a sus élites hasta el hueso en una sola temporada desesperada. El recuerdo es amargo y largo, y todas las arcas del reino se cierran de golpe." # en:ba3b0f41
+ STATIC_MODIFIER_NAME_burghers_waqf_damage: "Las fundaciones del bazar" # en:70e7eec4
+ STATIC_MODIFIER_DESC_burghers_waqf_damage: "Los bazares y caravasares inmovilizados en fundaciones pías inalienables: los burgueses se enriquecen mientras la base fiscal urbana y el crédito del reino retroceden tras las manos muertas. Aumenta según la parte del comercio del reino que esté bajo waqf." # en:fa9df8f3
+ STATIC_MODIFIER_NAME_clergy_waqf_damage: "Las fundaciones del clero" # en:f7a31046
+ STATIC_MODIFIER_DESC_clergy_waqf_damage: "La madrasa, el santuario y la fundación pía de la aldea en manos de los propios ulemas, a salvo tanto de los impuestos como del crédito. Aumenta según la parte de la riqueza del reino que el estamento religioso haya inmovilizado." # en:3d4bef5d

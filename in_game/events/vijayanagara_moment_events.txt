@@ -84,8 +84,14 @@ vij_moments.2 = {
 	}
 	option = {
 		name = vij_moments.2.c
+		# AI (author, 2026-12-09): never stays out when it is the stronger
+		# of the two, and seldom otherwise.
 		ai_chance = {
-			factor = 15
+			factor = 5
+			modifier = {
+				factor = 0
+				c:HSL ?= { military_strength < root.military_strength }
+			}
 		}
 		add_prestige = prestige_mild_penalty
 	}
@@ -453,7 +459,7 @@ vij_moments.25 = {
 	option = {
 		name = vij_moments.25.a
 		ai_chance = {
-			factor = 60
+			factor = 85
 		}
 		add_casus_belli = {
 			target = c:HSL
@@ -468,8 +474,13 @@ vij_moments.25 = {
 	}
 	option = {
 		name = vij_moments.25.b
+		# AI (author, 2026-12-09): never lets him be when it is the stronger.
 		ai_chance = {
-			factor = 40
+			factor = 15
+			modifier = {
+				factor = 0
+				c:HSL ?= { military_strength < root.military_strength }
+			}
 		}
 		add_estate_satisfaction = { type = estate_type:nobles_estate value = 0.05 }
 	}

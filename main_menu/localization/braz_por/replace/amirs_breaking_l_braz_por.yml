@@ -1,0 +1,14 @@
+﻿l_braz_por:
+ # The Breaking of the Chaghatay (on_action/36_chaghatay_breaking_hooks.txt)
+ cb_break_the_tumens: "Romper os Tümens" # en:88652e49
+ cb_break_the_tumens_desc: "O ulus é só um nome. Os seus tümens se sustentam cada um por si, sem khan que os convoque nem beg a quem sigam. Quem chegar primeiro às suas pastagens fica com eles." # en:eb27d42d
+ amirs_breaking.1.title: "Cabe a Nós Dispor dos Tümens" # en:270acceb
+ amirs_breaking.1.desc: "Os homens que cavalgavam sob os nomes de Barlas, Jalayir e Suldus estão mortos, dispersos ou em nossas próprias fileiras. O que resta nas pastagens entre os dois rios são as suas famílias: as mulheres, os meninos, os velhos que se lembram de Kebek Khan, e os rebanhos que ninguém ainda levou.\n\nNunca foram um povo à parte do seu exército. O exército já não existe. Cabe a nós decidir o que serão, e essa decisão será tomada uma única vez." # en:04ff500e
+ amirs_breaking.1.a: "Repartam-nos entre os nossos, lar por lar. Os netos deles serão nossos." # en:e852feac
+ amirs_breaking.1.b: "Que mantenham os seus capitães e o seu nome, e cavalguem por nós." # en:529d36e3
+ amirs_breaking_distribute_tt: "Em todas as pastagens do antigo ulus que controlamos, os tribais, soldados e nobres chagatai passam de imediato a ser gente de #Y nossa própria cultura#!.\nPor 30 anos: #G +20%#! de mão de obra e #G +15%#! de tamanho das levas." # en:7d192ae9
+ amirs_breaking_service_tt: "Os chagatai mantêm a sua cultura. Para sempre: #G +10%#! de tamanho das levas, #G +5%#! de moral terrestre e #G +1#! de capacidade de culturas.\nOnde os governarmos, ainda assim se fundirão ao nosso próprio povo, lentamente, ao longo dos anos." # en:9c1a4c53
+ STATIC_MODIFIER_NAME_ulus_tumens_distributed_mod: "Os Tümens Repartidos" # en:9fef97fa
+ STATIC_MODIFIER_DESC_ulus_tumens_distributed_mod: "As famílias do ulus desfeito foram repartidas entre o nosso povo, e os seus filhos cavalgam com os nossos." # en:869a2287
+ STATIC_MODIFIER_NAME_ulus_tumens_in_service_mod: "Os Tümens a Nosso Serviço" # en:22712e5f
+ STATIC_MODIFIER_DESC_ulus_tumens_in_service_mod: "Os chagatai mantêm os seus capitães e o seu nome, e atendem à nossa convocação." # en:74a5b888

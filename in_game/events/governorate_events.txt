@@ -50,8 +50,10 @@ governorate.5 = {
 		is_subject_type = governorate
 		exists = overlord
 		any_owned_location = {
-			province_definition = { save_temporary_scope_as = remit_province }
-			NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+			# only the places marked when they were taken (2026-12-08: the old test, the
+			# province against the governor's charge, passed for every location he held and
+			# the court took the whole governorate)
+			has_variable = governorate_conquest_pending
 		}
 	}
 	immediate = {
@@ -63,8 +65,10 @@ governorate.5 = {
 		set_variable = { name = governorate_gift_weight value = 0 }
 		every_owned_location = {
 			limit = {
-				province_definition = { save_temporary_scope_as = remit_province }
-				NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+				# only the places marked when they were taken (2026-12-08: the old test, the
+				# province against the governor's charge, passed for every location he held and
+				# the court took the whole governorate)
+				has_variable = governorate_conquest_pending
 			}
 			if = {
 				limit = { location_rank = location_rank:rural_settlement }
@@ -106,18 +110,19 @@ governorate.5 = {
 			mode = add_and_extend
 		}
 		hidden_effect = {
+			# The court pays in its own event (governorate.2), where the sum is shown
+			# (2026-12-08: it was taken here, out of sight). The weight is handed over.
 			scope:governorate_court = {
-				add_gold = {
-					value = scope:governorate_court.monthly_income_trade_and_tax
-					multiply = -0.5
-					multiply = root.var:governorate_gift_weight
-				}
+				set_variable = { name = hind_robes_weight value = root.var:governorate_gift_weight }
 			}
 			every_owned_location = {
 				limit = {
-					province_definition = { save_temporary_scope_as = remit_province }
-					NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+					# only the places marked when they were taken (2026-12-08: the old test, the
+					# province against the governor's charge, passed for every location he held and
+					# the court took the whole governorate)
+					has_variable = governorate_conquest_pending
 				}
+				remove_variable = governorate_conquest_pending
 				change_location_owner = scope:governorate_court
 			}
 			governor_roots_grow = { BY = 10 }
@@ -149,11 +154,14 @@ governorate.5 = {
 		hidden_effect = {
 			every_owned_location = {
 				limit = {
-					province_definition = { save_temporary_scope_as = remit_province }
-					NOT = { root = { is_target_in_variable_list = { name = governorate_home_provinces target = scope:remit_province } } }
+					# only the places marked when they were taken (2026-12-08: the old test, the
+					# province against the governor's charge, passed for every location he held and
+					# the court took the whole governorate)
+					has_variable = governorate_conquest_pending
 				}
 				province_definition = { save_scope_as = governorate_province_tmp }
 				root = { add_to_variable_list = { name = governorate_home_provinces target = scope:governorate_province_tmp } }
+				remove_variable = governorate_conquest_pending
 			}
 			governor_roots_grow = { BY = 15 }
 			remove_variable = governorate_remit_pending
@@ -193,6 +201,19 @@ governorate.2 = {
 	}
 	option = {
 		name = governorate.2.a
+		custom_tooltip = governorate_2_authority_tt
+		# the robes of honour and the gift that goes with them: half a month of our
+		# income for each location sent, double for a town, triple for a city, six
+		# months at most
+		if = {
+			limit = { has_variable = hind_robes_weight }
+			add_gold = {
+				value = monthly_income_trade_and_tax
+				multiply = -0.5
+				multiply = var:hind_robes_weight
+			}
+			remove_variable = hind_robes_weight
+		}
 		add_prestige = prestige_mild_bonus
 	}
 }
@@ -218,6 +239,7 @@ governorate.6 = {
 	}
 	option = {
 		name = governorate.6.a
+		custom_tooltip = governorate_6_authority_tt
 		custom_tooltip = governorate_6_cb_tt
 	}
 }
@@ -1016,6 +1038,7 @@ governorate.20 = {
 				scope:target_country = { military_strength > root.military_strength }
 			}
 		}
+		custom_tooltip = governorate_20_lost_tt
 		custom_tooltip = governorate_20_punish_tt
 		add_casus_belli = {
 			target = scope:target_country
@@ -1045,6 +1068,7 @@ governorate.20 = {
 		ai_chance = {
 			factor = 50
 		}
+		custom_tooltip = governorate_20_lost_tt
 		custom_tooltip = governorate_20_ignore_tt
 		hindustan_seat_authority = { BY = -15 }
 		every_subject = {
@@ -1078,6 +1102,7 @@ governorate.21 = {
 	}
 	option = {
 		name = governorate.21.a
+		custom_tooltip = governorate_21_lost_tt
 		custom_tooltip = governorate_21_war_tt
 	}
 }

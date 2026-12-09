@@ -1,0 +1,34 @@
+﻿l_russian:
+
+ # --- The interaction ---
+ # Full key family, matching base's assign_governor: name, _concept, _act,
+ # _desc, _specific, _desc_specific, _past, _act_past.
+ grant_ulus_concept: "[character|e]" # en:997d337e
+ grant_ulus_act: "$grant_ulus$" # en:413fcbb3
+ grant_ulus_specific: "Пожаловать удел: [SCOPE.sCharacter('recipient').GetName]" # en:159b6a96
+ grant_ulus_desc_specific: "[SCOPE.sCharacter('recipient').GetName] получит две наши земли — [areas|e] — со всеми их семьями, стадами и туменами, чтобы держать их как свой $ulus$, как держал свой удел его дед. Он будет выходить к нам на смотр и читать наше имя в хутбе, а пожалованное будет держать против любого — и против нас тоже." # en:41ada1c9
+ grant_ulus_past: "[SCOPE.sCharacter('recipient').GetName] получает удел в улусе: [target_area_a.GetName] и [target_area_b.GetName]" # en:a3ddf18c
+ grant_ulus_act_past: "По слову, которое изрёк [SCOPE.sCountry('actor').GetGovernment.GetRulerTitle], [SCOPE.sCharacter('recipient').GetName] поставлен над землями [target_area_a.GetName] и [target_area_b.GetName] как владетель из рода — со своими пастбищами, своим законом и своим порядком наследования." # en:cf3b4c41
+
+ # Category label for the subject type's cancel action (the ulus carries
+ # overlord_can_cancel = yes).
+ cancel_ulus_category: "Отобрать удел" # en:331fc532
+
+ grant_ulus: "Пожаловать удел улуса" # en:c8461225
+ grant_ulus_desc: "Поставить его над собственным краем — со всеми его семьями, стадами и туменами, — чтобы он держал его, как держал свой удел его дед. Он будет выходить к вам на смотр, являться по вашему зову и читать ваше имя в хутбе каждого города, который возьмёт.\n\nНо с того дня, как пожалование сделано, он станет ещё и человеком рода с войском, а такому человеку всегда недостаёт лишь одного." # en:15942189
+
+ # --- Selection stages ---
+ grant_ulus_choose_prince: "Кого из рода наделить?" # en:5879c8fe
+ grant_ulus_no_prince: "@trigger_no! Нет взрослого мужчины из рода, которого можно наделить." # en:35c44b37
+ grant_ulus_select_seat_area: "Какой край будет его?" # en:184b131a
+ grant_ulus_select_second_area: "А что он будет держать в придачу?" # en:c2fdd987
+ grant_ulus_no_area: "@trigger_no! У нас нет края, годного для того, чтобы его отдать." # en:77e7c790
+ grant_ulus_no_adjacent_area: "@trigger_no! Ничто из наших владений не граничит с этим краем." # en:f8da2f73
+
+ # --- Tooltips ---
+ grant_ulus_must_be_adjacent_tt: "Должен граничить с первым краем — удел есть пастбище, которое можно проехать верхом, а не две половинки карты" # en:22c10d8e
+ grant_ulus_no_darugha_here_tt: "Здесь не должно быть уже стоящей ставки даруги — этот край уже получил свой ответ, и ответ был иным. Если намерение изменилось, сначала снесите ставку" # en:3f1e785b
+ grant_ulus_not_at_war_tt: "Держава не ведёт войны" # en:fddaca54
+ grant_ulus_must_be_borjigin_tt: "Должен быть потомком по мужской линии, чей род — $borjigin_dynasty$: делить вотчину вправе только род, и только род вправе её получать" # en:d58a796d
+ grant_ulus_must_be_adult_tt: "Должен быть взрослым мужчиной — мальчик не может держать край, за него держали бы его беки" # en:5f40617d
+ grant_ulus_effect_tt: "Оба края и всё, чем мы в них владеем, переходят к нему как $ulus$, держимый от нас. Он сохраняет свой закон, свой дом и свой порядок наследования; он обязан нам своими туменами и нашим именем на своей монете.\n\nПожалование скреплено клятвой хану, который его даёт, и никому после него." # en:d40101a6

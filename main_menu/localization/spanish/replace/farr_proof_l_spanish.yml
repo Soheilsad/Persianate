@@ -1,0 +1,282 @@
+﻿l_spanish:
+ # ============================================================
+ # Farr Proof of Fortune — the wager under examination
+ # ============================================================
+ # Flavor below is placeholder-mechanical-narrative. The keys
+ # exist so the disaster and events display readably in-game
+ # during testing. Polish in a later pass.
+ the_boast_about_fortune_tt: "Declarar el farr-i īzadī, un concepto que como fundamento único de la legitimidad lleva largo tiempo adormecido y que, sin embargo, todos entienden, es hacer una jactancia audaz. Se desencadenará un desastre que actuará como verificación de nuestra pretensión. El desastre seguirá la legitimidad del reino y el reconocimiento que el mundo le otorga, y se resolverá de una de varias maneras: reivindicación, resistencia callada o una pretensión rota. La apuesta no se decide solo en el campo de batalla; cada batalla es un argumento, cada ciudad perdida o ganada es un argumento, cada sermón del viernes es un argumento. El mundo lee la apuesta a medida que se desarrolla, y las crónicas recordarán cómo terminó." # en:edc4c2bd
+ # --- Disaster ---------------------------------------------------
+ farr_proof_of_fortune: "El farr, a examen" # en:63cdae52
+ farr_proof_of_fortune_desc: "Hemos declarado el farr-i īzadī —el favor del cielo asentado sobre esta casa—, pero los ritos semanales de reconocimiento siguen perteneciendo a otro. Las cecas estampan el nombre del ilkan donde debería estar el nuestro. El cadí de la gran mezquita lee la jutba del viernes por un soberano que no somos nosotros. El bazar acepta la moneda ajena como moneda de curso legal. Los emires envían a la corte a sus mayordomos, no acuden en persona. Cada silencio es un veredicto en metal, en pergamino, en ausencia, y el reino se desangra en legitimidad mientras persistan. Poned cada rito en orden y la sangría se detiene, tajada a tajada. La conquista es el único argumento que el reino lee sin ambigüedad a nuestro favor; todo lo demás es el mundo negándose, semana tras semana, a escribir nuestro nombre donde debería estar." # en:7cb0ebc3
+
+ # --- Disaster gate tooltips (custom_tooltip wraps in can_start / can_end) ---
+ farr_proof_not_yet_completed_tt: "Esta dinastía aún no ha sometido su farr a examen" # en:424fc614
+ farr_proof_not_yet_fired_tt: "El farr no está ya sometido a examen" # en:32cf53af
+ # One key per end branch — each renders as a separate line in the can_end tooltip.
+ farr_proof_end_vindicated_tt: "Reivindicado: sesenta meses acumulados con legitimidad ≥ 90; las casas han prestado juramento" # en:c72212cb
+ farr_proof_end_broken_formal_tt: "Roto (formal): la legitimidad se ha hundido hasta 0; los emires se han adueñado del trono" # en:a9dbbd8f
+ farr_proof_end_broken_lapse_tt: "Roto (caducidad): sesenta meses acumulados con legitimidad ≤ 25; la doctrina se ha abandonado en silencio" # en:b79a886f
+ farr_proof_end_endured_tt: "Resistido: han transcurrido veinticinco años con el reino intacto; la pretensión se mantiene en un tono menor" # en:221d30b0
+ farr_proof_end_abandoned_tt: "Se ha abandonado la reforma del farr-i īzadī y se ha retirado la pretensión" # en:da182f51
+
+ # ============================================================
+ # ANNOUNCE
+ # ============================================================
+ farr_proof.1.title: "Comienza la apuesta" # en:e73036fb
+ farr_proof.1.desc: "El decreto ha salido; la cancillería lo ha sellado; se ha notificado a la gran mezquita de la capital. Al declarar el farr-i īzadī hemos proclamado en público que el favor del cielo se ha asentado sobre esta casa. Ahora le toca responder al mundo.\n\nLa respuesta, este viernes, es el silencio. Las cecas aún no han rehecho sus cuños: el dírham que circula de mano en mano sigue llevando el nombre del ilkan. La jutba de las grandes mezquitas del reino aún no se ha leído en nuestro nombre: los cadíes esperan a ver qué hacen los demás cadíes. Los emires han escrito felicitaciones prolijas y no ha venido ninguno en persona. El bazar cotiza la moneda ajena a la par que la nuestra, y no hay decreto que obligue a los burgueses a hacer otra cosa.\n\nMientras cada una de estas cosas siga perteneciendo a otro, la jactancia queda sin respuesta, y el reino lee ese silencio. La sangría continuará hasta que los ritos se pongan en orden; uno a uno, a medida que se supere el umbral de reconocimiento, los iremos reclamando. O la apuesta se perderá por falta de reconocimiento, no en el campo de batalla." # en:a3d19c6b
+ farr_proof.1.a: "Que siga la apuesta." # en:cb32827f
+ farr_proof.1.a.tt: "Estar en guerra otorgará ahora legitimidad mensual. Las victorias y derrotas en el campo de batalla, y las ciudades y guerras perdidas o ganadas, moverán ahora el registro. El mundo leerá la apuesta a medida que se desarrolle; las crónicas recordarán cómo terminó." # en:1f1e9aa9
+
+ # ============================================================
+ # APPARATUS EVENTS (upward thresholds, irreversible rewards)
+ # ============================================================
+
+ # --- .50 Sikka
+ farr_proof.50.title: "Nuestro nombre en la moneda" # en:4d35926e
+ farr_proof.50.desc: "La ceca de la capital ha tallado nuevos cuños y ha acuñado las primeras monedas de plata a nuestro nombre. Las demás cecas del reino la seguirán en pocos meses. En el bazar, los mercaderes pesan la nueva moneda, la encuentran de buena ley y la aceptan por su pleno valor.\n\nHasta hoy, cada moneda del reino nombraba al khan muerto, y cada bolsa recordaba que gobernábamos sin licencia. Eso se acabó.\n\nSea cual sea el destino de nuestra pretensión, las cecas seguirán siendo nuestras. La moneda es el más difícil de recuperar de los derechos de un soberano." # en:c615134d
+ farr_proof.50.a: "La moneda corre a nuestro nombre." # en:ff918577
+
+ # --- .65 Khutba
+ farr_proof.65.title: "Nuestro nombre desde el mimbar" # en:8f853c66
+ farr_proof.65.desc: "El viernes pasado, el predicador de la gran mezquita de la capital leyó el sermón en nuestro nombre. En una semana lo siguieron las grandes mezquitas de Sultaniyya, Yazd, Isfahán y Herat.\n\nLos ulemas lo venían reteniendo, y con ello su consentimiento. Ahora lo han dado.\n\nEl califa de El Cairo protestará. Aquí no cambiará nada: un nombre leído una vez desde los mimbares es difícil de desdecir." # en:d0d8f39b
+ farr_proof.65.a: "El sermón nos nombra." # en:54fd6583
+
+ # --- .80 Hunt + Nawrūz
+ farr_proof.80.title: "La cacería real y la corte de Nowruz" # en:1a5cd059
+ farr_proof.80.desc: "Se ha convocado el shikār: no la partida de caza corriente de un emir, sino la gran cacería real de los reyes sasánidas e ilkánidas, con ojeadores de todos los distritos y el ejército permanente formado en el lugar de reunión. Los emires que en nuestros primeros años enviaban a sus mayordomos cabalgan ahora en persona tras nuestro estandarte; se guardan los rangos; la pieza se ofrece al rey. Luego viene el Nowruz: la cancillería ha restaurado la fiesta preislámica de la realeza, islamizada según el molde de Nizam al-Mulk, con los emires presentando tributo y los cadíes proclamando al rey justo.\n\nLa penalización del desastre contra el estamento de los emires, el lento desgaste del asentimiento negado durante cada año en que las grandes casas enviaban representantes en lugar de acudir en persona, termina aquí. Los turcos leen la cacería; los taziks, la fiesta; unos y otros han visto, en la misma semana, la realeza representada en la forma que sus padres reconocían.\n\nEl precedente ceremonial sobrevivirá a la propia apuesta." # en:f711f460
+ farr_proof.80.a: "Que salga la cacería. Que se reúna la corte." # en:0bcc36d4
+
+ # --- .90 Pādishāh
+ farr_proof.90.title: "Padishá" # en:4317a41a
+ farr_proof.90.desc: "La cancillería ha reescrito todo el protocolo. La leyenda de la moneda dice ahora padishá de Ērān. Las cartas de los soberanos extranjeros, cuando lleguen, usarán el nuevo título, o no recibirán respuesta. Ya no somos un malik entre maliks; somos la Sombra de Dios en la tierra.\n\nEsta es la mayor de las cuatro compensaciones: la última tajada de la sangría permanente de legitimidad, la parte que sobrevivió a la sikka, a la jutba y a la cacería porque aún no se había reclamado el título en sí, queda anulada ahora. Con las cuatro compensaciones en pie, la sangría del desastre queda compensada por completo; la jactancia ha alcanzado al reconocimiento que el mundo le otorga.\n\nLos espejos de príncipes que lee nuestra corte (Nizam al-Mulk, Nasir al-Din Tusi, Algazel) los escribieron sobre nosotros, de antemano, hombres muertos hace mucho. Solo queda estar a su altura." # en:fa4d0b08
+ farr_proof.90.a: "¡Padishá de Ērān!" # en:ed21fab3
+
+ # ============================================================
+ # EROSION EVENTS (downward thresholds)
+ # ============================================================
+
+ # --- .35 Amīrs absent
+ farr_proof.35.title: "Los emires faltan a la corte" # en:82952752
+ farr_proof.35.desc: "El banquete de Nowruz fue escaso este año. Tres de los grandes emires enviaron mayordomos con excusas; dos no enviaron a nadie. El chambelán informa, en voz baja, de que los ausentes hablan entre sí, en sus campamentos de pasto, de lo que significan de verdad la moneda y la jutba a nuestro nombre. La doctrina ha llegado a un punto en que les cuesta algo. Y se están dando cuenta." # en:07eadc50
+ farr_proof.35.a: "Enviad emisarios con regalos. Lo arreglaremos." # en:49a77736
+ farr_proof.35.b: "Que se queden lejos. La doctrina no se negocia." # en:338df674
+
+ # --- .20 Khutba dropped
+ farr_proof.20.title: "Una provincia ha dejado de leer la jutba" # en:5ebf369e
+ farr_proof.20.desc: "El cadí de una de las ciudades del sur no leyó la semana pasada el sermón del viernes en nuestro nombre. La primera semana fue, según él, un descuido. La segunda, no. La omisión es lo bastante pequeña para negarla y lo bastante grande para extenderse. Otros cadíes están mirando." # en:b6b744e1
+ farr_proof.20.a: "Que sustituyan al cadí. El sermón se leerá." # en:17755627
+ farr_proof.20.b: "Dad a la mezquita una generosa fundación pía. Que el sermón de la semana que viene no deje lugar a dudas." # en:1db127ff
+
+ # --- .10 Bī-farr
+ farr_proof.10.title: "Bī-farr" # en:25816168
+ farr_proof.10.desc: "La palabra susurrada ha llegado al chambelán a través de tres intermediarios: bī-farr. La gloria lo ha abandonado. Aún no se grita; aún no se escribe. Pero la fórmula con la que Baihaqi escribió sobre los últimos días de Masud de Gazni se nos aplica ahora a nosotros, en voz baja, por boca de los hombres más cercanos a nuestro trono." # en:4d04d25e
+ farr_proof.10.a: "Organizad la mayor cacería que se recuerde. Que vean qué aspecto tiene la realeza." # en:5ae73999
+ farr_proof.10.b: "Soportad el susurro. La apuesta aún no está decidida." # en:986bc580
+
+ # ============================================================
+ # OMEN EVENTS
+ # ============================================================
+
+ # --- .100 Comet
+ farr_proof.100.title: "Un cometa sobre el trono" # en:4242fd53
+ farr_proof.100.desc: "Los astrólogos de la corte informan de una estrella de larga cola, visible por séptima noche consecutiva, en la constelación asociada a la dinastía. La lectura es discutida: la escuela de Nasir al-Din Tusi lo llamaría señal de renovación; las tradiciones iraquíes más antiguas, presagio de convulsiones. La interpretación que se difunde es la interpretación que importa." # en:434d158f
+ farr_proof.100.a: "Difundid la lectura a los cuatro vientos. La lectura es renovación." # en:a35a9ddb
+ farr_proof.100.b: "Que la interpretación quede en la corte. Que los bazares hagan conjeturas." # en:9a4300a6
+
+ # --- .101 Earthquake
+ farr_proof.101.title: "Ha hablado la tierra misma" # en:c86fbb91
+ farr_proof.101.desc: "Un terremoto ha destruido la mitad de una pequeña ciudad de la meseta central. La mezquita sigue en pie; la ciudadela, no. Los cadíes necesitarán una lectura: en los espejos de príncipes, la tierra no se mueve sin motivo. Si el motivo es nuestra realeza o los pecados de los vecinos es ya una cuestión de propaganda." # en:8bbfbbc5
+ farr_proof.101.a: "Cabalgaremos en persona hasta las ruinas. Repartid grano. El rey llora con sus súbditos." # en:36060ce3
+ farr_proof.101.b: "Que los ulemas lo lean como una prueba, no como un veredicto." # en:3ad42621
+
+ # --- .102 Plague
+ farr_proof.102.title: "Peste en el reino" # en:cd508706
+ farr_proof.102.desc: "La wabāʾ ha llegado a las grandes ciudades. El propio Mustawfī escribió sobre los años de peste; los ulemas lo leen en voz alta. La corte debe dejarse ver, o retirarse, y el reino leerá cualquiera de las dos decisiones como prueba de qué clase de rey somos." # en:624b793f
+ farr_proof.102.a: "Dirigiremos en persona las oraciones públicas. El rey reza con sus súbditos." # en:69cfc6b7
+ farr_proof.102.b: "Abrid los graneros. Alivio material, a costa del erario." # en:48227df0
+ farr_proof.102.c: "Retirémonos a la ciudadela. Que se salve la dinastía. Que se pierda la ciudad." # en:04deabbb
+
+ # --- .103 The rains withheld
+ farr_proof.103.title: "Las lluvias se niegan" # en:a78eaeb0
+ farr_proof.103.desc: "Las lluvias de primavera no llegaron. Los qanats bajan menguados, los tasadores ya discuten qué pueden soportar las aldeas, y en los bazares se dice lo que dicen los espejos de príncipes: cuando el rey es justo, llueve. El cielo ha abierto causa contra nuestra realeza, y el reino es el jurado." # en:c58820a5
+ farr_proof.103.a: "Condonad el kharāj de este año. Si el cielo tiene una deuda pendiente con nosotros, el rey la paga de su bolsillo." # en:43377259
+ farr_proof.103.b: "Las lluvias cayeron: los tasadores robaron la diferencia. Abrid SUS libros." # en:4be8d74a
+
+ # --- .104 The conjunction
+ farr_proof.104.title: "Las estrellas se inclinan" # en:3c8c999f
+ farr_proof.104.desc: "Los munajjims han terminado sus tablas y han pedido audiencia, cosa que nunca hacen cuando las noticias son malas. Se aproxima una conjunción de los dos astros mayores, Júpiter y Saturno en un signo regio, y según todos los cánones de la ciencia se inclina hacia este trono. Un rey puede poner una lectura así en sus monedas y en su jutba. Antes debería preguntarse qué le ocurre a un rey al que las estrellas respaldaron y los hechos no." # en:5e8c2d4c
+ farr_proof.104.a: "Acuñadlo en los dírhams. Que el cielo refrende en plata." # en:59310793
+ farr_proof.104.b: "Recompensad a los astrólogos y archivad las tablas. Crédito, en silencio." # en:2eef100e
+
+ # --- .105 The hunt marvel
+ farr_proof.105.title: "El rey abate al león" # en:71103f68
+ farr_proof.105.desc: "Al tercer día de la cacería, los ojeadores levantaron un león, y antes de que los emires pudieran cerrar el cerco, el rey había entrado solo a caballo y lo había matado con la lanza corta, a la antigua usanza, ante todos los hombres cuya opinión sobre la dinastía importa. Esta noche, junto a las hogueras, se vuelven a contar las historias de Bahram Gur. La fortuna ha cumplido. La cuestión es con cuánto estruendo aplaudir." # en:6492b0e8
+ farr_proof.105.a: "Pasead la piel por los bazares. La fortuna en un carro, para que la vea cada barrio." # en:a6f6749b
+ farr_proof.105.b: "Agasajad a los emires con la pieza. El viejo rito, guardado en la sala adecuada." # en:fcdd53cb
+
+ # --- .106 The generous rains
+ farr_proof.106.title: "Las lluvias son generosas" # en:1cc50d87
+ farr_proof.106.desc: "La primavera llegó pronto y se quedó mucho tiempo. Los qanats corren llenos, los tasadores corrigen discretamente al alza sus registros, y los mismos espejos de príncipes que nos habrían culpado de una sequía se leen en voz alta a nuestro favor: cuando el rey es justo, llueve. Y llovió. Todos los predicadores del reino se han fijado sobre qué cabeza." # en:16026aad
+ farr_proof.106.a: "Que la jutba diga lo que ya dicen los qanats." # en:37d71b16
+ farr_proof.106.b: "Gravad el excedente y hablad poco. Regalo del cielo, buen año para la tesorería." # en:3a6f5546
+
+ # --- .107 The Homay lands
+ farr_proof.107.title: "El Humāy se posa en el hombro del rey" # en:ae82dde2
+ farr_proof.107.desc: "Todo niño de esta tierra conoce el ave: el Humāy, cuya sombra al pasar hace reyes, y que jamás, jamás se posa. Esta mañana, en la revista de la cacería, ante los emires reunidos, los halconeros, dos cadíes y varios cientos de soldados que repetirán esta historia el resto de sus vidas, un Humāy salvaje bajó de un cielo vacío y se posó en el hombro del rey.\n\nPermaneció allí el tiempo que tarda un hombre en contar hasta treinta. Nadie respiraba. Luego alzó el vuelo y desapareció.\n\nNo hay nada que decidir. Solo está lo que todos vieron." # en:d3ebcf0b
+ farr_proof.107.a: "Dios ha hablado en la lengua más antigua que conoce esta tierra. Anotad los nombres de los testigos." # en:2c05d066
+
+ # ============================================================
+ # RESOLUTION EVENTS
+ # ============================================================
+
+ # --- .200 Vindicated
+ farr_proof.200.title: "El farr manifiesto" # en:9944db93
+ farr_proof.200.desc: "Sesenta meses en lo más alto del favor. Las casas que nos vieron vencer han empezado, una a una, a prestar juramento. La correspondencia de la cancillería con los emires rivales ha cambiado de registro: donde antes escribían «malik», ahora escriben «padishá de Ērān». La sangría que definió este reinado ha terminado. La doctrina ha quedado probada. Las casas de la región han tomado nota, y el Asunto que vendrá después ya tiene nombrado a su primer aspirante." # en:63d50d52
+ farr_proof.200.a: "El cielo ha hablado. Que la cancillería lo registre." # en:62acd665
+
+ # --- .201 Broken-formal — Türk usurpation
+ farr_proof.201.title: "Los emires se han adueñado del trono" # en:fa35e7ea
+ farr_proof.201.desc: "El suelo de la legitimidad se rompió hace semanas; el golpe solo era cuestión de tiempo. Una coalición de emires turcos, con al menos dos linajes clericales firmando la fetua de necesidad, se ha presentado en la corte, no como peticionarios, sino como la nueva autoridad. El antiguo soberano ha muerto. La reforma que ataba a esta dinastía a la doctrina del farr ha desaparecido. El reino permanece; la doctrina, no. Los emires han ganado esta mano." # en:0d813d22
+ farr_proof.201.a: "El reino perdura, bajo una nueva autoridad." # en:47b11cad
+
+ # --- .202 Endured
+ farr_proof.202.title: "La pretensión se mantiene" # en:36bd37f3
+ farr_proof.202.desc: "Han pasado veinticinco años desde que empezó la apuesta. El reino está intacto: ninguna capital perdida de forma permanente, ninguna guerra decisiva terminada en vasallaje tributario. La legitimidad nunca fue alta; nunca quedó aplastada. La doctrina no se ha probado en ninguna batalla decisiva, ni se ha refutado en ninguna catástrofe. Las crónicas lo registrarán como una fortuna más callada: en el mundo iraní posterior a los mongoles, la mera supervivencia no es poca cosa. La pretensión se mantiene, en un tono menor." # en:d92403f0
+ farr_proof.202.a: "La pretensión se mantiene. La sangría termina." # en:b9c3299f
+
+ # --- .203 Broken-lapse — quiet lapse
+ farr_proof.203.title: "La doctrina ha caducado" # en:724eafa4
+ farr_proof.203.desc: "Cinco años acumulados con una legitimidad demasiado baja para sostener la pretensión. No ha habido usurpación; no ha habido batalla decisiva; no ha habido renuncia pública. La doctrina del farr simplemente ha dejado de aplicarse. Los cadíes ya no la citan en la jutba; la cancillería ha dejado discretamente de usar padishá en su correspondencia; la próxima acuñación vuelve a decir malik. La cicatriz en el prestigio será visible para las crónicas durante generaciones. Los primos lo recuerdan." # en:0032e278
+ farr_proof.203.a: "Que las crónicas registren lo que quieran." # en:4398fd60
+
+ # ============================================================
+ # MODIFIER DISPLAY NAMES
+ # ============================================================
+
+ # --- Battle/war event modifiers
+ STATIC_MODIFIER_NAME_farr_conquest_glory: "Conquista a la luz del cielo" # en:b2525942
+ STATIC_MODIFIER_DESC_farr_conquest_glory: "El cielo ha favorecido al reino con la conquista a la vista de todos. La sangría queda más que compensada; la doctrina se prueba con cada ciudad tomada." # en:7992f445
+ STATIC_MODIFIER_NAME_farr_defeat_shame: "Derrota a la luz del cielo" # en:be743864
+ STATIC_MODIFIER_DESC_farr_defeat_shame: "El reino ha sido derrotado bajo la doctrina del farr. Todas las crónicas registrarán que el cielo miraba y eligió no favorecer a la dinastía." # en:5ce3575e
+ STATIC_MODIFIER_NAME_farr_capital_lost: "La capital perdida" # en:ecda558a
+ STATIC_MODIFIER_DESC_farr_capital_lost: "La sede del reino está en manos enemigas. Ningún espejo de príncipes puede disimular a un rey que ha perdido su propio trono." # en:69c454ed
+
+ # --- Apparatus REFUNDS (in-run cancellations of specific deficits)
+ # These exist only for the duration of the disaster — they cancel
+ # the corresponding penalty in the standing modifier. When the
+ # disaster resolves, both the penalty and its refund are gone.
+ STATIC_MODIFIER_NAME_farr_sikka_refund: "Moneda acuñada a nuestro nombre" # en:c40b31f2
+ STATIC_MODIFIER_DESC_farr_sikka_refund: "Las cecas acuñan a nuestro nombre y los mercaderes aceptan la moneda por su pleno valor." # en:01f41160
+ STATIC_MODIFIER_NAME_farr_khutba_refund: "Nombrados en el sermón del viernes" # en:074a7791
+ STATIC_MODIFIER_DESC_farr_khutba_refund: "Las grandes mezquitas leen el sermón del viernes en nuestro nombre, y los ulemas ya no niegan su consentimiento." # en:2f902e0a
+ STATIC_MODIFIER_NAME_farr_hunt_and_nawruz_refund: "Los emires se inclinan en la cacería" # en:8380ab3f
+ STATIC_MODIFIER_DESC_farr_hunt_and_nawruz_refund: "La gran cacería cabalgó bajo nuestro estandarte y los emires nos siguieron en sus debidos rangos. El asentimiento de los emires, negado durante los primeros años de la jactancia, se ha puesto en orden." # en:db1af39c
+ STATIC_MODIFIER_NAME_farr_padishah_refund: "El título, puesto en orden" # en:77b33238
+ STATIC_MODIFIER_DESC_farr_padishah_refund: "La cancillería escribe ahora padishá; la correspondencia extranjera responde en los mismos términos o no recibe respuesta; la leyenda de la moneda dice lo que el trono siempre ha reclamado. La mayor tajada restante de la sangría queda anulada: la jactancia ya no se adelanta al reconocimiento que el mundo le otorga." # en:52caa110
+
+ # --- Apparatus LEGACIES (institutional traces, persist past resolution)
+ # These are the historical memory of having held the recognition.
+ # They survive Vindicated, Endured, and Broken-lapse. Only
+ # Broken-formal (Türk amīr usurpation) strips them — the doctrine
+ # dies with the dynasty.
+ STATIC_MODIFIER_NAME_farr_sikka_granted: "Las cecas siguen siendo nuestras" # en:a176d514
+ STATIC_MODIFIER_DESC_farr_sikka_granted: "Las cecas, los ensayadores y los talladores de cuños que se pusieron a trabajar durante la pretensión permanecen. Una casa conserva su moneda mucho después de que cambie su fortuna." # en:c8ea987f
+ STATIC_MODIFIER_NAME_farr_khutba_in_your_name: "Nombrados una vez desde el mimbar" # en:6f6c24d2
+ STATIC_MODIFIER_DESC_farr_khutba_in_your_name: "Todas las grandes mezquitas del reino han leído al menos una vez el sermón del viernes por esta casa. Los ulemas no lo desdirán con facilidad." # en:a92f6627
+ STATIC_MODIFIER_NAME_farr_hunt_and_nawruz: "La cacería y la corte de Nowruz" # en:1da53350
+ STATIC_MODIFIER_DESC_farr_hunt_and_nawruz: "La síntesis de la realeza sasánida, esteparia e islámica se ha institucionalizado: la cacería real como la cabalgaba Bahram Gur, la corte de Nowruz como la celebraba Cosroes Anushirván. Las tribus y los emires leen la ceremonia como vinculante; el freno a la disidencia persiste más allá de la propia apuesta." # en:5b724bfe
+ STATIC_MODIFIER_NAME_farr_padishah: "Padishá de Ērān" # en:be7a1c31
+ STATIC_MODIFIER_DESC_farr_padishah: "La dinastía ya no es un malik entre maliks. Las cancillerías extranjeras que hayan escrito una vez padishá de Ērān volverán a escribirlo; el peso del título perdura en la correspondencia diplomática del mundo iraní posterior a los mongoles." # en:916cb31a
+
+ # --- Resolution modifiers
+ STATIC_MODIFIER_NAME_farr_manifest: "El farr manifiesto" # en:9944db93
+ STATIC_MODIFIER_DESC_farr_manifest: "La apuesta ha quedado probada. Los emires que vieron vencer a la dinastía han prestado juramento; la sangría se ha convertido en caudal. El reino ha leído que la doctrina del favor del cielo descansa sobre esta casa, y lo ha reconocido." # en:9cf5641a
+ STATIC_MODIFIER_NAME_farr_endured: "El farr resistido" # en:f9a0939c
+ STATIC_MODIFIER_DESC_farr_endured: "La pretensión se sostuvo durante veinticinco años. El reino sobrevivió, y la doctrina con él. Es la reivindicación menor, más callada que el farr manifiesto, pero la pretensión se mantiene." # en:fc2d62f2
+ STATIC_MODIFIER_NAME_attempted_farr_and_failed: "Una jactancia sin probar" # en:2b75708e
+ STATIC_MODIFIER_DESC_attempted_farr_and_failed: "Esta casa declaró una vez el farr-i īzadī y no logró probarlo. Las crónicas lo recuerdan; los emires rivales lo recuerdan; los primos lo recuerdan. Esta dinastía no puede volver a declarar la doctrina." # en:cd344661
+
+ # --- Auto-modifier
+ AUTO_MODIFIER_NAME_farr_proof_at_war_bonus: "La doctrina, puesta a prueba en la guerra" # en:f6ab80f6
+ AUTO_MODIFIER_DESC_farr_proof_at_war_bonus: "Un rey en guerra bajo la doctrina del farr lee la guerra como prueba. La sangría queda compensada en parte mientras el ejército marcha." # en:fcd15a43
+
+ # ============================================================
+ # DISASTER PANEL — progress track headers
+ # ============================================================
+ FARR_PROOF_VINDICATION_TRACK: "Meses con legitimidad ≥ 95 (reivindicación)" # en:fd2799b9
+ FARR_PROOF_LAPSE_TRACK: "Meses con legitimidad ≤ 40 (caducidad)" # en:1f8d4461
+ FARR_PROOF_ENDURANCE_TRACK: "Meses transcurridos (resistencia, año 25)" # en:423ba6fd
+
+ # ============================================================
+ # APPARATUS ACTIONS — buttons on the disaster panel
+ # Player claims each at the legitimacy threshold; each grants
+ # an irreversible permanent modifier (the historical memory of
+ # having held the favor persists even if later lost).
+ # ============================================================
+ claim_sikka: "Acuñar moneda a nuestro nombre" # en:86c838ae
+ claim_sikka_desc: "Ordenar a las cecas que tallen nuevos cuños. A partir de ahora, cada moneda de plata del reino llevará nuestro nombre en lugar del del khan. La moneda acuñada a su propio nombre es uno de los dos signos públicos de un soberano." # en:2318baac
+
+ claim_khutba: "Hacer leer el sermón del viernes en nuestro nombre" # en:d8054fc1
+ claim_khutba_desc: "Ordenar a los predicadores que nos nombren en el sermón del viernes, la jutba, donde ahora nombran al khan. Ser nombrado desde el mimbar es el segundo signo público de un soberano." # en:19cbb436
+
+ proclaim_hunt_and_nawruz: "Proclamar la cacería real y la corte de Nowruz" # en:75fa6c69
+ proclaim_hunt_and_nawruz_desc: "La síntesis completa de lo sasánida y lo estepario: el rey cabalga a la cabeza de la gran cacería como cabalgaba Bahram Gur, y celebra la corte de Nowruz como la celebraba Cosroes Anushirván, con los emires en sus debidos rangos y el Diván en su debida sala." # en:520927aa
+
+ assume_padishah: "Asumir el título de padishá" # en:4751c9f4
+ assume_padishah_desc: "De malik a padishá: el salto de título que dieron los selyúcidas, que confirmó el Ilkanato, que reclamaron los timúridas y que tomaron los safávidas. La jactancia es ya pública, irrevocable, inscrita en el propio nombre del trono." # en:d51a1374
+
+ # ============================================================
+ # INDICATOR EVENTS — fire whenever their hook applies, until the
+ # player silences them. Option (b) silences only this notification
+ # type; option (c) silences every remaining indicator for the run.
+ # ============================================================
+
+ # --- .300 Battle won
+ farr_proof.300.title: "Una batalla ganada, y contada" # en:6c80920f
+ farr_proof.300.desc: "Llega la noticia al Diván: nuestros capitanes han desbaratado al enemigo en el campo. Los heraldos leerán el parte en el bazar antes del viernes. La cancillería anota una ganancia pequeña pero real en la legitimidad del reino: cada batalla es ahora un argumento en nuestra apuesta, y acabamos de ganar uno a nuestro favor." # en:a438ddb6
+ farr_proof.300.a: "Leed el parte en voz alta." # en:52e3434a
+ farr_proof.300.b: "No mostrar más avisos de batallas ganadas." # en:58920970
+ farr_proof.300.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .301 Battle lost
+ farr_proof.301.title: "Una batalla perdida, y contada" # en:e0d26d93
+ farr_proof.301.desc: "Un correo exhausto trae la noticia: nuestros capitanes fueron desbaratados. El registro de la apuesta anota la pérdida antes que el bazar: se ha perdido un bocado pequeño pero real de legitimidad. Cada derrota en el campo mientras el farr está a examen se lee como un veredicto, por pequeño que sea." # en:1af41f02
+ farr_proof.301.a: "Asumimos la pérdida." # en:452e3061
+ farr_proof.301.b: "No mostrar más avisos de batallas perdidas." # en:2f6be002
+ farr_proof.301.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .302 War won
+ farr_proof.302.title: "Una guerra concluida: la conquista como argumento" # en:231d70cf
+ farr_proof.302.desc: "La paz está sellada; el reino ha ganado su guerra. El Diván registra una ganancia sustancial de legitimidad, y el reino lleva ahora el modificador «Conquista a la luz del cielo» durante los próximos doce meses: una bonificación acumulable a la legitimidad mensual que hace avanzar la apuesta. Ganad otra guerra antes de que expire y la bonificación se acumula. Es el único mecanismo que vuelve la legitimidad mensual positiva de forma fiable mientras dura la apuesta." # en:09f6378a
+ farr_proof.302.a: "Ordenad que la conquista se lea en la jutba." # en:d868880d
+ farr_proof.302.b: "No mostrar más avisos de guerras ganadas." # en:c6c21669
+ farr_proof.302.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .303 War lost
+ farr_proof.303.title: "Una guerra concluida: la derrota como veredicto" # en:3f002462
+ farr_proof.303.desc: "Los términos están acordados; el reino ha perdido su guerra. El golpe directo a la legitimidad es duro, y el reino lleva ahora el modificador «Derrota a la luz del cielo» durante los próximos seis meses: una pérdida de legitimidad mensual que se suma a la sangría permanente del desastre. Perded otra guerra antes de que expire y la deshonra se prolonga. Pocas casas sobreviven con la doctrina intacta a dos veredictos así seguidos." # en:d117facd
+ farr_proof.303.a: "Recibid al enviado." # en:eb6162fe
+ farr_proof.303.b: "No mostrar más avisos de guerras perdidas." # en:12b0b52b
+ farr_proof.303.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .304 Capital lost
+ farr_proof.304.title: "Ha caído la capital" # en:7e794bc8
+ farr_proof.304.desc: "La sede del reino está en manos enemigas. Los funcionarios del Diván que pudieron huir han huido; los demás interpretan ya la jutba para un nuevo soberano. Es la humillación pública que describe Baihaqi cuando Masud perdió Gazni: todas las casas de la región toman nota de la fecha. Se aplica una fuerte pérdida directa de legitimidad, y el reino lleva el modificador «La capital perdida» hasta que se recupere esa sede o termine el desastre." # en:495a8ed4
+ farr_proof.304.a: "La recuperaremos." # en:be060880
+ farr_proof.304.b: "No mostrar más avisos de pérdida de la capital." # en:9b9db050
+ farr_proof.304.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .305 Non-capital province lost
+ farr_proof.305.title: "Una provincia perdida" # en:ea8b9541
+ farr_proof.305.desc: "Una provincia ha cambiado de manos: no la sede, sino un pedazo del reino. La cancillería asienta la pérdida en los registros; las crónicas la recogerán. Mientras el farr está a examen, cada pérdida territorial es una pequeña erosión del registro de legitimidad. El mordisco es modesto, pero las crónicas lo recuerdan." # en:bcb94f2d
+ farr_proof.305.a: "Tomad nota y sigamos." # en:a7ddad30
+ farr_proof.305.b: "No mostrar más avisos de provincias perdidas." # en:6b94d7a6
+ farr_proof.305.c: "No mostrar más avisos de este tipo." # en:70202a63
+
+ # --- .306 Province gained
+ farr_proof.306.title: "Una provincia ganada" # en:b3ae4b6a
+ farr_proof.306.desc: "Se ha añadido una provincia al reino. La cancillería asienta la ganancia en los registros; las crónicas la recogerán. Cada ganancia territorial mientras el farr está a examen es un pequeño impulso al registro de legitimidad. La ganancia es modesta, pero las crónicas lo recuerdan." # en:efb8cfa2
+ farr_proof.306.a: "Tomad nota y sigamos." # en:a7ddad30
+ farr_proof.306.b: "No mostrar más avisos de provincias ganadas." # en:f7f0b823
+ farr_proof.306.c: "No mostrar más avisos de este tipo." # en:70202a63

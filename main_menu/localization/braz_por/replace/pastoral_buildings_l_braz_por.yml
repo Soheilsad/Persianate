@@ -1,0 +1,32 @@
+﻿l_braz_por:
+ # ============================================================
+ # Pastoral buildings — the īl and the amīr. qanat buildings are added here because I am lazy.
+ # See in_game/common/building_types/0012_pastoral_buildings.txt
+ # ============================================================
+
+ # ----- Tribal Pasture -----
+ tribal_pasture: "Pastagem Tribal" # en:16818f3e
+ tribal_pasture_desc: "A área de pastoreio do próprio īl — o circuito aberto de yaylaq e qishlaq entre o qual a tribo desloca seu rebanho na estação quente e na fria. Não é um lote nem um haras; é um direito de transumância reconhecido tanto pelo emir quanto pela chancelaria, sobre o qual 5.000 membros da tribo por nível tiram seu sustento pastoril. O rebanho é riqueza, alimento, montaria e recrutamento — toda a economia da casa vive em cima do cavalo e ao lado do rebanho.\n\nO capim que alimenta o rebanho é capim que não é arado, e a construção corrói fortemente a capacidade de sustento do local: em sua extensão máxima (cinco níveis), os lavradores precisam partir. Era assim que de fato funcionavam o planalto iraniano medieval e o Khorasan pós-mongol — confederações turcomanas empurrando o cultivo de volta para os núcleos irrigados, o campo aberto um mar de pastagens e as cidades pequenas ilhas nele. O Estado pode deter a maré; a construção, não." # en:b917ef11
+ tribal_pasture_grazing: "Rebanhos de Guerra" # en:02590e6d
+ tribal_pasture_grazing_desc: "Cavalos de guerra criados no pasto. Sem forragem armazenada, sem estábulo — o rebanho se move com a estação, e o que o rebanho precisa a terra fornece sem intermediários. O custo está na própria terra: a pastagem desloca a lavoura, e a capacidade de sustento humano cai à medida que a do rebanho cresce." # en:fc967c26
+ steppe_tribal_pasture: "Pastagem Tribal da Estepe" # en:ef1b3f8b
+ steppe_tribal_pasture_desc: "A variante da estepe da pastagem tribal — um pouco mais produtiva, mas para terras mais ralas. O circuito aberto de yaylaq e qishlaq das tribos da estepe." # en:de0dc017
+ steppe_tribal_pasture_grazing: "Rebanhos de Guerra" # en:02590e6d
+ steppe_tribal_pasture_grazing_desc: "Cavalos de guerra criados no pasto. Sem forragem armazenada, sem estábulo — o rebanho se move com a estação, e o que o rebanho precisa a terra fornece sem intermediários. O custo está na própria terra: a pastagem desloca a lavoura, e a capacidade de sustento humano cai à medida que a do rebanho cresce." # en:fc967c26
+ tribal_livestock_production: "Produção Pecuária Tribal" # en:84da07bb
+ tribal_livestock_production_desc: "Gado criado no pasto. Sem forragem armazenada, sem estábulo — o rebanho se move com a estação, e o que o rebanho precisa a terra fornece sem intermediários. O custo está na própria terra: a pastagem desloca a lavoura, e a capacidade de sustento humano cai à medida que a do rebanho cresce." # en:ebecd9e3
+ steppe_tribal_livestock_production: "Produção Pecuária Tribal da Estepe" # en:0a5dd483
+ steppe_tribal_livestock_production_desc: "Gado criado no pasto. Sem forragem armazenada, sem estábulo — o rebanho se move com a estação, e o que o rebanho precisa a terra fornece sem intermediários. O custo está na própria terra: a pastagem desloca a lavoura, e a capacidade de sustento humano cai à medida que a do rebanho cresce." # en:ebecd9e3
+ # ----- Amīr's Herd -----
+ amirs_herd: "Rebanho do Emir" # en:29dd50f9
+ amirs_herd_desc: "O haras organizado do emir — a contrapartida formal da área aberta do īl. Um lote definido sob a autoridade de um único emir, no qual 3.000 membros da tribo por nível cuidam de um rebanho administrado que é a reserva permanente de cavalaria do emir. A instituição está mais próxima do iqta do que da pastagem tribal: uma concessão reconhecida, uma fronteira definida, a mão responsável de um senhor.\n\nPesa menos sobre a capacidade de sustento do local do que a área aberta, porque o rebanho do emir não reivindica todo o circuito de transumância. Rende mais recrutas por grupo populacional, porque o emir converte carne de cavalo em cavalaria pronta com mais segurança do que o īl aberto — seus homens se apresentam à revista quando chamados, não quando a estação permite." # en:7eb950b5
+ qanat_network: "Rede de Qanats" # en:f78b30ed
+ qanat_network_desc: "O qanat é a antiga tecnologia persa de captação de água que torna habitáveis o árido planalto iraniano e a estepe da Ásia Central. Um qanat é um canal subterrâneo de declive suave que alcança um aquífero e traz a água à superfície, onde ela irriga os campos e dessedenta o gado. O qanat é um recurso comunitário: o corpo dos muqannī mantém os canais, o mirab administra a distribuição da água e os aldeões partilham os benefícios. A construção representa um sistema de qanats em um local, com até três níveis de desenvolvimento." # en:dbc0ad37
+ damaged_qanat: "Qanat Danificado" # en:8f28b027
+ damaged_qanat_desc: "Um qanat que caiu em mau estado. Os canais estão entupidos, o fluxo de água está reduzido e a irrigação é menos eficaz. A construção representa um sistema de qanats que não funciona em plena capacidade, e reduz os benefícios da rede de qanats no local. Os aldeões precisam trabalhar para reparar o qanat e restaurar seu pleno funcionamento." # en:eec6470f
+
+ # ----- Riding herds (2026-12-04) -----
+ tribal_pasture_riding_herds: "Rebanhos de Montaria" # en:c8567ce8
+ tribal_pasture_riding_herds_desc: "A mesma pastagem explorada pela quantidade: cavalos comuns de montaria e de carga criados no pasto para venda às cidades e às caravanas. Mais animais do que um rebanho de guerra rende, e cada um vale menos." # en:ad1ec32f
+ steppe_tribal_pasture_riding_herds: "Rebanhos de Montaria" # en:c8567ce8
+ steppe_tribal_pasture_riding_herds_desc: "A mesma pastagem explorada pela quantidade: cavalos comuns de montaria e de carga criados no pasto para venda às cidades e às caravanas. Mais animais do que um rebanho de guerra rende, e cada um vale menos." # en:ad1ec32f

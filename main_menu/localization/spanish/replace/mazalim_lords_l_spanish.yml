@@ -1,0 +1,37 @@
+﻿l_spanish:
+ lords_confirm_our_holdings: "Confirmar las tenencias de los señores" # en:bf184581
+ lords_confirm_our_holdings_desc: "Los señores hereditarios piden a la Corte que confirme por escrito lo que tiene cada uno, para que ningún nuevo asignatario pueda disputárselo. Si se aprueba, obtienen un 10% de satisfacción y su satisfacción tiende a un nivel un 5% más alto durante diez años, y nuestro control máximo baja un 2% mientras dure." # en:c711cfac
+ lords_remit_the_assessment: "Condonar la tasación" # en:aadf9613
+ lords_remit_the_assessment_desc: "La cosecha ha sido mala y los señores piden que se les perdone la tasación de este año. Si se aprueba, renunciamos a un mes de ingresos, una sola vez, y ellos obtienen un 10% de satisfacción y su satisfacción tiende a un nivel un 5% más alto durante cinco años." # en:81dd351e
+ STATIC_MODIFIER_NAME_grant_house_dispossessed_surveyed: "Una casa desposeída" # en:bdc8bb8f
+ STATIC_MODIFIER_DESC_grant_house_dispossessed_surveyed: "Aquí se expulsó de su sede a una casa antigua. La tierra figuraba en el registro, así que había menos que disputar." # en:185516e8
+ STATIC_MODIFIER_NAME_grant_temple_resumed_surveyed: "Las tierras del dios, recuperadas" # en:3c79ddc1
+ STATIC_MODIFIER_DESC_grant_temple_resumed_surveyed: "Aquí se recuperaron unas tierras donadas a un templo. La tierra figuraba en el registro." # en:6723ed36
+ STATIC_MODIFIER_NAME_grant_holding_resumed_surveyed: "Una tenencia recuperada" # en:3ca6c5bd
+ STATIC_MODIFIER_DESC_grant_holding_resumed_surveyed: "La corona recuperó aquí la tenencia de un nāyaka. La tierra figuraba en el registro." # en:a761338e
+ STATIC_MODIFIER_NAME_grant_chief_put_down_surveyed: "Un jefe depuesto" # en:14092b2c
+ STATIC_MODIFIER_DESC_grant_chief_put_down_surveyed: "Se depuso al jefe hindú que dominaba este territorio. La tierra figuraba en el registro." # en:a0a6f6c4
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_surveyed: "Un templo derribado" # en:32c5a866
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_surveyed: "Aquí se derribó un templo que estaba bajo protección. Sus tierras figuraban en el registro." # en:ad584c60
+ STATIC_MODIFIER_NAME_grant_chief_put_down_by_judgment: "Un jefe depuesto por sentencia" # en:5d81abfa
+ STATIC_MODIFIER_DESC_grant_chief_put_down_by_judgment: "El mazālim juzgó la causa contra el jefe que dominaba este territorio y lo depuso." # en:02a3bb5a
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_by_judgment: "Un templo eliminado por sentencia" # en:b0c5fdd0
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_by_judgment: "El mazālim dictaminó que el templo de aquí había incumplido las condiciones bajo las que se le permitía seguir en pie." # en:d6108ad4
+ STATIC_MODIFIER_NAME_lords_holdings_confirmed: "Tenencias de los señores confirmadas" # en:fe4a928d
+ STATIC_MODIFIER_DESC_lords_holdings_confirmed: "La Corte ha confirmado por escrito lo que tiene cada señor hereditario." # en:d0a64493
+ STATIC_MODIFIER_NAME_lords_assessment_remitted: "Tasación condonada" # en:463ac1a7
+ STATIC_MODIFIER_DESC_lords_assessment_remitted: "La Corte perdonó a los señores la tasación de un año." # en:dd752aba
+ pa_lords_case_assessment_withheld: "Caso: la tasación retenida" # en:c0ff58d9
+ pa_lords_case_assessment_withheld_desc: "Los jefes alegan un mal año todos los años, y los recaudadores vuelven con un tercio de lo que dice el registro." # en:85b8b9be
+ pa_lords_case_fugitives_sheltered: "Caso: fugitivos amparados" # en:052319f9
+ pa_lords_case_fugitives_sheltered_desc: "Hombres que robaban en el camino real y campesinos que huyeron de un iqtāʿ viven abiertamente en las aldeas de un jefe." # en:e7baa23f
+ pa_lords_case_fort_without_leave: "Caso: un fuerte sin licencia" # en:1430a001
+ pa_lords_case_fort_without_leave_desc: "Un jefe ha amurallado su colina en piedra y ha almacenado grano para un año, sin pedir permiso a nadie." # en:2f4b9ec0
+ pa_lords_case_boundary_taken: "Caso: el lindero desplazado" # en:7ae70088
+ pa_lords_case_boundary_taken_desc: "Los hombres de los jefes aran campos que el registro asigna a aldeas de la corona y a la concesión de un emir." # en:f9630e21
+ pa_lords_case_road_tolls: "Caso: peajes en el camino" # en:b82442e8
+ pa_lords_case_road_tolls_desc: "Una cuerda tendida sobre el vado y un hombre del jefe a su lado, cobrando a cada caravana que pasa." # en:c68d4ef1
+ reckoning_with_the_chiefs: "Decreto: ajuste de cuentas con los jefes" # en:ac581d7d
+ reckoning_with_the_chiefs_desc: "La Corte reclama los títulos de los jefes hindúes, uno por uno, y pregunta a cada cual con qué derecho tiene lo que tiene. Aquellos cuya respuesta no convence son depuestos por sentencia. Si se aprueba el decreto, cada Sede de un jefe hindú tiene una probabilidad entre cuatro de ser eliminada, cada una al coste legal de un 2% de la satisfacción de los señores y de una marca de cinco años en su ubicación, y los señores pierden además otro 10%." # en:058209b8
+ amirs_assign_the_chiefs_lands: "Asignar las tierras de los jefes" # en:a2c420c7
+ amirs_assign_the_chiefs_lands_desc: "Los emires señalan buenas tierras en manos de un infiel que acude al alarde cuando le place, y preguntan por qué no son la concesión de un soldado. Si se aprueba, se elimina por sentencia una Sede de un jefe hindú y su distrito se asigna como iqtāʿ allí donde sea posible. Los emires obtienen un 5% de satisfacción y los señores hindúes pierden un 10%." # en:48902924

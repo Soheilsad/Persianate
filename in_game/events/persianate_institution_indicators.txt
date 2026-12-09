@@ -71,6 +71,8 @@ institutions.3 = {
 	# here when the counting surface exists.
 	option = {
 		name = institutions.3.a
+		# closed while a Rāja's Seat or a Seat of a Hindu Chief stands (the privilege's own rule)
+		trigger = { no_lords_seats_in_realm = yes }
 		ai_chance = {
 			factor = 30
 			modifier = {

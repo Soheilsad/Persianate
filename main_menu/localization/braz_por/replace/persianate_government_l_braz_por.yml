@@ -1,0 +1,100 @@
+﻿l_braz_por:
+ # Government Type
+ persianate_sultanate: "Sultanato Persianizado" # en:a6c8e952
+ persianate_sultanate_desc: "Uma forma política pós-seljúcida que entrelaça a herança administrativa sassânida, a legitimidade jurídica islâmica e a aristocracia militar turco-mongol. O sultão governa por meio de um duplo arranjo: o [Concept('diwan_estate', 'Divã')|E] cuida da tributação, da irrigação e da chancelaria; os [Concept('amirs_estate', 'Emires')|E] levantam hostes de cavalaria tribal em troca de concessões da Lei do Iqta. A sucessão segue a norma da Sucessão de Filho Favorecido, e não a primogenitura — o filho mais forte, abençoado pelo falecido governante e aclamado pelos emires, assume o trono, com guerra civil se a questão não se resolver." # en:7232a58e
+
+ # Government Power
+ GOV_POWER_NAME_legitimacy_persianate_sultanate: "Legitimidade" # en:4c323b8c
+ GOV_POWER_NAME_legitimacy_persianate_sultanate_desc: "A posição reconhecida do sultão como governante legítimo." # en:be271a65
+
+ # Templates
+ persianate_sultanate_tazik_dominant: "Sultanato Persianizado (Predomínio Tazik)" # en:9c6045e0
+ persianate_sultanate_tazik_dominant_desc: "Um Estado persianizado em que prevalecem os homens da pena — o [Concept('diwan_estate', 'Divã')|E] regula a terra, os impostos e os waqfs, e os [Concept('amirs_estate', 'umarā')|E] são contidos e servem como comandantes comissionados, não como senhores territoriais. Forte penetração fiscal, refinada cultura de corte persianizada, forças montadas profissionais, mas pequenas. Os kártidas, os muzafáridas e os injúidas exemplificam esta configuração." # en:e620c9a6
+ persianate_sultanate_tork_dominant: "Sultanato Persianizado (Predomínio Turco)" # en:7169b932
+ persianate_sultanate_tork_dominant_desc: "Um Estado persianizado em que prevalecem os homens da espada — os [Concept('amirs_estate', 'umarā')|E] detêm tuyul hereditário, levantam hostes tribais à vontade e tratam o sultão como o primeiro entre iguais. A arrecadação fiscal mais fraca é compensada por conscritos de cavalaria mais numerosos e de golpe mais duro. Os chupânidas, os jalaíridas e os eretnidas exemplificam esta configuração." # en:d031ccba
+
+ # =========================================================
+ # GOVERNMENT REFORMS — Persianate Sultanate
+ # See in_game/common/government_reforms/01_persian_reforms.txt
+ # =========================================================
+
+ # Age 1 — Baseline
+ persianate_bureaucracy_reform: "Burocracia Persianizada" # en:63d05011
+ persianate_bureaucracy_reform_desc: "A chancelaria sedentária é a espinha dorsal do reino — um aparato que cobra impostos, mantém registros e nomeia cádis, e que transforma as ordens do sultão no fato cotidiano do governo. O campo é desmilitarizado: o camponês paga, o Divã administra, só a cavalaria tribal combate." # en:a4f55e05
+
+ # Age 1 — Legitimacy Triad
+ chinggisid_regency: "Regência Gengiscânida" # en:846b0ff6
+ chinggisid_regency_desc: "Você governa como regente de um fantoche gengiscânida — a solução chupânida, jalaírida e timúrida para o problema de que você, não sendo gengiscânida, não pode ser khan legitimamente. A ficção estabiliza o reino. A chancelaria, governando em nome de outro, não consegue atingir o seu pleno ritmo." # en:9ce87862
+
+ farr_i_izadi: "Farr-i Īzadī" # en:bc0fdbb4
+ farr_i_izadi_desc: "Você reivindica o farr-i īzadī — a fortuna real divina, a doutrina da realeza que os próprios ulemás ensinam em todos os espelhos de príncipes, de Nizam al-Mulk a Nasir al-Din Tusi. O senhor da guerra turco-mongol torna-se shah, a Sombra de Deus (zill Allah) na linhagem de Anushirvan. O Divã e os burgueses se alegram, pois esta é a doutrina dos seus próprios livros; os emires não têm lugar na corte de um shah sedentário; os juristas perguntam em voz baixa com que direito você se coroa, quando a única autoridade capaz de sancioná-lo é o abássida no Cairo, e você acaba de passar por cima dele." # en:6b87420c
+
+ ghazi_sultanate: "Sultanato Gazi" # en:6bf73f4e
+ ghazi_sultanate_desc: "A sua legitimidade é a defesa e a expansão do dar al-Islam — a reivindicação do guerreiro santo da fronteira. O contingente flui com facilidade, os ulemás abençoam as suas guerras e o reino se volta para as marcas da fronteira." # en:5350f449
+
+ amir_sultanate: "Sultanato de Emir" # en:16b03ac1
+ amir_sultanate_desc: "Você governa como sultão pela espada — o modelo gaznévida, o regime de Sebüktigin e Mahmud, o atabegado pós-seljúcida. O exército é o corpo que legitima; o Divã administra a receita e a chancelaria na língua e nas formas de sempre, mas o peso político passou para os umarā, que agora têm assento à mesa. Nenhum farr é reivindicado; nenhum fantoche gengiscânida é necessário; a espada e o diploma do califa bastam. Baihaqi, o secretário persa na corte do sultão turco, é o cronista deste arranjo." # en:9f6cdd1d
+
+ # Age 1 — Settled-State Theory
+ circle_of_equity_reform: "Círculo da Justiça" # en:e756e871
+ circle_of_equity_reform_desc: "O dāʾira-yi ʿadālat — o círculo de Nasir al-Din Tusi e de Davani: não há exército sem tesouro, nem tesouro sem prosperidade, nem prosperidade sem justiça, nem justiça sem o rei. O substrato ideológico de todo reino sedentário, tributado e burocrático do mundo persianizado." # en:54a64d45
+
+ # Age 2 — Trifurcation
+
+ turkmen_confederation: "Confederação Turcomana" # en:4a4a0c79
+ turkmen_confederation_desc: "Você governa como uma federação tribal à maneira dos Aq Qoyunlu e dos Qara Qoyunlu — a estrutura do ulus inalterada, os rapazes mantidos juntos pela espada mais forte. A cavalaria é irresistível; a chancelaria fica em segundo plano." # en:3c8f0d12
+
+ iranian_kingship: "Realeza Iraniana" # en:b300c565
+ iranian_kingship_desc: "Uma dinastia persa compacta, do tipo que os kártidas mantinham em Herate, os muzafáridas em Shiraz e os injúidas em Fars. Nenhuma aristocracia militar turco-mongol por cima — apenas o shah, a chancelaria e a alta cultura que herdam. Exige que você já tenha declarado o farr-i īzadī." # en:62fe0551
+
+ dar_al_jihad: "Espada da Sharia" # en:9edc1f5d
+ dar_al_jihad_desc: "A reivindicação de ghazā comprovada — aquilo que o Sultanato Gazi buscava, agora institucionalizado. O corpo não espera mais pela revista; os akıncı são um estamento de ofício, os ribats são waqfs isentos de impostos com salões de recrutamento, o convento dervixe mantém um livro de alistamento. O cádi lê a khutba sem pestanejar. Do Cairo a Déli, as chancelarias escrevem os seus títulos. Esta é a cristalização institucional dos beilhiques anatólios (a leitura de Kafadar sobre os primeiros otomanos) e, igualmente, o padrão gaznévida-gúrida da entidade política que existe para a ghazā e é mantida unida por ela. Exige que você já tenha se declarado gazi e que a aposta tenha se resolvido a seu favor — Espada do Islã ou Guardião dos Thughūr." # en:d4fafaf9
+
+ # Age 2 — Heterodox Axis
+ mushasha_messianism: "Messianismo Mushaʿshaʿ" # en:99c1477c
+ mushasha_messianism_desc: "Islã apocalíptico — a Mushaʿshaʿiyya de Muhammad ibn Falah no Cuzistão, o hurufismo de Fazlallah Astarabadi, os dervixes-soldados sarbadares de Sabzevar. Os ulemás ortodoxos o odeiam; os crentes lutam como homens que nada têm a perder." # en:ee655074
+
+ # Age 2 — Universalist Overlay
+
+ # Age 3 — Military Dilemma
+ qizilbash_aristocracy: "Aristocracia Qizilbash" # en:c71116d0
+ qizilbash_aristocracy_desc: "A aristocracia de cavalaria do primeiro Estado safávida — os khans turcomanos de barrete vermelho da Anatólia e do Azerbaijão, devotados ao shah como seu murshid. A cavalaria de golpe mais duro do mundo persianizado; e a força política mais centrífuga dentro dele." # en:a5952e75
+
+ tofangchi_topchi_corps: "Corpos de Tofangchis e Topchis" # en:f53522d4
+ tofangchi_topchi_corps_desc: "Infantaria de mosquete e canhão, paga e centralizada. A lição sangrenta de Chaldiran (1514) enfim aprendida — a resposta da pólvora a um campo de batalha que a carga qizilbash já não consegue decidir. Cara, e malvista pela cavalaria." # en:9915c9fa
+
+ ghulam_system: "Corpo de Ghulams" # en:54a3021f
+ ghulam_system_desc: "O corpo de escravos caucasianos de Abbas I — convertidos georgianos, circassianos e armênios leais apenas ao shah, recrutados explicitamente para quebrar o poder qizilbash. Um exército permanente assalariado; o coveiro da aristocracia de cavalaria." # en:ff9f337b
+
+ # Age 3 — Religious Settlement
+
+
+
+ # Age 3 — Messianic Fusion
+
+ # Age 3 — Land Politics
+
+ khassa_crown_demesne: "Domínio da Coroa Khassa" # en:2e40588a
+ khassa_crown_demesne_desc: "A conversão, por Abbas I, das terras provinciais mamālik em khassa — domínio da coroa administrado diretamente por oficiais ghulams. O campo que os qizilbash detinham volta ao fisco central, e o alcance rural do trono cresce." # en:c165d10f
+
+ # The chancery flag (apparatus gate)
+ MODIFIER_TYPE_NAME_has_nizam_ul_mulk_chancery: "Chancelaria de Nizam al-Mulk" # en:e0895ffa
+ MODIFIER_TYPE_DESC_has_nizam_ul_mulk_chancery: "A entidade política opera o aparato persianizado clássico: uma classe chancelaresca que mantém os registros, um fisco militar de iqta, e os estamentos do Divã e dos emires que o guarnecem. Ērān, o Cairo e Déli o vestem cada um a seu modo; a fronteira não o veste de modo algum." # en:5093d543
+
+ # Delhi breakaway correction (fires silently; loc for safety)
+ periphery.1.title: "A Khutba do Governador" # en:9ebccb1a
+ periphery.1.desc: "O sermão de sexta-feira na capital provincial é lido em um novo nome — o do próprio governador. Os registros, os róis de iqta e o persa da chancelaria continuam exatamente como antes; só o soberano mudou. Cada amputação de Déli é feita com os próprios instrumentos de Déli." # en:276aff3c
+ periphery.1.a: "A ordem continua." # en:6c3ab843
+
+ # The Khusraw Khan protocol (periphery.2)
+ periphery.2.title: "A Fé do Reino" # en:971b8987
+ periphery.2.desc: "A khutba vacilou. O trono do sultanato já não está na fé para a qual a ordem foi construída, e todo emir do reino se lembra do que isso significa, porque a própria casa reinante foi fundada sobre a resposta. Em 1320, um usurpador convertido ocupou um trono assim e sonhou com uma restauração; antes de passar o ano, os homens da espada o haviam matado, a ele e à sua linhagem, e encontrado um crente. Os registros, os róis de iqta, os tribunais dos cádis e, a bem dizer, todo o aparato repousam sobre a ordem. Ou a ordem termina, honestamente e por inteiro, ou os emires escrevem de novo a velha resposta com sangue." # en:a97312fa
+ periphery.2.a: "A ordem está encerrada. Que o reino seja o que o seu povo é." # en:8ab97069
+ periphery.2.b: "Os emires se lembram de Khusraw Khan. Matem o apóstata; encontrem um crente." # en:ea7fb233
+
+ # Periphery starter reforms
+ indian_sultanate_reform: "A Ordem de Déli" # en:eaee2ee3
+ indian_sultanate_reform_desc: "A ordem persianizada do subcontinente: uma elite de cavalaria turco-persa paga por meio do iqta, uma chancelaria cujos registros de receita chegam mais longe que quaisquer outros do mundo islâmico, e cidades-guarnição que dominam um campo que nunca consentiu de todo. Extração mais dura do que a norma iraniana — a diferença fiscal que faz os sultanatos continuarem surgindo." # en:95aca22e
+
+ yemeni_chancery: "Chancelaria Rasúlida" # en:e0aa911e
+ yemeni_chancery_desc: "Os rasúlidas mantiveram a velha ordem aiúbida e a fizeram funcionar, de fato, numa de suas formas mais puras nas cidades costeiras. O seu controle sobre as terras altas rurais, porém, era muito limitado." # en:32453226

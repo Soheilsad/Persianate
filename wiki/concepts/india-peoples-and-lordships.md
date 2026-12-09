@@ -2,9 +2,6 @@
 
 > *A people's rising is that of one country and its lord, and what it asks for is a lord of its own.*
 
-!!! warning "New in December 2026 — largely untested in play"
-    The population passes on this page (slaves, Brahmins, the Dehlavi court class), the towns, the villages, Two Harvests and the starting privileges were built between 27 November and 2 December 2026 and were in both observer runs. The split of Tamil, Telugu, Kannadiga and Punjabi, the eighteen lordships and the new answer to a people's rising were generated on 6 December, after the second run, and **have not been loaded in a game at all**. Whether a lordship can in fact be set up again from its cores is the first thing to be tested. See [Known issues](../reference/known-issues.md).
-
 The base game draws northern India as it draws France: one family of speech, many regional peoples, each with a name and a colour. It draws the south as it draws Castile. Telugu is one culture over 85 locations, Tamil one over 61, Kannadiga one over 68, and in the north-west Punjabi is one over 81. The engine keeps one movement of discontent for each culture inside each country, so under Delhi a rising of "the Telugus" drew on nine provinces at once, and a state that gave way to it had made peace with a language.
 
 The risings of the 1330s were not like that. They were made by governors, by amīrs, by overtaxed villages and by chiefs, each in a country of its own: a *nadu* in the south, a *doāb* in the Punjab. The mod's ruling is that a rising in India is that of a lord and his country, never of a language and never of a faith as a whole, and that what it asks for is local: a lord of its own, ruling as someone's client.

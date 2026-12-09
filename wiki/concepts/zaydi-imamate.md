@@ -2,9 +2,6 @@
 
 > *He is Imam who is qualified, who calls the people to himself, and who rises.*
 
-!!! warning "New in 1.4 — not yet verified in play"
-    The imamate organisation, its tenets, the zakāt payment, the Imam's actions and the rebuilt Yemen are new and have not been played through in a full campaign. Numbers below are read from the files; how the AI uses bayʿa, how much zakāt actually flows, and the road to the Imam's House are the least-tested parts.
-
 ## What it represents
 
 Zaydī Shiʿism holds that the imamate did not end in occultation and is not inherited. Any descendant of ʿAlī and Fāṭima — Ḥasanid or Ḥusaynid — who is learned enough to rule by his own reasoning in the law, just, and brave, and who publicly calls the community to himself (*daʿwa*) and rises against unjust rule (*khurūj*), is Imam once the scholars and the tribes give him their oath (*bayʿa*). The oath binds both ways: the sworn owe him the sword and their *zakāt*, he owes them justice. Since al-Hādī ilā al-Ḥaqq founded the imamate at Ṣa'da in 897 the office has passed among sayyid houses rather than down one line, rival imams are common, and the imam's army is the highland tribes — Ḥāshid, Bakīl, Khawlān — under their own shaykhs. In 1337 the Imam is the great jurist al-Muʾayyad bi-llāh Yaḥyā b. Ḥamza. Below him, on the coast and in the southern highlands, the Rasulid sultans run one of the wealthiest states of the age: heirs of the Ayyubid order in Yemen, masters of the Aden customs house where the Red Sea and Indian Ocean trades meet, builders of the madrasas of Zabīd and Ta'izz, and authors of treatises on agriculture and astronomy. Each held what the other could not: the sultans the plain and the ports, the imams the mountains.

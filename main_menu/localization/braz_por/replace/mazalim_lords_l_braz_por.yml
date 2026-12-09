@@ -1,0 +1,37 @@
+﻿l_braz_por:
+ lords_confirm_our_holdings: "Confirmar os Domínios dos Senhores" # en:bf184581
+ lords_confirm_our_holdings_desc: "Os senhores hereditários pedem à corte que confirme por escrito o que cada um detém, para que nenhum novo concessionário possa contestá-lo. Se for aprovado, eles ganham 10% de satisfação e, por dez anos, sua satisfação se equilibra 5% mais alta, e nosso controle máximo cai 2% enquanto durar." # en:c711cfac
+ lords_remit_the_assessment: "Perdoar a Avaliação" # en:aadf9613
+ lords_remit_the_assessment_desc: "A colheita foi ruim, e os senhores pedem que a avaliação deste ano seja perdoada. Se for aprovado, abrimos mão de um mês de renda, uma única vez, e eles ganham 10% de satisfação e, por cinco anos, sua satisfação se equilibra 5% mais alta." # en:81dd351e
+ STATIC_MODIFIER_NAME_grant_house_dispossessed_surveyed: "Uma Casa Despojada" # en:bdc8bb8f
+ STATIC_MODIFIER_DESC_grant_house_dispossessed_surveyed: "Uma casa antiga foi expulsa de sua sede aqui. A terra constava do registro, de modo que havia menos a contestar." # en:185516e8
+ STATIC_MODIFIER_NAME_grant_temple_resumed_surveyed: "A Terra do Deus Retomada" # en:3c79ddc1
+ STATIC_MODIFIER_DESC_grant_temple_resumed_surveyed: "Terras dadas a um templo foram retomadas aqui. A terra constava do registro." # en:6723ed36
+ STATIC_MODIFIER_NAME_grant_holding_resumed_surveyed: "Um Domínio Retomado" # en:3ca6c5bd
+ STATIC_MODIFIER_DESC_grant_holding_resumed_surveyed: "Um Domínio do Nāyaka que havia aqui foi retomado pela coroa. A terra constava do registro." # en:a761338e
+ STATIC_MODIFIER_NAME_grant_chief_put_down_surveyed: "Um Chefe Derrubado" # en:14092b2c
+ STATIC_MODIFIER_DESC_grant_chief_put_down_surveyed: "O chefe hindu que detinha esta terra foi removido. A terra constava do registro." # en:a0a6f6c4
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_surveyed: "Um Templo Derrubado" # en:32c5a866
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_surveyed: "Um templo que se erguia aqui sob proteção foi derrubado. Suas terras constavam do registro." # en:ad584c60
+ STATIC_MODIFIER_NAME_grant_chief_put_down_by_judgment: "Um Chefe Removido por Sentença" # en:5d81abfa
+ STATIC_MODIFIER_DESC_grant_chief_put_down_by_judgment: "O mazālim ouviu o caso contra o chefe que detinha esta terra e o removeu." # en:02a3bb5a
+ STATIC_MODIFIER_NAME_grant_temple_pulled_down_by_judgment: "Um Templo Removido por Sentença" # en:b0c5fdd0
+ STATIC_MODIFIER_DESC_grant_temple_pulled_down_by_judgment: "O mazālim concluiu que o templo daqui havia violado os termos sob os quais se mantinha." # en:d6108ad4
+ STATIC_MODIFIER_NAME_lords_holdings_confirmed: "Os Domínios dos Senhores Confirmados" # en:fe4a928d
+ STATIC_MODIFIER_DESC_lords_holdings_confirmed: "A corte confirmou por escrito o que cada senhor hereditário detém." # en:d0a64493
+ STATIC_MODIFIER_NAME_lords_assessment_remitted: "A Avaliação Perdoada" # en:463ac1a7
+ STATIC_MODIFIER_DESC_lords_assessment_remitted: "A corte perdoou aos senhores a avaliação de um ano." # en:dd752aba
+ pa_lords_case_assessment_withheld: "Caso: A Avaliação Retida" # en:c0ff58d9
+ pa_lords_case_assessment_withheld_desc: "Os chefes alegam um ano ruim todo ano, e os coletores voltam com um terço do que diz o registro." # en:85b8b9be
+ pa_lords_case_fugitives_sheltered: "Caso: Fugitivos Acolhidos" # en:052319f9
+ pa_lords_case_fugitives_sheltered_desc: "Homens que roubaram na estrada real e camponeses que fugiram de um iqta vivem abertamente nas aldeias de um chefe." # en:e7baa23f
+ pa_lords_case_fort_without_leave: "Caso: Um Forte sem Licença" # en:1430a001
+ pa_lords_case_fort_without_leave_desc: "Um chefe cercou sua colina com muralhas de pedra e estocou grão para um ano, sem pedir licença a ninguém." # en:2f4b9ec0
+ pa_lords_case_boundary_taken: "Caso: A Divisa Deslocada" # en:7ae70088
+ pa_lords_case_boundary_taken_desc: "Os homens dos chefes aram campos que o registro atribui às aldeias da coroa e à concessão de um emir." # en:f9630e21
+ pa_lords_case_road_tolls: "Caso: Pedágios na Estrada" # en:b82442e8
+ pa_lords_case_road_tolls_desc: "Uma corda atravessada no vau e um homem do chefe ao lado dela, cobrando de cada caravana que passa." # en:c68d4ef1
+ reckoning_with_the_chiefs: "Decreto: Ajuste de Contas com os Chefes" # en:ac581d7d
+ reckoning_with_the_chiefs_desc: "A corte convoca os títulos dos chefes hindus, um a um, e pergunta a cada um com que direito detém o que detém. Aqueles cuja resposta falha são removidos por sentença. Se o decreto for aprovado, cada Sede de um Chefe Hindu tem uma chance em quatro de ser removida, cada uma ao custo legal de 2% da satisfação dos senhores e de uma marca de cinco anos em sua localidade, e os senhores perdem mais 10%." # en:058209b8
+ amirs_assign_the_chiefs_lands: "Distribuir as Terras dos Chefes" # en:a2c420c7
+ amirs_assign_the_chiefs_lands_desc: "Os emires apontam para boas terras nas mãos de um infiel que só comparece à revista quando bem entende, e perguntam por que não são a concessão de um soldado. Se for aprovado, uma Sede de um Chefe Hindu é removida por sentença e seu distrito é concedido como iqta onde isso for possível. Os emires ganham 5% de satisfação e os senhores hindus perdem 10%." # en:48902924

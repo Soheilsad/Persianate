@@ -1,0 +1,137 @@
+﻿l_spanish:
+ # =====================================================================
+ # Ulus Chaghatay — the organisation, its standing, the qubchur, the
+ # four domains carved from the khan's share, and the panel.
+ # IO:     in_game/common/international_organizations/ulus_chaghatay.txt
+ # Panel:  in_game/gui/panels/organization/ulus_chaghatay.gui
+ # Ledger: in_game/common/scripted_effects/14_ulus_chaghatay_effects.txt
+ # =====================================================================
+
+ # --- The organisation ---
+ ulus_chaghatay: "Ulus de Chagatai" # en:3fe3c177
+ ulus_chaghatay_desc: "El pueblo y los pastos que Gengis Kan dio a su segundo hijo, desde el Altái hasta el Amu Daria. El khan tiene su corte en Almaliq; por debajo de él, los tümen poseen sus dominios hereditarios: los Barlas en Kesh, los Jalayir en Joyand, los Suldus en Balj, los Qaraʾunas en las tierras afganas, los Dughlat en Kasgar. No son provincias ni son reyes extranjeros. Cabalgan cuando cabalga el khan, no le hacen la guerra ni a él ni entre sí, y le envían el qubchur.\n\nLa sede del khan es la líder de la organización. No tiene por qué quedarse donde está." # en:3f2646ad
+ ULUS_CHAGHATAY_KHAN: "Khan" # en:5f5ec26a
+ ULUS_CHAGHATAY_KHAN_MALE: "Khan" # en:5f5ec26a
+ ULUS_CHAGHATAY_KHAN_FEMALE: "Khatun" # en:fabfc359
+ io_opinion_ulus_chaghatay: "Del mismo ulus" # en:16d125e2
+ io_trust_ulus_chaghatay: "Del mismo ulus" # en:16d125e2
+ diplomatic_status_ulus_chaghatay_name: "Del Ulus de Chagatai" # en:7acd60e7
+ diplomatic_status_ulus_chaghatay_tooltip: "Este reino pertenece al ulus de Chagatai: es la sede del propio khan o uno de los dominios de emires que le rinden cuentas." # en:785a0bc7
+ ulus_chaghatay_list_who_tt: "El khan y los emires del Ulus de Chagatai:" # en:7cdf64e5
+
+ # --- Junior standing (Members tab group) ---
+ ulus_amir: "Emir del ulus" # en:87355c07
+ ulus_amir_plural: "Emires del ulus" # en:3bbaad0c
+ ulus_amir_desc: "El jefe de un tümen que posee un dominio hereditario dentro del ulus. Acude a la llamada del khan a la guerra, no puede salir a campaña contra el khan ni contra otro emir y envía el qubchur. Su casa conserva su propia sucesión." # en:ceb11c7a
+ MODIFIER_TYPE_NAME_ulus_amir_can_participate_in_parliament: "$ulus_amir$ en el Parlamento" # en:bfa48988
+ MODIFIER_TYPE_DESC_ulus_amir_can_participate_in_parliament: "Permite al grupo [ShowSpecialStatusName('ulus_amir')] proponer [parliament_agendas|e] en el [parliament|e] de una [international_organization|e]." # en:8648e943
+ MODIFIER_TYPE_NAME_ulus_amir_agenda_impact: "Impacto de agenda de $ulus_amir$" # en:5c87ff0f
+ MODIFIER_TYPE_DESC_ulus_amir_agenda_impact: "Modifica el apoyo que reciben las [parliament_agendas|e] que propone el grupo [ShowSpecialStatusName('ulus_amir')]." # en:8f86a55b
+
+ # --- The qubchur ---
+ ulus_chaghatay_qubchur: "Qubchur para el khan" # en:b3291c11
+ ulus_chaghatay_qubchur_desc: "La parte del khan: una centésima de los ingresos de cada emir, enviada a la sede del ulus. Es un tributo ligero. Lo que el khan obtiene de verdad de sus emires son sus jinetes." # en:5fa8a413
+ ULUS_CHAGHATAY_QUBCHUR_PAYMENT_MULTIPLIER: "5% de los [monthly_income_trade_and_tax|e] de los emires" # en:afc44938
+ ulus_chaghatay_qubchur_price: "Qubchur" # en:9fea25c1
+ MODIFIER_TYPE_NAME_ulus_chaghatay_qubchur_price_cost_modifier: "$ulus_chaghatay_qubchur_price$" # en:76d54503
+ MODIFIER_TYPE_DESC_ulus_chaghatay_qubchur_price_cost_modifier: "Afecta al [cost|e] del qubchur que los emires de [GetInternationalOrganization('ulus_chaghatay').GetName] envían al khan." # en:750289d5
+
+ # --- IO variables (header strip) ---
+ ulus_amir_count: "Emires" # en:6d2bdac9
+ ulus_amir_count_desc: "Los miembros menores del ulus: todo miembro que no sea la sede del khan." # en:f8dfb505
+ ulus_beg_power: "Peso de los begs" # en:8ade4b76
+ ulus_beg_power_desc: "El poder del estamento de la nobleza (los begs) en el reino propio del khan. Cuando el trono vuelva a quedar vacante, los begs pueden alzar a un khan propio si tienen al menos la mitad del poder y al menos el doble que la corona." # en:2601c1c3
+ ulus_amir_ratio: "Grandes emires frente al khan" # en:9c3a6734
+ ulus_amir_ratio_desc: "El peso conjunto de los tres mayores emires frente al del propio khan. El peso de un reino es en un 40% su fuerza militar, en un 30% su base fiscal, en un 20% las capacidades de su gobernante y el resto su prestigio; la tierra vacía no cuenta nada. Cerca de 1,00 el khan está a su altura; en la línea que muestra el panel pueden alzar a un khan propio." # en:5bf2ccb0
+ ULUS_COUNT_FORMAT: "$VAL|0$" # en:d03e1fe9
+ ULUS_PERCENT_FORMAT: "$VAL|0$%" # en:84fb066c
+ ULUS_RATIO_FORMAT: "$VAL|2$" # en:a263d30c
+
+ # --- The four domains carved from the khan's share ---
+ FGN: "Ulus de Fergana" # en:bd726915
+ FGN_ADJ: "de Fergana" # en:4fcfeb29
+ CAC: "Ulus de Chach" # en:4c87f202
+ CAC_ADJ: "de Chach" # en:11f8bf5d
+ ISQ: "Ulus de Issyk-Kul" # en:44ad7368
+ ISQ_ADJ: "de Issyk-Kul" # en:d010085d
+ DZG: "Ulus del Ili" # en:a80fdbd8
+ DZG_ADJ: "del Ili" # en:9c97917c
+
+ # --- The beglerbeg's regency (government_reforms/08_ulus_chaghatay_reforms.txt) ---
+ beglerbeg_regency: "Regencia del beglerbeg" # en:a062823e
+ beglerbeg_regency_desc: "El khan se sienta sobre el fieltro y el beg manda el ordu. Todo yarligh sale con el sello del khan y todo tümen acude al alarde en su nombre, porque en nombre del beg no acudiría: un hombre sin la sangre de Gengis Kan no puede ser khan, así que mantiene uno. Así gobernó Qazaghan el ulus a través de dos khanes, y así gobernaron Mamai y Edigü la casa de Jochi." # en:32da1f1b
+
+ # --- Panel: Overview cards (gui/panels/organization/ulus_chaghatay.gui) ---
+ ULUS_KHAN_CARD: "El khan" # en:df511564
+ ULUS_KHAN_CARD_TT: "La sede del ulus y el hombre que la ocupa. El heredero es quien designa hoy la ley de sucesión de la propia sede; que los emires le dejen sentarse es otra cuestión." # en:a1b12be6
+ ULUS_HEIR_LABEL: "Heredero:" # en:cb9fbc37
+ ULUS_NO_HEIR: "No hay ningún heredero dispuesto." # en:63875c46
+ ULUS_SUCCESSION_CARD: "La sucesión" # en:5cab42d3
+ ULUS_BEG_BAR: "Poder de los begs" # en:4a4918d5
+ ULUS_BEG_BAR_TT: "Los begs son el estamento de la nobleza del reino propio del khan: el estamento que alimentan los puestos de darugha. La regla tiene dos partes, y ambas deben cumplirse cuando el trono quede vacante: los begs tienen al menos la parte indicada (la mitad, o un tercio menos tras el reinado de un khan niño) #Y y#! al menos el doble del poder de la corona. La segunda fila muestra el poder de la corona y a cuánto asciende el doble." # en:4a43c259
+ ULUS_AMIR_BAR: "Los tres mayores emires frente al khan" # en:d38ab270
+ ULUS_AMIR_BAR_TT: "Los tres emires de mayor peso, enumerados abajo, con sus pesos sumados frente al del propio khan. Si el trono queda vacante mientras el resultado está en la línea o por encima, alzan a un khan propio. Estos son los tres reinos de más peso; los emires con más probabilidades de hacerse con el khan se clasifican aparte, más abajo." # en:61f7ad1f
+ ULUS_IF_KHAN_DIED: "Posición en el ulus" # en:df2eb8ad
+ ULUS_KINGMAKER_TT: "El khan y los tres emires mejor situados para tomar a un khan bajo su custodia, ordenados por #Y puntuación de hacedor de reyes#!. La clasificación es orientativa: lo que decide una sucesión son las dos barras de arriba, y la línea bajo la lista dice a qué equivalen hoy. La puntuación es: el peso del reino como parte del peso de todos los emires × 400, más la habilidad militar del gobernante × 0,5, más su habilidad administrativa × 0,2, más su renombre por batallas y asedios ganados durante una regencia (hasta un máximo de 60). Un emir suma 25 por una esposa del linaje de Gengis Kan; el khan suma 50 por ser él mismo del linaje." # en:3b581c5b
+ ULUS_NO_KINGMAKERS: "La lista se elabora al comienzo de cada mes." # en:f96faad4
+ ULUS_AMIRS_CARD: "Los emires" # en:fc0b3342
+ ULUS_AMIRS_CARD_TT: "Todos los emires del ulus, de mayor a menor peso: su peso (sobre 100 en todo el ulus, khan incluido) y su parte del peso conjunto de los emires." # en:d4616ef7
+ ULUS_NO_AMIRS: "El khan no tiene emires." # en:7080f51a
+
+ ULUS_CROWN_ROW: "Poder de la corona" # en:0a1b9860
+ ULUS_KHAN_WEIGHT: "Peso del khan" # en:898a7fd6
+ ULUS_KHAN_WEIGHT_TT: "El reino propio del khan en la balanza en la que se pesa a todos los miembros del ulus. La [military_strength|e], la base fiscal, las capacidades del gobernante y el prestigio de cada miembro se toman como su parte del total de todo el ulus, khan incluido: la hueste cuenta 40, la base fiscal 30, el gobernante 20 y el prestigio 10. Los pesos de todos los miembros suman 100. A eso se añaden los tümen comprometidos con una casa, una parte de sus amigos fuera del ulus y, durante un tiempo, lo que haya comprado la largueza." # en:c0c686e6
+ ULUS_WEIGHT_MIL: "fuerza" # en:57a4e7ca
+ ULUS_WEIGHT_TAX: "impuestos" # en:e8e27c0a
+ ULUS_WEIGHT_PRE: "prestigio" # en:a38f067f
+ ULUS_WEIGHT_RUL: "gobernante" # en:5f55d09a
+ ULUS_GREATEST_AMIR_TT: "Uno de los tres reinos de emir de mayor peso, con su peso (sobre 100 en todo el ulus). Los tres pesos se suman para la barra de arriba." # en:cc981d5e
+ ULUS_AGAINST: "frente a" # en:b51c31d9
+ ULUS_SCORE_HEADER: "peso" # en:afe04441
+ ULUS_SEAT_ROW_TT: "La sede propia del khan, puntuada igual que sus emires." # en:09bb3af3
+ ULUS_HEIR_HOLDS: "Si el khan muriera hoy, le sucedería su heredero." # en:1b1e2845
+ ULUS_AMIRS_WOULD_RISE: "Si el khan muriera hoy, los emires alzarían a un khan propio." # en:ea315565
+ ULUS_OUTCOME_TT: "Lo deciden las dos barras de arriba, no la clasificación: el poder de los begs en el reino propio del khan y los tres mayores emires frente al khan. Basta con que una de ellas alcance su línea para que haya regencia." # en:4e294544
+ # DEBUG decisions (common/decisions/zz_persianate_debug_decisions.txt) — remove with them
+ persianate_debug_begin_regency.title: "DEBUG: Los emires alzan a un khan" # en:068f5575
+ persianate_debug_begin_regency.desc: "Ayuda para pruebas. Inicia de inmediato la Regencia de los Emires en el Ulus de Chagatai, como si el khan hubiera muerto con los begs por encima de la barra." # en:719ef8ed
+ persianate_debug_begin_regency.a: "Iniciar la regencia." # en:96f407dc
+ persianate_debug_advance_regency.title: "DEBUG: Avanzar la regencia" # en:322b2c7b
+ persianate_debug_advance_regency.desc: "Ayuda para pruebas. Añade 100 de progreso a la Regencia de los Emires, suficiente para la siguiente etapa en el próximo tic mensual." # en:0b8ce9e5
+ persianate_debug_advance_regency.a: "Adelante." # en:a07f1985
+ persianate_debug_take_regency.title: "DEBUG: Tomar al khan" # en:93ccbc11
+ persianate_debug_take_regency.desc: "Ayuda para pruebas. Tu estado pasa a ser el regente del Ulus de Chagatai: el khan, la reforma y el liderazgo pasan a ti." # en:05579bb1
+ persianate_debug_take_regency.a: "El khan viene a mi corte." # en:4f95d010
+ persianate_debug_sahib_qiran.title: "DEBUG: La hora del Sāhib-qirān" # en:6a87c9c0
+ persianate_debug_sahib_qiran.desc: "Ayuda para pruebas. Pone la regencia en su cuarta etapa, da al regente una esposa del linaje y cuenta la brecha de legitimidad como colmada durante cinco años. El evento del Sāhib-qirān llega al regente en el próximo tic mensual. Requiere un khan vivo bajo la custodia del regente." # en:0359c480
+ persianate_debug_sahib_qiran.a: "Señor de la Conjunción Auspiciosa." # en:b4d8a5f2
+ persianate_debug_bulqaq.title: "DEBUG: Bulqaq" # en:3c02ce1f
+ persianate_debug_bulqaq.desc: "Ayuda para pruebas. Vacía la brecha de legitimidad y la cuenta como vacía durante tres años. El evento del bulqaq llega al regente en el próximo tic mensual." # en:aa0d9cb7
+ persianate_debug_bulqaq.a: "Que se desmorone." # en:b58aa0be
+ persianate_debug_bar_met.title: "DEBUG: Los begs pesan más que el trono (alternar)" # en:72efcbd9
+ persianate_debug_bar_met.desc: "Ayuda para pruebas. Da por cumplida la barra de la regencia, digan lo que digan las dos lecturas, hasta que se vuelva a elegir esto. Mientras esté activo, cualquier emir puede usar «Alzarse contra el khan», y la muerte de un khan inicia una regencia. La línea del panel bajo la posición cambia con ello." # en:301ab2f6
+ persianate_debug_bar_met.a: "Cambiarlo." # en:78d91286
+ persianate_debug_cadet_flight.title: "DEBUG: El jefe huye" # en:c7cff3b3
+ persianate_debug_cadet_flight.desc: "Ayuda para pruebas. Lanza el evento en el que nuestro jefe puede huir de un invasor y un pariente someterse en su lugar, sin la guerra ni la etapa de la regencia que normalmente requiere. Elige quién es el invasor." # en:ab0922b0
+ persianate_debug_cadet_flight.a: "El invasor es el estado que encabeza el ulus." # en:4e607fd3
+ persianate_debug_cadet_flight.b: "El invasor es un vecino de fuera del ulus." # en:687adf64
+ persianate_debug_cadet_coup.title: "DEBUG: El golpe del segundón" # en:178f9ad5
+ persianate_debug_cadet_coup.desc: "Ayuda para pruebas. Convierte a un pariente de nuestra casa en un soldado muy superior al jefe (+40 militar) y lanza el evento en el que puede hacerse con el tümen." # en:bb2d0d5f
+ persianate_debug_cadet_coup.a: "Que lo intente." # en:5ac3cc9e
+ persianate_debug_cadet_needs_kinsman_tt: "Hay en nuestra corte un hombre adulto de la propia dinastía de nuestro gobernante que no es el gobernante" # en:3d374bb1
+ ULUS_KEEPING_LABEL: "Bajo la custodia de" # en:c468316e
+ ULUS_REGENT_HEIR_LABEL: "Heredero del regente:" # en:421bca82
+ ULUS_KHAN_AGE_LABEL: "edad" # en:5dc56b9a
+ ULUS_PLEDGES_CARD: "Compromisos" # en:df6512f7
+ ULUS_PLEDGES_CARD_TT: "Cada casa que ha comprometido su tümen, y con quién: todo su peso se cuenta como de esa casa (o del khan), y la casa queda fuera del cómputo para hacerse con el khan. Un compromiso no tiene plazo. Se mantiene hasta que se retira, hasta que la casa a la que se dio abandona el ulus u ocupa la sede, o hasta que se aplasta un alzamiento que encabece esa casa. También se enumeran las casas con un patrón fuera del ulus." # en:3226406c
+ ULUS_NO_PLEDGES: "Ningún tümen está comprometido." # en:97483b35
+ ULUS_PLEDGED_TO: "comprometido con" # en:7fb19f84
+ ULUS_PLEDGED_TO_KHAN: "comprometido con el khan" # en:046cdc63
+ ULUS_PATRON_ROW: "patrón: [Country.MakeScope.GetVariable('ulus_outside_backer').GetCountry.GetName]" # en:f91069f1
+ ULUS_WEIGHT_BREAKDOWN: "#T [Country.GetName]: peso [Country.MakeScope.GetVariable('ulus_weight_eff').GetValue|1]#!\nHueste: [Country.MakeScope.GetVariable('ulus_p_mil').GetValue|1] de 40\nBase fiscal: [Country.MakeScope.GetVariable('ulus_p_tax').GetValue|1] de 30\nCapacidades del gobernante: [Country.MakeScope.GetVariable('ulus_p_rul').GetValue|1] de 20\nPrestigio: [Country.MakeScope.GetVariable('ulus_p_pre').GetValue|1] de 10\nTümen y súbditos que lo respaldan: +[Country.MakeScope.GetVariable('ulus_p_back').GetValue|1]\nAmigos fuera del ulus: +[Country.MakeScope.GetVariable('ulus_p_out').GetValue|1]\nGanancias pasajeras (largueza, una incursión ganada): +[Country.MakeScope.GetVariable('ulus_p_boost').GetValue|1]\nPeso propio cedido a otra casa: −[Country.MakeScope.GetVariable('ulus_p_lent').GetValue|1]\n#italic Cada parte es la porción de esta casa sobre todo el ulus. Un amigo de fuera cuenta una cuarta parte de su peso (un valedor, el 15%), con un máximo de 15 cada uno, y todos juntos no más de 10.#!" # en:654ab409
+ ULUS_SCORE_BREAKDOWN: "#T [Country.GetName]: puntuación de hacedor de reyes [Country.MakeScope.GetVariable('ulus_kingmaker_score').GetValue|0]#!\nParte del peso de los emires × 400: [Country.MakeScope.GetVariable('ulus_s_share').GetValue|0]\nHabilidad militar del gobernante × 0,5: [Country.MakeScope.GetVariable('ulus_s_mil').GetValue|0]\nHabilidad administrativa del gobernante × 0,2: [Country.MakeScope.GetVariable('ulus_s_adm').GetValue|0]\nUna esposa del linaje de Gengis Kan: [Country.MakeScope.GetVariable('ulus_s_wife').GetValue|0]\nUn patrón del linaje fuera del ulus: [Country.MakeScope.GetVariable('ulus_s_patron').GetValue|0]\nRenombre: [Country.MakeScope.GetVariable('ulus_s_renown').GetValue|0]\nDel linaje él mismo (solo la sede del khan): [Country.MakeScope.GetVariable('ulus_s_line').GetValue|0]" # en:9e4ef1f8
+ ULUS_STANDING_ROW_TT: "$ULUS_SCORE_BREAKDOWN$\n\n$ULUS_WEIGHT_BREAKDOWN$" # en:2f4ce367
+ ULUS_GREATEST_ROW_TT: "$ULUS_WEIGHT_BREAKDOWN$" # en:1e8adc4d
+ ULUS_AMIR_ROW_TT: "$ULUS_WEIGHT_BREAKDOWN$\n\n$ULUS_SCORE_BREAKDOWN$\n\n$ULUS_DECREE_HOUSE_LINE$" # en:7b53b863
+ ULUS_KEEPER_WEIGHT: "Peso del custodio del khan" # en:d675e192
+ ULUS_ROW_LENT_WEIGHT: "([Country.MakeScope.GetVariable('ulus_weight').GetValue|1])" # en:410d519b

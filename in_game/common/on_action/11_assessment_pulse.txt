@@ -26,6 +26,8 @@ muster_rolls_petition_pulse = {
 		country_has_estate = estate_type:amirs_estate
 		NOT = { has_estate_privilege = estate_privilege:amirs_open_muster_rolls }
 		religion.group = religion_group:muslim
+		# the petition is not heard while the lords hold their seats (2026-12-08)
+		no_lords_seats_in_realm = yes
 		any_pop = {
 			pop_type = pop_type:nobles
 			NOT = { religion.group = religion_group:muslim }

@@ -1,0 +1,83 @@
+﻿l_braz_por:
+ # The paid dīwān: one base department per chancery reform
+ # (in_game/common/bureaucracies/01_persianate_diwan_departments.txt).
+ # Names researched 2026-11-27 (docs/design/diwan_departments_plan.md §9); provisional until the author approves.
+ persianate_diwan_bureaucracy: "O Grande Divã" # en:5575e9b2
+ persianate_diwan_bureaucracy_desc: "A chancelaria e o tesouro dos ilkhans, mantidos pelos sucessores que dividiram seu reino: o Grande Divã sob o sāhib-dīwān, com seus contadores mantendo os registros em siyāq e as avaliações fixadas sob Ghazan. Pago integralmente, ele mede e tributa a terra e mantém as cidades e aldeias presas ao registro. Privado de salário, ou envelhecido e acomodado, começa a pagar a si mesmo: o teto de impostos cai, aldeias escapam do registro, as listas de revista caducam e os funcionários enriquecem." # en:b0b20fb0
+ MODIFIER_TYPE_NAME_persianate_diwan_bureaucracy_impact_modifier: "Impacto de $persianate_diwan_bureaucracy$" # en:9cf1b9c7
+ MODIFIER_TYPE_DESC_persianate_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('persianate_diwan_bureaucracy')] afeta o [country|e]." # en:69a2a7b9
+ mamluk_diwan_bureaucracy: "O Divã al-Nazar" # en:338a4452
+ mamluk_diwan_bureaucracy_desc: "A maior das repartições financeiras do Sultanato, posta acima de todas as outras desde a abolição do vizirato e dirigida por seu nāzir. Com ele correm os mensageiros montados do barīd, cujas mudas levam ordens às províncias e trazem relatórios de volta. Pago integralmente, mantém o Egito e a Síria presos ao rawk e o barīd em movimento. Privado de salário, ou envelhecido e acomodado, paga a si mesmo: o teto de impostos cai, aldeias escapam do registro, as listas de revista caducam e as ordens chegam atrasadas às províncias." # en:953219d8
+ MODIFIER_TYPE_NAME_mamluk_diwan_bureaucracy_impact_modifier: "Impacto de $mamluk_diwan_bureaucracy$" # en:e3605d2a
+ MODIFIER_TYPE_DESC_mamluk_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('mamluk_diwan_bureaucracy')] afeta o [country|e]." # en:f833df36
+ indian_diwan_bureaucracy: "O Divã do Vizirato" # en:27ef343f
+ indian_diwan_bureaucracy_desc: "O ministério da receita do vizir em Déli, com seu contador-geral e seu auditor-geral, que mede o Doab e fixa a exigência sobre a terra. Pago integralmente, mantém as cidades e o campo avaliado presos ao registro. Privado de salário, ou envelhecido e acomodado, paga a si mesmo: o teto de impostos cai, aldeias escapam do registro, as listas de revista caducam e os funcionários enriquecem." # en:4e98b156
+ MODIFIER_TYPE_NAME_indian_diwan_bureaucracy_impact_modifier: "Impacto de $indian_diwan_bureaucracy$" # en:169a4593
+ MODIFIER_TYPE_DESC_indian_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('indian_diwan_bureaucracy')] afeta o [country|e]." # en:2a5c8a3c
+ yemeni_diwan_bureaucracy: "O Divã Auspicioso" # en:949a1d63
+ yemeni_diwan_bureaucracy_desc: "al-Dīwān al-Saʿīd, como a administração rasúlida se intitulava: o controlador das finanças, os contadores da corte e os inspetores das repartições. Pago integralmente, mantém as cidades das terras baixas e os portos presos ao registro. Privado de salário, ou envelhecido e acomodado, paga a si mesmo: o teto de impostos cai, aldeias escapam do registro, as listas de revista caducam e os funcionários enriquecem." # en:e39963e9
+ MODIFIER_TYPE_NAME_yemeni_diwan_bureaucracy_impact_modifier: "Impacto de $yemeni_diwan_bureaucracy$" # en:cadaf55b
+ MODIFIER_TYPE_DESC_yemeni_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('yemeni_diwan_bureaucracy')] afeta o [country|e]." # en:effc5182
+ timurid_diwan_bureaucracy: "O Divã Supremo" # en:6626f1a7
+ timurid_diwan_bureaucracy_desc: "O Divã supremo do reino timúrida, onde vizires persas cuidavam da receita e os emires tomavam assento para defender seu pagamento. Pago integralmente, mantém as cidades conquistadas e seus distritos presos ao registro. Privado de salário, ou envelhecido e acomodado, paga a si mesmo: o teto de impostos cai, aldeias escapam do registro, as listas de revista caducam e os funcionários enriquecem." # en:6aaebeb3
+ MODIFIER_TYPE_NAME_timurid_diwan_bureaucracy_impact_modifier: "Impacto de $timurid_diwan_bureaucracy$" # en:307460bc
+ MODIFIER_TYPE_DESC_timurid_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('timurid_diwan_bureaucracy')] afeta o [country|e]." # en:66983f44
+ niyaba_diwan_bureaucracy: "O Divã" # en:4927afef
+ niyaba_diwan_bureaucracy_desc: "O tesouro e os registros da Comunidade, mantidos sob a carta da Niyāba. Pago integralmente, mantém a terra sob a autoridade da Comunidade. Privado de salário, ou envelhecido e acomodado, paga a si mesmo: essa autoridade enfraquece e os funcionários enriquecem." # en:1262409c
+ MODIFIER_TYPE_NAME_niyaba_diwan_bureaucracy_impact_modifier: "Impacto de $niyaba_diwan_bureaucracy$" # en:865c9abf
+ MODIFIER_TYPE_DESC_niyaba_diwan_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('niyaba_diwan_bureaucracy')] afeta o [country|e]." # en:b69bfa24
+ # Rot levers and the scale breakdown lines (design §3)
+ MODIFIER_TYPE_NAME_diwan_rot_pressure: "Podridão do Divã" # en:8568b894
+ MODIFIER_TYPE_DESC_diwan_rot_pressure: "O cargo sendo capturado por seus ocupantes: cargos vendidos ou tornados hereditários, receitas arrendadas, contas sem auditoria. Aumenta a podridão do Divã no departamento, o que reduz seu bônus e soma a suas penalidades à medida que ele se consolida." # en:0fb007c5
+ MODIFIER_TYPE_NAME_diwan_rot_resistance: "Resistência à Podridão do Divã" # en:4a26e7b8
+ MODIFIER_TYPE_DESC_diwan_rot_resistance: "O que mantém o cargo honesto: auditorias, exames, levantamentos e a justiça do governante. Reduz a podridão do Divã no departamento." # en:a4141065
+ diwan_dept_rot_bonus_desc: "Podridão: um cargo consolidado servindo a si mesmo" # en:e28df523
+ diwan_dept_rot_penalty_desc: "Podridão: um cargo consolidado servindo a si mesmo" # en:e28df523
+ diwan_dept_engine_neutral_desc: "Os números próprios do departamento: o escalonamento habitual da consolidação é cancelado" # en:aa8db9cf
+ # The specialist offices (02_persianate_specialist_offices.txt). English names until the tradition names are researched.
+ diwan_istifa_bureaucracy: "As Contas" # en:ca49a55a
+ diwan_istifa_bureaucracy_desc: "O Divã do istīfā, a repartição do contador-geral: os registros da terra mantidos em siyāq, as avaliações fixas, os atrasados. Mantido honesto, encontra o que está escondido e prende as aldeias à sua avaliação. Capturado, mantém registros duplos: os funcionários cobram além da avaliação e os estamentos produtores pagam duas vezes." # en:11afa455
+ MODIFIER_TYPE_NAME_diwan_istifa_bureaucracy_impact_modifier: "Impacto de $diwan_istifa_bureaucracy$" # en:c53c9872
+ MODIFIER_TYPE_DESC_diwan_istifa_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_istifa_bureaucracy')] afeta o [country|e]." # en:5f0aa6d0
+ diwan_ishraf_bureaucracy: "A Inspetoria" # en:f49a0c35
+ diwan_ishraf_bureaucracy_desc: "O ishrāf: o inspetor-geral e seus informantes, os olhos da corte sobre seus próprios governadores, comandantes e coletores de impostos. Mantido honesto, os servidores do reino se comportam porque são vigiados, e as queixas chegam ao trono antes de virarem revoltas. Capturado, os informantes viram extorsionários e todo estamento teme a denúncia.\n\nEnquanto este cargo estiver aberto, o número de concessões de terra que escapam do registro cai pela metade." # en:4b75889d
+ MODIFIER_TYPE_NAME_diwan_ishraf_bureaucracy_impact_modifier: "Impacto de $diwan_ishraf_bureaucracy$" # en:702c7292
+ MODIFIER_TYPE_DESC_diwan_ishraf_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_ishraf_bureaucracy')] afeta o [country|e]." # en:87266077
+ diwan_arz_bureaucracy: "A Revista" # en:c4bd1700
+ diwan_arz_bureaucracy_desc: "O Divã do ʿarz, a revista do exército: as listas de revista, a inspeção de cavalos e armas, o registro de quem detém qual concessão. Bem mantido, os cavaleiros dos emires chegam montados, armados e treinados. Negligenciado, as listas se enchem de cavaleiros fantasmas e os recrutas que de fato aparecem não passam por revista." # en:97a01907
+ MODIFIER_TYPE_NAME_diwan_arz_bureaucracy_impact_modifier: "Impacto de $diwan_arz_bureaucracy$" # en:49209026
+ MODIFIER_TYPE_DESC_diwan_arz_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_arz_bureaucracy')] afeta o [country|e]." # en:6f0ae56a
+ diwan_insha_bureaucracy: "A Chancelaria" # en:7f709667
+ diwan_insha_bureaucracy_desc: "O Divã do inshā: os secretários que redigem as cartas, os diplomas e os decretos do governante, e o guardião de seu selo. Bem mantido, o reino fala com uma só voz autorizada a seus vizinhos e súditos. Negligenciado, diplomas são forjados em nome do governante, cartas se extraviam e os súditos aprendem que não precisam responder." # en:0562df73
+ MODIFIER_TYPE_NAME_diwan_insha_bureaucracy_impact_modifier: "Impacto de $diwan_insha_bureaucracy$" # en:f5db156a
+ MODIFIER_TYPE_DESC_diwan_insha_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_insha_bureaucracy')] afeta o [country|e]." # en:c7c268b9
+ diwan_sadarat_bureaucracy: "As Doações Pias" # en:07cb8f87
+ diwan_sadarat_bureaucracy_desc: "A sadārat: o cargo que supervisiona as doações pias e o estabelecimento religioso, seus administradores, estipêndios e receitas. Bem mantido, as doações pias permanecem dentro da lei e sua riqueza ao alcance. Negligenciado, os ulemás se apoderam das doações pias e se tornam um poder por si mesmos.\n\nEnquanto este cargo estiver aberto, as doações pias causam um quarto a menos de dano às nossas receitas." # en:f537244d
+ MODIFIER_TYPE_NAME_diwan_sadarat_bureaucracy_impact_modifier: "Impacto de $diwan_sadarat_bureaucracy$" # en:9b7dfcfe
+ MODIFIER_TYPE_DESC_diwan_sadarat_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_sadarat_bureaucracy')] afeta o [country|e]." # en:9d84def6
+ diwan_khass_bureaucracy: "Os Bens da Coroa" # en:56c2da0b
+ diwan_khass_bureaucracy_desc: "O Divã do khāss: as terras, receitas e oficinas reais do próprio governante, que pagam sua casa e suas próprias tropas. Bem mantido, a coroa pode pagar homens leais a nenhum emir. Negligenciado, seus agentes espremem os camponeses e o bazar por conta da coroa." # en:2b8700d6
+ MODIFIER_TYPE_NAME_diwan_khass_bureaucracy_impact_modifier: "Impacto de $diwan_khass_bureaucracy$" # en:b1929aa4
+ MODIFIER_TYPE_DESC_diwan_khass_bureaucracy_impact_modifier: "O quanto a [bureaucracy|e] [ShowBureaucracyTypeName('diwan_khass_bureaucracy')] afeta o [country|e]." # en:0e521ade
+ diwan_dept_rank_desc: "Nível do reino: um Divã provincial (ducado ou condado) é menor, um imperial é maior" # en:28366465
+ # The dials on the dīwān, as the privileges show them (2026-12-08)
+ MODIFIER_TYPE_NAME_diwan_department_size: "Tamanho do Divã" # en:553b45b6
+ MODIFIER_TYPE_DESC_diwan_department_size: "O quanto nosso departamento principal faz. Um Divã maior rende mais enquanto é pago e honesto, e causa mais dano quando deixa de ser." # en:8f9d740b
+ MODIFIER_TYPE_NAME_diwan_department_salary: "Salário do Divã" # en:3a85ca9b
+ MODIFIER_TYPE_DESC_diwan_department_salary: "O quanto nosso departamento principal nos custa todo mês." # en:a33b6a94
+ diwan_dept_size_desc: "Tamanho do Divã, tal como nossos privilégios o fizeram" # en:51a30f2f
+ diwan_sinecures_cabinet_tt: "Nosso departamento principal também concede #G +10%#! de eficiência do conselho, enquanto for pago e honesto" # en:78811eed
+ diwan_needs_entrenched_department_tt: "Nosso departamento principal tem consolidação de pelo menos 70" # en:7df6743a
+ diwan_needs_paid_department_tt: "Nosso departamento principal recebe pelo menos 80% de seu salário" # en:3f8be778
+ MODIFIER_TYPE_NAME_diwan_istifa_salary_modifier: "Salário de $diwan_istifa_bureaucracy$" # en:7ddee2ba
+ MODIFIER_TYPE_DESC_diwan_istifa_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_istifa_bureaucracy')] para nós." # en:cd6ad3de
+ MODIFIER_TYPE_NAME_diwan_ishraf_salary_modifier: "Salário de $diwan_ishraf_bureaucracy$" # en:126b69a4
+ MODIFIER_TYPE_DESC_diwan_ishraf_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_ishraf_bureaucracy')] para nós." # en:192d4574
+ MODIFIER_TYPE_NAME_diwan_arz_salary_modifier: "Salário de $diwan_arz_bureaucracy$" # en:6b22aa3a
+ MODIFIER_TYPE_DESC_diwan_arz_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_arz_bureaucracy')] para nós." # en:03b9e137
+ MODIFIER_TYPE_NAME_diwan_insha_salary_modifier: "Salário de $diwan_insha_bureaucracy$" # en:eb122674
+ MODIFIER_TYPE_DESC_diwan_insha_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_insha_bureaucracy')] para nós." # en:ffbd555a
+ MODIFIER_TYPE_NAME_diwan_sadarat_salary_modifier: "Salário de $diwan_sadarat_bureaucracy$" # en:0c9518c6
+ MODIFIER_TYPE_DESC_diwan_sadarat_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_sadarat_bureaucracy')] para nós." # en:df68ceed
+ MODIFIER_TYPE_NAME_diwan_khass_salary_modifier: "Salário de $diwan_khass_bureaucracy$" # en:47f1dd65
+ MODIFIER_TYPE_DESC_diwan_khass_salary_modifier: "O custo mensal de [ShowBureaucracyTypeName('diwan_khass_bureaucracy')] para nós." # en:c300adfb

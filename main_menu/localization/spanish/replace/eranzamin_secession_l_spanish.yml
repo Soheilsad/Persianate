@@ -1,0 +1,14 @@
+﻿l_spanish:
+ eranzamin_renounce_allegiance.title: "Renunciar al ilkan" # en:130d0b53
+ eranzamin_renounce_allegiance.desc: "Debíamos al ilkan tributo y tropas. Hace diez años que no hay un único ilkan a quien debérselos: solo emires, cada uno con un príncipe de la sangre bajo su custodia y cada uno llamándose a sí mismo el reino. Podemos dejar de fingir. Pero quien tenga a un khan, o haya demostrado su farr, lo llamará rebelión y vendrá a hacernos de nuevo su vasallo." # en:dc3fdf97
+ eranzamin_renounce_allegiance.a: "No pagamos tributo a un trono vacío." # en:5e6768e4
+ eranzamin_renounce_vacancy_tt: "Ērānzamīn lleva diez años sin un khan indiscutido (se muestra en la cabecera de la organización)" # en:11ea8271
+ eranzamin_renounce_allegiance_effect_tt: "Abandonamos la organización de Ērānzamīn, y nuestros vasallos en ella salen con nosotros. Todo miembro que tenga a un khan bajo custodia o haya reivindicado el Farr-i Īzadī obtiene un casus belli para hacernos su vasallo, a una cuarta parte de la puntuación bélica habitual. Si pasamos a ser vasallos de un miembro, volvemos a ingresar." # en:201a21a6
+ cb_eranzamin_reclaim_seceded: "Recuperar al vasallo del ilkan" # en:e47aef77
+ cb_eranzamin_reclaim_seceded_desc: "Renunciaron a su lealtad mientras el trono estaba vacío. Nosotros tenemos al khan, o el farr, y la lealtad se nos debe a nosotros." # en:8488f479
+ war_goal_eranzamin_reclaim_wargoal: "Devolverlos a su lealtad." # en:a31ab677
+ war_goal_eranzamin_reclaim_wargoal_desc: "Hacerlos de nuevo vasallos; como vasallos de un miembro, vuelven a ingresar en Ērānzamīn. El sometimiento cuesta una cuarta parte de la puntuación bélica habitual; el territorio cuesta el triple." # en:8d2c7021
+ ERANZAMIN_RECLAIM_WAR_NAME: "Guerra de lealtad de $FIRSTNAME$ contra $SECONDNAME$" # en:d1b3e791
+ eranzamin_khan_vacancy_months: "Sin un único khan" # en:6a7fed1c
+ eranzamin_khan_vacancy_months_desc: "Meses transcurridos desde que Ērānzamīn tuvo por última vez exactamente un khan indiscutido: un único miembro independiente que tenga a un khan bajo custodia o sea príncipe de la sangre. Al llegar a 120 (diez años), sus miembros no musulmanes pueden renunciar a su lealtad." # en:0b6a2300
+ ERANZAMIN_VACANCY_FORMAT: "$VAL|0$/120" # en:eb64e028

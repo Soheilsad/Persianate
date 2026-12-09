@@ -1,0 +1,20 @@
+﻿l_braz_por:
+
+ # --- Ulus: the prince's share ---
+ ulus: "Ulus" # en:66556b7b
+ ulus_desc: "Um quinhão do patrimônio, não uma província dele. O ulus se conta em famílias, rebanhos e tümens, e não em terras, e é concedido a um filho da linhagem enquanto o pai ainda vive — como Gêngis Khan repartiu seus cento e vinte e nove mil entre Jochi, Chagatai, Ögedei e Tolui, e como Jochi, por sua vez, pôs Orda sobre a ala esquerda e Batu sobre a direita. O detentor não jura tributo nem o paga. O que ele deve são seus tümens na revista, sua presença no kurultai e o nome do khan sênior cunhado em sua moeda e pronunciado na khutba. Ele mantém sua própria casa, sua própria lei e sua própria sucessão, e nenhum homem do khan sênior entra a cavalo em suas pastagens para contar o que quer que seja. Um khan que divide seu reino dessa maneira compra um alcance que não conseguiria comprar de nenhum outro modo — e instala um rival do sangue em cada canto dele." # en:e32afd7b
+ LEAD_ulus: "Khan Sênior" # en:92bfc3f6
+ AM_ulus: "Ulus" # en:66556b7b
+
+ # --- The handover modifier ---
+ STATIC_MODIFIER_NAME_recently_granted_ulus: "Quinhão Recém-Concedido" # en:e603a155
+ STATIC_MODIFIER_DESC_recently_granted_ulus: "As pastagens não chegaram vazias. Vieram com sua gente — os comandantes de mil e suas famílias, chamados à revista como sempre foram, entregues por inteiro pela palavra do khan. Ninguém aqui precisou ser conquistado e ninguém precisou ser persuadido: a própria concessão foi a legitimação, e os rebanhos já eram contados em nome do novo senhor antes que a tinta secasse.\n\nIsso não vai durar. Dentro de uma geração, este país deterá suas pastagens por conta própria e por sua própria reputação, e o homem cuja palavra as entregou estará morto." # en:30aafde1
+
+ # --- What the share owes (common/prices/05_ulus_prices.txt) ---
+ ulus_pays: "O ulus cavalga pelo Khan Sênior" # en:0d4e35fd
+
+ # --- The succession war ---
+ # Fires in both directions: the khan marching on his brothers, and a
+ # brother marching on the seat. Gated on loyalty, so a share held in
+ # good faith is safe from the khan and the khan is safe from it.
+ ulus_contest_the_khanate_tt: "O vínculo da linhagem se rompeu — o ulus e o khan sênior podem entrar em campo um contra o outro" # en:9628be95

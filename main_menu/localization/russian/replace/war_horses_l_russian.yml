@@ -1,0 +1,68 @@
+﻿l_russian:
+ # War horses (goods/03_war_horses.txt, building_types/0017_studs.txt)
+ war_horses: "Боевые кони" # en:f95edefd
+ war_horses_desc: "Конь, на котором человек сражается: рыцарский скакун, арабский жеребец эмира, степная лошадь. Его разводят для войны, кормят для войны и выезжают для войны, и стоит он в несколько раз дороже верховой лошади. Ими славятся немногие округа; кочевые племена растят их на вольных пастбищах, а конный завод в сухом открытом краю может разводить их из купленного поголовья. Боевой конь нужен каждому конному воину — и наёмнику, и призванному в ополчение." # en:146a426b
+ horses_desc: "Обычная лошадь: на ней едут на рынок, она несёт вьюк и тянет телегу. Это не тот конь, что несёт человека в бой, — то другое животное и другая цена. Их держит знать, без них не обходятся караван-сараи и конные заводы, и именно от этих кобыл разводят боевых коней." # en:301b2f22
+ MODIFIER_TYPE_NAME_ban_exports_of_war_horses: "Запрет на экспорт: $war_horses$" # en:82254467
+ MODIFIER_TYPE_DESC_ban_exports_of_war_horses: "Блокирует [export|e] товара [ShowGoodsName('war_horses')]. Охват: все [markets|e], которыми владеет [country|e]." # en:f101518a
+ MODIFIER_TYPE_NAME_ban_imports_of_war_horses: "Запрет на импорт: $war_horses$" # en:b2a50914
+ MODIFIER_TYPE_DESC_ban_imports_of_war_horses: "Блокирует [import|e] товара [ShowGoodsName('war_horses')]. Охват: все [markets|e], которыми владеет [country|e]." # en:1e1cc3fd
+ MODIFIER_TYPE_NAME_local_war_horses_output_modifier: "Местный объём выпуска: $war_horses$" # en:1b494bd5
+ MODIFIER_TYPE_DESC_local_war_horses_output_modifier: "Влияет на [output|e] товара [ShowGoodsName('war_horses')]. Охват: этот [location|e]." # en:9a38ed0c
+ MODIFIER_TYPE_NAME_global_war_horses_output_modifier: "Объём выпуска: $war_horses$" # en:ebe803ab
+ MODIFIER_TYPE_DESC_global_war_horses_output_modifier: "Влияет на [output|e] товара [ShowGoodsName('war_horses')]. Охват: вся [country|e]." # en:d47c214e
+ MODIFIER_TYPE_NAME_global_war_horses_pop_demand: "Национальный спрос: [ShowGoodsNameWithNoTooltip('war_horses')]" # en:b2caa18f
+ MODIFIER_TYPE_DESC_global_war_horses_pop_demand: "Влияет на [pop_needs|e] в товаре [ShowGoodsName('war_horses')] (категория: [raw_material|e])." # en:ac892456
+ MODIFIER_TYPE_NAME_can_extract_war_horses: "Можно разводить боевых коней" # en:0d137179
+ MODIFIER_TYPE_DESC_can_extract_war_horses: "Позволяет получать [ShowGoodsName('war_horses')]: здесь, где находится этот [location|e], становится возможна [rgo|e]." # en:69f3787b
+ MODIFIER_TYPE_NAME_war_horses_impacts_inflation: "Влияние боевых коней на инфляцию" # en:9127b121
+ MODIFIER_TYPE_DESC_war_horses_impacts_inflation: "Определяет, как производство товара [ShowGoodsName('war_horses')] сказывается на показателе [inflation|e], который имеет [country|e]." # en:84297f98
+ MODIFIER_TYPE_NAME_war_horses_used_for_minting: "Боевые кони идут на чеканку" # en:4f699217
+ MODIFIER_TYPE_DESC_war_horses_used_for_minting: "Определяет, использует ли [country|e] товар [ShowGoodsName('war_horses')] для чеканки монеты." # en:d12c4aa5
+ MODIFIER_TYPE_NAME_local_war_horses_establishment_speed: "Местная скорость обустройства: $war_horses$" # en:65771376
+ MODIFIER_TYPE_DESC_local_war_horses_establishment_speed: "Как быстро новые [buildings|e], производящие товар [ShowGoodsName('war_horses')], выходят на полную мощность. Охват: этот [location|e]." # en:03e69448
+ MODIFIER_TYPE_NAME_global_war_horses_establishment_speed: "Скорость обустройства: $war_horses$" # en:85619a60
+ MODIFIER_TYPE_DESC_global_war_horses_establishment_speed: "Как быстро новые [buildings|e], производящие товар [ShowGoodsName('war_horses')], выходят на полную мощность. Охват: вся [country|e]." # en:577f79b5
+ # Studs
+ horse_breeders_desc: "Кобылы, жеребец-другой и корм на зиму. Конный завод разводит обычных лошадей — верховых, вьючных и упряжных — и может стоять везде, куда лошади уже доходят на рынок. Разросшийся завод со временем может превратить весь свой округ в конный край." # en:53799544
+ war_horse_stud: "Завод боевых коней" # en:485bcb14
+ war_horse_stud_desc: "Конный завод, разводящий коней для войны. Ему нужны хорошие кобылы, корм и прежде всего проверенные жеребцы, которых приходится покупать ещё до первого жеребёнка, поэтому стоять он может только там, где боевые кони уже доходят до рынка. Нужен ему и подходящий край: сухая открытая земля без крутых склонов или одна из средиземноморских земель, славных своими лошадьми. В Аравии он может стоять и в пустыне. Когда боевые кони не окупаются, завод можно перевести на обычных лошадей." # en:9b2484f8
+ war_horse_stud_maintenance: "Разводить для войны" # en:393acba5
+ war_horse_stud_ordinary: "Разводить обычных лошадей" # en:e92261f7
+ war_horse_stud_construction: "Строительство заводов боевых коней" # en:b3c4e474
+ # Graduation events
+ stud_events.1.title: "Конный край" # en:edaceafe
+ stud_events.1.desc: "Конные заводы в районе [SCOPE.sLocation('stud_location').GetName] переросли свои ограды. Кобылы пасутся там, где прежде были пашня и общинный выгон, ярмарки славятся прежде всего лошадьми, а люди, обрабатывавшие землю, теперь большей частью работают на коневодов. Округ можно целиком отдать под это дело." # en:5c06feba
+ stud_events.1.a: "Пусть будет конным краем." # en:2964c678
+ stud_events.1.b: "Земля остаётся как есть." # en:d026091e
+ stud_events.2.title: "Слава боевых коней" # en:8c6f431f
+ stud_events.2.desc: "Покупатели теперь приезжают в район [SCOPE.sLocation('stud_location').GetName] лишь за одним. Годы отбора жеребцов и сбережения лучших кобыл дали породу, которая несёт закованного в броню всадника и не шарахается, и коневоды хотят перевести на неё весь округ. Немногие страны заходят так далеко." # en:e29e2d9b
+ stud_events.2.a: "Разводить для войны." # en:0d53ce3d
+ stud_events.2.b: "Земля остаётся как есть." # en:d026091e
+ stud_events_declined_tt: "Этому месту ([location|e]) больше не предложат такую перемену." # en:9835bffa
+ # Levies
+ LEVY_REQUIREMENT_WAR_HORSES: "[SUBUNITDEFINITION.GetName]: призвать можно только те [pops|e], чей [market|e] предлагает к продаже хотя бы одну единицу товара [ShowGoodsName('war_horses')]." # en:85ddd161
+ levy_noble_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_teulu_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_order_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_plated_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_order_knights_2_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_cavaliers_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_late_cavaliers_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_provincial_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_gendarmerie_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_zenati_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_naiba_contingents_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_mailed_knights_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_frontier_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_reformed_amir_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_nomadic_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_turkoman_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_qizilbash_tribes_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_iranic_tribal_retinue_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_steppe_horde_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tumen_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tribal_cavalry_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_yemeni_tribal_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
+ levy_tihama_arab_horse_requirement: "$LEVY_REQUIREMENT_WAR_HORSES$" # en:c62d44bd
